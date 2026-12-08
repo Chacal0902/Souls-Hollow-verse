@@ -1,0 +1,70 @@
+/**
+ * Souls-Hollow-verse: compêndios soulslike para D&D 5.5e (dnd5e 6.x / Foundry v14).
+ *
+ * O script cuida do que os dados sozinhos não fazem: condições novas, acúmulos de status, Exposto,
+ * ganho de Seda/ALMA, vínculos de consumo entre itens, efeitos "durante a Fúria" e o gerador de NPC.
+ */
+import { ACUMULOS, CONDICOES, MODULE_ID, loc } from "./constantes.js";
+import { acumular, alternarStatus, efeitosAcumulo, registrarQueries, removerAcumulo } from "./acumulos.js";
+import { registrarCombate } from "./combate.js";
+import { emFuria, registrarVinculos, resolverVinculos, sincronizarDurante } from "./vinculos.js";
+import { GeradorNPC, abrirGerador, gerar } from "./gerador.js";
+
+function registrarConfiguracoes() {
+  const s = (key, type, def, extra = {}) => game.settings.register(MODULE_ID, key, {
+    name: `SHV.Config.${key}.Nome`, hint: `SHV.Config.${key}.Dica`, scope: "world", config: true,
+    type, default: def, ...extra
+  });
+  s("acumuloAutomatico", Boolean, true);
+  s("acumuloLimite", Number, 3, { range: { min: 1, max: 10, step: 1 } });
+  s("acumuloDecai", Boolean, true);
+  s("acumuloCriticoDobra", Boolean, false);
+  s("expostoAutomatico", Boolean, true);
+  s("ganhoRecurso", Boolean, true);
+  s("vinculosAutomaticos", Boolean, true);
+  s("duranteFuria", Boolean, true);
+}
+
+function registrarCondicoes() {
+  for (const [id, data] of Object.entries(CONDICOES)) {
+    CONFIG.DND5E.conditionTypes[id] = { ...data };
+  }
+  for (const [tipo, def] of Object.entries(ACUMULOS)) {
+    CONFIG.DND5E.conditionTypes[`shvAcumulo${tipo}`] = { name: def.nome, img: def.img, pseudo: true, hud: false };
+  }
+}
+
+Hooks.once("init", () => {
+  registrarConfiguracoes();
+  registrarCondicoes();
+  registrarQueries();
+  registrarCombate();
+  registrarVinculos();
+});
+
+Hooks.once("ready", () => {
+  const mod = game.modules.get(MODULE_ID);
+  mod.api = {
+    acumular, removerAcumulo, efeitosAcumulo, alternarStatus,
+    resolverVinculos, sincronizarDurante, emFuria,
+    gerador: abrirGerador, gerar, GeradorNPC
+  };
+});
+
+/* Botão do gerador na aba de Atores */
+Hooks.on("renderActorDirectory", (app, html) => {
+  if (!game.user.isGM && !game.user.can("ACTOR_CREATE")) return;
+  const root = html instanceof HTMLElement ? html : html[0];
+  if (!root || root.querySelector(".shv-abrir-gerador")) return;
+  const alvo = root.querySelector(".header-actions") ?? root.querySelector(".directory-header");
+  if (!alvo) return;
+  const b = document.createElement("button");
+  b.type = "button";
+  b.className = "shv-abrir-gerador";
+  b.innerHTML = `<i class="fa-solid fa-dragon"></i> ${loc("SHV.Gerador.Botao")}`;
+  b.addEventListener("click", ev => {
+    ev.preventDefault();
+    abrirGerador();
+  });
+  alvo.append(b);
+});

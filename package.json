@@ -1,0 +1,16 @@
+{
+  "name": "souls-hollow-verse",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Compêndios soulslike para D&D 5.5e no Foundry VTT",
+  "license": "MPL-2.0",
+  "type": "module",
+  "scripts": {
+    "build": "python3 tools/build.py && python3 tools/validate.py",
+    "pack": "node tools/pack.mjs",
+    "release": "npm run build && npm run pack && node tools/zip.mjs"
+  },
+  "devDependencies": {
+    "@foundryvtt/foundryvtt-cli": "^3.0.5"
+  }
+}

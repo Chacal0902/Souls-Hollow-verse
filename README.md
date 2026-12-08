@@ -1,2 +1,49 @@
 # Souls-Hollow-verse
 Repositório totalmente focado para expansões de conteúdo voltados para o sistema de D&amp;D 5.5e na plataforma do Foundry VTT. Todo o conteúdo é feito via estudos próprios e mesclas com vibe coding (estou em processo de aprendizado costante na programação, e gosto de usar a IA como uma boa ferramenta de consulta e auxílio básico)
+
+## Conteúdo da versão 0.1.0
+
+Módulo de Foundry VTT (v14, sistema dnd5e 6.x, regras 2024) com conteúdo inspirado em *Elden Ring*, *Dark Souls*,
+*Bloodborne* e *Hollow Knight / Silksong*. Os nomes vêm dos jogos; regras e textos são escritos para o módulo.
+
+| Compêndio | O que tem |
+|---|---|
+| Classes e Subclasses | 38 subclasses com 212 características automatizadas (atividades, efeitos, usos, escalas, magias concedidas) |
+| Espécies e Antecedentes | 44 espécies com linhagens e traços, 33 antecedentes no formato 2024 |
+| Talentos | 20 talentos |
+| Magias | 36 magias novas (feitiçarias, encantamentos, piromancias, milagres, rituais de sangue, feitiços de alma) |
+| Itens | 48 itens: armas de truque, armas lendárias, anéis, talismãs, frascos e consumíveis |
+| Mecânicas | Carretel de Seda, Reserva de ALMA, Discernimento, Frenesi, Esvaziamento, frascos e Acúmulos de Status |
+| Bestiário | 76 criaturas e chefes com ataques, testes, áreas, recargas, ações e resistências lendárias |
+| Lore e Regras | Guia do módulo, regras variantes e lore de regiões, facções e divindades |
+
+### Automação do script
+
+- **Acúmulos de status** (sangramento, veneno, toxina, Podridão Escarlate, congelamento, loucura, sono, Maldição de
+  Morte, maldição): pontos no alvo, disparo automático no limite e decaimento no fim do turno.
+- **Exposto** (vantagem e crítico no próximo golpe corpo a corpo) e **Retomada** (cura 1d6 por acerto).
+- **Seda e ALMA** recuperadas nos acertos corpo a corpo.
+- **Vínculos de consumo**: habilidades que gastam Fúria, Canalizar Divindade, Foco, Pontos de Feitiçaria, Seda ou
+  ALMA ficam ligadas ao item certo da ficha.
+- **Efeitos durante a Fúria** ligados e desligados sozinhos.
+- **Gerador de NPC/criatura**: base do bestiário ou do SRD 5.2 (ou do zero), reescala por ND, papel de combate,
+  moldes temáticos dos quatro universos e pacote de chefe.
+- Funciona com e sem **MidiQOL**.
+
+## Instalação
+
+No Foundry, em *Instalar Módulo*, cole o Manifest URL:
+
+```
+https://github.com/Chacal0902/Souls-Hollow-verse/releases/latest/download/module.json
+```
+
+## Desenvolvimento
+
+- `data/`: o database (texto das regras, um JSON por universo e categoria). Veja `data/SCHEMA.md`.
+- `automacao/`: como cada coisa funciona no dnd5e (atividades, efeitos, usos). Veja `automacao/LEIAME.md`.
+- `tools/build.py`: junta os dois e gera `src/packs/`. `tools/validate.py` confere tudo contra a estrutura real dos
+  documentos do dnd5e (SRD 5.2), os ícones do Foundry e os links entre documentos.
+- `npm run pack` compila os compêndios (LevelDB) em `packs/`; `npm run release` gera `dist/souls-hollow-verse.zip`.
+
+Licença do código: MPL-2.0. Regras de base do SRD 5.2 (CC-BY-4.0).
