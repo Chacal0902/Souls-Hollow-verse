@@ -102,11 +102,15 @@ def epigrafe(e):
 
 def rodape(e):
     bits = []
+    rel = [x for x in (link_db(r) for r in e.get("relacoes", []) or []) if x] if "link_db" in globals() else []
     if e.get("nome_original"):
         bits.append(f"Original: {md(e['nome_original'])}")
     if e.get("jogo"):
         bits.append(f"Jogo: {md(e['jogo'])}")
-    return f'<p class="shv-fonte"><small>{" · ".join(bits)}</small></p>' if bits else ""
+    out = f'<p class="shv-fonte"><small>{" · ".join(bits)}</small></p>' if bits else ""
+    if rel:
+        out = "<p><strong>Veja também:</strong> " + ", ".join(rel) + "</p>" + out
+    return out
 
 
 def nota_html(nota):
@@ -1013,8 +1017,158 @@ def build_bestiario():
     for u in UNIVERSOS:
         for e in load(u, "bestiario"):
             used.add(u)
-            doc = bestiario.npc_doc(e, folders[u]["_id"], IMG_TIPO)
+            rel = [x for x in (link_db(r) for r in e.get("relacoes", []) or []) if x]
+            extra = ("<p><strong>Veja também:</strong> " + ", ".join(rel) + "</p>") if rel else ""
+            doc = bestiario.npc_doc(e, folders[u]["_id"], IMG_TIPO, extra)
             add(pack, doc, e["id"], kind="Actor")
+    flush_folders(pack, folders, used)
+
+
+# ---------------------------------------------------------------------------
+# Diários (lore, regras variantes e guia)
+# ---------------------------------------------------------------------------
+
+ROTULOS = {
+    "tipo": "Tipo", "governante": "Governante", "ambiente": "Ambiente", "nd_sugerido": "ND sugerido",
+    "locais": "Locais", "habitantes": "Habitantes", "perigos": "Perigos", "tesouros": "Tesouros",
+    "ganchos": "Ganchos de aventura", "lema": "Lema", "simbolo": "Símbolo", "lideranca": "Liderança",
+    "sede": "Sede", "alinhamento": "Alinhamento", "objetivos": "Objetivos", "recursos": "Recursos",
+    "aliados": "Aliados", "inimigos": "Inimigos", "postos": "Postos e patentes", "categoria": "Categoria",
+    "estado": "Estado", "dominios": "Domínios", "patrono": "Pode ser patrono", "seguidores": "Seguidores",
+    "dogma": "Dogma", "bencao": "Bênção", "regras": "Regras",
+}
+IGNORAR = {"id", "nome", "nome_original", "jogo", "tags", "resumo", "lore", "foundry", "relacoes", "citacao"}
+CATEGORIAS_LORE = [("regioes", "Regiões"), ("faccoes", "Facções"), ("divindades", "Divindades")]
+
+
+def page_id(jkey, pkey):
+    return make_id("page", jkey, pkey)
+
+
+def link_db(db_id, rotulo=None):
+    if db_id in LORE_PAGES:
+        jid, pid, nome = LORE_PAGES[db_id]
+        return f"@UUID[Compendium.{core.MODULE_ID}.shv-lore.JournalEntry.{jid}.JournalEntryPage.{pid}]{{{rotulo or nome}}}"
+    if db_id in INDEX:
+        pk, did, kind = INDEX[db_id]
+        return f"@UUID[{uuid(pk, did, kind)}]{{{rotulo or NOMES.get(db_id, db_id)}}}"
+    return None
+
+
+def render_valor(v):
+    if isinstance(v, str):
+        return md(v)
+    if isinstance(v, list):
+        if v and isinstance(v[0], dict):
+            return "".join(f"<p><strong>{md(x.get('nome', ''))}.</strong> {md(x.get('desc', ''))}</p>" for x in v)
+        return "<ul>" + "".join(f"<li>{md(str(x))}</li>" for x in v) + "</ul>"
+    if isinstance(v, dict):
+        if "nome" in v and "desc" in v:
+            return f"<p><strong>{md(v['nome'])}.</strong> {md(v['desc'])}</p>"
+        return "<ul>" + "".join(f"<li><strong>{md(k.capitalize())}:</strong> {md(str(x))}</li>" for k, x in v.items()) + "</ul>"
+    return md(str(v))
+
+
+def render_entrada(e):
+    out = []
+    if e.get("resumo"):
+        out.append(f'<blockquote class="shv-epigrafe"><p><em>{md(e["resumo"])}</em></p></blockquote>')
+    if e.get("lore"):
+        out.append(p(e["lore"]))
+    for k, v in e.items():
+        if k in IGNORAR or v in (None, "", []):
+            continue
+        rot = ROTULOS.get(k, k.replace("_", " ").capitalize())
+        html = render_valor(v)
+        if html.startswith(("<ul", "<p")):
+            out.append(f"<h3>{rot}</h3>{html}")
+        else:
+            out.append(f"<p><strong>{rot}:</strong> {html}</p>")
+    out.append(rodape(e))
+    return "".join(out)
+
+
+def journal(jkey, nome, pages, folder_id, sort=0):
+    jid = make_id("journal", jkey)
+    docs = []
+    for i, (pkey, pnome, html) in enumerate(pages):
+        pid = page_id(jkey, pkey)
+        docs.append({
+            "_id": pid, "name": pnome, "type": "text", "title": {"show": True, "level": 1},
+            "image": {}, "text": {"format": 1, "content": html, "markdown": ""},
+            "video": {"controls": True, "volume": 0.5}, "src": None, "system": {},
+            "sort": (i + 1) * 100000, "ownership": {"default": -1}, "flags": {}, "category": None,
+            "_stats": core.stats(), "_key": f"!journal.pages!{jid}.{pid}",
+        })
+    return {"_id": jid, "name": nome, "pages": docs, "folder": folder_id, "sort": sort, "categories": [],
+            "ownership": {"default": 0}, "flags": {core.MODULE_ID: {"dbId": jkey}}, "_stats": core.stats(),
+            "_key": f"!journal!{jid}"}
+
+
+NOME_MEC = {}
+LORE_PAGES = {}   # dbId -> (journal id, page id, nome)
+NOMES = {}
+
+
+def plan_lore():
+    """Reserva ids das páginas antes de gerar o resto, para que qualquer documento possa linkar."""
+    for u in UNIVERSOS:
+        for cat, _ in CATEGORIAS_LORE:
+            jkey = f"lore:{u}:{cat}"
+            for e in load(u, cat):
+                LORE_PAGES[e["id"]] = (make_id("journal", jkey), page_id(jkey, e["id"]), e["nome"])
+    for e in load("comum", "regras-variantes"):
+        LORE_PAGES[e["id"]] = (make_id("journal", "lore:regras"), page_id("lore:regras", e["id"]), e["nome"])
+    for k, v in (load_yaml(os.path.join(AUTO, "mecanicas.yaml")) or {}).items():
+        NOME_MEC[k] = v["nome"]
+    for u in UNIVERSOS:
+        for cat in ("itens", "bestiario", "classes", "magias", "racas", "origens", "talentos"):
+            for e in load(u, cat):
+                NOMES[e["id"]] = e["nome"]
+
+
+def build_lore():
+    pack = "shv-lore"
+    folders = uni_folders(pack, "JournalEntry")
+    used = {"comum"}
+    # guia e regras variantes
+    guia = load_yaml(os.path.join(AUTO, "guia.yaml")) or {}
+    if guia:
+        add(pack, journal("guia", guia["nome"], [(f"g{i}", pg["nome"], pg["html"]) for i, pg in enumerate(guia["paginas"])],
+                          folders["comum"]["_id"], sort=0), "guia", kind="JournalEntry")
+    regras = load("comum", "regras-variantes")
+    pages = []
+    mec_por_regra = {
+        "cm-regras-esvaziamento": ["mec-esvaziamento"], "cm-regras-discernimento": ["mec-discernimento"],
+        "cm-regras-frenesi": ["mec-frenesi", "mec-acumulos"], "cm-regras-alma": ["mec-reserva-alma"],
+        "cm-regras-seda": ["mec-carretel-seda"],
+        "cm-regras-frascos": ["mec-frasco-estus", "mec-frasco-lagrimas", "mec-frasco-ceruleo", "mec-frasco-sangue"],
+    }
+    for e in regras:
+        html = render_entrada(e)
+        links = [l for l in (link_db(k, NOME_MEC.get(k)) for k in mec_por_regra.get(e["id"], [])) if l]
+        if links:
+            html += "<p><strong>No compêndio Mecânicas:</strong> " + ", ".join(links) + "</p>"
+        pages.append((e["id"], e["nome"], html))
+    add(pack, journal("lore:regras", "Regras Variantes Soulslike", pages, folders["comum"]["_id"], sort=100000),
+        "lore:regras", kind="JournalEntry")
+    for u, (uname, _) in UNIVERSOS.items():
+        for j, (cat, cnome) in enumerate(CATEGORIAS_LORE):
+            ents = load(u, cat)
+            if not ents:
+                continue
+            used.add(u)
+            jkey = f"lore:{u}:{cat}"
+            intro = ""
+            path = os.path.join(DATA, u, f"{cat}.json")
+            with open(path, encoding="utf-8") as fh:
+                intro = json.load(fh).get("intro", "")
+            pages = []
+            if intro:
+                pages.append(("intro", "Introdução", p(intro)))
+            pages += [(e["id"], e["nome"], render_entrada(e)) for e in ents]
+            add(pack, journal(jkey, f"{uname}: {cnome}", pages, folders[u]["_id"], sort=(j + 1) * 100000),
+                jkey, kind="JournalEntry")
     flush_folders(pack, folders, used)
 
 
@@ -1039,7 +1193,8 @@ def write_packs():
                   ensure_ascii=False, indent=0)
 
 
-def main():
+def build_all():
+    plan_lore()
     build_mecanicas()
     for fn in STEPS:
         fn()
@@ -1047,6 +1202,16 @@ def main():
     build_itens()
     build_bestiario()
     build_subclasses()
+    build_lore()
+
+
+def main():
+    # duas passagens: a primeira preenche o índice (ids são determinísticos) para que
+    # qualquer documento consiga linkar qualquer outro na segunda
+    build_all()
+    PACKS.clear()
+    WARN.clear()
+    build_all()
     write_packs()
     total = sum(len(v) for v in PACKS.values())
     print(f"{total} documentos em {len(PACKS)} packs")
