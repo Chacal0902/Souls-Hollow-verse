@@ -1,0 +1,43 @@
+# Fontes de lore
+
+Vídeos indicados pelo Renan (todos do canal **Um Cara que Analisa**). As transcrições do YouTube ficaram bloqueadas no ambiente de trabalho, então os vídeos serviram como roteiro de temas e o conteúdo foi montado a partir do conhecimento de lore dos jogos, conferido em wikis.
+
+## Elden Ring
+- [A Cronologia e História Completa de Elden Ring](https://www.youtube.com/watch?v=-Wa7R7mvaPI)
+- [A História COMPLETA de Elden Ring: Shadow of the Erdtree](https://www.youtube.com/watch?v=Okp4joD0JWc)
+- [A História ABSURDA de Elden Ring Nightreign](https://www.youtube.com/watch?v=4LQHOg5Xstg)
+- [O Semideus Mais Assustador de Elden Ring](https://www.youtube.com/watch?v=TRUzC9yiMNI)
+- [Desvendando o Iceberg de Elden Ring: Shadow of the Erdtree](https://www.youtube.com/watch?v=ZlbGtaJn97s)
+
+## Dark Souls
+- [A Cronologia e História DEFINITIVA da Saga Dark Souls](https://www.youtube.com/watch?v=uUQ6MlTJtUc)
+- [A Cronologia e História COMPLETA de Dark Souls 3](https://www.youtube.com/watch?v=lUnmUZhkvSo)
+- [A Cronologia e História Completa de Dark Souls 2](https://www.youtube.com/watch?v=9kX08cOS-gs)
+- [A Cronologia e História Completa de Dark Souls](https://www.youtube.com/watch?v=ugCo9mJQnXc)
+- [O Iceberg Definitivo de Dark Souls](https://www.youtube.com/watch?v=0obfQqtzrdA)
+- [O Iceberg Definitivo de Dark Souls 2](https://www.youtube.com/watch?v=_aM68GRTMdk)
+- [O Iceberg Definitivo de Dark Souls 3](https://www.youtube.com/watch?v=0fwmYZyMX4Y)
+
+## Bloodborne
+- [A História COMPLETA de Bloodborne](https://www.youtube.com/watch?v=KiYCMgwQpZs)
+- [O Iceberg Definitivo de Bloodborne](https://www.youtube.com/watch?v=g1qxWNywt9c)
+- [A História Absurda dos Caçadores de Bloodborne](https://www.youtube.com/watch?v=1MYcDsizq3g)
+
+## Hollow Knight e Silksong
+- [A Cronologia e História DEFINITIVA de Hollow Knight](https://www.youtube.com/watch?v=vhcWBOxg2SY)
+- [A Cronologia e História COMPLETA de Hollow Knight Silksong](https://www.youtube.com/watch?v=IeCWusHMSUo)
+- [A História DEFINITIVA dos Personagens de Silksong](https://www.youtube.com/watch?v=zzX8IKtagfg)
+- [Como Silksong afetou Hollow Knight??](https://www.youtube.com/watch?v=rAWnQCSErpk)
+- [Os Segredos que Silksong esconde em Fiarlongo](https://www.youtube.com/watch?v=1shS8ZGkIS4)
+- [A História de TODOS os Chefes de Silksong](https://www.youtube.com/watch?v=_71UFuMBwWY)
+- [A História DESASTROSA das Tribos de Silksong](https://www.youtube.com/watch?v=tV3DO0Mkil4)
+
+## Wikis de apoio (conferência de nomes e cronologia)
+- Elden Ring: https://eldenring.wiki.fextralife.com
+- Dark Souls: https://darksouls.wiki.fextralife.com · https://darksouls3.wiki.fextralife.com
+- Bloodborne: https://bloodborne.wiki.fextralife.com
+- Hollow Knight / Silksong: https://hollowknight.wiki · https://hollowknightsilksong.wiki.fextralife.com
+- Resumo de lore de Silksong: https://12gramsofcarbon.com/p/a-complete-dump-of-the-lore-of-silksong
+
+## Referências de formato (PDFs do Renan)
+Usados só como modelo de estrutura e balanceamento: Compêndio de Raças, Homebrew – Raças, Half-Demon, Meio-Dragão, Suplemento Viltrumita (raça + subclasse), Caminho da Agulha (tradição monástica), Mestre dos Escudos, Cavaleiro da Morte, Psicomaquia.

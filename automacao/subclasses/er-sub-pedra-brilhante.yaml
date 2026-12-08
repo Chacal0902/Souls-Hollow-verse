@@ -1,0 +1,79 @@
+img: icons/magic/light/explosion-star-glow-blue-purple.webp
+caracteristicas:
+  Cajado de Pedra-Brilhante:
+    id: cajado-pedra-brilhante
+    img: icons/commodities/gems/gem-rough-cushion-blue.webp
+    atividades:
+      - tipo: damage
+        nome: Bônus de Inteligência (força/frio)
+        ativacao: nenhuma
+        condicao: Uma rolagem de dano de magia de força ou frio, usando o cajado.
+        alcance: self
+        dano: ["@abilities.int.mod force"]
+    nota: >-
+      Some o bônus a uma rolagem de dano por magia (troque o tipo para frio quando for o caso). A magia
+      Pedra-Brilhante Rápida está no compêndio de Magias do módulo: arraste-a para a ficha; ela não conta no
+      limite de truques.
+  Leitura Estelar:
+    id: leitura-estelar
+    img: icons/magic/nature/symbol-moon-stars-white.webp
+    usos: {max: "1", rec: lr}
+    atividades:
+      - tipo: cast
+        nome: Augúrio das Estrelas
+        ativacao: {tipo: minuto, valor: 10}
+        consome: [1]
+        magia: augúrio
+    nota: A vantagem em Arcanismo e Percepção vale só sob céu estrelado; use o botão de vantagem na rolagem.
+  Cometa Contido:
+    id: cometa-contido
+    img: icons/magic/fire/projectile-meteor-salvo-strong-blue.webp
+    atividades:
+      - tipo: damage
+        nome: Impacto na Parede
+        ativacao: nenhuma
+        condicao: Uma vez por turno, quando a criatura empurrada bate numa superfície sólida.
+        alcance: 60
+        dano: ["1d8 bludgeoning"]
+    nota: Ao causar dano a uma única criatura com magia de 1º nível ou maior, empurre-a 10 pés em linha reta.
+  Corpo de Cristal:
+    id: corpo-de-cristal
+    img: icons/magic/defensive/armor-stone-skin.webp
+    usos: {max: "1", rec: lr}
+    atividades:
+      - tipo: utility
+        nome: Cobrir-se de Cristal
+        ativacao: bonus
+        consome: [1]
+        alcance: self
+        duracao: {unidade: minuto, valor: 1}
+        efeitos: [Corpo de Cristal]
+      - tipo: utility
+        nome: Cobrir-se de Cristal (espaço de 3º+)
+        ativacao: bonus
+        consome: [{tipo: spellSlots, valor: 1, alvo: "3"}]
+        alcance: self
+        duracao: {unidade: minuto, valor: 1}
+        efeitos: [Corpo de Cristal]
+    efeitos:
+      - nome: Corpo de Cristal
+        duracao: [minuto, 1]
+        img: icons/magic/defensive/armor-stone-skin.webp
+        mudancas:
+          - [system.attributes.ac.bonus, "+2", add]
+          - [system.traits.dr.value, bludgeoning, add]
+          - [system.traits.dr.value, piercing, add]
+          - [system.traits.dr.value, slashing, add]
+          - [system.traits.dr.bypasses, mgc, add]
+          - [system.attributes.movement.bonus, "-10", add]
+  Chuva de Estrelas:
+    id: chuva-de-estrelas
+    img: icons/magic/fire/projectile-meteor-salvo-strong-teal.webp
+    usos: {max: "1", rec: lr}
+    atividades:
+      - tipo: cast
+        nome: Cometa de Azur
+        ativacao: acao
+        consome: [1]
+        magia: cometa de azur
+    nota: Depois de conjurar, aplique 1 nível de exaustão (um Frasco Cerúleo o remove).

@@ -1,0 +1,202 @@
+{
+  "universo": "bloodborne",
+  "categoria": "racas",
+  "intro": "Em Yharnam, a raça importa menos que o sangue. O Sangue Pálido curou e condenou a cidade; quem o recebeu carrega a praga das feras, um olho interior ou um parentesco com o cosmos.",
+  "entradas": [
+    {
+      "id": "bb-raca-yharnamita",
+      "nome": "Yharnamita",
+      "nome_original": "Yharnamite",
+      "jogo": "BB",
+      "tags": ["humano", "sangue", "praga das feras", "igreja"],
+      "resumo": "Os moradores de Yharnam, cidade gótica que viveu do Sangue Pálido da Igreja da Cura e agora tranca as portas toda noite de caçada.",
+      "citacao": "Tranque a janela. Acenda o incenso. Se alguém bater, não é mais gente. — mãe de Yharnam",
+      "lore": "Yharnam ficou famosa pelo sangue milagroso da Igreja da Cura. Todo morador recebeu transfusões. A praga das feras vem do mesmo sangue: nas noites de caçada, vizinhos viram feras e caçadores percorrem as ruas. Cada sub-raça vem de uma camada da sociedade.",
+      "atributos": {"escolha": "+1 em dois atributos; a sub-raça soma o resto"},
+      "idade": "Como humanos; o sangue pode prolongar a juventude dos ricos.",
+      "tendencia": "Qualquer; a desconfiança é a regra.",
+      "tamanho": "Médio",
+      "tipo_criatura": "Humanoide",
+      "deslocamento": {"caminhada": 30},
+      "idiomas": "Comum e um idioma à escolha",
+      "tracos": [
+        {"nome": "Transfusão", "desc": "Quando bebe um Frasco de Sangue (ver itens), você recupera PV extras iguais ao seu bônus de proficiência."},
+        {"nome": "Sangue Estranho", "desc": "Você tem vantagem em testes de resistência contra doenças, mas desvantagem contra Frenesi (regra variante) se tiver Discernimento 5 ou mais."}
+      ],
+      "subracas": [
+        {"nome": "Plebeu do Velho Yharnam", "atributos": {"con": 1}, "desc": "Vem dos bairros que a Igreja queimou para conter a praga.", "tracos": [
+          {"nome": "Sobrevivente da Fogueira", "desc": "Você tem resistência a dano de fogo e proficiência em Furtividade ou Sobrevivência."}
+        ]},
+        {"nome": "Sangue-Vil de Cainhurst", "atributos": {"car": 1}, "desc": "Nobreza de um castelo gelado que bebe sangue proibido e foi caçada pelos executores da Igreja.", "tracos": [
+          {"nome": "Sangue Real", "desc": "Uma vez por turno, ao acertar uma criatura que sangra com um ataque com arma, você pode recuperar PV iguais ao seu bônus de proficiência. Usos iguais ao bônus de proficiência por descanso longo."},
+          {"nome": "Etiqueta de Corte", "desc": "Você tem proficiência em Enganação e Persuasão com nobres."}
+        ]},
+        {"nome": "Criado pela Igreja", "atributos": {"sab": 1}, "desc": "Órfão ou noviço do Distrito da Catedral, educado entre ministros de sangue.", "tracos": [
+          {"nome": "Hinos da Catedral", "desc": "Você conhece *taumaturgia*. No 3º nível conjura *curar ferimentos* uma vez por descanso longo. Sabedoria é seu atributo de conjuração."},
+          {"nome": "Máscara Branca", "desc": "Você tem proficiência em Religião e Medicina."}
+        ]},
+        {"nome": "Morador do Distrito Iosefka", "atributos": {"int": 1}, "desc": "Cresceu entre clínicas e laboratórios, acostumado a agulhas.", "tracos": [
+          {"nome": "Mãos de Clínica", "desc": "Você tem proficiência com kit de herbalismo e kit de envenenador, e pode estabilizar uma criatura como ação bônus."}
+        ]}
+      ],
+      "nomes": ["Gilbert", "Arianna", "Eileen", "Henryk", "Gascoigne", "Viola", "Alfred", "Adella", "Djura", "Valtr"],
+      "relacoes": ["bb-fac-igreja-da-cura", "bb-reg-yharnam", "cm-regras-frenesi"],
+      "foundry": {"tipo": "race"}
+    },
+    {
+      "id": "bb-raca-amaldicoado-fera",
+      "nome": "Portador da Fera",
+      "nome_original": "Beast-afflicted",
+      "jogo": "BB",
+      "tags": ["licantropo", "praga das feras", "sangue", "transformação"],
+      "resumo": "Humanos em quem a praga das feras já começou, mas que ainda seguram a fera por força de vontade.",
+      "citacao": "Ouço o sangue me chamando. Ainda não respondi. — caçador velho",
+      "lore": "A praga das feras transforma lentamente o corpo: pelos, garras, ossos alongados. Alguns doentes aprendem a controlar a fera por um tempo, até cederem por completo. A Igreja os caça; os caçadores velhos os entendem melhor do que admitem.",
+      "atributos": {"for": 2, "con": 1},
+      "idade": "Como humanos, se a fera não vencer antes.",
+      "tendencia": "Caóticos quando a fera fala mais alto.",
+      "tamanho": "Médio",
+      "tipo_criatura": "Humanoide (metamorfo)",
+      "deslocamento": {"caminhada": 30},
+      "sentidos": "Visão no escuro 60 pés (18 m)",
+      "idiomas": "Comum",
+      "tracos": [
+        {"nome": "Sentidos de Fera", "desc": "Você tem proficiência em Percepção e vantagem em testes de Percepção baseados em olfato."},
+        {"nome": "Garras", "desc": "Seus ataques desarmados causam 1d6 + mod. de Força de dano cortante."},
+        {"nome": "Bestialidade", "desc": "Como ação bônus, você deixa a fera emergir por 1 minuto: +2 no dano corpo a corpo, deslocamento +10 pés e vantagem em testes de Força, mas desvantagem em testes de Inteligência e não pode conjurar magias. Ao terminar, você ganha 1 nível de exaustão, a menos que passe num teste de resistência de Sabedoria CD 12. Uma vez por descanso longo (duas a partir do 11º nível)."},
+        {"nome": "A Fera Espera", "desc": "Se você cair a 0 PV enquanto estiver em Bestialidade, o Mestre pode fazê-lo voltar com 1 PV como uma fera fora de controle por 1d4 rodadas."}
+      ],
+      "relacoes": ["bb-mon-fera-clerical", "bb-mon-ludwig"],
+      "foundry": {"tipo": "race"}
+    },
+    {
+      "id": "bb-raca-pthumeriano",
+      "nome": "Descendente Pthumeriano",
+      "nome_original": "Pthumerian",
+      "jogo": "BB",
+      "tags": ["antigo", "labirinto", "gigante", "sacerdote"],
+      "resumo": "Herdeiros de uma civilização antiga e alta que vivia sob Yharnam, guardiã da primeira Grande Entidade e do Sangue Antigo.",
+      "citacao": "Antes de Yharnam, éramos nós. Antes de nós, eles. — guardião do labirinto",
+      "lore": "Os pthumerianos eram altos, longevos e construíram o labirinto sob a cidade. Lá encontraram os Grandes Seres e o sangue que deu origem a tudo. Sua rainha Yharnam teve um filho com um Grande Ser. Os poucos descendentes vivos são guardiões, escultores e sacerdotes de túmulos.",
+      "atributos": {"sab": 2, "con": 1},
+      "idade": "Vivem até 400 anos.",
+      "tendencia": "Leal; a tradição pesa.",
+      "tamanho": "Médio (alto)",
+      "tipo_criatura": "Humanoide",
+      "deslocamento": {"caminhada": 30},
+      "sentidos": "Visão no escuro 60 pés (18 m)",
+      "idiomas": "Comum e Pthumeriano",
+      "tracos": [
+        {"nome": "Guardião das Profundezas", "desc": "Você tem proficiência em História e em ferramentas de pedreiro. Tem vantagem para achar passagens secretas em ruínas."},
+        {"nome": "Sangue Antigo", "desc": "Você tem resistência a dano necrótico e psíquico."},
+        {"nome": "Alto e Comprido", "desc": "Seu alcance com armas corpo a corpo de duas mãos aumenta em 5 pés no seu turno."}
+      ],
+      "relacoes": ["bb-reg-labirinto-pthumeriano", "bb-div-rainha-yharnam"],
+      "foundry": {"tipo": "race"}
+    },
+    {
+      "id": "bb-raca-parente-cosmico",
+      "nome": "Parente Cósmico",
+      "nome_original": "Kin",
+      "jogo": "BB",
+      "tags": ["kin", "cosmos", "grandes seres", "olhos", "arcano"],
+      "resumo": "Seres que eram humanos e foram tocados pelo cosmos: tentáculos, cabeças de verme, olhos por dentro. Parentes dos Grandes Seres.",
+      "citacao": "Eu não perdi a humanidade. Eu a troquei por algo que vê mais longe. — aluna de Byrgenwerth",
+      "lore": "Byrgenwerth e o Coro tentaram elevar a humanidade injetando sangue de Grandes Seres e colhendo 'olhos interiores'. Alguns pacientes viraram Parentes: criaturas semi-cósmicas, com cabeças inchadas ou de tentáculos, que entendem coisas que os humanos não suportam.",
+      "atributos": {"int": 2, "sab": 1},
+      "idade": "Desconhecida; alguns parecem não envelhecer.",
+      "tendencia": "Neutros; a moral humana deixa de fazer sentido.",
+      "tamanho": "Médio",
+      "tipo_criatura": "Aberração (humanoide de origem)",
+      "deslocamento": {"caminhada": 30},
+      "sentidos": "Visão no escuro 60 pés (18 m)",
+      "idiomas": "Comum e telepatia de 30 pés com criaturas que tenham Discernimento",
+      "tracos": [
+        {"nome": "Olhos Interiores", "desc": "Você começa com 2 pontos de Discernimento (regra variante) e tem vantagem em testes de resistência contra Frenesi."},
+        {"nome": "Mente Fora da Escala", "desc": "Você tem resistência a dano psíquico e vantagem em testes de resistência de Inteligência."},
+        {"nome": "Chamado do Cosmos", "desc": "Você conhece o truque *bordão místico* (o dano vira de raio cósmico, força). No 3º nível conjura *passo nebuloso* e no 5º *tentáculos negros de Evard* uma vez cada por descanso longo. Inteligência é seu atributo de conjuração."},
+        {"nome": "Estranheza", "desc": "Você tem desvantagem em testes de Carisma (Persuasão) com humanos sem Discernimento."}
+      ],
+      "relacoes": ["bb-fac-coro", "bb-fac-byrgenwerth", "cm-regras-discernimento"],
+      "foundry": {"tipo": "race"}
+    },
+    {
+      "id": "bb-raca-aldeao-pesqueiro",
+      "nome": "Aldeão do Vilarejo Pesqueiro",
+      "nome_original": "Fishing Hamlet Villager",
+      "jogo": "TOH",
+      "tags": ["mar", "kos", "maldição", "pesadelo"],
+      "resumo": "Gente do mar, de guelras e olhos esbugalhados, que venerava o Grande Ser Kos e carrega a maldição do massacre de Byrgenwerth.",
+      "citacao": "O mar lembra de tudo. A gente também. — aldeão",
+      "lore": "No vilarejo pesqueiro, o povo venerava Kos, um Grande Ser que encalhou na praia. Os estudiosos de Byrgenwerth e seus caçadores massacraram a vila em busca de olhos. A maldição desse crime criou o Pesadelo do Caçador. Alguns aldeões, meio peixe, sobrevivem em sonhos ou em costas distantes.",
+      "atributos": {"con": 2, "sab": 1},
+      "idade": "Como humanos, mas o corpo vai virando peixe.",
+      "tendencia": "Neutros; rancorosos com caçadores.",
+      "tamanho": "Médio",
+      "tipo_criatura": "Humanoide",
+      "deslocamento": {"caminhada": 30, "natacao": 30},
+      "sentidos": "Visão no escuro 60 pés (18 m)",
+      "idiomas": "Comum e Aquan",
+      "tracos": [
+        {"nome": "Anfíbio", "desc": "Você respira ar e água."},
+        {"nome": "Arpão do Mar", "desc": "Você tem proficiência com tridentes, arpões e redes."},
+        {"nome": "Maldição do Massacre", "desc": "Uma vez por descanso longo, quando uma criatura a até 30 pés o acerta, você pode usar a reação para amaldiçoá-la: ela tem desvantagem no próximo teste de resistência que fizer contra você antes do fim do seu próximo turno."},
+        {"nome": "Canto de Kos", "desc": "Você conhece *mensagem*. No 3º nível conjura *névoa obscurecente* uma vez por descanso longo. Sabedoria é seu atributo de conjuração."}
+      ],
+      "relacoes": ["bb-div-kos", "bb-reg-vilarejo-pesqueiro"],
+      "foundry": {"tipo": "race"}
+    },
+    {
+      "id": "bb-raca-boneca-desperta",
+      "nome": "Boneca Desperta",
+      "nome_original": "Awakened Doll",
+      "jogo": "BB",
+      "tags": ["constructo", "sonho", "boneca", "caçador"],
+      "resumo": "Bonecas em tamanho real feitas por artesãos do Sonho do Caçador, que ganharam vida e consciência pelo toque de um Grande Ser.",
+      "citacao": "Eu fui feita para cuidar. Ninguém me disse do que cuidar quando o caçador não volta. — boneca do Sonho",
+      "lore": "O velho mestre dos caçadores esculpiu uma boneca à imagem de uma aluna que amava. Um Grande Ser deu vida a ela no Sonho. Outras bonecas podem ter despertado do mesmo modo, em oficinas e sonhos distantes. São gentis, estranhas e quase indestrutíveis, mas também quebradiças de alma.",
+      "atributos": {"sab": 2, "car": 1},
+      "idade": "Não envelhece; pode rachar com o tempo.",
+      "tendencia": "Leal Neutro ou Neutro Bom.",
+      "tamanho": "Médio",
+      "tipo_criatura": "Constructo",
+      "deslocamento": {"caminhada": 30},
+      "idiomas": "Comum e mais um",
+      "tracos": [
+        {"nome": "Corpo de Porcelana", "desc": "Você não precisa comer, beber nem respirar. É imune a doenças e tem vantagem contra veneno. Sua CA base sem armadura é 12 + mod. de Destreza."},
+        {"nome": "Repouso Vigilante", "desc": "Em vez de dormir, você fica imóvel e consciente por 4 horas para terminar um descanso longo."},
+        {"nome": "Cuidadora do Sonho", "desc": "Você conhece *poupar os moribundos*. No 3º nível conjura *palavra curativa* e no 5º *restauração menor* uma vez cada por descanso longo. Sabedoria é seu atributo de conjuração."},
+        {"nome": "Ecos Entregues", "desc": "Uma vez por descanso longo, você pode tocar uma criatura voluntária e transferir para ela uma inspiração (como *Inspiração*)."},
+        {"nome": "Rachadura", "desc": "Você tem vulnerabilidade a dano de concussão de acertos críticos."}
+      ],
+      "relacoes": ["bb-reg-sonho-do-cacador", "bb-div-gehrman"],
+      "foundry": {"tipo": "race"}
+    },
+    {
+      "id": "bb-raca-hospedeiro-celestial",
+      "nome": "Criança Celestial",
+      "nome_original": "Celestial Child",
+      "jogo": "BB",
+      "tags": ["orfanato", "experimento", "cósmico", "coro"],
+      "resumo": "Órfãos do Orfanato da Igreja usados em experimentos para receber 'olhos' cósmicos; pequenos, de cabeça inchada e luz azul.",
+      "citacao": "Disseram que eu ia ver o céu. Eu vi. Ele também me viu. — criança do orfanato",
+      "lore": "O Coro testou sangue cósmico nos órfãos da Igreja, tentando criar um emissário celestial. Os resultados foram criaturas pequenas, com cabeças grandes e luminosas. Poucos sobreviveram com mente própria.",
+      "atributos": {"int": 2, "car": 1},
+      "idade": "Param de crescer na infância; vida desconhecida.",
+      "tendencia": "Neutros, curiosos.",
+      "tamanho": "Pequeno",
+      "tipo_criatura": "Aberração",
+      "deslocamento": {"caminhada": 25},
+      "sentidos": "Visão no escuro 60 pés (18 m)",
+      "idiomas": "Comum e telepatia de 30 pés",
+      "tracos": [
+        {"nome": "Luz Astral", "desc": "Você emite penumbra em 5 pés quando quer e conhece o truque *luz*."},
+        {"nome": "Flutuar Leve", "desc": "Você nunca sofre dano de queda e pode usar a reação para cair como se estivesse sob *queda suave*."},
+        {"nome": "Chamado Celestial", "desc": "No 3º nível conjura *mísseis mágicos* (projéteis azuis) e no 5º *invisibilidade* uma vez cada por descanso longo. Inteligência é seu atributo de conjuração."},
+        {"nome": "Frágil", "desc": "Seu máximo de PV é reduzido em 1 a cada nível ímpar."}
+      ],
+      "relacoes": ["bb-fac-coro", "bb-mon-emissario-celestial"],
+      "foundry": {"tipo": "race"}
+    }
+  ]
+}

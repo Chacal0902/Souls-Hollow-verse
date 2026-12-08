@@ -1,0 +1,87 @@
+img: icons/magic/nature/lotus-glow-pink.webp
+caracteristicas:
+  Lâmina Protética:
+    id: lamina-protetica
+    img: icons/skills/melee/maneuver-sword-katana-yellow.webp
+    atividades:
+      - tipo: utility
+        nome: Ataque Extra (1 Foco)
+        ativacao: nenhuma
+        condicao: Como parte da ação Ataque com a espada longa ou cimitarra.
+        consome: ["@foco"]
+        alcance: self
+    nota: Espada longa e cimitarra contam como armas de monge para você e usam Destreza.
+  Dança da Ave Aquática:
+    id: danca-da-ave-aquatica
+    img: icons/magic/air/wind-tornado-cyclone-red-orange.webp
+    atividades:
+      - tipo: utility
+        nome: Dança da Ave Aquática (3 Foco)
+        ativacao: acao
+        consome: ["@foco=3"]
+        alcance: 15
+        area: {raio: 5}
+        alvo: {tipo: criatura}
+        duracao: {unidade: rodada, valor: 1}
+        efeitos: [Giro da Ave Aquática]
+        acumulo: {tipo: sangramento, valor: 1}
+    efeitos:
+      - nome: Giro da Ave Aquática
+        duracao: [rodada, 1]
+        img: icons/magic/air/wind-tornado-cyclone-red-orange.webp
+        desc: Ataques de oportunidade contra você têm desvantagem até o início do seu próximo turno.
+    nota: Faça um ataque com a arma contra cada criatura a 5 pés do pouso; cada acerto dá Acúmulo de Sangramento (1).
+  Sede de Vida:
+    id: sede-de-vida
+    img: icons/magic/life/heart-glowing-red.webp
+    atividades:
+      - tipo: heal
+        nome: Sede de Vida
+        ativacao: nenhuma
+        condicao: Uma vez por turno, ao acertar um ataque corpo a corpo.
+        alcance: self
+        cura: "@prof"
+  Flor Escarlate:
+    id: flor-escarlate
+    img: icons/magic/nature/lotus-glow-pink.webp
+    efeitos:
+      - nome: Flor Escarlate
+        passivo: true
+        mudancas: [[system.traits.dr.value, poison, add]]
+    nota: Ao gastar Foco, o próximo acerto pode dar Acúmulo de Podridão Escarlate (1) em vez de Sangramento.
+  Indomável:
+    id: indomavel
+    img: icons/magic/control/buff-strength-muscle-damage-red.webp
+    efeitos:
+      - nome: Indomável
+        passivo: true
+        desc: Vantagem em testes de resistência contra amedrontado e encantado.
+    atividades:
+      - tipo: utility
+        nome: Recuperar 1 Foco
+        ativacao: nenhuma
+        condicao: Na primeira vez no combate em que você cai à metade dos PV.
+        consome: ["@foco=-1"]
+        alcance: self
+    nota: Marque a vantagem contra amedrontado e encantado na hora do teste (o dnd5e não separa vantagem por condição).
+  Desabrochar:
+    id: desabrochar
+    img: icons/magic/nature/lotus-glow-pink.webp
+    usos: {max: "1", rec: lr}
+    atividades:
+      - tipo: save
+        nome: Desabrochar
+        ativacao: acao
+        consome: [1]
+        alcance: self
+        area: {esfera: 30}
+        save: {atr: con, cd: "8 + @prof + @abilities.wis.mod", sucesso: metade}
+        dano: ["10d10 poison"]
+        efeitos: [Podridão Escarlate (Desabrochar)]
+    efeitos:
+      - nome: Podridão Escarlate (Desabrochar)
+        status: [poisoned]
+        duracao: [minuto, 1]
+        img: icons/magic/nature/lotus-glow-pink.webp
+        desc: 1d10 de veneno no início de cada turno; teste de CON CD 15 no fim de cada turno encerra.
+    nota: Aliados na área também são afetados, a menos que você gaste 1 Foco por aliado para poupá-lo.

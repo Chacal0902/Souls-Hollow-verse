@@ -1,0 +1,269 @@
+{
+  "universo": "elden-ring",
+  "categoria": "classes",
+  "intro": "Subclasses para as classes do Livro do Jogador. Os níveis seguem a progressão de subclasse das regras 2024 (subclasse no 3º nível para todas as classes); para regras 2014, Clérigo e Bruxo ganham o primeiro recurso no 1º nível e Mago no 2º.",
+  "entradas": [
+    {
+      "id": "er-sub-cinzas-de-guerra",
+      "nome": "Mestre das Cinzas de Guerra",
+      "nome_original": "Ash of War Knight",
+      "jogo": "ER",
+      "tags": ["guerreiro", "cinzas de guerra", "técnicas", "afinidades"],
+      "resumo": "Guerreiro que imprime cinzas de guerra nas armas, trocando de técnicas e afinidades como quem troca de lâmina.",
+      "classe_base": "Guerreiro",
+      "niveis": {
+        "3": [
+          {"nome": "Cinzas de Guerra", "desc": "Você aprende duas Cinzas de Guerra da lista abaixo e ganha um número de Pontos de Foco (PF) igual ao seu bônus de proficiência, que se recuperam num descanso curto ou longo. Em um descanso curto, você pode trocar uma cinza conhecida por outra. Você aprende mais uma cinza nos níveis 7, 10, 15 e 18. CD das cinzas = 8 + proficiência + mod. de For ou Des.\n• Golpe Leão (1 PF): ação; salto de 15 pés e ataque; ao acertar, criaturas a 5 pés do alvo fazem teste de Força ou ficam caídas.\n• Investida Feroz (1 PF): ação bônus; mova até seu deslocamento sem provocar ataques de oportunidade e ataque uma vez.\n• Grito de Guerra (1 PF): ação bônus; você e aliados a 30 pés ganham +2 no dano por 1 minuto.\n• Aparar (0 PF): reação a um ataque corpo a corpo; some seu bônus de proficiência à CA; se o ataque errar, o atacante fica Exposto (regras variantes).\n• Lâmina Gelada (1 PF): ação bônus; a arma causa 1d6 de frio extra por 1 minuto.\n• Lâmina Sanguínea (1 PF): ação bônus; por 1 minuto, acertos dão Acúmulo de Sangramento (1).\n• Onda Gloriosa (2 PF): ação; cone de 30 pés de 4d8 de dano radiante (Destreza para metade).\n• Rajada de Tempestade (2 PF): ação; cilindro de 10 pés de raio: 3d8 de dano cortante e criaturas são empurradas 10 pés (Força nega empurrão).\n• Postura do Quebra-Postura (1 PF): o próximo acerto remove 2 de Postura em vez de 1."},
+          {"nome": "Afinidade", "desc": "Depois de um descanso longo, escolha uma afinidade para sua arma principal: Pesada (dano +2 se usa Força 16+), Afiada (+1 em ataques com Destreza), Mágica (dano extra de força igual ao mod. de Int, mínimo 1), Sagrada (dano extra radiante igual ao mod. de Sab, mínimo 1), Sanguínea (Acúmulo de Sangramento 1), Venenosa (Acúmulo de Veneno 1) ou Fria (Acúmulo de Congelamento 1)."}
+        ],
+        "7": [
+          {"nome": "Rolamento Preciso", "desc": "Quando uma criatura que você pode ver ataca você, você pode usar sua reação e gastar 1 PF para se mover 10 pés sem provocar ataques de oportunidade; se sair do alcance do ataque, ele erra automaticamente."}
+        ],
+        "10": [
+          {"nome": "Golpe Carregado", "desc": "Uma vez por turno, ao atacar, você pode abrir mão do movimento restante para carregar: se acertar, o ataque causa dano extra igual ao seu nível de guerreiro e remove 1 de Postura."}
+        ],
+        "15": [
+          {"nome": "Cinzas Gêmeas", "desc": "Você pode ter duas afinidades ativas ao mesmo tempo, e suas cinzas de guerra de 1 PF custam 0 uma vez por turno."}
+        ],
+        "18": [
+          {"nome": "Arte Lendária", "desc": "Você aprende uma Cinza Lendária: 'Estrela Ascendente' (3 PF, ação: salto e impacto em esfera de 15 pés, 8d8 de dano de força, Destreza para metade, criaturas falhando ficam caídas) ou 'Lâmina Lunar' (3 PF, ação: linha de 60 pés de 8d8 de frio, Constituição para metade)."}
+        ]
+      },
+      "foundry": {"tipo": "subclass", "classe": "fighter"}
+    },
+    {
+      "id": "er-sub-pedra-brilhante",
+      "nome": "Tradição da Pedra-Brilhante",
+      "nome_original": "Glintstone Sorcery",
+      "jogo": "ER",
+      "tags": ["mago", "feitiçaria", "estrelas", "academia"],
+      "resumo": "Feiticeiros que leem as estrelas e lançam magia de pedra azul cristalina, ao custo de transformar o próprio corpo em pedra.",
+      "classe_base": "Mago",
+      "niveis": {
+        "3": [
+          {"nome": "Cajado de Pedra-Brilhante", "desc": "Seu foco arcano deve ser um cajado com uma pedra-brilhante. Enquanto o usa, suas magias que causam dano de força ou frio somam seu mod. de Inteligência a uma rolagem de dano. Você aprende *Pedra-Brilhante Rápida* (ver magias) e ela não conta no seu limite de truques."},
+          {"nome": "Leitura Estelar", "desc": "Você tem vantagem em testes de Inteligência (Arcanismo) e Sabedoria (Percepção) feitos sob céu estrelado. Uma vez por descanso longo, olhando as estrelas por 10 minutos, você pode conjurar *augúrio* sem espaço de magia."}
+        ],
+        "6": [
+          {"nome": "Cometa Contido", "desc": "Quando conjura uma magia de 1º nível ou maior que causa dano a uma única criatura, você pode empurrá-la 10 pés em linha reta. Uma vez por turno, se a criatura bater em uma superfície sólida, sofre 1d8 de dano de concussão extra."}
+        ],
+        "10": [
+          {"nome": "Corpo de Cristal", "desc": "Como ação bônus, você cobre sua pele de cristal por 1 minuto: +2 de CA e resistência a dano cortante, perfurante e de concussão não mágicos, mas deslocamento -10 pés. Uma vez por descanso longo, ou gastando um espaço de magia de 3º nível ou maior."}
+        ],
+        "14": [
+          {"nome": "Chuva de Estrelas", "desc": "Uma vez por descanso longo, você conjura *Cometa de Azur* (ver magias) sem gastar espaço de magia. Depois disso, você fica com 1 nível de exaustão, que pode ser removido com um Frasco Cerúleo."}
+        ]
+      },
+      "foundry": {"tipo": "subclass", "classe": "wizard"}
+    },
+    {
+      "id": "er-sub-ordem-dourada",
+      "nome": "Domínio da Ordem Dourada",
+      "nome_original": "Golden Order Domain",
+      "jogo": "ER",
+      "tags": ["clérigo", "ordem", "lei", "fundamentalismo"],
+      "resumo": "Clérigos que pregam que a vida e a morte obedecem a leis divinas, e que impõem essas leis à força.",
+      "classe_base": "Clérigo",
+      "magias_expandidas": {"3": ["comando", "escudo da fé", "zona da verdade", "arma espiritual"], "5": ["sinal de esperança", "dissipar magia"], "7": ["banimento", "proteção contra a morte"], "9": ["círculo de poder", "geas"]},
+      "niveis": {
+        "3": [
+          {"nome": "Princípio da Causalidade", "desc": "Quando uma criatura a até 30 pés causa dano a um aliado, você pode usar sua reação para ligar as duas por um elo dourado até o fim do seu próximo turno: na próxima vez que a criatura for atingida, sofre 1d8 de dano radiante extra. Usos iguais ao mod. de Sabedoria por descanso longo."},
+          {"nome": "Canalizar Divindade: Fundamentalismo", "desc": "Ação: anéis dourados giram ao seu redor. Criaturas hostis a 15 pés fazem teste de Sabedoria; em falha, sofrem 2d10 + nível de clérigo de dano radiante e não podem se teletransportar nem ficar invisíveis até o fim do seu próximo turno. Criaturas de deuses exteriores (sangue, podridão, chama frenética) têm desvantagem."}
+        ],
+        "6": [
+          {"nome": "Lei da Regressão", "desc": "Ação: você encerra magias e efeitos mágicos sobre criaturas em 10 pés (como *dissipar magia* contra todas, usando seu nível de clérigo/2 arredondado para cima como nível de espaço). Uma vez por descanso longo."}
+        ],
+        "17": [
+          {"nome": "Anel Restaurado", "desc": "Você ganha resistência a dano necrótico e psíquico. Uma vez por descanso longo, quando um aliado a 30 pés cairia a 0 PV, você pode deixá-lo com PV iguais ao seu nível de clérigo."}
+        ]
+      },
+      "foundry": {"tipo": "subclass", "classe": "cleric"}
+    },
+    {
+      "id": "er-sub-mae-formless",
+      "nome": "Patrono: A Mãe Formless",
+      "nome_original": "Formless Mother",
+      "jogo": "ER",
+      "tags": ["bruxo", "sangue", "deus exterior", "feridas"],
+      "resumo": "Um pacto com o deus exterior do sangue e das feridas, que ama toda dor que sangra.",
+      "classe_base": "Bruxo",
+      "magias_expandidas": {"3": ["infligir ferimentos", "repreensão infernal", "raio ardente", "arma espiritual"], "5": ["toque vampírico", "fome de Hadar"], "7": ["praga", "malogro"], "9": ["contágio", "círculo de poder"]},
+      "niveis": {
+        "3": [
+          {"nome": "Ferida que Canta", "desc": "Quando você causa dano a uma criatura com uma magia de bruxo ou com sua arma do pacto, ela ganha Acúmulo de Sangramento (1). Quando uma criatura sangra (o efeito dispara) a até 30 pés, você ganha PV temporários iguais ao seu nível de bruxo."},
+          {"nome": "Lâmina de Sangue", "desc": "Como ação bônus, você corta a si mesmo (perde 1d4 PV) e forma uma lâmina de sangue coagulado: arma corpo a corpo com acuidade, 1d8 cortante + Acúmulo de Sangramento (1). Ela conta como mágica e usa Carisma para ataque e dano."}
+        ],
+        "6": [
+          {"nome": "Banquete de Sangue", "desc": "Uma vez por turno, quando você acerta uma criatura que está sangrando ou abaixo de metade dos PV, recupera PV iguais ao seu mod. de Carisma."}
+        ],
+        "10": [
+          {"nome": "Bênção da Mãe", "desc": "Você ganha resistência a dano necrótico e cortante. Quando sofre dano de um ataque corpo a corpo, pode usar sua reação para causar 2d8 de dano necrótico ao atacante (ele espirra sangue fervente)."}
+        ],
+        "14": [
+          {"nome": "Chama do Senhor do Sangue", "desc": "Uma vez por descanso longo, como ação, você marca até três criaturas que possa ver a 60 pés. Elas fazem teste de Constituição; em falha, sofrem 8d10 de dano de fogo necrótico (metade fogo, metade necrótico) e você recupera PV iguais à metade do dano total. Em sucesso, metade do dano e nenhuma cura."}
+        ]
+      },
+      "relacoes": ["er-div-mae-formless", "er-fac-dinastia-mohgwyn"],
+      "foundry": {"tipo": "subclass", "classe": "warlock"}
+    },
+    {
+      "id": "er-sub-valquiria-escarlate",
+      "nome": "Caminho da Valquíria Escarlate",
+      "nome_original": "Way of the Scarlet Valkyrie",
+      "jogo": "ER",
+      "tags": ["monge", "podridão", "dança", "prótese"],
+      "resumo": "Monges que imitam a dança de lâmina de uma guerreira lendária com braço protético, e que carregam a podridão escarlate como flor interior.",
+      "classe_base": "Monge",
+      "niveis": {
+        "3": [
+          {"nome": "Lâmina Protética", "desc": "Você pode usar uma espada longa ou cimitarra como arma de monge e usar Destreza com ela. Quando faz a ação Ataque com ela, pode gastar 1 ponto de foco/ki para fazer um ataque extra como parte da mesma ação."},
+          {"nome": "Dança da Ave Aquática", "desc": "Como ação, gaste 3 pontos de foco/ki: salte 15 pés no ar e desça girando; faça um ataque contra cada criatura a 5 pés do ponto de pouso, com dano normal; cada acerto gera Acúmulo de Sangramento (1). Ataques de oportunidade contra você têm desvantagem até o início do seu próximo turno."},
+          {"nome": "Sede de Vida", "desc": "Uma vez por turno, quando acerta uma criatura com um ataque corpo a corpo, você recupera PV iguais ao seu bônus de proficiência."}
+        ],
+        "6": [
+          {"nome": "Flor Escarlate", "desc": "Você tem resistência a dano de veneno. Ao gastar foco/ki, você pode fazer o próximo acerto causar Acúmulo de Podridão Escarlate (1) em vez de Sangramento."}
+        ],
+        "11": [
+          {"nome": "Indomável", "desc": "Você tem vantagem em testes de resistência contra amedrontado e encantado, e quando é reduzido à metade dos PV pela primeira vez em um combate, ganha 1 ponto de foco/ki."}
+        ],
+        "17": [
+          {"nome": "Desabrochar", "desc": "Uma vez por descanso longo, como ação, você explode numa flor escarlate: esfera de 30 pés, teste de Constituição; em falha, 10d10 de dano de veneno e Podridão Escarlate (regras variantes); em sucesso, metade e nenhum efeito. Aliados também são afetados, a menos que você gaste 1 foco/ki por aliado para poupá-lo."}
+        ]
+      },
+      "relacoes": ["er-mon-malenia", "er-div-podridao-escarlate"],
+      "foundry": {"tipo": "subclass", "classe": "monk"}
+    },
+    {
+      "id": "er-sub-enxerto",
+      "nome": "Caminho do Enxerto",
+      "nome_original": "Path of the Graft",
+      "jogo": "ER",
+      "tags": ["bárbaro", "enxerto", "corpo", "horror"],
+      "resumo": "Bárbaros que costuram membros de inimigos derrotados ao próprio corpo para roubar sua força.",
+      "classe_base": "Bárbaro",
+      "niveis": {
+        "3": [
+          {"nome": "Enxertar", "desc": "Depois de derrotar uma criatura com braços (ND 1 ou mais), você pode gastar 1 hora e um descanso curto para enxertar um membro dela. Você pode ter um número de enxertos igual ao seu bônus de proficiência. Cada enxerto dá um ataque extra com membro natural (1d6 + mod. de For de concussão ou cortante) que você pode fazer como ação bônus durante a Fúria. Enquanto tiver 2+ enxertos, você tem desvantagem em testes de Carisma (Persuasão)."},
+          {"nome": "Fúria Costurada", "desc": "Durante a Fúria, seu alcance aumenta em 5 pés para os ataques de membro enxertado."}
+        ],
+        "6": [
+          {"nome": "Roubo de Força", "desc": "Ao enxertar um membro de uma criatura com uma característica especial (resistência a um tipo de dano, deslocamento de escalada ou natação, ou visão no escuro), escolha uma delas: você a ganha enquanto o enxerto durar."}
+        ],
+        "10": [
+          {"nome": "Corpo Remendado", "desc": "Quando sofre um acerto crítico, você pode usar sua reação para transformá-lo em acerto normal, perdendo um enxerto (ele arranca e cai)."}
+        ],
+        "14": [
+          {"nome": "Senhor Enxertado", "desc": "Durante a Fúria, você é Grande, ganha +10 pés de deslocamento e cada ataque de membro enxertado ganha +1d6. Uma vez por Fúria, pode fazer todos os seus ataques de enxerto como uma única ação bônus."}
+        ]
+      },
+      "relacoes": ["er-mon-godrick"],
+      "foundry": {"tipo": "subclass", "classe": "barbarian"}
+    },
+    {
+      "id": "er-sub-faca-negra",
+      "nome": "Faca Negra",
+      "nome_original": "Black Knife",
+      "jogo": "ER",
+      "tags": ["ladino", "assassina", "morte", "destino"],
+      "resumo": "Assassinas que tocam a lâmina com fragmentos do destino da morte, criando feridas que não fecham.",
+      "classe_base": "Ladino",
+      "niveis": {
+        "3": [
+          {"nome": "Lâmina do Destino", "desc": "Quando causa dano de Ataque Furtivo, você pode transformar todo o dano extra em necrótico. Até o início do seu próximo turno, o alvo não pode recuperar PV, e qualquer dano necrótico que ele sofrer de você ignora resistência."},
+          {"nome": "Passos de Penumbra", "desc": "Você tem proficiência em Furtividade (ou dobra a proficiência, se já tiver) em penumbra e escuridão, e pode usar *passos sem pegadas* uma vez por descanso longo sem componentes."}
+        ],
+        "9": [
+          {"nome": "Véu Invisível", "desc": "Como ação bônus, você fica invisível até o fim do seu próximo turno ou até atacar. Usos iguais ao mod. de Destreza por descanso longo."}
+        ],
+        "13": [
+          {"nome": "Morte Destinada", "desc": "Quando reduz uma criatura a 0 PV com Ataque Furtivo, ela não pode ser trazida de volta por magias de 5º nível ou menos, e você ganha PV temporários iguais ao seu nível de ladino."}
+        ],
+        "17": [
+          {"nome": "Noite das Facas Negras", "desc": "Uma vez por descanso longo, como ação, você invoca duas lâminas espectrais que atacam com você por 1 minuto. No início de cada seu turno, cada lâmina faz um ataque (use seu bônus de ataque) contra uma criatura a 30 pés, causando 3d6 de dano necrótico. Os ataques das lâminas podem aplicar Ataque Furtivo uma vez por rodada, em vez do seu."}
+        ]
+      },
+      "relacoes": ["er-fac-facas-negras"],
+      "foundry": {"tipo": "subclass", "classe": "rogue"}
+    },
+    {
+      "id": "er-sub-chama-frenetica",
+      "nome": "Origem: Chama Frenética",
+      "nome_original": "Frenzied Flame Sorcery",
+      "jogo": "ER",
+      "tags": ["feiticeiro", "loucura", "fogo", "caos"],
+      "resumo": "Feiticeiros que olharam para a Chama amarela e saíram vivos, ardendo de uma loucura que derrete a diferença entre as coisas.",
+      "classe_base": "Feiticeiro",
+      "magias_expandidas": {"3": ["mãos flamejantes", "sussurros dissonantes", "raio ardente", "toque da loucura (*crown of madness*)"], "5": ["bola de fogo", "medo"], "7": ["confusão", "muralha de fogo"], "9": ["onda destrutiva", "sonho"]},
+      "niveis": {
+        "3": [
+          {"nome": "Olhos Amarelos", "desc": "Você tem resistência a dano de fogo e psíquico. Quando causa dano de fogo com uma magia, pode transformar metade dele em psíquico e dar Acúmulo de Loucura (1) a um alvo."},
+          {"nome": "Contágio Frenético", "desc": "Quando uma criatura a 30 pés sofre o efeito de Loucura (regras variantes), você ganha 1 ponto de feitiçaria (máximo uma vez por turno)."}
+        ],
+        "6": [
+          {"nome": "Chama Que Une", "desc": "Gaste 2 pontos de feitiçaria ao conjurar uma magia de fogo de área: criaturas que falharem no teste também ficam com desvantagem em testes de Sabedoria até o fim do seu próximo turno."}
+        ],
+        "14": [
+          {"nome": "Coroa Frenética", "desc": "Como ação bônus, por 1 minuto, você emite chama amarela em 15 pés. Criaturas que comecem o turno ali fazem teste de Sabedoria ou sofrem 3d6 de dano psíquico e não podem fazer reações. Uma vez por descanso longo ou 5 pontos de feitiçaria."}
+        ],
+        "18": [
+          {"nome": "Senhor da Chama Frenética", "desc": "Uma vez por descanso longo, como ação, você se torna um farol de caos por 1 minuto: imunidade a fogo e psíquico, voo 30 pés, e suas magias de fogo ignoram resistência. Ao fim, você ganha 2 níveis de exaustão."}
+        ]
+      },
+      "relacoes": ["er-fac-chama-frenetica", "er-div-tres-dedos"],
+      "foundry": {"tipo": "subclass", "classe": "sorcerer"}
+    },
+    {
+      "id": "er-sub-cavaleiro-arvore",
+      "nome": "Juramento da Árvore Áurea",
+      "nome_original": "Oath of the Erdtree",
+      "jogo": "ER",
+      "tags": ["paladino", "térvore", "cavaleiro", "montaria"],
+      "resumo": "Paladinos que juram proteger a Térvore e cavalgam espectros dourados em seu nome.",
+      "classe_base": "Paladino",
+      "magias_expandidas": {"3": ["benção", "heroísmo"], "5": ["auxílio", "arma mágica"], "9": ["círculo mágico", "aura de vitalidade"], "13": ["guardião da fé", "liberdade de movimento"], "17": ["círculo de poder", "convocar celestial"]},
+      "niveis": {
+        "3": [
+          {"nome": "Montaria Dourada", "desc": "Você conhece *encontrar montaria* e pode conjurá-la sem espaço de magia uma vez por descanso longo; a montaria é um cavalo espectral dourado que pode andar sobre o ar por 1 rodada a cada vez que você usa Destruição Divina montado."},
+          {"nome": "Canalizar Divindade: Cura da Térvore", "desc": "Ação: você e aliados a 30 pés recuperam 2d8 + nível de paladino PV e removem um Acúmulo de status."}
+        ],
+        "7": [
+          {"nome": "Aura da Árvore", "desc": "Você e aliados a 10 pés (30 no 18º) têm resistência a dano necrótico e vantagem contra efeitos de deuses exteriores."}
+        ],
+        "15": [
+          {"nome": "Raízes Profundas", "desc": "Você não pode ser derrubado nem movido contra a vontade enquanto estiver no chão, e tem vantagem em testes de resistência de Força."}
+        ],
+        "20": [
+          {"nome": "Avatar da Térvore", "desc": "Uma vez por descanso longo, por 1 minuto: luz dourada de 30 pés; criaturas hostis na luz têm desvantagem em ataques contra seus aliados; você recupera 10 PV no início de cada turno; suas Destruições Divinas causam +2d8."}
+        ]
+      },
+      "relacoes": ["er-fac-ordem-dourada"],
+      "foundry": {"tipo": "subclass", "classe": "paladin"}
+    },
+    {
+      "id": "er-sub-guardiao-noite",
+      "nome": "Guardião da Noite",
+      "nome_original": "Nightfarer Guardian",
+      "jogo": "Nightreign",
+      "tags": ["patrulheiro", "nightreign", "noite", "expedição"],
+      "resumo": "Patrulheiros que guiam expedições de três dias contra a maré da Noite, lendo o terreno antes que o círculo se feche.",
+      "classe_base": "Patrulheiro",
+      "magias_expandidas": {"3": ["passos longos"], "5": ["passo nebuloso"], "9": ["proteção contra energia"], "13": ["porta dimensional"], "17": ["passagem pelas árvores"]},
+      "niveis": {
+        "3": [
+          {"nome": "A Maré Avança", "desc": "Você sempre sabe quantas horas faltam até o próximo anoitecer e o caminho mais rápido para o ponto de descanso mais próximo. Seu grupo viaja em ritmo rápido sem penalidade de Percepção."},
+          {"nome": "Golpe de Expedição", "desc": "Uma vez por turno, ao acertar uma criatura marcada pelo seu Marca do Caçador (ou Inimigo Favorito), você pode mover um aliado a até 30 pés que possa ouvi-lo até 10 pés sem provocar ataques de oportunidade."}
+        ],
+        "7": [
+          {"nome": "Resgate", "desc": "Quando um aliado a 30 pés cai a 0 PV, você pode usar sua reação para se mover até ele; se chegar, ele recupera PV iguais ao seu nível de patrulheiro."}
+        ],
+        "11": [
+          {"nome": "Golpe Supremo", "desc": "Uma vez por descanso curto, como ação, faça um ataque com vantagem; se acertar, cause dano extra igual a 4d10 e o alvo fica Exposto."}
+        ],
+        "15": [
+          {"nome": "Senhor do Terceiro Dia", "desc": "Você e aliados a 30 pés têm vantagem em iniciativa e em testes de resistência contra condições de criaturas de ND igual ou maior que seu nível."}
+        ]
+      },
+      "foundry": {"tipo": "subclass", "classe": "ranger"}
+    }
+  ]
+}

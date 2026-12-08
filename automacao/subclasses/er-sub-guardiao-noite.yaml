@@ -1,0 +1,51 @@
+img: icons/magic/time/day-night-sunset-sunrise.webp
+caracteristicas:
+  A Maré Avança:
+    id: a-mare-avanca
+    img: icons/magic/time/day-night-sunset-sunrise.webp
+    nota: Seu grupo viaja em ritmo rápido sem a penalidade em Percepção passiva.
+  Golpe de Expedição:
+    id: golpe-de-expedicao
+    img: icons/skills/movement/arrows-up-trio-red.webp
+    atividades:
+      - tipo: utility
+        nome: Mover Aliado
+        ativacao: nenhuma
+        condicao: Uma vez por turno, ao acertar a criatura marcada.
+        alcance: 30
+        alvo: {tipo: aliado, qtd: 1}
+    nota: O aliado se move até 10 pés sem provocar ataques de oportunidade.
+  Resgate:
+    id: resgate
+    img: icons/magic/life/heart-hand-gold-green.webp
+    atividades:
+      - tipo: heal
+        nome: Resgate
+        ativacao: reacao
+        condicao: Quando um aliado a 30 pés cai a 0 PV e você chega até ele.
+        alcance: 30
+        alvo: {tipo: aliado, qtd: 1}
+        cura: "@classes.ranger.levels"
+  Golpe Supremo:
+    id: golpe-supremo
+    img: icons/skills/melee/strike-sword-steel-yellow.webp
+    usos: {max: "1", rec: [sr, lr]}
+    atividades:
+      - tipo: damage
+        nome: Golpe Supremo (dano extra)
+        ativacao: acao
+        consome: [1]
+        alcance: self
+        dano: ["4d10"]
+        efeitos: [Exposto pelo Golpe]
+    efeitos:
+      - {nome: Exposto pelo Golpe, status: [shvExposto], duracao: [rodada, 1]}
+    nota: Faça um ataque com vantagem; se acertar, role este dano extra (mesmo tipo da arma) e aplique Exposto.
+  Senhor do Terceiro Dia:
+    id: senhor-do-terceiro-dia
+    img: icons/magic/light/explosion-star-glow-orange.webp
+    efeitos:
+      - nome: Senhor do Terceiro Dia
+        passivo: true
+        mudancas: [[system.attributes.init.roll.mode, 1, add]]
+        desc: Você e aliados a 30 pés têm vantagem em iniciativa e em testes contra condições de criaturas de ND ≥ seu nível.

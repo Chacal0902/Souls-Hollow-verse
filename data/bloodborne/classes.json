@@ -1,0 +1,505 @@
+{
+  "universo": "bloodborne",
+  "categoria": "classes",
+  "intro": "Subclasses da Noite da Caçada. Mesma convenção de níveis das regras 2024. As armas de truque estão em itens.",
+  "entradas": [
+    {
+      "id": "bb-sub-cacador-truque",
+      "nome": "Caçador de Armas de Truque",
+      "nome_original": "Trick Weapon Hunter",
+      "jogo": "BB",
+      "tags": [
+        "guerreiro",
+        "arma de truque",
+        "pistola",
+        "golpe visceral"
+      ],
+      "resumo": "O caçador clássico de Yharnam: arma que muda de forma na mão esquerda, pistola na direita e o golpe visceral que arranca as tripas da fera.",
+      "classe_base": "Guerreiro",
+      "niveis": {
+        "3": [
+          {
+            "nome": "Transformar Arma",
+            "desc": "Você pode usar armas de truque (ver itens), que têm duas formas. Trocar de forma é gratuito uma vez por turno; se trocar entre dois ataques da mesma ação Ataque, o segundo ataque ganha +1d6 de dano."
+          },
+          {
+            "nome": "Tiro de Interrupção",
+            "desc": "Quando uma criatura a até 30 pés faz um ataque corpo a corpo contra você ou um aliado, você pode usar sua reação para disparar sua arma de fogo. Se acertar, o ataque da criatura é feito com desvantagem e, se ele errar, a criatura fica Exposta (regras variantes). Usos iguais ao bônus de proficiência por descanso curto."
+          },
+          {
+            "nome": "Golpe Visceral",
+            "desc": "Contra uma criatura Exposta a até 5 pés, você pode usar a ação Ataque para fazer um Golpe Visceral: acerto automático e crítico, com dano extra igual a 2 × seu nível de guerreiro. Você recupera 1d8 PV (Retomada)."
+          }
+        ],
+        "7": [
+          {
+            "nome": "Passo Rápido",
+            "desc": "Uma vez por rodada, ao ser alvo de um ataque, você pode usar sua reação para se mover 10 pés (sem ataques de oportunidade). Se ficar fora do alcance, o ataque erra."
+          }
+        ],
+        "10": [
+          {
+            "nome": "Balas de Sangue",
+            "desc": "Como ação bônus, perca 1d6 PV para carregar 5 balas de sangue: seus disparos causam +1d6 de dano até o fim do turno."
+          }
+        ],
+        "15": [
+          {
+            "nome": "Caçador Veterano",
+            "desc": "Seu Tiro de Interrupção não gasta usos se o ataque da criatura errar, e o Golpe Visceral recupera 3d8 PV."
+          }
+        ],
+        "18": [
+          {
+            "nome": "Sangue de Caçador",
+            "desc": "Você tem vantagem em testes de resistência contra Frenesi e Bestialidade. Uma vez por descanso longo, por 1 minuto, entra em êxtase da caçada: todos os seus ataques ganham +2d6 e cada acerto recupera 5 PV."
+          }
+        ]
+      },
+      "relacoes": [
+        "bb-fac-cacadores-velhos",
+        "cm-regras-postura"
+      ],
+      "foundry": {
+        "tipo": "subclass",
+        "classe": "fighter"
+      }
+    },
+    {
+      "id": "bb-sub-corvo",
+      "nome": "Corvo (Caçador de Caçadores)",
+      "nome_original": "Crow",
+      "jogo": "BB",
+      "tags": [
+        "ladino",
+        "caçadores de caçadores",
+        "lâminas gêmeas",
+        "pena"
+      ],
+      "resumo": "Ladinos que caçam caçadores perdidos na embriaguez de sangue, com lâminas gêmeas e passos que deixam penas no ar.",
+      "classe_base": "Ladino",
+      "niveis": {
+        "3": [
+          {
+            "nome": "Lâminas do Corvo",
+            "desc": "Quando ataca com duas armas leves, você adiciona o mod. de atributo ao dano do ataque da mão secundária. Ao acertar ambos os ataques no mesmo alvo, ganha Acúmulo de Sangramento (1)."
+          },
+          {
+            "nome": "Faro de Sangue",
+            "desc": "Você sabe se uma criatura a 30 pés matou alguém nas últimas 24 horas e se está embriagada de sangue (sob efeito de Frenesi, Bestialidade ou recebeu muitos Ecos)."
+          }
+        ],
+        "9": [
+          {
+            "nome": "Passo de Penas",
+            "desc": "Quando usa a ação Desengajar, você pode se teletransportar 15 pés, deixando penas negras: a primeira criatura que atacar o espaço deixado tem desvantagem no próximo ataque."
+          }
+        ],
+        "13": [
+          {
+            "nome": "Sentença",
+            "desc": "Contra criaturas que você sabe terem matado alguém nas últimas 24 horas, seu Ataque Furtivo ganha +2d6."
+          }
+        ],
+        "17": [
+          {
+            "nome": "Último Corvo",
+            "desc": "Uma vez por descanso longo, por 1 minuto, você pode usar Ataque Furtivo uma vez em cada turno de outra criatura (não só no seu)."
+          }
+        ]
+      },
+      "relacoes": [
+        "bb-fac-cacadores-de-cacadores"
+      ],
+      "foundry": {
+        "tipo": "subclass",
+        "classe": "rogue"
+      }
+    },
+    {
+      "id": "bb-sub-grande-ser",
+      "nome": "Patrono: Um Grande Ser",
+      "nome_original": "Great One",
+      "jogo": "BB",
+      "tags": [
+        "bruxo",
+        "cosmos",
+        "grandes seres",
+        "discernimento"
+      ],
+      "resumo": "Um pacto com uma entidade cósmica que vê os humanos como crianças, e que talvez queira um filho.",
+      "classe_base": "Bruxo",
+      "magias_expandidas": {
+        "3": [
+          "sussurros dissonantes",
+          "braços de Hadar",
+          "detectar pensamentos",
+          "força fantasmagórica"
+        ],
+        "5": [
+          "fome de Hadar",
+          "clarividência"
+        ],
+        "7": [
+          "tentáculos negros de Evard",
+          "confusão"
+        ],
+        "9": [
+          "contato extraplanar",
+          "telecinésia"
+        ]
+      },
+      "niveis": {
+        "3": [
+          {
+            "nome": "Olhos Por Dentro",
+            "desc": "Você ganha 2 de Discernimento e telepatia de 30 pés. Você pode gastar 1 Discernimento para rolar novamente uma rolagem de ataque de magia ou um teste de resistência de Sabedoria."
+          },
+          {
+            "nome": "Chamado do Além",
+            "desc": "Você aprende *Chamado do Além* (ver magias) e pode conjurá-la uma vez por descanso longo sem gastar espaço de magia."
+          }
+        ],
+        "6": [
+          {
+            "nome": "Mente Inviolável",
+            "desc": "Você tem resistência a dano psíquico e vantagem contra Frenesi."
+          }
+        ],
+        "10": [
+          {
+            "nome": "Braço Cósmico",
+            "desc": "Como ação bônus, você materializa tentáculos por 1 minuto: alcance de 10 pés, ataques com Carisma, 2d6 de dano psíquico. Uma vez por descanso curto."
+          }
+        ],
+        "14": [
+          {
+            "nome": "Filho do Cosmos",
+            "desc": "Uma vez por descanso longo, como ação, você abre os olhos do cosmos: criaturas a 60 pés que possam vê-lo fazem teste de Sabedoria; em falha, sofrem 10d8 de dano psíquico e ganham 3 pontos de Frenesi (que disparam na hora). Em sucesso, metade e 1 ponto."
+          }
+        ]
+      },
+      "relacoes": [
+        "bb-div-ebrietas",
+        "bb-div-kos",
+        "cm-regras-discernimento"
+      ],
+      "foundry": {
+        "tipo": "subclass",
+        "classe": "warlock"
+      }
+    },
+    {
+      "id": "bb-sub-instrumentos-cacador",
+      "nome": "Tradição dos Instrumentos de Caçador",
+      "nome_original": "Hunter Tools",
+      "jogo": "BB",
+      "tags": [
+        "mago",
+        "arcano",
+        "relíquias",
+        "byrgenwerth"
+      ],
+      "resumo": "Magos que não conjuram com palavras, mas com relíquias arcanas: chamadas, sinos e fragmentos de Grandes Seres.",
+      "classe_base": "Mago",
+      "niveis": {
+        "3": [
+          {
+            "nome": "Relíquias Arcanas",
+            "desc": "Seus focos são Instrumentos de Caçador (ver itens). Você pode conjurar magias de mago sem componentes verbais e somáticos enquanto segura um instrumento. Ao conjurar, pode gastar 1 frasco de mercúrio (bala) em vez do componente material de até 10 po."
+          },
+          {
+            "nome": "Mente Afiada",
+            "desc": "Você soma seu mod. de Inteligência ao dano de truques e ganha 1 Discernimento a cada nível ímpar de mago."
+          }
+        ],
+        "6": [
+          {
+            "nome": "Bomba do Augúrio",
+            "desc": "Uma vez por descanso curto, quando conjura uma magia que causa dano, você pode fazer o chão explodir em tentáculos: as criaturas atingidas ficam impedidas até o fim do seu próximo turno (teste de Força nega)."
+          }
+        ],
+        "10": [
+          {
+            "nome": "Fantasmas Corrosivos",
+            "desc": "Você conhece *Fantasmas da Cova* (ver magias) e ela não conta no seu limite de magias preparadas."
+          }
+        ],
+        "14": [
+          {
+            "nome": "Sinapse Cósmica",
+            "desc": "Uma vez por descanso longo, conjure uma magia de 5º nível ou menos da sua lista sem gastar espaço; ganhe 1 ponto de Frenesi."
+          }
+        ]
+      },
+      "relacoes": [
+        "bb-fac-byrgenwerth"
+      ],
+      "foundry": {
+        "tipo": "subclass",
+        "classe": "wizard"
+      }
+    },
+    {
+      "id": "bb-sub-executor",
+      "nome": "Juramento do Executor",
+      "nome_original": "Oath of the Executioner",
+      "jogo": "BB",
+      "tags": [
+        "paladino",
+        "igreja",
+        "execução",
+        "fanatismo"
+      ],
+      "resumo": "Paladinos de chapéu dourado que caçam hereges sangue-vis com rodas de execução impregnadas de ódio.",
+      "classe_base": "Paladino",
+      "magias_expandidas": {
+        "3": [
+          "comando",
+          "marca do caçador"
+        ],
+        "5": [
+          "zona da verdade",
+          "silêncio"
+        ],
+        "9": [
+          "rogar maldição",
+          "dissipar magia"
+        ],
+        "13": [
+          "banimento",
+          "localizar criatura"
+        ],
+        "17": [
+          "geas",
+          "círculo de poder"
+        ]
+      },
+      "niveis": {
+        "3": [
+          {
+            "nome": "Canalizar Divindade: Roda dos Mártires",
+            "desc": "Ação bônus: sua arma brilha com almas vingativas por 1 minuto; ataques causam +1d6 de necrótico e, contra sangue-vis e mortos-vivos, +1d6 radiante."
+          },
+          {
+            "nome": "Detectar Herege",
+            "desc": "Você sabe se uma criatura a 30 pés bebeu sangue proibido ou faz parte de um culto rival da sua fé."
+          }
+        ],
+        "7": [
+          {
+            "nome": "Aura do Julgamento",
+            "desc": "Criaturas hostis a 10 pés (30 no 18º) têm desvantagem em testes de resistência contra suas magias de paladino."
+          }
+        ],
+        "15": [
+          {
+            "nome": "Fervor Fanático",
+            "desc": "Você é imune a ser encantado e amedrontado, e quando é reduzido a menos de metade dos PV ganha vantagem em ataques até o fim do seu próximo turno."
+          }
+        ],
+        "20": [
+          {
+            "nome": "Logarius Renascido",
+            "desc": "Uma vez por descanso longo, por 1 minuto, invoque almas dos executores: no início de cada turno, criaturas hostis a 30 pés sofrem 4d8 de necrótico (Constituição para metade)."
+          }
+        ]
+      },
+      "relacoes": [
+        "bb-origem-executor"
+      ],
+      "foundry": {
+        "tipo": "subclass",
+        "classe": "paladin"
+      }
+    },
+    {
+      "id": "bb-sub-dominio-sangue",
+      "nome": "Domínio do Sangue Antigo",
+      "nome_original": "Old Blood Domain",
+      "jogo": "BB",
+      "tags": [
+        "clérigo",
+        "sangue",
+        "cura",
+        "transfusão"
+      ],
+      "resumo": "Clérigos da Igreja da Cura que curam com transfusões e ferem com o mesmo sangue.",
+      "classe_base": "Clérigo",
+      "magias_expandidas": {
+        "3": [
+          "curar ferimentos",
+          "infligir ferimentos",
+          "auxílio",
+          "restauração menor"
+        ],
+        "5": [
+          "toque vampírico",
+          "revivificar"
+        ],
+        "7": [
+          "proteção contra a morte",
+          "malogro"
+        ],
+        "9": [
+          "curar ferimentos em massa",
+          "contágio"
+        ]
+      },
+      "niveis": {
+        "3": [
+          {
+            "nome": "Transfusão",
+            "desc": "Quando conjura uma magia de cura, você pode perder PV até seu nível de clérigo para curar o mesmo valor extra no alvo."
+          },
+          {
+            "nome": "Canalizar Divindade: Sangue Santo",
+            "desc": "Ação: até seis criaturas a 30 pés recuperam 2d8 + nível de clérigo PV, ou sofrem esse valor como necrótico (Constituição para metade), à sua escolha por criatura."
+          }
+        ],
+        "6": [
+          {
+            "nome": "Sangue que Lembra",
+            "desc": "Quando cura uma criatura, ela também ganha Retomada (regras variantes) até o fim do próximo turno."
+          }
+        ],
+        "17": [
+          {
+            "nome": "Ministro Supremo",
+            "desc": "Uma vez por descanso longo, conjure *cura completa* sem espaço; o alvo ganha 1 Discernimento."
+          }
+        ]
+      },
+      "relacoes": [
+        "bb-fac-igreja-da-cura"
+      ],
+      "foundry": {
+        "tipo": "subclass",
+        "classe": "cleric"
+      }
+    },
+    {
+      "id": "bb-sub-caminho-fera",
+      "nome": "Caminho da Fera Interior",
+      "nome_original": "Path of the Beast",
+      "jogo": "BB",
+      "tags": [
+        "bárbaro",
+        "fera",
+        "transformação",
+        "bestialidade"
+      ],
+      "resumo": "Bárbaros que deixam a praga das feras crescer: na fúria, o corpo estica, os pelos brotam e a razão some.",
+      "classe_base": "Bárbaro",
+      "niveis": {
+        "3": [
+          {
+            "nome": "Forma da Fera",
+            "desc": "Durante a Fúria, você ganha garras (1d8 cortante, acuidade) e pode fazer um ataque de garra como ação bônus. Seu deslocamento aumenta em 10 pés. Você recebe +1 de dano em Retomada (regras variantes) por acerto."
+          },
+          {
+            "nome": "Sangue Embriagado",
+            "desc": "Quando reduz uma criatura a 0 PV durante a Fúria, você ganha PV temporários iguais ao seu nível de bárbaro."
+          }
+        ],
+        "6": [
+          {
+            "nome": "Pele de Fera",
+            "desc": "Durante a Fúria, você tem resistência a todo dano exceto fogo e psíquico, mas vulnerabilidade a fogo."
+          }
+        ],
+        "10": [
+          {
+            "nome": "Rugido",
+            "desc": "Ação bônus durante a Fúria: criaturas a 20 pés fazem teste de Sabedoria ou ficam amedrontadas até o fim do seu próximo turno. Uma vez por Fúria."
+          }
+        ],
+        "14": [
+          {
+            "nome": "Fera Sem Volta",
+            "desc": "Durante a Fúria, você fica Grande, ganha +2d6 nos ataques de garra e ignora terreno difícil. Ao terminar a Fúria, faça teste de Sabedoria CD 15 ou fique 1 minuto sem reconhecer aliados (o Mestre controla)."
+          }
+        ]
+      },
+      "relacoes": [
+        "bb-raca-amaldicoado-fera",
+        "bb-mon-ludwig"
+      ],
+      "foundry": {
+        "tipo": "subclass",
+        "classe": "barbarian"
+      }
+    },
+    {
+      "id": "bb-sub-hemomante",
+      "nome": "Origem: Sangue-Vil",
+      "nome_original": "Vileblood Hemomancer",
+      "jogo": "BB",
+      "tags": [
+        "feiticeiro",
+        "sangue",
+        "cainhurst",
+        "nobreza"
+      ],
+      "resumo": "Feiticeiros cujo poder nasce do sangue corrompido da realeza de Cainhurst.",
+      "classe_base": "Feiticeiro",
+      "magias_expandidas": {
+        "3": [
+          "infligir ferimentos",
+          "raio do enfraquecimento",
+          "falsa vida",
+          "raio ardente"
+        ],
+        "5": [
+          "toque vampírico",
+          "rogar maldição"
+        ],
+        "7": [
+          "malogro",
+          "escudo de fogo"
+        ],
+        "9": [
+          "contágio",
+          "círculo de poder"
+        ]
+      },
+      "niveis": {
+        "3": [
+          {
+            "nome": "Sangue Como Combustível",
+            "desc": "Você pode perder PV para conjurar: 2d4 PV por ponto de feitiçaria (no máximo seu bônus de proficiência pontos por descanso longo)."
+          },
+          {
+            "nome": "Lâmina Escarlate",
+            "desc": "Quando conjura uma magia que causa dano, um alvo ganha Acúmulo de Sangramento (1)."
+          }
+        ],
+        "6": [
+          {
+            "nome": "Sangue Real",
+            "desc": "Uma vez por turno, quando uma criatura a 30 pés sangra (o efeito dispara), você recupera um espaço de magia de 1º nível ou 2 pontos de feitiçaria."
+          }
+        ],
+        "14": [
+          {
+            "nome": "Gelo de Cainhurst",
+            "desc": "Você tem resistência a frio e necrótico, e pode trocar o tipo de dano de qualquer magia para necrótico."
+          }
+        ],
+        "18": [
+          {
+            "nome": "Rainha Imortal",
+            "desc": "Uma vez por descanso longo, quando cairia a 0 PV, você se desfaz em sangue e se reconstitui no início do seu próximo turno a até 30 pés com metade dos PV máximos."
+          }
+        ]
+      },
+      "relacoes": [
+        "bb-fac-cainhurst"
+      ],
+      "foundry": {
+        "tipo": "subclass",
+        "classe": "sorcerer"
+      }
+    }
+  ]
+}

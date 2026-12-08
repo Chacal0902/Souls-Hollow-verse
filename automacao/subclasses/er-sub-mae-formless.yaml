@@ -1,0 +1,79 @@
+img: icons/magic/unholy/strike-beam-blood-large-red-purple.webp
+caracteristicas:
+  Ferida que Canta:
+    id: ferida-que-canta
+    img: icons/skills/wounds/blood-spurt-spray-red.webp
+    atividades:
+      - tipo: heal
+        nome: Canto do Sangue
+        ativacao: nenhuma
+        condicao: Quando uma criatura sangra (o acúmulo dispara) a até 30 pés.
+        alcance: self
+        cura: "@classes.warlock.levels"
+        temporario: true
+    efeitos:
+      - nome: Ferida que Canta
+        passivo: true
+        mudancas: [[flags.souls-hollow-verse.acumuloMagia, sangramento:1, override]]
+    nota: Magias de bruxo e a arma do pacto que causam dano dão Acúmulo de Sangramento (1); o módulo conta os pontos.
+  Lâmina de Sangue:
+    id: lamina-de-sangue
+    img: icons/skills/melee/strike-sword-blood-red.webp
+    atividades:
+      - tipo: damage
+        nome: Cortar-se (1d4)
+        ativacao: bonus
+        alcance: self
+        dano: ["1d4"]
+      - tipo: attack
+        nome: Lâmina de Sangue
+        ativacao: acao
+        alcance: 5
+        ataque: {atr: car, tipo: melee, classe: weapon}
+        dano: ["1d8 + @abilities.cha.mod slashing"]
+        acumulo: {tipo: sangramento, valor: 1}
+    nota: A lâmina conta como mágica e tem acuidade (o ataque já usa Carisma). Aplique o dano de "Cortar-se" a você mesmo.
+  Banquete de Sangue:
+    id: banquete-de-sangue
+    img: icons/magic/death/mouth-bite-fangs-vampire.webp
+    atividades:
+      - tipo: heal
+        nome: Banquete
+        ativacao: nenhuma
+        condicao: Uma vez por turno, ao acertar uma criatura sangrando ou abaixo da metade dos PV.
+        alcance: self
+        cura: "max(1, @abilities.cha.mod)"
+  Bênção da Mãe:
+    id: bencao-da-mae
+    img: icons/magic/unholy/strike-beam-blood-red-purple.webp
+    efeitos:
+      - nome: Bênção da Mãe
+        passivo: true
+        mudancas: [[system.traits.dr.value, necrotic, add], [system.traits.dr.value, slashing, add]]
+    atividades:
+      - tipo: damage
+        nome: Sangue Fervente
+        ativacao: reacao
+        condicao: Quando você sofre dano de um ataque corpo a corpo.
+        alcance: 5
+        alvo: {tipo: criatura, qtd: 1}
+        dano: ["2d8 necrotic"]
+  Chama do Senhor do Sangue:
+    id: chama-senhor-do-sangue
+    img: icons/magic/fire/flame-burning-skull-orange.webp
+    usos: {max: "1", rec: lr}
+    atividades:
+      - tipo: save
+        nome: Chama do Senhor do Sangue
+        ativacao: acao
+        consome: [1]
+        alcance: 60
+        alvo: {tipo: criatura, qtd: 3}
+        save: {atr: con, cd: spellcasting, sucesso: metade}
+        dano: ["4d10 fire", "4d10 necrotic"]
+      - tipo: heal
+        nome: Beber a Chama (metade do dano)
+        ativacao: nenhuma
+        alcance: self
+        cura: "1"
+    nota: Você recupera metade do dano total causado às criaturas que falharam; ajuste o valor da cura na janela.

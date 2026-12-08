@@ -1,0 +1,209 @@
+img: icons/skills/melee/strike-sword-steel-yellow.webp
+escalas:
+  - {id: cinzas-conhecidas, nome: Cinzas de Guerra conhecidas, tipo: number, valores: {3: 2, 7: 3, 10: 4, 15: 5, 18: 6}}
+caracteristicas:
+  Cinzas de Guerra:
+    id: cinzas-de-guerra
+    img: icons/skills/melee/strike-sword-steel-yellow.webp
+    usos: {max: "@prof", rec: [sr, lr]}
+    atividades:
+      - tipo: save
+        nome: Golpe Leão (1 PF)
+        ativacao: acao
+        consome: [1]
+        alcance: 15
+        area: {raio: 5}
+        alvo: {tipo: criatura, especial: criaturas a 5 pés do alvo atingido}
+        save: {atr: for, cd: "8 + @prof + max(@abilities.str.mod, @abilities.dex.mod)", sucesso: nada}
+        efeitos: [Derrubado pelo Golpe Leão]
+        img: icons/creatures/abilities/lion-roar-yellow.webp
+      - tipo: utility
+        nome: Investida Feroz (1 PF)
+        ativacao: bonus
+        consome: [1]
+        alcance: self
+        img: icons/skills/movement/figure-running-gray.webp
+      - tipo: utility
+        nome: Grito de Guerra (1 PF)
+        ativacao: bonus
+        consome: [1]
+        alcance: self
+        area: {emanacao: 30}
+        alvo: {tipo: aliado}
+        duracao: {unidade: minuto, valor: 1}
+        efeitos: [Grito de Guerra]
+        img: icons/skills/social/intimidation-impressing.webp
+      - tipo: utility
+        nome: Aparar (0 PF)
+        ativacao: reacao
+        condicao: Quando uma criatura faz um ataque corpo a corpo contra você.
+        alcance: self
+        efeitos: [Aparar]
+        img: icons/skills/melee/swords-parry-block-yellow.webp
+      - tipo: enchant
+        nome: Lâmina Gelada (1 PF)
+        ativacao: bonus
+        consome: [1]
+        alcance: self
+        duracao: {unidade: minuto, valor: 1}
+        encantar: {tipo: weapon}
+        efeitos: [Lâmina Gelada]
+        img: icons/skills/melee/strike-weapon-polearm-ice-blue.webp
+      - tipo: enchant
+        nome: Lâmina Sanguínea (1 PF)
+        ativacao: bonus
+        consome: [1]
+        alcance: self
+        duracao: {unidade: minuto, valor: 1}
+        encantar: {tipo: weapon}
+        efeitos: [Lâmina Sanguínea]
+        img: icons/skills/melee/strike-sword-blood-red.webp
+      - tipo: save
+        nome: Onda Gloriosa (2 PF)
+        ativacao: acao
+        consome: ["2"]
+        alcance: self
+        area: {cone: 30}
+        save: {atr: des, cd: "8 + @prof + max(@abilities.str.mod, @abilities.dex.mod)", sucesso: metade}
+        dano: ["4d8 radiant"]
+        img: icons/magic/light/beam-horizon-strike-yellow.webp
+      - tipo: save
+        nome: Rajada de Tempestade (2 PF)
+        ativacao: acao
+        consome: ["2"]
+        alcance: self
+        area: {cilindro: 10}
+        save: {atr: for, cd: "8 + @prof + max(@abilities.str.mod, @abilities.dex.mod)", sucesso: total}
+        dano: ["3d8 slashing"]
+        img: icons/magic/air/wind-tornado-cyclone-white.webp
+      - tipo: utility
+        nome: Postura do Quebra-Postura (1 PF)
+        ativacao: nenhuma
+        consome: [1]
+        alcance: self
+        img: icons/skills/melee/shield-damaged-broken-orange.webp
+    efeitos:
+      - nome: Derrubado pelo Golpe Leão
+        status: [prone]
+      - nome: Grito de Guerra
+        duracao: [minuto, 1]
+        img: icons/skills/social/intimidation-impressing.webp
+        mudancas:
+          - [system.rolls.damage.mwak.bonus, "+2", add]
+          - [system.rolls.damage.rwak.bonus, "+2", add]
+      - nome: Aparar
+        duracao: [turno, 1]
+        img: icons/skills/melee/swords-parry-block-yellow.webp
+        mudancas: [[system.attributes.ac.bonus, "+@prof", add]]
+      - nome: Lâmina Gelada
+        encantamento: true
+        duracao: [minuto, 1]
+        img: icons/skills/melee/strike-weapon-polearm-ice-blue.webp
+        mudancas:
+          - [name, "{} (Gelada)", override]
+          - [system.damage.parts, [["1d6", "cold"]], add]
+      - nome: Lâmina Sanguínea
+        encantamento: true
+        duracao: [minuto, 1]
+        img: icons/skills/melee/strike-sword-blood-red.webp
+        acumulo: {tipo: sangramento, valor: 1}
+        mudancas:
+          - [name, "{} (Sanguínea)", override]
+          - [flags.souls-hollow-verse.acumulo, sangramento:1, override]
+    nota: >-
+      Rajada de Tempestade: o teste de Força só evita o empurrão de 10 pés (o dano é sempre total). Aparar: se o
+      ataque errar, aplique a condição Exposto ao atacante (o módulo a acrescenta ao menu de condições).
+      Os Pontos de Foco são os usos deste item.
+  Afinidade:
+    id: afinidade
+    img: icons/magic/symbols/runes-etched-steel-blade.webp
+    atividades:
+      - {tipo: enchant, nome: Pesada, ativacao: especial, alcance: self, encantar: {tipo: weapon}, efeitos: [Afinidade Pesada]}
+      - {tipo: enchant, nome: Afiada, ativacao: especial, alcance: self, encantar: {tipo: weapon}, efeitos: [Afinidade Afiada]}
+      - {tipo: enchant, nome: Mágica, ativacao: especial, alcance: self, encantar: {tipo: weapon}, efeitos: [Afinidade Mágica]}
+      - {tipo: enchant, nome: Sagrada, ativacao: especial, alcance: self, encantar: {tipo: weapon}, efeitos: [Afinidade Sagrada]}
+      - {tipo: enchant, nome: Sanguínea, ativacao: especial, alcance: self, encantar: {tipo: weapon}, efeitos: [Afinidade Sanguínea]}
+      - {tipo: enchant, nome: Venenosa, ativacao: especial, alcance: self, encantar: {tipo: weapon}, efeitos: [Afinidade Venenosa]}
+      - {tipo: enchant, nome: Fria, ativacao: especial, alcance: self, encantar: {tipo: weapon}, efeitos: [Afinidade Fria]}
+    efeitos:
+      - nome: Afinidade Pesada
+        encantamento: true
+        mudancas: [[name, "{} (Pesada)", override], [system.damage.base.bonus, "+2", add]]
+      - nome: Afinidade Afiada
+        encantamento: true
+        mudancas: [[name, "{} (Afiada)", override], ["activities[attack].attack.bonus", "+1", add]]
+      - nome: Afinidade Mágica
+        encantamento: true
+        mudancas: [[name, "{} (Mágica)", override], [system.damage.parts, [["max(1, @abilities.int.mod)", "force"]], add]]
+      - nome: Afinidade Sagrada
+        encantamento: true
+        mudancas: [[name, "{} (Sagrada)", override], [system.damage.parts, [["max(1, @abilities.wis.mod)", "radiant"]], add]]
+      - nome: Afinidade Sanguínea
+        encantamento: true
+        acumulo: {tipo: sangramento, valor: 1}
+        mudancas: [[name, "{} (Sanguínea)", override], [flags.souls-hollow-verse.acumulo, sangramento:1, override]]
+      - nome: Afinidade Venenosa
+        encantamento: true
+        acumulo: {tipo: veneno, valor: 1}
+        mudancas: [[name, "{} (Venenosa)", override], [flags.souls-hollow-verse.acumulo, veneno:1, override]]
+      - nome: Afinidade Fria
+        encantamento: true
+        acumulo: {tipo: congelamento, valor: 1}
+        mudancas: [[name, "{} (Fria)", override], [flags.souls-hollow-verse.acumulo, congelamento:1, override]]
+    nota: >-
+      Escolha uma afinidade após o descanso longo e aplique o encantamento na arma principal. A Pesada exige
+      Força 16 ou mais. Com Cinzas Gêmeas (15º) você pode manter dois encantamentos.
+  Rolamento Preciso:
+    id: rolamento-preciso
+    img: icons/skills/movement/ball-spinning-blue.webp
+    atividades:
+      - tipo: utility
+        nome: Rolar
+        ativacao: reacao
+        condicao: Quando uma criatura que você pode ver ataca você.
+        consome: ["@cinzas-de-guerra"]
+        alcance: self
+    nota: Mova 10 pés sem provocar ataques de oportunidade; se sair do alcance, o ataque erra.
+  Golpe Carregado:
+    id: golpe-carregado
+    img: icons/skills/melee/strike-flail-destructive-yellow.webp
+    atividades:
+      - tipo: damage
+        nome: Dano do Golpe Carregado
+        ativacao: especial
+        condicao: Uma vez por turno, abrindo mão do movimento restante, ao acertar.
+        alcance: self
+        dano: ["@classes.fighter.levels"]
+    nota: O tipo do dano extra é o mesmo da arma. O acerto também remove 1 de Postura do alvo.
+  Cinzas Gêmeas:
+    id: cinzas-gemeas
+    img: icons/skills/melee/weapons-crossed-swords-yellow.webp
+    nota: Mantenha dois encantamentos de Afinidade. Uma vez por turno, ao usar uma cinza de 1 PF, devolva o ponto gasto.
+    atividades:
+      - {tipo: utility, nome: Cinza sem custo, ativacao: nenhuma, consome: ["@cinzas-de-guerra=-1"], alcance: self}
+  Arte Lendária:
+    id: arte-lendaria
+    img: icons/magic/symbols/star-rising-purple.webp
+    atividades:
+      - tipo: save
+        nome: Estrela Ascendente (3 PF)
+        ativacao: acao
+        consome: ["@cinzas-de-guerra=3"]
+        alcance: 30
+        area: {esfera: 15}
+        save: {atr: des, cd: "8 + @prof + max(@abilities.str.mod, @abilities.dex.mod)", sucesso: metade}
+        dano: ["8d8 force"]
+        efeitos: [Derrubado pela Estrela]
+        img: icons/magic/light/explosion-star-large-blue-yellow.webp
+      - tipo: save
+        nome: Lâmina Lunar (3 PF)
+        ativacao: acao
+        consome: ["@cinzas-de-guerra=3"]
+        alcance: self
+        area: {linha: 60}
+        save: {atr: con, cd: "8 + @prof + max(@abilities.str.mod, @abilities.dex.mod)", sucesso: metade}
+        dano: ["8d8 cold"]
+        img: icons/magic/light/beam-rays-blue-large.webp
+    efeitos:
+      - {nome: Derrubado pela Estrela, status: [prone]}
+    nota: Você conhece só uma das duas cinzas lendárias; apague a atividade da outra.

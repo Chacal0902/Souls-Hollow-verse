@@ -1,0 +1,89 @@
+img: icons/skills/melee/strike-dagger-arcane-pink.webp
+caracteristicas:
+  Lâmina do Destino:
+    id: lamina-do-destino
+    img: icons/skills/melee/strike-dagger-arcane-pink.webp
+    atividades:
+      - tipo: utility
+        nome: Marca do Destino
+        ativacao: nenhuma
+        condicao: Ao causar dano de Ataque Furtivo (converta o dano extra em necrótico).
+        alcance: qualquer
+        alvo: {tipo: criatura, qtd: 1}
+        duracao: {unidade: rodada, valor: 1}
+        efeitos: [Destino Selado]
+    efeitos:
+      - nome: Destino Selado
+        duracao: [rodada, 1]
+        img: icons/skills/melee/strike-dagger-arcane-pink.webp
+        mudancas: [[system.traits.di.value, healing, add]]
+        desc: Não recupera PV até o início do próximo turno do ladino; dano necrótico dele ignora resistência.
+    nota: O efeito impede cura (imunidade a cura). Ao converter o Ataque Furtivo, troque o tipo de dano para necrótico na janela.
+  Passos de Penumbra:
+    id: passos-de-penumbra
+    img: icons/magic/perception/shadow-stealth-eyes-purple.webp
+    usos: {max: "1", rec: lr}
+    atividades:
+      - tipo: cast
+        nome: Passos sem Pegadas
+        ativacao: acao
+        consome: [1]
+        magia: passos sem pegadas
+    efeitos:
+      - nome: Penumbra
+        passivo: true
+        desativado: true
+        mudancas: [[system.skills.ste.value, 2, upgrade]]
+    nota: Ligue "Penumbra" quando estiver em penumbra ou escuridão (dá especialização em Furtividade).
+  Véu Invisível:
+    id: veu-invisivel
+    img: icons/magic/perception/silhouette-stealth-shadow.webp
+    usos: {max: "max(1, @abilities.dex.mod)", rec: lr}
+    atividades:
+      - tipo: utility
+        nome: Véu Invisível
+        ativacao: bonus
+        consome: [1]
+        alcance: self
+        duracao: {unidade: rodada, valor: 1}
+        efeitos: [Véu Invisível]
+    efeitos:
+      - nome: Véu Invisível
+        status: [invisible]
+        duracao: [rodada, 1]
+        img: icons/magic/perception/silhouette-stealth-shadow.webp
+        desc: Termina no fim do seu próximo turno ou quando você ataca.
+  Morte Destinada:
+    id: morte-destinada
+    img: icons/magic/death/skull-energy-light-purple.webp
+    atividades:
+      - tipo: heal
+        nome: Colher o Destino
+        ativacao: nenhuma
+        condicao: Ao reduzir uma criatura a 0 PV com Ataque Furtivo.
+        alcance: self
+        cura: "@classes.rogue.levels"
+        temporario: true
+    nota: A criatura não pode ser trazida de volta por magias de 5º nível ou menos.
+  Noite das Facas Negras:
+    id: noite-das-facas-negras
+    img: icons/magic/unholy/hand-weapon-glow-black-green.webp
+    usos: {max: "1", rec: lr}
+    atividades:
+      - tipo: utility
+        nome: Invocar as Lâminas
+        ativacao: acao
+        consome: [1]
+        alcance: self
+        duracao: {unidade: minuto, valor: 1}
+        efeitos: [Noite das Facas Negras]
+      - tipo: attack
+        nome: Lâmina Espectral
+        ativacao: especial
+        condicao: No início de cada um dos seus turnos, uma vez por lâmina.
+        alcance: 30
+        ataque: {atr: dex, tipo: melee, classe: weapon}
+        dano: ["3d6 necrotic"]
+    efeitos:
+      - {nome: Noite das Facas Negras, duracao: [minuto, 1], img: icons/magic/unholy/hand-weapon-glow-black-green.webp}
+    nota: As lâminas podem aplicar o Ataque Furtivo uma vez por rodada, no lugar do seu.

@@ -1,0 +1,73 @@
+img: icons/commodities/biological/hand-clawed-blue.webp
+escalas:
+  - {id: enxertos, nome: Enxertos máximos, tipo: number, valores: {3: 2, 5: 3, 9: 4, 13: 5, 17: 6}, dica: Igual ao bônus de proficiência.}
+caracteristicas:
+  Enxertar:
+    id: enxertar
+    img: icons/commodities/biological/hand-clawed-blue.webp
+    atividades:
+      - tipo: attack
+        nome: Membro Enxertado (concussão)
+        ativacao: bonus
+        condicao: Durante a Fúria, um ataque por enxerto.
+        alcance: 5
+        ataque: {atr: for, tipo: melee, classe: weapon}
+        dano: ["1d6 + @abilities.str.mod bludgeoning"]
+      - tipo: attack
+        nome: Membro Enxertado (cortante)
+        ativacao: bonus
+        condicao: Durante a Fúria, um ataque por enxerto.
+        alcance: 5
+        ataque: {atr: for, tipo: melee, classe: weapon}
+        dano: ["1d6 + @abilities.str.mod slashing"]
+    efeitos:
+      - nome: Remendado (2+ enxertos)
+        passivo: true
+        desativado: true
+        mudancas: [[system.skills.per.roll.mode, -1, add]]
+    nota: >-
+      Enxertar leva 1 hora e um descanso curto após derrotar uma criatura com braços (ND 1+). Limite de enxertos:
+      @scale.barbarian.enxertos. Ligue o efeito "Remendado" quando tiver 2 ou mais enxertos.
+  Fúria Costurada:
+    id: furia-costurada
+    img: icons/skills/wounds/injury-stitched-flesh-red.webp
+    nota: Durante a Fúria, os ataques de membro enxertado têm alcance de 10 pés (mude o alcance na janela do ataque).
+  Roubo de Força:
+    id: roubo-de-forca
+    img: icons/magic/control/buff-strength-muscle-damage-orange.webp
+    efeitos:
+      - {nome: "Enxerto: resistência", passivo: true, desativado: true, mudancas: [[system.traits.dr.value, fire, add]],
+         desc: "Troque o tipo de dano para o do membro enxertado."}
+      - {nome: "Enxerto: escalada", passivo: true, desativado: true,
+         mudancas: [[system.attributes.movement.speeds.climb, "@attributes.movement.walk", upgrade]]}
+      - {nome: "Enxerto: natação", passivo: true, desativado: true,
+         mudancas: [[system.attributes.movement.speeds.swim, "@attributes.movement.walk", upgrade]]}
+      - {nome: "Enxerto: visão no escuro", passivo: true, desativado: true,
+         mudancas: [[system.attributes.senses.ranges.darkvision, 60, upgrade]]}
+    nota: Ligue o efeito que corresponde à característica roubada (um por enxerto) e ajuste o valor se precisar.
+  Corpo Remendado:
+    id: corpo-remendado
+    img: icons/skills/wounds/injury-stapled-flesh-tan.webp
+    atividades:
+      - tipo: utility
+        nome: Arrancar um Enxerto
+        ativacao: reacao
+        condicao: Quando você sofre um acerto crítico.
+        alcance: self
+    nota: O crítico vira acerto normal (role o dano sem os dados extras) e você perde um enxerto.
+  Senhor Enxertado:
+    id: senhor-enxertado
+    img: icons/magic/control/silhouette-grow-shrink-tan.webp
+    efeitos:
+      - nome: Senhor Enxertado (Fúria)
+        durante: furia
+        mudancas:
+          - [system.traits.size, lg, override]
+          - [system.attributes.movement.bonus, "+10", add]
+    atividades:
+      - tipo: damage
+        nome: Dado extra do enxerto
+        ativacao: nenhuma
+        alcance: self
+        dano: ["1d6"]
+    nota: Uma vez por Fúria, todos os ataques de enxerto podem ser feitos com uma única ação bônus.
