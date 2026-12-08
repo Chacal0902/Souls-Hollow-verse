@@ -1000,3 +1000,245 @@ er-item-lagrima-larva:
     nome: Renascer
     consome: [1]
     alcance: self
+
+# --- conteúdo 0.2.0 ---
+ds-item-espada-dragao-ornstein:
+  base: spear
+  bonus: 2
+  propriedades_extra: [rch]
+  dano_extra:
+  - [1d6, lightning]
+  usos:
+    max: '1'
+    rec: [sr, lr]
+  atividades:
+  - tipo: save
+    nome: Investida de Relâmpago
+    ativacao: acao
+    alcance: self
+    area: {linha: 30}
+    save: {atr: des, cd: '17', sucesso: metade}
+    dano: [6d8 lightning]
+    consome: [1]
+ds-item-martelo-smough:
+  base: maul
+  bonus: 1
+  atividades:
+  - {tipo: heal, nome: Banquete do Carrasco, ativacao: nenhuma, alcance: self, cura: 1d10}
+ds-item-espada-cristal:
+  base: greatsword
+  bonus: 1
+  dano_extra:
+  - [1d6, force]
+ds-item-dentes-dragao:
+  base: maul
+  bonus: 1
+  efeitos:
+  - nome: Dente do Dragão
+    passivo: true
+    mudancas:
+    - [system.traits.dr.value, fire, add]
+ds-item-espadao-matatempestade:
+  base: greatsword
+  bonus: 1
+  usos:
+    max: '1'
+    rec: [sr, lr]
+  atividades:
+  - tipo: save
+    nome: Tempestade
+    ativacao: acao
+    alcance: self
+    area: {linha: 30}
+    save: {atr: des, cd: '17', sucesso: metade}
+    dano: [6d10 force]
+    consome: [1]
+ds-item-espada-escura:
+  base: longsword
+  dano_extra:
+  - [1d4, necrotic]
+ds-item-espadao-fume:
+  base: greatsword
+  bonus: 2
+  dano_extra:
+  - [1d8, fire]
+  usos:
+    max: '1'
+    rec: [sr, lr]
+  atividades:
+  - tipo: save
+    nome: Explosão de Fumaça
+    ativacao: acao
+    alcance: self
+    area: {cone: 20}
+    save: {atr: des, cd: '18', sucesso: metade}
+    dano: [8d6 fire]
+    consome: [1]
+ds-item-lamina-cinzas:
+  base: scimitar
+  bonus: 1
+  usos:
+    max: '1'
+    rec: [sr, lr]
+  atividades:
+  - tipo: save
+    nome: Arte da Tempestade
+    ativacao: acao
+    alcance: self
+    area: {emanacao: 15}
+    save: {atr: des, cd: '16', sucesso: metade}
+    dano: [5d8 lightning]
+    consome: [1]
+ds-item-foice-friede:
+  base: longsword
+  bonus: 2
+  propriedades_extra: [rch]
+  dano_extra:
+  - [1d6, cold]
+  acumulo: congelamento:1
+  usos:
+    max: '1'
+    rec: [sr, lr]
+  atividades:
+  - tipo: save
+    nome: Investida Gélida
+    ativacao: acao
+    alcance: self
+    area: {linha: 30}
+    save: {atr: des, cd: '18', sucesso: metade}
+    dano: [6d8 cold]
+    consome: [1]
+ds-item-espada-anelada:
+  base: longsword
+  bonus: 1
+  usos:
+    max: '1'
+    rec: [sr, lr]
+  atividades:
+  - tipo: enchant
+    nome: Lâmina Escura
+    ativacao: bonus
+    consome: [1]
+    alcance: self
+    encantar: {tipo: weapon, proprio: true}
+    duracao: {unidade: minuto, valor: 1}
+    efeitos: [Lâmina Escura]
+  efeitos:
+  - nome: Lâmina Escura
+    encantamento: true
+    duracao: [minuto, 1]
+    mudancas:
+    - - system.damage.parts
+      - - [2d6, fire]
+      - add
+ds-item-anel-chloranthy:
+  tipo: ring
+  img: icons/equipment/finger/ring-cabochon-gold-purple.webp
+  usos:
+    max: '1'
+    rec: [sr, lr]
+  atividades:
+  - tipo: utility
+    nome: Fôlego Rápido
+    ativacao: bonus
+    consome: [1]
+    alcance: self
+ds-item-anel-presas:
+  tipo: ring
+  img: icons/equipment/finger/ring-band-gold-purple.webp
+  efeitos:
+  - {nome: Rolamento Ninja, passivo: true, desc: 'Ao ser errado, mova 10 pés sem provocar.'}
+ds-item-anel-sangue-lobo:
+  tipo: ring
+  img: icons/equipment/finger/ring-band-engraved-silver.webp
+  efeitos:
+  - {nome: Sangue de Lobo, passivo: true, desc: Vantagem contra caído e empurrão.}
+ds-item-anel-favor:
+  tipo: ring
+  img: icons/equipment/finger/ring-cabochon-gold-purple.webp
+  efeitos:
+  - nome: Favor de Fina
+    passivo: true
+    mudancas:
+    - [system.attributes.hp.bonuses.overall, '+10', add]
+    - [system.bonuses.abilities.save, '+1', add]
+ds-item-anel-dragao-chamas:
+  tipo: ring
+  img: icons/equipment/finger/ring-band-engraved-silver.webp
+  efeitos:
+  - {nome: Serpente Cobiçosa, passivo: true, desc: Mais itens (a critério do Mestre).}
+ds-item-musgo-roxo:
+  tipo: consumable
+  subtipo: food
+  quantidade: 3
+  img: icons/consumables/plants/fern-lady-green.webp
+  usos: {max: '1'}
+  destroi: true
+  atividades:
+  - tipo: utility
+    nome: Comer
+    ativacao: bonus
+    consome: [1]
+    alcance: self
+    acumulo: {remover: 2}
+ds-item-bomba-fogo:
+  tipo: consumable
+  subtipo: trinket
+  quantidade: 3
+  img: icons/consumables/drinks/clay-jar-glowing-orange-blue.webp
+  usos: {max: '1'}
+  destroi: true
+  atividades:
+  - tipo: save
+    nome: Arremessar
+    consome: [1]
+    alcance: 30
+    area: {esfera: 5}
+    save: {atr: des, cd: '12', sucesso: metade}
+    dano: [2d8 fire]
+ds-item-resina-ouro:
+  tipo: consumable
+  subtipo: trinket
+  quantidade: 2
+  img: icons/commodities/materials/bowl-powder-gold.webp
+  usos: {max: '1'}
+  destroi: true
+  atividades:
+  - tipo: enchant
+    nome: Passar na Arma
+    ativacao: bonus
+    consome: [1]
+    alcance: toque
+    encantar: {tipo: weapon}
+    duracao: {unidade: minuto, valor: 1}
+    efeitos: [Resina Dourada]
+  efeitos:
+  - nome: Resina Dourada
+    encantamento: true
+    duracao: [minuto, 1]
+    mudancas:
+    - - system.damage.parts
+      - - [1d6, lightning]
+      - add
+ds-item-pedra-reparo:
+  tipo: consumable
+  subtipo: trinket
+  img: icons/commodities/materials/bowl-powder-gold.webp
+  usos: {max: '1'}
+  destroi: true
+  atividades:
+  - tipo: utility
+    nome: Reparar
+    consome: [1]
+    alcance: toque
+ds-item-osso-volta:
+  tipo: consumable
+  subtipo: trinket
+  img: icons/commodities/bones/bones-stack-tan.webp
+  usos: {max: '1'}
+  destroi: true
+  atividades:
+  - tipo: utility
+    nome: Voltar
+    consome: [1]
+    alcance: self

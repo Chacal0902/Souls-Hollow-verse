@@ -452,3 +452,101 @@ er-mag-cura-dourada:
   alvo: {tipo: aliado, qtd: 6}
   atividades:
   - {tipo: heal, nome: Cura, cura: 2d8 + @mod}
+
+# --- conteúdo 0.2.0 ---
+ds-mag-bola-fogo:
+  img: icons/magic/fire/projectile-fireball-orange-yellow.webp
+  area: {esfera: 5}
+  atividades:
+  - tipo: save
+    nome: Bola de Fogo
+    save: {atr: des}
+    dano: [3d6 fire ^]
+ds-mag-tempestade-fogo:
+  img: icons/magic/fire/explosion-fireball-large-red-orange.webp
+  area: {emanacao: 20}
+  atividades:
+  - tipo: save
+    nome: Tempestade de Fogo
+    save: {atr: des}
+    dano: [6d8 fire ^]
+ds-mag-nevoa-toxica:
+  img: icons/magic/acid/dissolve-vomit-green-brown.webp
+  area: {esfera: 10}
+  atividades:
+  - tipo: save
+    nome: Névoa Tóxica
+    save: {atr: con}
+    dano: [2d8 poison ^]
+    acumulo: {tipo: toxina, valor: 1}
+ds-mag-fluxo-poder:
+  img: icons/magic/fire/flame-burning-fist-strike.webp
+  atividades:
+  - tipo: utility
+    nome: Poder Interior
+    alcance: self
+    efeitos: [Poder Interior]
+  efeitos:
+  - nome: Poder Interior
+    duracao: [minuto, 1]
+    mudancas:
+    - [system.bonuses.mwak.damage, +1d6, add]
+    - [system.bonuses.rwak.damage, +1d6, add]
+    - [system.bonuses.msak.damage, +1d6, add]
+    - [system.bonuses.rsak.damage, +1d6, add]
+  nota: Tire 1d4 PV no início de cada turno.
+ds-mag-espada-alma:
+  img: icons/magic/light/beam-rays-blue-large.webp
+  area: {cone: 15}
+  atividades:
+  - tipo: save
+    nome: Grande Espada de Alma
+    save: {atr: des}
+    dano: [5d8 force ^]
+ds-mag-massa-alma:
+  img: icons/magic/light/projectile-bolts-salvo-white.webp
+  atividades:
+  - tipo: attack
+    nome: Flecha de Alma Pesada
+    ataque: {tipo: ranged, classe: spell}
+    dano: [3d8 force ^]
+ds-mag-orbe-perseguidor:
+  img: icons/magic/light/orbs-hand-gray.webp
+  atividades:
+  - tipo: attack
+    nome: Orbe
+    ativacao: bonus
+    ataque: {tipo: ranged, classe: spell}
+    alcance: 120
+    dano: [1d10 force]
+  nota: Conte 4 orbes por conjuração.
+ds-mag-lanca-sol:
+  img: icons/magic/lightning/bolt-strike-blue.webp
+  atividades:
+  - tipo: attack
+    nome: Lança Solar
+    ataque: {tipo: ranged, classe: spell}
+    dano: [10d8 lightning ^]
+ds-mag-onda-forca:
+  img: icons/magic/sonic/explosion-shock-wave-teal.webp
+  area: {emanacao: 10}
+  atividades:
+  - tipo: save
+    nome: Onda de Força
+    save: {atr: for}
+    dano: [1d6 force ^]
+ds-mag-bencao-trono:
+  img: icons/magic/lightning/bolt-strike-blue-white.webp
+  area: {linha: 15}
+  atividades:
+  - tipo: save
+    nome: Estaca de Relâmpago
+    save: {atr: des}
+    dano: [6d8 lightning ^]
+ds-mag-abismo-sombrio:
+  img: icons/magic/unholy/orb-glowing-purple.webp
+  atividades:
+  - tipo: attack
+    nome: Bolha Escura
+    ataque: {tipo: ranged, classe: spell}
+    dano: [4d6 necrotic ^]
