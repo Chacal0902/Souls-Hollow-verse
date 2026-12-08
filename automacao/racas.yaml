@@ -1,0 +1,185 @@
+# Sobrescritas da leitura automática dos traços (chave: id da raça -> nome do traço).
+# Só traços que a leitura automática não resolve bem. Campos como em automacao/LEIAME.md,
+# mais "concede" (itens do pack Mecânicas).
+
+bb-raca-amaldicoado-fera:
+  Bestialidade:
+    usos: {max: "1 + floor(@details.level / 11)", rec: lr}
+    atividades:
+      - {tipo: utility, nome: Deixar a Fera Emergir, ativacao: bonus, consome: [1], alcance: self,
+         duracao: {unidade: minuto, valor: 1}, efeitos: [Bestialidade]}
+      - {tipo: save, nome: Fim da Bestialidade (SAB CD 12), ativacao: nenhuma, alcance: self, save: {atr: sab, cd: "12", sucesso: nada}}
+    efeitos:
+      - nome: Bestialidade
+        duracao: [minuto, 1]
+        img: icons/creatures/abilities/wolf-howl-moon-white.webp
+        mudancas:
+          - [system.rolls.damage.mwak.bonus, "+2", add]
+          - [system.attributes.movement.bonus, "+10", add]
+          - [system.abilities.str.check.roll.mode, 1, add]
+          - [system.abilities.int.check.roll.mode, -1, add]
+        desc: Não pode conjurar magias. Ao terminar, ganhe 1 nível de exaustão se falhar no teste de SAB CD 12.
+bb-raca-parente-cosmico:
+  Olhos Interiores:
+    concede: [mec-discernimento, mec-frenesi]
+    nota: Comece com 2 pontos de Discernimento (use "Ganhar 1 Discernimento" duas vezes).
+bb-raca-aldeao-pesqueiro:
+  Maldição do Massacre:
+    usos: {max: "1", rec: lr}
+    atividades:
+      - {tipo: utility, nome: Maldição do Massacre, ativacao: reacao, consome: [1], alcance: 30, alvo: {tipo: criatura, qtd: 1},
+         efeitos: [Amaldiçoado pelo Massacre]}
+    efeitos:
+      - {nome: Amaldiçoado pelo Massacre, duracao: [rodada, 1], mudancas: [[system.rolls.ability.save.mode, -1, add]]}
+ds-raca-morto-vivo:
+  Sinal Negro:
+    concede: [mec-esvaziamento]
+  Persistência:
+    usos: {max: "1", rec: lr}
+    atividades:
+      - {tipo: heal, nome: Persistência, ativacao: especial, condicao: "Ao cair a 0 PV sem morrer: gaste 1 Dado de Vida.",
+         consome: [1, {tipo: hitDice, valor: 1, alvo: smallest}], alcance: self, cura: "1d10"}
+    nota: A cura usa o dado do seu menor Dado de Vida (troque o d10 na janela se for outro).
+ds-raca-sangue-dragao:
+  Sopro:
+    usos: {max: "1", rec: [sr, lr]}
+    atividades:
+      - {tipo: save, nome: Sopro, ativacao: acao, consome: [1], alcance: self, area: {cone: 15},
+         save: {atr: des, cd: "8 + @prof + @abilities.con.mod", sucesso: metade},
+         dano: ["(1 + floor((@details.level + 4) / 5))d6 fire"]}
+    nota: Troque o tipo de dano para o escolhido na criação, se não for fogo.
+  Sangue Quente:
+    usos: {max: "1", rec: lr}
+    atividades:
+      - {tipo: heal, nome: Sangue Quente, ativacao: bonus, consome: [1], alcance: self, cura: "2 * @details.level", temporario: true}
+er-raca-dragao-comunhao:
+  Sopro Comungado:
+    usos: {max: "@prof", rec: lr}
+    atividades:
+      - {tipo: save, nome: Sopro Comungado, ativacao: acao, consome: [1], alcance: self, area: {cone: 15},
+         save: {atr: des, cd: "8 + @prof + @abilities.con.mod", sucesso: metade},
+         dano: ["(1 + floor((@details.level + 4) / 5))d6 fire"]}
+    nota: Troque o tipo de dano para o escolhido na criação (fogo, relâmpago, frio ou veneno).
+  Comunhão Final:
+    usos: {max: "1", rec: lr}
+    atividades:
+      - {tipo: utility, nome: Asas da Comunhão, ativacao: bonus, consome: [1], alcance: self, visibilidade: 11,
+         duracao: {unidade: minuto, valor: 1}, efeitos: [Asas da Comunhão]}
+    efeitos:
+      - {nome: Asas da Comunhão, duracao: [minuto, 1], mudancas: [[system.attributes.movement.speeds.fly, "@attributes.movement.walk", upgrade]]}
+ds-raca-micelideo:
+  Punho de Terra:
+    usos: {max: "1", rec: [sr, lr]}
+    atividades:
+      - {tipo: attack, nome: Punho de Terra, ativacao: acao, alcance: 5, ataque: {atr: str, tipo: melee, classe: unarmed},
+         dano: ["1d8 + @abilities.str.mod bludgeoning"]}
+      - {tipo: utility, nome: Derrubar (ao acertar), ativacao: nenhuma, consome: [1], alcance: 5, alvo: {tipo: criatura, qtd: 1},
+         efeitos: [Derrubado pelo Punho]}
+    efeitos:
+      - {nome: Derrubado pelo Punho, status: [prone]}
+ds-raca-tocado-abismo:
+  Braço Sombrio:
+    usos: {max: "1", rec: [sr, lr]}
+    atividades:
+      - {tipo: damage, nome: Braço Sombrio, ativacao: nenhuma, consome: [1], alcance: 5, dano: ["2d6 necrotic"],
+         efeitos: [Sem Cura (Abismo)]}
+    efeitos:
+      - {nome: Sem Cura (Abismo), duracao: [rodada, 1], mudancas: [[system.traits.di.value, healing, add]]}
+er-raca-malnascido:
+  Escamas:
+    atividades:
+      - {tipo: utility, nome: Escolher Escamas, ativacao: nenhuma, alcance: self}
+    efeitos:
+      - {nome: Escamas de Fogo, passivo: true, desativado: true, mudancas: [[system.traits.dr.value, fire, add]]}
+      - {nome: Escamas de Raio, passivo: true, desativado: true, mudancas: [[system.traits.dr.value, lightning, add]]}
+      - {nome: Escamas de Gelo, passivo: true, desativado: true, mudancas: [[system.traits.dr.value, cold, add]]}
+    nota: Ligue o efeito da resistência escolhida na aba Efeitos.
+er-raca-chifrudo:
+  Transcendência Dolorosa:
+    usos: {max: "1", rec: lr}
+    atividades:
+      - {tipo: damage, nome: Ferir-se (1d6), ativacao: bonus, consome: [1], alcance: self, dano: ["1d6 necrotic"],
+         efeitos: [Transcendência]}
+    efeitos:
+      - {nome: Transcendência, duracao: [rodada, 1], mudancas: [[system.rolls.ability.save.mode, 1, add]]}
+er-raca-homem-fera:
+  Fora do Tempo:
+    usos: {max: "1", rec: lr}
+    atividades:
+      - {tipo: utility, nome: Fora do Tempo, ativacao: nenhuma, condicao: Ao rolar iniciativa., consome: [1], alcance: self,
+         efeitos: [Fora do Tempo]}
+    efeitos:
+      - {nome: Fora do Tempo, duracao: [turno, 1], mudancas: [[system.attributes.init.roll.mode, 1, add]]}
+er-raca-parente-podridao:
+  Ferrão Escarlate:
+    usos: {max: "1", rec: [sr, lr]}
+    atividades:
+      - {tipo: save, nome: Ferrão Escarlate, ativacao: nenhuma, condicao: Ao acertar um ataque com arma., consome: [1], alcance: 5,
+         save: {atr: con, cd: "8 + @prof + @abilities.con.mod", sucesso: nada}, efeitos: [Podridão Escarlate (Ferrão)]}
+      - {tipo: damage, nome: Podridão (início do turno), ativacao: nenhuma, alcance: qualquer, dano: ["1d4 poison"]}
+    efeitos:
+      - {nome: Podridão Escarlate (Ferrão), status: [poisoned], duracao: [minuto, 1], desc: "1d4 de veneno no início de cada turno; repete o teste no fim de cada turno."}
+er-raca-nox:
+  Lâmina Noturna:
+    usos: {max: "1", rec: [sr, lr]}
+    atividades:
+      - {tipo: damage, nome: Lâmina Noturna, ativacao: nenhuma, consome: [1], alcance: qualquer, dano: ["2d6 force"]}
+er-raca-gigante-fogo:
+  Golpe da Ruína:
+    usos: {max: "1", rec: [sr, lr]}
+    atividades:
+      - {tipo: damage, nome: Golpe da Ruína, ativacao: nenhuma, consome: [1], alcance: 5, dano: ["1d10 fire"]}
+      - {tipo: damage, nome: Golpe da Ruína (planta ou Ordem Dourada), ativacao: nenhuma, consome: [1], alcance: 5, dano: ["2d10 fire"]}
+er-raca-humano-entreterras:
+  Juramento Dourado:
+    usos: {max: "1", rec: lr}
+    atividades:
+      - {tipo: utility, nome: Juramento Dourado, ativacao: nenhuma, consome: [1], alcance: self, rolagem: {nome: Bônus no teste de SAB, formula: "1d4"}}
+  Teimosia dos Exilados:
+    usos: {max: "1", rec: lr}
+    atividades:
+      - {tipo: utility, nome: Rolar de Novo (amedrontado), ativacao: nenhuma, consome: [1], alcance: self}
+hk-raca-mariposa:
+  Ferrão dos Sonhos:
+    usos: {max: "1", rec: [sr, lr]}
+    atividades:
+      - {tipo: save, nome: Ouvir o Sonho, ativacao: acao, consome: [1], alcance: toque, alvo: {tipo: criatura, qtd: 1},
+         save: {atr: sab, cd: "8 + @prof + @abilities.wis.mod", sucesso: nada}}
+hk-raca-fungoide:
+  Nuvem de Esporos:
+    usos: {max: "1", rec: [sr, lr]}
+    atividades:
+      - {tipo: save, nome: Nuvem de Esporos, ativacao: acao, consome: [1], alcance: self, area: {emanacao: 10},
+         save: {atr: con, cd: "8 + @prof + @abilities.con.mod", sucesso: metade},
+         dano: ["(1 + floor((@details.level + 4) / 5))d6 poison"]}
+hk-raca-meio-tecelao:
+  Bobina de Seda:
+    concede: [mec-carretel-seda]
+    sem_avancos: true
+    atividades: []
+    nota: O Carretel de Seda (concedido junto) tem a atividade Atar.
+  Fio-Arpão:
+    usos: {max: "@prof", rec: [sr, lr]}
+    atividades:
+      - {tipo: utility, nome: Fio-Arpão, ativacao: bonus, consome: [1], alcance: 30}
+hk-raca-inseto-hallownest:
+  Coleta de ALMA:
+    concede: [mec-reserva-alma]
+    nota: A Reserva de ALMA (concedida junto) tem a atividade Focar.
+hk-raca-pulga:
+  Festa:
+    usos: {max: "1", rec: lr}
+    atividades:
+      - {tipo: heal, nome: Festa, ativacao: {tipo: hora, valor: 1}, consome: [1], alcance: 30, alvo: {tipo: aliado, qtd: 7},
+         cura: "@details.level", temporario: true}
+  Ninguém Esmaga Pulga:
+    usos: {max: "1", rec: [sr, lr]}
+    atividades:
+      - {tipo: utility, nome: Ninguém Esmaga Pulga, ativacao: reacao, consome: [1], alcance: self}
+    nota: Reduza o dano de queda ou de concussão de um único golpe à metade.
+hk-raca-peregrino:
+  Sino do Peregrino:
+    usos: {max: "@prof", rec: lr}
+    atividades:
+      - {tipo: utility, nome: Tocar o Sino, ativacao: bonus, consome: [1], alcance: 30, alvo: {tipo: aliado, qtd: 1},
+         rolagem: {nome: Bônus no teste de resistência, formula: "1d4"}}

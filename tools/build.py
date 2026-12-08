@@ -521,6 +521,307 @@ def build_magias():
 base_entries = {}
 
 # ---------------------------------------------------------------------------
+# Origens: raças, linhagens, antecedentes e talentos
+# ---------------------------------------------------------------------------
+import heuristica  # noqa: E402
+
+TAMANHOS = {"miúdo": "tiny", "pequeno": "sm", "médio": "med", "grande": "lg", "enorme": "huge", "imenso": "grg"}
+TIPOS = {"humanoide": "humanoid", "morto-vivo": "undead", "fera": "beast", "monstruosidade": "monstrosity",
+         "fada": "fey", "feérico": "fey", "constructo": "construct", "celestial": "celestial", "corruptor": "fiend",
+         "demônio": "fiend", "ínfero": "fiend", "dragão": "dragon", "gigante": "giant", "aberração": "aberration",
+         "planta": "plant", "elemental": "elemental", "limo": "ooze", "gosma": "ooze", "inseto": "beast"}
+ATR_DB = {"for": "str", "des": "dex", "con": "con", "int": "int", "sab": "wis", "car": "cha"}
+FEATS_SRD = {"alerta": "phbftAlert000000", "iniciado em magia": "phbftMagicInitia",
+             "atacante selvagem": "phbftSavageAttac", "habilidoso": "phbftSkilled0000"}
+
+
+def merge_spec(auto, over):
+    if not over:
+        return auto
+    out = dict(auto)
+    for k, v in over.items():
+        out[k] = v
+    return out
+
+
+def trait_feat(key, nome, desc, over, requirements, folder_id, subtype=""):
+    """Traço racial: feat com automação heurística + sobrescrita."""
+    auto, avancos = heuristica.analisar(nome, desc, {"spells": resolve_spell_ref})
+    spec = merge_spec(auto, over)
+    doc = feature_doc(key, nome, p(desc), spec, ftype="race", subtype=subtype, requirements=requirements,
+                      img_default=(over or {}).get("img", "icons/magic/symbols/rune-sigil-white-pink.webp"),
+                      folder_id=folder_id)
+    advs = []
+    if not (over or {}).get("sem_avancos"):
+        for i, (kind, dd) in enumerate(avancos):
+            if kind == "trait":
+                advs.append(core.adv_trait(f"{key}:{i}", 0, dd.get("grants", ()), dd.get("choices", ()),
+                                           title="Proficiências"))
+            elif kind == "spell":
+                sp = {"prepared": 2, "method": "spell", "ability": [dd["ability"]] if dd["ability"] else []}
+                adv = core.adv_item_grant(f"{key}:{i}", dd["level"], [dd["uuid"]], title="Magia inata", spell=sp,
+                                          optional=dd["optional"])
+                if dd["lr"]:
+                    adv["configuration"]["spell"]["uses"] = {"max": "1", "per": "lr", "requireSlot": False}
+                advs.append(adv)
+    for mk in (over or {}).get("concede", []):
+        ref = INDEX.get(mk)
+        if ref:
+            advs.append(core.adv_item_grant(f"{key}:{mk}", 0, [uuid(ref[0], ref[1])], title="Recurso"))
+        else:
+            WARN.append(f"{key}: mecânica {mk} não existe")
+    doc["system"]["advancement"] = {a["_id"]: a for a in advs}
+    return doc
+
+
+def asi_feat(key, nome, atributos, folder_id):
+    fixed = {ATR_DB[k]: v for k, v in atributos.items() if k in ATR_DB and isinstance(v, int)}
+    escolha = atributos.get("escolha", "")
+    pts = 0
+    m = re.search(r"\+1 em (dois|um|mais um)", escolha)
+    if m:
+        pts = 2 if m.group(1) == "dois" else 1
+    if "+2 e +1" in escolha:
+        pts = 3
+    txt = ", ".join(f"+{v} {k.upper()}" for k, v in atributos.items() if isinstance(v, int))
+    html = (f"<p>Regra de 2014: {md(txt or '')}{(' · ' + md(escolha)) if escolha else ''}.</p>"
+            "<p>Se a mesa usa as regras de 2024 (atributos vêm do antecedente), desmarque este item ao "
+            "escolher a espécie.</p>")
+    adv = core.adv_asi_race(key, fixed, pts)
+    system = core.feat_system(slug(nome), html, ftype="race", advancement=[adv])
+    return item(key, nome, "feat", system, img="icons/magic/control/buff-strength-muscle-damage.webp",
+                folder=folder_id)
+
+
+def parse_sentidos(t):
+    out = {"darkvision": None, "blindsight": None, "tremorsense": None, "truesight": None}
+    t = (t or "").lower()
+    for word, k in (("visão no escuro", "darkvision"), ("às cegas", "blindsight"), ("sísmic", "tremorsense"),
+                    ("tremor", "tremorsense"), ("verdadeira", "truesight")):
+        m = re.search(word + r"[^0-9]*(\d+) pés", t)
+        if m:
+            out[k] = int(m.group(1))
+    return out
+
+
+def lang_trait(key, idiomas):
+    t = (idiomas or "").lower()
+    grants, choices = [], []
+    if "comum" in t:
+        grants.append("languages:standard:common")
+    m = re.search(r"(um|dois) idiomas? à escolha", t)
+    if m:
+        choices.append((1 if m.group(1) == "um" else 2, ["languages:*"]))
+    if not grants and not choices:
+        return None
+    return core.adv_trait(f"{key}:idiomas", 0, grants, choices, title="Idiomas",
+                          hint=md(idiomas))
+
+
+def build_origens():
+    pack = "shv-origens"
+    over_all = load_yaml(os.path.join(AUTO, "racas.yaml")) or {}
+    folders = uni_folders(pack)
+    used = set()
+    for u in UNIVERSOS:
+        racas = load(u, "racas")
+        origens = load(u, "origens")
+        if not racas and not origens:
+            continue
+        used.add(u)
+        f_esp = folder(f"{pack}:{u}:esp", "Espécies", "Item", parent=folders[u]["_id"], sort=1)
+        f_tr = folder(f"{pack}:{u}:tr", "Traços de Espécie", "Item", parent=folders[u]["_id"], sort=2)
+        f_bg = folder(f"{pack}:{u}:bg", "Antecedentes", "Item", parent=folders[u]["_id"], sort=3)
+        PACKS.setdefault(pack, []).extend([f_esp, f_tr, f_bg])
+        for e in racas:
+            over = over_all.get(e["id"], {})
+            sub_f = folder(f"{pack}:{e['id']}", e["nome"], "Item", parent=f_tr["_id"])
+            PACKS[pack].append(sub_f)
+            grants = []
+            for t in e.get("tracos", []):
+                k = f"{e['id']}:{slug(t['nome'])}"
+                doc = trait_feat(k, t["nome"], t["desc"], over.get(t["nome"]), e["nome"], sub_f["_id"])
+                add(pack, doc, k)
+                grants.append(uuid(pack, doc["_id"]))
+            asi = asi_feat(f"{e['id']}:asi", f"Atributos de {e['nome']} (2014)", e.get("atributos") or {}, sub_f["_id"])
+            add(pack, asi, f"{e['id']}:asi")
+            advs = [core.adv_item_grant(f"race:{e['id']}", 0, grants, title=f"Traços de {e['nome']}")]
+            g_asi = core.adv_item_grant(f"race:{e['id']}:asi", 0, [uuid(pack, asi["_id"])],
+                                        title="Atributos (regra de 2014)", optional=True,
+                                        hint="Desmarque se usar as regras de 2024.")
+            g_asi["configuration"]["items"][0]["optional"] = True
+            advs.append(g_asi)
+            # linhagens
+            if e.get("subracas"):
+                pool = []
+                for s_ in e["subracas"]:
+                    lk = f"{e['id']}:lin:{slug(s_['nome'])}"
+                    lg = []
+                    for t in s_.get("tracos", []):
+                        k = f"{lk}:{slug(t['nome'])}"
+                        doc = trait_feat(k, t["nome"], t["desc"], over.get(t["nome"]), s_["nome"], sub_f["_id"])
+                        add(pack, doc, k)
+                        lg.append(uuid(pack, doc["_id"]))
+                    ladv = []
+                    if lg:
+                        ladv.append(core.adv_item_grant(lk, 0, lg, title=f"Traços de {s_['nome']}"))
+                    if s_.get("atributos"):
+                        a2 = asi_feat(f"{lk}:asi", f"Atributos de {s_['nome']} (2014)", s_["atributos"], sub_f["_id"])
+                        add(pack, a2, f"{lk}:asi")
+                        g2 = core.adv_item_grant(f"{lk}:asi", 0, [uuid(pack, a2["_id"])], title="Atributos (2014)",
+                                                 optional=True)
+                        g2["configuration"]["items"][0]["optional"] = True
+                        ladv.append(g2)
+                    html = p(s_.get("desc")) + "".join(f"<p><strong>{md(t['nome'])}.</strong> {md(t['desc'])}</p>"
+                                                      for t in s_.get("tracos", []))
+                    system = core.feat_system(slug(s_["nome"]), html, ftype="race", subtype="lineage",
+                                              requirements=e["nome"], advancement=ladv)
+                    ldoc = item(lk, s_["nome"], "feat", system, img="icons/sundries/flags/banner-worn-blue.webp",
+                                folder=sub_f["_id"])
+                    add(pack, ldoc, lk)
+                    pool.append(uuid(pack, ldoc["_id"]))
+                ch = {
+                    "_id": make_id("adv", e["id"], "linhagem"), "type": "ItemChoice", "title": "Linhagem",
+                    "configuration": {"allowDrops": True, "choices": {"0": {"count": 1, "replacement": False}},
+                                      "pool": [{"uuid": x, "sort": 0} for x in pool],
+                                      "restriction": {"list": [], "school": [], "type": "race", "subtype": "lineage"},
+                                      "sorting": "a", "spell": None, "type": "feat"},
+                    "value": {"added": {}, "replaced": {}}, "hint": "Escolha uma linhagem (sub-raça).", "flags": {},
+                }
+                advs.append(ch)
+            tam = (e.get("tamanho") or "médio").lower()
+            sizes = [v for k, v in TAMANHOS.items() if k in tam.split("(")[0]] or ["med"]
+            advs.append(core.adv_size(f"race:{e['id']}", sizes, hint=md(e.get("tamanho"))))
+            lt = lang_trait(f"race:{e['id']}", e.get("idiomas"))
+            if lt:
+                advs.append(lt)
+            desl = e.get("deslocamento") or {}
+            speeds = {"walk": str(desl.get("caminhada", 30))}
+            for pt, en in (("voo", "fly"), ("escalada", "climb"), ("natação", "swim"), ("escavação", "burrow")):
+                if desl.get(pt):
+                    speeds[en] = str(desl[pt])
+            tipo = (e.get("tipo_criatura") or "humanoide").lower()
+            html = (epigrafe(e) + p(e.get("resumo")) + p(e.get("lore")) +
+                    f"<p><strong>Idade.</strong> {md(e.get('idade'))}</p>" +
+                    f"<p><strong>Tendência.</strong> {md(e.get('tendencia'))}</p>" +
+                    f"<p><strong>Tamanho.</strong> {md(e.get('tamanho'))}. <strong>Idiomas.</strong> {md(e.get('idiomas'))}</p>" +
+                    "".join(f"<p><strong>{md(t['nome'])}.</strong> {md(t['desc'])}</p>" for t in e.get("tracos", [])) +
+                    (f"<p><strong>Linhagens:</strong> {', '.join(md(s_['nome']) for s_ in e.get('subracas', []))}.</p>"
+                     if e.get("subracas") else "") +
+                    (f"<p><strong>Nomes:</strong> {md(', '.join(e['nomes']) if isinstance(e.get('nomes'), list) else e.get('nomes'))}</p>"
+                     if e.get("nomes") else "") +
+                    (f"<p><strong>Restrição:</strong> {md(e['restricao'])}</p>" if e.get("restricao") else "") + rodape(e))
+            system = {
+                "description": {"value": html, "chat": ""}, "source": core.source(), "identifier": slug(e["nome"]),
+                "advancement": {a["_id"]: a for a in advs},
+                "movement": {"units": None, "hover": False, "speeds": speeds, "ignoredDifficultTerrain": []},
+                "senses": {"units": None, "special": "", "ranges": parse_sentidos(e.get("sentidos"))},
+                "type": {"value": next((v for k, v in TIPOS.items() if k in tipo), "humanoid"), "custom": "",
+                         "subtype": ""},
+            }
+            doc = item(f"race:{e['id']}", e["nome"], "race", system, img=over.get("_img", "icons/environment/people/commoner.webp"),
+                       folder=f_esp["_id"])
+            add(pack, doc, e["id"])
+        for e in origens:
+            build_background(pack, e, f_bg["_id"])
+    flush_folders(pack, folders, used)
+
+
+def build_background(pack, e, folder_id):
+    k = f"bg:{e['id']}"
+    advs = []
+    abil = [ATR_DB.get(a.lower()[:3]) for a in e.get("atributos_2024", [])]
+    abil = [a for a in abil if a]
+    if abil:
+        advs.append(core.adv_asi_background(k, abil, hint="Aumente um em 2 e outro em 1, ou os três em 1 (máx. 20)."))
+    skills = [heuristica.PERICIAS.get(s_.lower()) for s_ in e.get("proficiencias", [])]
+    skills = [f"skills:{s_}" for s_ in skills if s_]
+    if skills:
+        advs.append(core.adv_trait(k, 0, skills, title="Proficiências do Antecedente"))
+    tal = (e.get("talento_2024") or "").lower()
+    base = re.sub(r"\s*\(.*\)", "", tal)
+    feat_ref = None
+    if base in FEATS_SRD:
+        feat_ref = f"Compendium.dnd5e.feats24.Item.{FEATS_SRD[base]}"
+    else:
+        for kk, (pk, did, _) in INDEX.items():
+            if kk.split("-tal-")[-1:] and pk == "shv-talentos":
+                pass
+        mod_feat = TALENTO_POR_NOME.get(base)
+        if mod_feat:
+            feat_ref = mod_feat
+    if feat_ref:
+        advs.append(core.adv_item_grant(k, 0, [feat_ref], title="Talento do Antecedente"))
+    lt = lang_trait(k, ", ".join(e.get("idiomas", [])) if isinstance(e.get("idiomas"), list) else e.get("idiomas"))
+    if lt:
+        advs.append(lt)
+    trs = e.get("tracos_sugeridos") or {}
+    tabela = ""
+    for chave, rot in (("personalidade", "Traço de Personalidade"), ("ideal", "Ideal"), ("vinculo", "Vínculo"),
+                       ("defeito", "Defeito")):
+        if trs.get(chave):
+            tabela += (f"<h4>{rot}</h4><table><thead><tr><td><p>d{len(trs[chave])}</p></td><td><p>{rot}</p></td></tr>"
+                       f"</thead><tbody>" + "".join(f"<tr><td><p>{i + 1}</p></td><td><p>{md(x)}</p></td></tr>"
+                                                   for i, x in enumerate(trs[chave])) + "</tbody></table>")
+    car = e.get("caracteristica") or {}
+    html = (epigrafe(e) + p(e.get("resumo")) + p(e.get("lore")) +
+            f"<p><strong>Atributos (2024):</strong> {', '.join(e.get('atributos_2024', []))}</p>" +
+            f"<p><strong>Talento (2024):</strong> {md(e.get('talento_2024'))}"
+            + ("" if feat_ref else " (fora do SRD 5.2: adicione o talento do seu Livro do Jogador)") + "</p>" +
+            f"<p><strong>Perícias:</strong> {', '.join(e.get('proficiencias', []))}</p>" +
+            f"<p><strong>Ferramentas:</strong> {md(', '.join(e.get('ferramentas', [])))}</p>" +
+            f"<p><strong>Idiomas:</strong> {md(', '.join(e.get('idiomas', [])) if isinstance(e.get('idiomas'), list) else e.get('idiomas'))}</p>" +
+            f"<p><strong>Equipamento:</strong> {md(', '.join(e.get('equipamento', [])))}</p>" +
+            (f"<h3>{md(car.get('nome'))}</h3>{p(car.get('desc'))}" if car else "") + tabela + rodape(e))
+    system = {"description": {"value": html, "chat": ""}, "source": core.source(), "identifier": slug(e["nome"]),
+              "advancement": {a["_id"]: a for a in advs}, "startingEquipment": [], "wealth": "50"}
+    doc = item(k, e["nome"], "background", system, img="icons/sundries/documents/document-sealed-brown-red.webp",
+               folder=folder_id)
+    add(pack, doc, e["id"])
+
+
+TALENTO_POR_NOME = {}
+
+
+@step
+def build_talentos():
+    pack = "shv-talentos"
+    over_all = load_yaml(os.path.join(AUTO, "talentos.yaml")) or {}
+    folders = uni_folders(pack)
+    used = set()
+    for u in UNIVERSOS:
+        for e in load(u, "talentos"):
+            used.add(u)
+            over = over_all.get(e["id"])
+            texto = " ".join(e.get("beneficios") or [e.get("desc", "")])
+            auto, _ = heuristica.analisar(e["nome"], texto, {"spells": resolve_spell_ref})
+            spec = merge_spec(auto, over)
+            tipo = (e.get("tipo_talento") or "geral").lower()
+            subtype = {"origem": "origin", "geral": "general", "épico": "epicBoon"}.get(tipo, "general")
+            html = (epigrafe(e) + p(e.get("resumo")) +
+                    (f"<p><em>Pré-requisito: {md(e['prerequisito'])}</em></p>" if e.get("prerequisito") else "") +
+                    "<ul>" + "".join(f"<li><p>{md(b)}</p></li>" for b in (e.get("beneficios") or [e.get("desc", "")])) +
+                    "</ul>" + rodape(e))
+            doc = feature_doc(e["id"], e["nome"], html, spec, ftype="feat", subtype=subtype,
+                              img_default=(over or {}).get("img", "icons/sundries/scrolls/scroll-bound-gold-brown.webp"),
+                              folder_id=folders[u]["_id"])
+            m = re.match(r"\+1 em (\w+)(?: ou (\w+))?", (e.get("beneficios") or [""])[0])
+            if m:
+                ok = [heuristica.ATRIB.get(x.lower()) for x in m.groups() if x]
+                allab = ["str", "dex", "con", "int", "wis", "cha"]
+                adv = {"_id": make_id("adv", e["id"], "asi"), "type": "AbilityScoreImprovement",
+                       "configuration": {"cap": 1, "fixed": {a: 0 for a in allab},
+                                         "locked": [a for a in allab if a not in ok], "points": 1},
+                       "value": {}, "level": 0, "title": "", "hint": "", "flags": {}}
+                doc["system"]["advancement"] = {adv["_id"]: adv}
+            m = re.search(r"(\d+)º nível", e.get("prerequisito") or "")
+            if m:
+                doc["system"]["prerequisites"]["level"] = int(m.group(1))
+            add(pack, doc, e["id"])
+            TALENTO_POR_NOME[e["nome"].lower()] = uuid(pack, doc["_id"])
+    flush_folders(pack, folders, used)
+
+# ---------------------------------------------------------------------------
 
 def write_packs():
     if os.path.isdir(OUT):
@@ -547,6 +848,7 @@ def main():
     build_mecanicas()
     for fn in STEPS:
         fn()
+    build_origens()
     build_subclasses()
     write_packs()
     total = sum(len(v) for v in PACKS.values())
