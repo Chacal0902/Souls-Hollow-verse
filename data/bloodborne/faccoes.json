@@ -8,7 +8,12 @@
       "nome": "Igreja da Cura",
       "nome_original": "Healing Church",
       "jogo": "BB",
-      "tags": ["igreja", "sangue", "poder", "cidade"],
+      "tags": [
+        "igreja",
+        "sangue",
+        "poder",
+        "cidade"
+      ],
       "resumo": "A instituição que governa Yharnam com o Sangue Antigo, oferecendo cura ao povo e escondendo o cosmos por trás do altar.",
       "lore": "Fundada por Laurence, aluno que rompeu com Byrgenwerth, a Igreja usou o sangue achado no labirinto para curar e prosperar. Também espalhou a praga das feras. Tem três braços: a Igreja Inferior (caçadores e ministros), a Igreja Superior (o Coro) e os Executores.",
       "lema": "Teme o sangue antigo.",
@@ -16,66 +21,147 @@
       "lideranca": "Vigário (Laurence, depois Amelia)",
       "sede": "Grande Catedral, Distrito da Catedral",
       "alinhamento": "Leal Mau (fachada Leal Bom)",
-      "objetivos": ["Controlar o sangue.", "Conter a praga.", "Alcançar os Grandes Seres (pelo Coro)."],
-      "recursos": ["Caçadores da Igreja", "Ministros e clínicas", "Gigantes servos"],
-      "aliados": ["bb-fac-coro"],
-      "inimigos": ["bb-fac-cainhurst", "bb-fac-escola-mensis"],
-      "postos": [
-        {"nome": "Fiel", "requisito": "Receber o sangue", "beneficio": "Desconto de 10% em frascos de sangue"},
-        {"nome": "Caçador da Igreja", "requisito": "Caçar uma fera grande", "beneficio": "Arma da Igreja (Martelo-Roda ou Lâmina de Ludwig)"},
-        {"nome": "Ministro", "requisito": "Servir na catedral", "beneficio": "Aprende *Tremor Augúrio* ou *Arpejo do Mensageiro* (ver magias)"}
+      "objetivos": [
+        "Controlar o sangue.",
+        "Conter a praga.",
+        "Alcançar os Grandes Seres (pelo Coro)."
       ],
-      "relacoes": ["bb-reg-distrito-catedral"],
-      "foundry": {"tipo": "journal"}
+      "recursos": [
+        "Caçadores da Igreja",
+        "Ministros e clínicas",
+        "Gigantes servos"
+      ],
+      "aliados": [
+        "bb-fac-coro"
+      ],
+      "inimigos": [
+        "bb-fac-cainhurst",
+        "bb-fac-escola-mensis"
+      ],
+      "postos": [
+        {
+          "nome": "Fiel",
+          "requisito": "Receber o sangue",
+          "beneficio": "Desconto de 10% em frascos de sangue"
+        },
+        {
+          "nome": "Caçador da Igreja",
+          "requisito": "Caçar uma fera grande",
+          "beneficio": "Arma da Igreja (Martelo-Roda ou Lâmina de Ludwig)"
+        },
+        {
+          "nome": "Ministro",
+          "requisito": "Servir na catedral",
+          "beneficio": "Aprende *Tremor Augúrio* ou *Arpejo do Mensageiro* (ver magias)"
+        }
+      ],
+      "relacoes": [
+        "bb-reg-distrito-catedral"
+      ],
+      "foundry": {
+        "tipo": "journal"
+      }
     },
     {
       "id": "bb-fac-coro",
       "nome": "O Coro",
       "nome_original": "The Choir",
       "jogo": "BB",
-      "tags": ["igreja superior", "cosmos", "experimentos", "olhos"],
+      "tags": [
+        "igreja superior",
+        "cosmos",
+        "experimentos",
+        "olhos"
+      ],
       "resumo": "A elite secreta da Igreja, de olhos vendados, que estuda o cosmos e conduz experimentos para criar um emissário celestial.",
       "lema": "Olhar para cima, sempre para cima.",
       "simbolo": "Uma venda branca com um olho desenhado.",
       "lideranca": "Os membros do Coro (anônimos)",
       "sede": "Igreja Superior e Orfanato",
       "alinhamento": "Leal Mau",
-      "objetivos": ["Comunicar-se com os Grandes Seres.", "Criar um emissário celestial."],
-      "recursos": ["Magias cósmicas", "Ebrietas, Filha do Cosmos"],
-      "inimigos": ["bb-fac-escola-mensis"],
-      "postos": [
-        {"nome": "Iniciado", "requisito": "Ter 3+ Discernimento", "beneficio": "Acesso à Igreja Superior"},
-        {"nome": "Membro do Coro", "requisito": "Cumprir um experimento", "beneficio": "Aprende *Chamado do Além* (ver magias)"}
+      "objetivos": [
+        "Comunicar-se com os Grandes Seres.",
+        "Criar um emissário celestial."
       ],
-      "relacoes": ["bb-div-ebrietas"],
-      "foundry": {"tipo": "journal"}
+      "recursos": [
+        "Magias cósmicas",
+        "Ebrietas, Filha do Cosmos"
+      ],
+      "inimigos": [
+        "bb-fac-escola-mensis"
+      ],
+      "postos": [
+        {
+          "nome": "Iniciado",
+          "requisito": "Ter 3+ Discernimento",
+          "beneficio": "Acesso à Igreja Superior"
+        },
+        {
+          "nome": "Membro do Coro",
+          "requisito": "Cumprir um experimento",
+          "beneficio": "Aprende *Chamado do Além* (ver magias)"
+        }
+      ],
+      "relacoes": [
+        "bb-div-ebrietas"
+      ],
+      "foundry": {
+        "tipo": "journal"
+      }
     },
     {
       "id": "bb-fac-byrgenwerth",
       "nome": "Byrgenwerth",
       "nome_original": "Byrgenwerth",
       "jogo": "BB",
-      "tags": ["academia", "origem", "lago", "massacre"],
+      "tags": [
+        "academia",
+        "origem",
+        "lago",
+        "massacre"
+      ],
       "resumo": "A velha faculdade onde tudo começou: estudos dos Grandes Seres, a descoberta do sangue e o massacre do vilarejo pesqueiro.",
       "lema": "Temos que pensar com mais olhos.",
       "simbolo": "A lua sobre um lago.",
       "lideranca": "Mestre Willem (em cadeira de balanço, quase sem mente)",
       "sede": "Byrgenwerth, Floresta Proibida",
       "alinhamento": "Neutro",
-      "objetivos": ["Evoluir a mente humana com 'olhos interiores'.", "Proibir o uso do sangue (Willem)."],
-      "recursos": ["Biblioteca", "Conhecimento do labirinto", "Rom, a Aranha Vacuosa (guardiã)"],
-      "postos": [
-        {"nome": "Estudante", "requisito": "Ser aceito por Willem", "beneficio": "Acesso a tomos (ver origem)"},
-        {"nome": "Pesquisador", "requisito": "Trazer um olho de Kin", "beneficio": "+1 Discernimento e uma magia arcana"}
+      "objetivos": [
+        "Evoluir a mente humana com 'olhos interiores'.",
+        "Proibir o uso do sangue (Willem)."
       ],
-      "foundry": {"tipo": "journal"}
+      "recursos": [
+        "Biblioteca",
+        "Conhecimento do labirinto",
+        "Rom, a Aranha Vacuosa (guardiã)"
+      ],
+      "postos": [
+        {
+          "nome": "Estudante",
+          "requisito": "Ser aceito por Willem",
+          "beneficio": "Acesso a tomos (ver origem)"
+        },
+        {
+          "nome": "Pesquisador",
+          "requisito": "Trazer um olho de Kin",
+          "beneficio": "+1 Discernimento e uma magia arcana"
+        }
+      ],
+      "foundry": {
+        "tipo": "journal"
+      }
     },
     {
       "id": "bb-fac-escola-mensis",
       "nome": "Escola de Mensis",
       "nome_original": "School of Mensis",
       "jogo": "BB",
-      "tags": ["pesadelo", "ritual", "lua", "cabeças de gaiola"],
+      "tags": [
+        "pesadelo",
+        "ritual",
+        "lua",
+        "cabeças de gaiola"
+      ],
       "resumo": "Estudiosos de gaiolas na cabeça que conduziram um ritual para contatar um Grande Ser e acabaram presos num pesadelo.",
       "lore": "Mensis, liderada por Micolash, fez contato com Mergo e Oedon, e prendeu a si e a Yharnam inteira num pesadelo. Sua cidade, Yahar'gul, é o lugar onde se raptam pessoas para rituais.",
       "lema": "Abra-se, cosmos, e conceda-nos olhos!",
@@ -83,89 +169,299 @@
       "lideranca": "Micolash, Anfitrião do Pesadelo",
       "sede": "Yahar'gul e o Pesadelo de Mensis",
       "alinhamento": "Caótico Mau",
-      "objetivos": ["Alcançar os Grandes Seres pelo sonho.", "Proteger Mergo."],
-      "recursos": ["Sequestradores", "Rituais de sonho"],
-      "inimigos": ["bb-fac-coro", "bb-fac-igreja-da-cura"],
-      "postos": [
-        {"nome": "Estudante de Mensis", "requisito": "Usar a gaiola", "beneficio": "+2 Discernimento; resistência a dano psíquico"},
-        {"nome": "Anfitrião", "requisito": "Conduzir um ritual", "beneficio": "Aprende *Mão de Mensis* (ver magias)"}
+      "objetivos": [
+        "Alcançar os Grandes Seres pelo sonho.",
+        "Proteger Mergo."
       ],
-      "relacoes": ["bb-div-mergo", "bb-reg-yahargul"],
-      "foundry": {"tipo": "journal"}
+      "recursos": [
+        "Sequestradores",
+        "Rituais de sonho"
+      ],
+      "inimigos": [
+        "bb-fac-coro",
+        "bb-fac-igreja-da-cura"
+      ],
+      "postos": [
+        {
+          "nome": "Estudante de Mensis",
+          "requisito": "Usar a gaiola",
+          "beneficio": "+2 Discernimento; resistência a dano psíquico"
+        },
+        {
+          "nome": "Anfitrião",
+          "requisito": "Conduzir um ritual",
+          "beneficio": "Aprende *Mão de Mensis* (ver magias)"
+        }
+      ],
+      "relacoes": [
+        "bb-div-mergo",
+        "bb-reg-yahargul"
+      ],
+      "foundry": {
+        "tipo": "journal"
+      }
     },
     {
       "id": "bb-fac-cainhurst",
       "nome": "Sangue-Vil de Cainhurst",
       "nome_original": "Vilebloods",
       "jogo": "BB",
-      "tags": ["nobreza", "sangue", "vingança", "rainha"],
+      "tags": [
+        "nobreza",
+        "sangue",
+        "vingança",
+        "rainha"
+      ],
       "resumo": "A nobreza imortal de Cainhurst, que bebe sangue proibido e caça os caçadores da Igreja para devolver sangue à rainha.",
       "lema": "Pelo sangue da rainha.",
       "simbolo": "Um cálice coroado com rosas.",
       "lideranca": "Rainha Annalise",
       "sede": "Castelo de Cainhurst",
       "alinhamento": "Neutro Mau",
-      "objetivos": ["Gerar um herdeiro de sangue puro.", "Vingar-se da Igreja."],
-      "recursos": ["Cavaleiros de Cainhurst", "Hemomancia"],
-      "inimigos": ["bb-fac-igreja-da-cura"],
-      "postos": [
-        {"nome": "Cavaleiro Sangue-Vil", "requisito": "Jurar à rainha", "beneficio": "Sangue Real (como a sub-raça) e espada Chikage"},
-        {"nome": "Pretendente", "requisito": "Oferecer 3 corrupções de sangue", "beneficio": "Aprende *Sangue Ardente* (ver magias)"}
+      "objetivos": [
+        "Gerar um herdeiro de sangue puro.",
+        "Vingar-se da Igreja."
       ],
-      "relacoes": ["bb-reg-cainhurst"],
-      "foundry": {"tipo": "journal"}
+      "recursos": [
+        "Cavaleiros de Cainhurst",
+        "Hemomancia"
+      ],
+      "inimigos": [
+        "bb-fac-igreja-da-cura"
+      ],
+      "postos": [
+        {
+          "nome": "Cavaleiro Sangue-Vil",
+          "requisito": "Jurar à rainha",
+          "beneficio": "Sangue Real (como a sub-raça) e espada Chikage"
+        },
+        {
+          "nome": "Pretendente",
+          "requisito": "Oferecer 3 corrupções de sangue",
+          "beneficio": "Aprende *Sangue Ardente* (ver magias)"
+        }
+      ],
+      "relacoes": [
+        "bb-reg-cainhurst"
+      ],
+      "foundry": {
+        "tipo": "journal"
+      }
     },
     {
       "id": "bb-fac-liga",
       "nome": "A Liga",
       "nome_original": "The League",
       "jogo": "BB",
-      "tags": ["caçadores", "vermes", "cooperação"],
+      "tags": [
+        "caçadores",
+        "vermes",
+        "cooperação"
+      ],
       "resumo": "Caçadores que juraram exterminar os vermes invisíveis da corrupção, sob o comando de um capitão misterioso.",
       "lema": "Esmague os vermes.",
       "simbolo": "Uma runa de punho fechado.",
       "lideranca": "Valtr, Mestre da Liga",
       "sede": "Nenhuma fixa",
       "alinhamento": "Leal Neutro",
-      "objetivos": ["Exterminar a corrupção.", "Ajudar outros caçadores."],
-      "recursos": ["Confederados convocáveis"],
-      "postos": [{"nome": "Confederado", "requisito": "Aceitar a runa", "beneficio": "Pode convocar um confederado PdM uma vez por aventura"}],
-      "foundry": {"tipo": "journal"}
+      "objetivos": [
+        "Exterminar a corrupção.",
+        "Ajudar outros caçadores."
+      ],
+      "recursos": [
+        "Confederados convocáveis"
+      ],
+      "postos": [
+        {
+          "nome": "Confederado",
+          "requisito": "Aceitar a runa",
+          "beneficio": "Pode convocar um confederado PdM uma vez por aventura"
+        }
+      ],
+      "foundry": {
+        "tipo": "journal"
+      }
     },
     {
       "id": "bb-fac-cacadores-de-cacadores",
       "nome": "Caçadores de Caçadores",
       "nome_original": "Hunter of Hunters",
       "jogo": "BB",
-      "tags": ["caçadores", "sangue-embriagado", "punição"],
+      "tags": [
+        "caçadores",
+        "sangue-embriagado",
+        "punição"
+      ],
       "resumo": "Caçadores que matam outros caçadores bêbados de sangue, aqueles que perderam o limite na noite.",
       "lema": "Para que a caçada não vire carnificina.",
       "simbolo": "Uma pena de corvo.",
       "lideranca": "Eileen, o Corvo (e linhagem)",
       "sede": "Nenhuma",
       "alinhamento": "Leal Neutro",
-      "objetivos": ["Caçar caçadores corrompidos."],
-      "recursos": ["Lâminas gêmeas", "Discrição"],
-      "postos": [{"nome": "Corvo", "requisito": "Matar um caçador ébrio", "beneficio": "Lâmina do Corvo (ver itens)"}],
-      "foundry": {"tipo": "journal"}
+      "objetivos": [
+        "Caçar caçadores corrompidos."
+      ],
+      "recursos": [
+        "Lâminas gêmeas",
+        "Discrição"
+      ],
+      "postos": [
+        {
+          "nome": "Corvo",
+          "requisito": "Matar um caçador ébrio",
+          "beneficio": "Lâmina do Corvo (ver itens)"
+        }
+      ],
+      "foundry": {
+        "tipo": "journal"
+      }
     },
     {
       "id": "bb-fac-cacadores-velhos",
       "nome": "Velhos Caçadores e o Pesadelo",
       "nome_original": "Old Hunters",
       "jogo": "TOH",
-      "tags": ["pesadelo", "maldição", "massacre"],
+      "tags": [
+        "pesadelo",
+        "maldição",
+        "massacre"
+      ],
       "resumo": "Os primeiros caçadores, presos para sempre no Pesadelo do Caçador por causa dos crimes de Byrgenwerth e da Igreja.",
       "lema": "Bem-vindo ao pesadelo.",
       "simbolo": "Uma lua vermelha.",
       "lideranca": "Ninguém; Lady Maria guarda o segredo na Torre do Relógio",
       "sede": "Pesadelo do Caçador",
       "alinhamento": "Variado",
-      "objetivos": ["Esconder o segredo do vilarejo pesqueiro."],
-      "recursos": ["Armas antigas", "Laboratório de Pesquisa"],
-      "postos": [{"nome": "Velho Caçador", "requisito": "Sobreviver ao Pesadelo", "beneficio": "Badge dos Velhos Caçadores: acesso a armas antigas"}],
-      "relacoes": ["bb-reg-pesadelo-do-cacador"],
-      "foundry": {"tipo": "journal"}
+      "objetivos": [
+        "Esconder o segredo do vilarejo pesqueiro."
+      ],
+      "recursos": [
+        "Armas antigas",
+        "Laboratório de Pesquisa"
+      ],
+      "postos": [
+        {
+          "nome": "Velho Caçador",
+          "requisito": "Sobreviver ao Pesadelo",
+          "beneficio": "Badge dos Velhos Caçadores: acesso a armas antigas"
+        }
+      ],
+      "relacoes": [
+        "bb-reg-pesadelo-do-cacador"
+      ],
+      "foundry": {
+        "tipo": "journal"
+      }
+    },
+    {
+      "id": "bb-fac-oficina",
+      "nome": "Oficina dos Caçadores",
+      "nome_original": "The Workshop",
+      "jogo": "BB",
+      "tags": [
+        "caçadores",
+        "gehrman",
+        "armas de truque"
+      ],
+      "resumo": "A primeira irmandade de caçadores, criada por Gehrman, inventora das armas de truque.",
+      "lore": "Foi fechada depois da tragédia da Vila Pesqueira; seus membros viraram lenda.",
+      "lema": "Caçar feras é o nosso ofício.",
+      "simbolo": "Uma lâmina funerária cruzada com um martelo",
+      "lideranca": "Gehrman (fundador)",
+      "sede": "Oficina, no Sonho do Caçador",
+      "alinhamento": "Neutro",
+      "objetivos": [
+        "Caçar feras",
+        "Guardar os segredos das armas de truque"
+      ],
+      "recursos": [
+        "Armas de truque",
+        "Ferreiros"
+      ],
+      "aliados": [
+        "bb-fac-velhos-cacadores"
+      ],
+      "postos": [
+        {
+          "nome": "Aprendiz",
+          "requisito": "Sobreviver a uma Caçada",
+          "beneficio": "Uma arma de truque básica"
+        },
+        {
+          "nome": "Caçador da Oficina",
+          "requisito": "Abater uma fera grande",
+          "beneficio": "Manutenção de armas pela metade do preço"
+        }
+      ],
+      "foundry": {
+        "tipo": "journal"
+      }
+    },
+    {
+      "id": "bb-fac-cacadores-igreja",
+      "nome": "Caçadores da Igreja",
+      "nome_original": "Healing Church Hunters",
+      "jogo": "BB",
+      "tags": [
+        "igreja",
+        "caçadores",
+        "ludwig"
+      ],
+      "resumo": "Caçadores organizados pela Igreja Curativa, liderados por Ludwig, de armas grandes e brancas.",
+      "lore": "Muitos eram homens comuns, e por isso caíram mais rápido no sangue.",
+      "lema": "Que a luz guie a caçada.",
+      "simbolo": "Cruz da Igreja sobre uma lâmina",
+      "lideranca": "Ludwig (antigo)",
+      "sede": "Distrito da Catedral",
+      "alinhamento": "Leal Neutro",
+      "objetivos": [
+        "Proteger a Igreja",
+        "Exterminar a praga"
+      ],
+      "recursos": [
+        "Martelo da Igreja",
+        "Lâmina Sagrada de Ludwig"
+      ],
+      "aliados": [
+        "bb-fac-igreja-da-cura"
+      ],
+      "foundry": {
+        "tipo": "journal"
+      }
+    },
+    {
+      "id": "bb-fac-cacadores-yahargul",
+      "nome": "Caçadores de Yahar'gul",
+      "nome_original": "Yahar'gul Hunters",
+      "jogo": "BB",
+      "tags": [
+        "mensis",
+        "sequestro",
+        "caçadores"
+      ],
+      "resumo": "Caçadores da Vila Não Vista que sequestram pessoas para os rituais de Mensis.",
+      "lore": "Usam a Bengala Entrelaçada e a gaiola de Mensis; tocam sinos para chamar mais caçadores.",
+      "lema": "A Vila vê tudo.",
+      "simbolo": "Uma gaiola de ferro",
+      "lideranca": "Escola de Mensis",
+      "sede": "Yahar'gul",
+      "alinhamento": "Neutro Mau",
+      "objetivos": [
+        "Levar vítimas ao Pesadelo"
+      ],
+      "recursos": [
+        "Sequestradores",
+        "Sineiras"
+      ],
+      "inimigos": [
+        "bb-fac-oficina"
+      ],
+      "relacoes": [
+        "bb-fac-escola-mensis"
+      ],
+      "foundry": {
+        "tipo": "journal"
+      }
     }
   ]
 }

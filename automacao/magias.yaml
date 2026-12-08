@@ -270,3 +270,67 @@ extras:
       - {tipo: save, nome: Mergulho Sombrio, save: {atr: des}, dano: ["6d6 necrotic ^"], efeitos: [Derrubado pelo Mergulho Sombrio]}
     efeitos:
       - {nome: Derrubado pelo Mergulho Sombrio, status: [prone]}
+
+# --- conteúdo 0.2.0 ---
+bb-mag-luvas-executor:
+  img: icons/magic/death/undead-ghosts-trio-blue.webp
+  area: {emanacao: 15}
+  atividades:
+  - tipo: save
+    nome: Luvas do Executor
+    save: {atr: sab}
+    dano: [6d6 necrotic ^]
+    efeitos: [Amedrontado pelos Espíritos]
+  efeitos:
+  - nome: Amedrontado pelos Espíritos
+    status: [frightened]
+    duracao: [rodada, 1]
+bb-mag-osso-cacador:
+  img: icons/commodities/bones/horn-simple-grey.webp
+  atividades:
+  - tipo: utility
+    nome: Osso do Velho Caçador
+    alcance: self
+    efeitos: [Passos do Velho Caçador]
+  efeitos:
+  - nome: Passos do Velho Caçador
+    duracao: [minuto, 1]
+    mudancas:
+    - [system.attributes.movement.bonus, '+15', add]
+bb-mag-olho-ceu-negro:
+  img: icons/magic/light/projectile-bolts-salvo-white.webp
+  alvo: {tipo: criatura, qtd: 3}
+  atividades:
+  - tipo: attack
+    nome: Meteoro
+    ataque: {tipo: ranged, classe: spell}
+    dano: [1d10 force]
+bb-mag-urro-fera:
+  img: icons/creatures/abilities/lion-roar-yellow.webp
+  area: {emanacao: 15}
+  atividades:
+  - tipo: save
+    nome: Urro da Fera
+    save: {atr: for}
+    dano: [3d8 thunder ^]
+bb-mag-concha-fantasma:
+  img: icons/magic/light/hand-sparks-smoke-green.webp
+  atividades:
+  - tipo: enchant
+    nome: Encantar Arma
+    encantar: {tipo: weapon}
+    efeitos: [Arma Fantasma]
+  efeitos:
+  - nome: Arma Fantasma
+    encantamento: true
+    duracao: [minuto, 1]
+    mudancas:
+    - - system.damage.parts
+      - - [1d6, force]
+      - add
+    - [system.properties, mgc, add]
+bb-mag-sino-coro:
+  img: icons/sundries/lights/lantern-iron-lit-yellow.webp
+  alvo: {tipo: aliado, qtd: 6}
+  atividades:
+  - {tipo: heal, nome: Sino do Coro, cura: 3d8}

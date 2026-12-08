@@ -1,0 +1,322 @@
+{
+ "_id": "rOwcYYrmPhyeroj1",
+ "name": "Bacamarte de Caçador",
+ "type": "weapon",
+ "img": "icons/weapons/guns/gun-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Arma de fogo, comum</em></p><blockquote class=\"shv-epigrafe\"><p><em>Arma de cano largo que espalha balas num cone curto.</em></p></blockquote><p>Ação: cone de 15 pés; Destreza CD 8 + prof + Des: 2d8 perfurante, metade em sucesso. Quem falha fica Exposto se estava atacando você. Gasta 1 bala de mercúrio.</p><p><strong>Dano:</strong> 2d8 perfurante (cone)</p><p class=\"shv-fonte\"><small>Original: Hunter Blunderbuss · Jogo: BB</small></p>",
+   "chat": ""
+  },
+  "price": {
+   "value": 250,
+   "denomination": "gp"
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "identified": true,
+  "unidentified": {
+   "description": ""
+  },
+  "container": null,
+  "quantity": 1,
+  "weight": {
+   "value": 3,
+   "units": "lb"
+  },
+  "rarity": "",
+  "attunement": "",
+  "attuned": false,
+  "equipped": false,
+  "cover": null,
+  "crewed": false,
+  "range": {
+   "value": 30,
+   "long": 90,
+   "units": "ft",
+   "reach": null
+  },
+  "uses": {
+   "max": "",
+   "spent": 0,
+   "recovery": []
+  },
+  "damage": {
+   "versatile": {
+    "number": null,
+    "denomination": null,
+    "bonus": "",
+    "types": [],
+    "custom": {
+     "enabled": true,
+     "formula": ""
+    },
+    "scaling": {
+     "mode": "",
+     "number": null,
+     "formula": ""
+    }
+   },
+   "base": {
+    "number": 1,
+    "denomination": 10,
+    "types": [
+     "piercing"
+    ],
+    "custom": {
+     "enabled": false
+    },
+    "scaling": {
+     "number": 1
+    },
+    "bonus": ""
+   }
+  },
+  "armor": {
+   "value": null
+  },
+  "hp": {
+   "value": null,
+   "max": null,
+   "dt": null,
+   "conditions": ""
+  },
+  "type": {
+   "value": "martialR",
+   "baseItem": "pistol"
+  },
+  "magicalBonus": null,
+  "properties": [
+   "amm",
+   "lod"
+  ],
+  "proficient": null,
+  "activities": {
+   "WPipfdYW6aRwb7yW": {
+    "type": "attack",
+    "activation": {
+     "type": "action",
+     "value": 1,
+     "condition": "",
+     "override": false
+    },
+    "consumption": {
+     "targets": [],
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "concentration": false,
+     "value": "",
+     "units": "inst",
+     "special": "",
+     "override": false
+    },
+    "effects": [],
+    "range": {
+     "value": "150",
+     "units": "ft",
+     "special": "",
+     "override": false
+    },
+    "target": {
+     "template": {
+      "count": "",
+      "contiguous": false,
+      "type": "",
+      "size": "",
+      "width": "",
+      "height": "",
+      "units": ""
+     },
+     "affects": {
+      "count": "",
+      "type": "",
+      "choice": false,
+      "special": ""
+     },
+     "prompt": false,
+     "override": false
+    },
+    "attack": {
+     "ability": "",
+     "bonus": "",
+     "critical": {
+      "threshold": null
+     },
+     "flat": false,
+     "type": {
+      "value": "ranged",
+      "classification": "weapon"
+     }
+    },
+    "damage": {
+     "critical": {
+      "bonus": ""
+     },
+     "includeBase": true,
+     "parts": []
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 0,
+    "_id": "WPipfdYW6aRwb7yW",
+    "name": "",
+    "img": "",
+    "appliedEffects": []
+   },
+   "0pQAyHR4YZA2C9t1": {
+    "type": "save",
+    "name": "Disparo em Cone",
+    "activation": {
+     "type": "action",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": []
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "cone",
+      "stationary": false,
+      "size": "15",
+      "count": "1",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 100000,
+    "img": null,
+    "save": {
+     "ability": [
+      "dex"
+     ],
+     "dc": {
+      "calculation": "dex",
+      "formula": ""
+     },
+     "bonus": "",
+     "visible": true
+    },
+    "behaviors": [],
+    "flags": {},
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "damage": {
+     "onSave": "half",
+     "parts": [
+      {
+       "number": 2,
+       "denomination": 8,
+       "bonus": "",
+       "custom": {
+        "enabled": false,
+        "formula": ""
+       },
+       "types": [
+        "piercing"
+       ],
+       "modifiers": [],
+       "scaling": {
+        "number": 1,
+        "mode": "",
+        "formula": ""
+       }
+      }
+     ]
+    },
+    "_id": "0pQAyHR4YZA2C9t1"
+   }
+  },
+  "ammunition": {
+   "type": "firearmBullet"
+  },
+  "mastery": "vex",
+  "identifier": "bacamarte-de-cacador"
+ },
+ "effects": [],
+ "folder": "LYHTeD8LEUiiuHc3",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "bb-item-bacamarte"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!rOwcYYrmPhyeroj1"
+}

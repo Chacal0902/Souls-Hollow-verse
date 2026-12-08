@@ -374,3 +374,342 @@ hk-item-ferramenta-armadilha:
   atividades:
     - {tipo: damage, nome: Armar Espinhos, ativacao: bonus, consome: [1], alcance: 30, area: {cubo: 10}, dano: ["2d4 piercing"]}
   nota: A área vira terreno difícil; o dano vale para quem entra nela.
+
+# --- conteúdo 0.2.0 ---
+bb-item-martelo-igreja:
+  base: longsword
+  atividades:
+  - tipo: attack
+    nome: 'Forma 2: Martelo'
+    ataque: {tipo: melee, classe: weapon}
+    alcance: 5
+    dano: [2d8 + @mod bludgeoning]
+  nota: Na forma de martelo, um crítico deixa o alvo caído.
+bb-item-lanca-rifle:
+  base: spear
+  atividades:
+  - tipo: attack
+    nome: Disparo de Rifle
+    ataque: {tipo: ranged, classe: weapon, atr: dex}
+    alcance: 60
+    dano: [1d10 + @mod piercing]
+  - tipo: attack
+    nome: 'Forma 2: Lança Longa'
+    ataque: {tipo: melee, classe: weapon}
+    alcance: 10
+    dano: [1d8 + @mod piercing]
+bb-item-bengala:
+  base: scimitar
+  atividades:
+  - tipo: attack
+    nome: 'Forma 2: Chicote'
+    ataque: {tipo: melee, classe: weapon}
+    alcance: 15
+    dano: [1d8 + @mod slashing]
+  - tipo: damage
+    nome: Contra feras (+1d6)
+    ativacao: nenhuma
+    alcance: self
+    dano: [1d6 slashing]
+bb-item-lamina-misericordia:
+  base: scimitar
+  bonus: 1
+  atividades:
+  - tipo: attack
+    nome: Lâmina secundária
+    ativacao: bonus
+    ataque: {tipo: melee, classe: weapon}
+    alcance: 5
+    dano: [1d4 + @mod slashing]
+  - tipo: damage
+    nome: Contra caçadores (+1d6)
+    ativacao: nenhuma
+    alcance: self
+    dano: [1d6 slashing]
+bb-item-tonitrus:
+  base: mace
+  bonus: 1
+  usos:
+    max: '1'
+    rec: [sr, lr]
+  atividades:
+  - tipo: enchant
+    nome: Carregar
+    ativacao: bonus
+    consome: [1]
+    alcance: self
+    encantar: {tipo: weapon, proprio: true}
+    duracao: {unidade: minuto, valor: 1}
+    efeitos: [Tonitrus Carregado]
+  efeitos:
+  - nome: Tonitrus Carregado
+    encantamento: true
+    duracao: [minuto, 1]
+    mudancas:
+    - - system.damage.parts
+      - - [1d8, lightning]
+      - add
+bb-item-roda-logarius:
+  base: maul
+  bonus: 1
+  atividades:
+  - tipo: enchant
+    nome: 'Forma 2: Liberar a Roda'
+    ativacao: bonus
+    alcance: self
+    encantar: {tipo: weapon, proprio: true}
+    duracao: {unidade: minuto, valor: 1}
+    efeitos: [Roda Liberada]
+  - tipo: damage
+    nome: Custo (início do turno)
+    ativacao: nenhuma
+    alcance: self
+    dano: [1d4 necrotic]
+  efeitos:
+  - nome: Roda Liberada
+    encantamento: true
+    duracao: [minuto, 1]
+    mudancas:
+    - [name, '{} (Liberada)', override]
+    - - system.damage.parts
+      - - [1d8, necrotic]
+      - add
+bb-item-estaca:
+  base: war-pick
+  usos:
+    max: '1'
+    rec: [sr, lr]
+  atividades:
+  - tipo: attack
+    nome: Disparar a Estaca
+    consome: [1]
+    ataque: {tipo: melee, classe: weapon}
+    alcance: 5
+    dano: [4d8 + @mod piercing]
+    efeitos: [Exposto pela Estaca]
+  efeitos:
+  - nome: Exposto pela Estaca
+    status: [shvExposto]
+    duracao: [rodada, 1]
+  nota: A recarga representa a ação de recarregar.
+bb-item-lamina-funeraria:
+  base: scimitar
+  bonus: 2
+  atividades:
+  - tipo: attack
+    nome: 'Forma 2: Foice'
+    ataque: {tipo: melee, classe: weapon}
+    alcance: 10
+    dano: [2d6 + @mod slashing]
+    alvo: {tipo: criatura, qtd: 2}
+bb-item-garra-fera:
+  base: dagger
+  acumulo: sangramento:1
+  atividades:
+  - tipo: attack
+    nome: Segunda garra
+    ativacao: bonus
+    ataque: {tipo: melee, classe: weapon}
+    alcance: 5
+    dano: [1d6 slashing]
+  - tipo: damage
+    nome: Forma liberada (+1d6)
+    ativacao: nenhuma
+    alcance: self
+    dano: [1d6 slashing]
+bb-item-parasita-kos:
+  base: club
+  ataque_atr: int
+  dano_extra:
+  - [1d6, force]
+  usos:
+    max: '1'
+    rec: [sr, lr]
+  atividades:
+  - tipo: save
+    nome: 'Forma 2: Explosão de Kos'
+    consome: [1]
+    alcance: self
+    area: {cone: 15}
+    save: {atr: des, cd: int, sucesso: metade}
+    dano: [6d6 force]
+bb-item-rakuyo:
+  base: scimitar
+  bonus: 2
+  atividades:
+  - tipo: attack
+    nome: Adaga (forma dupla)
+    ativacao: bonus
+    ataque: {tipo: melee, classe: weapon}
+    alcance: 5
+    dano: [1d4 + @mod slashing]
+    acumulo: {tipo: sangramento, valor: 1}
+bb-item-serra-giratoria:
+  base: mace
+  atividades:
+  - tipo: attack
+    nome: 'Forma 2: Serra Girando'
+    ataque: {tipo: melee, classe: weapon}
+    alcance: 5
+    dano: [3d8 + @mod slashing]
+    acumulo: {tipo: sangramento, valor: 1}
+bb-item-bacamarte:
+  base: pistol
+  atividades:
+  - tipo: save
+    nome: Disparo em Cone
+    alcance: self
+    area: {cone: 15}
+    save: {atr: des, cd: dex, sucesso: metade}
+    dano: [2d8 piercing]
+bb-item-canhao:
+  base: musket
+  atividades:
+  - tipo: attack
+    nome: Tiro de Canhão
+    ataque: {tipo: ranged, classe: weapon, atr: dex}
+    alcance: 60
+    dano: [3d10 fire, 3d10 bludgeoning]
+bb-item-coquetel-molotov:
+  tipo: consumable
+  subtipo: trinket
+  quantidade: 3
+  img: icons/consumables/potions/bottle-round-corked-red.webp
+  usos: {max: '1'}
+  destroi: true
+  atividades:
+  - tipo: save
+    nome: Arremessar
+    consome: [1]
+    alcance: 30
+    area: {esfera: 5}
+    save: {atr: des, cd: '13', sucesso: metade}
+    dano: [3d6 fire]
+bb-item-papel-eletrico:
+  tipo: consumable
+  subtipo: trinket
+  quantidade: 2
+  img: icons/sundries/scrolls/scroll-bound-white-tan.webp
+  usos: {max: '1'}
+  destroi: true
+  atividades:
+  - tipo: enchant
+    nome: Passar na Arma
+    ativacao: bonus
+    consome: [1]
+    alcance: toque
+    encantar: {tipo: weapon}
+    duracao: {unidade: minuto, valor: 1}
+    efeitos: [Arma Eletrificada]
+  efeitos:
+  - nome: Arma Eletrificada
+    encantamento: true
+    duracao: [minuto, 1]
+    mudancas:
+    - - system.damage.parts
+      - - [1d6, lightning]
+      - add
+bb-item-papel-fogo:
+  tipo: consumable
+  subtipo: trinket
+  quantidade: 2
+  img: icons/sundries/scrolls/scroll-bound-white-tan.webp
+  usos: {max: '1'}
+  destroi: true
+  atividades:
+  - tipo: enchant
+    nome: Passar na Arma
+    ativacao: bonus
+    consome: [1]
+    alcance: toque
+    encantar: {tipo: weapon}
+    duracao: {unidade: minuto, valor: 1}
+    efeitos: [Arma em Chamas]
+  efeitos:
+  - nome: Arma em Chamas
+    encantamento: true
+    duracao: [minuto, 1]
+    mudancas:
+    - - system.damage.parts
+      - - [1d6, fire]
+      - add
+bb-item-sedativo:
+  tipo: consumable
+  subtipo: potion
+  quantidade: 2
+  img: icons/consumables/potions/bottle-round-corked-red.webp
+  usos: {max: '1'}
+  destroi: true
+  atividades:
+  - tipo: utility
+    nome: Beber
+    ativacao: bonus
+    consome: [1]
+    alcance: self
+    acumulo: {remover: 2}
+bb-item-antidoto:
+  tipo: consumable
+  subtipo: potion
+  quantidade: 2
+  img: icons/consumables/potions/bottle-round-corked-green.webp
+  usos: {max: '1'}
+  destroi: true
+  atividades:
+  - tipo: utility
+    nome: Beber
+    ativacao: bonus
+    consome: [1]
+    alcance: self
+    acumulo: {remover: 2}
+bb-item-coquetel-sangue:
+  tipo: consumable
+  subtipo: trinket
+  quantidade: 2
+  img: icons/consumables/potions/bottle-round-corked-red.webp
+  usos: {max: '1'}
+  destroi: true
+  atividades:
+  - tipo: save
+    nome: Arremessar Isca
+    consome: [1]
+    alcance: 30
+    area: {esfera: 60}
+    save: {atr: sab, cd: '12', sucesso: nada}
+bb-item-conhecimento-louco:
+  tipo: consumable
+  subtipo: trinket
+  img: icons/commodities/bones/skull-hollow-brown-red.webp
+  usos: {max: '1'}
+  destroi: true
+  atividades:
+  - tipo: utility
+    nome: Usar
+    consome: [1, '@discernimento=-1']
+    alcance: self
+bb-item-cordao-umbilical:
+  tipo: consumable
+  subtipo: trinket
+  img: icons/commodities/biological/organ-brain-red.webp
+  usos: {max: '1'}
+  destroi: true
+  atividades:
+  - tipo: utility
+    nome: Consumir
+    consome: [1]
+    alcance: self
+    rolagem: {nome: Discernimento ganho, formula: 1d4}
+bb-item-traje-cacador:
+  tipo: wondrous
+  img: icons/equipment/chest/shirt-collared-brown.webp
+  efeitos:
+  - {nome: Traje de Caçador, passivo: true, desc: Vantagem contra Acúmulo de Sangramento.}
+  nota: Use a armadura de couro batido do SRD para a CA.
+bb-item-mascara-gaiola:
+  tipo: wondrous
+  img: icons/equipment/head/helm-barbute-horned-tan.webp
+  efeitos:
+  - nome: Gaiola de Mensis
+    passivo: true
+    mudancas:
+    - [system.bonuses.spell.dc, '+1', add]
+    - [system.skills.prc.roll.mode, -1, add]
