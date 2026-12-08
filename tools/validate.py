@@ -13,7 +13,7 @@ SRD = {v[0] for v in json.load(open(os.path.join(ROOT, "tools", "lib", "spells24
 EXTRA_OK = {"Activity:*": {"consumption.scaling.max", "target.template.size", "target.template.count",
             "target.template.width", "target.template.height", "duration.special", "duration.value",
             "img", "spell.level", "healing.scaling.mode", "healing.scaling.formula",
-            "damage.parts[].scaling.mode", "damage.parts[].scaling.formula", "enchant.identifier"}}
+            "damage.parts[].scaling.mode", "visibility.level.min", "damage.parts[].scaling.formula", "enchant.identifier"}}
 
 
 BASE_ACT = {"activation", "consumption", "description", "duration", "effects", "range", "target", "uses",
@@ -76,6 +76,33 @@ def main():
             for e in doc.get("effects", []):
                 check("Effect", {k: v for k, v in e.items() if k not in ("_stats", "_key")}, errs,
                       f"{where} [efeito {e['name']}]")
+    # chaves de efeitos
+    ek = set(json.load(open(os.path.join(ROOT, "tools", "lib", "effect_keys.json"))))
+    ek |= {"system.rolls.attack.X.bonus", "system.rolls.ability.save.bonus", "system.rolls.ability.check.bonus",
+           "system.abilities.X.check.roll.bonus", "system.abilities.X.save.roll.bonus", "system.abilities.X.save.roll.mode",
+           "system.abilities.X.check.roll.mode", "system.skills.X.roll.mode", "system.skills.X.value",
+           "system.skills.X.roll.bonus", "system.attributes.init.roll.mode", "system.attributes.init.roll.bonus",
+           "system.attributes.ac.bonus", "name", "system.damage.parts", "system.damage.base.bonus",
+           "activities[attack].attack.bonus", "system.attributes.hp.bonuses.level", "system.attributes.hp.bonuses.overall",
+           "system.attributes.hp.tempmax", "system.traits.di.bypasses", "system.attributes.ac.calc", "system.attributes.ac.formula"}
+    def norm(k):
+        k = re.sub(r"abilities\.(str|dex|con|int|wis|cha)\.", "abilities.X.", k)
+        k = re.sub(r"skills\.[a-z]{3}\.", "skills.X.", k)
+        k = re.sub(r"(movement|movement\.speeds|senses|senses\.ranges)\.(walk|fly|swim|climb|burrow|darkvision|blindsight|tremorsense|truesight)$", r"\1.X", k)
+        k = re.sub(r"rolls\.(attack|damage)\.(mwak|rwak|msak|rsak)\.", r"rolls.\1.X.", k)
+        return k
+    def effs_of(d):
+        out = list(d.get("effects", []))
+        for it in d.get("items", []):
+            out += it.get("effects", [])
+        return out
+    for f, d in docs:
+        for e in effs_of(d):
+            for c in e["system"]["changes"]:
+                if c["key"].startswith("flags.souls-hollow-verse."):
+                    continue
+                if norm(c["key"]) not in ek:
+                    errs.append(f"{os.path.relpath(f, ROOT)}: chave de efeito desconhecida {c['key']} ({e['name']})")
     # ícones
     icons = set(open(os.path.join(ROOT, "tools", "lib", "icones.txt")).read().split())
     core_svg = {"icons/svg/book.svg", "icons/svg/aura.svg", "icons/svg/item-bag.svg", "icons/svg/mystery-man.svg",

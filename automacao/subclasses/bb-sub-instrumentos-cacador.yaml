@@ -1,0 +1,55 @@
+img: icons/sundries/lights/lantern-iron-lit-yellow.webp
+concede: {3: [mec-discernimento, mec-frenesi]}
+caracteristicas:
+  Relíquias Arcanas:
+    id: reliquias-arcanas
+    img: icons/sundries/lights/lantern-iron-lit-yellow.webp
+    nota: >-
+      Segurando um Instrumento de Caçador (compêndio de Itens), conjure magias de mago sem componentes verbais e
+      somáticos. Pode gastar 1 bala de mercúrio no lugar de um componente material de até 10 po.
+  Mente Afiada:
+    id: mente-afiada
+    img: icons/magic/perception/third-eye-blue-red.webp
+    atividades:
+      - tipo: damage
+        nome: Bônus nos truques
+        ativacao: nenhuma
+        condicao: Dano de truque.
+        alcance: qualquer
+        dano: ["@abilities.int.mod"]
+      - tipo: utility
+        nome: Ganhar 1 Discernimento (nível ímpar)
+        ativacao: nenhuma
+        consome: ["@discernimento=-1"]
+        alcance: self
+  Bomba do Augúrio:
+    id: bomba-do-augurio
+    img: icons/creatures/tentacles/tentacles-octopus-black-pink.webp
+    usos: {max: "1", rec: [sr, lr]}
+    atividades:
+      - tipo: save
+        nome: Tentáculos do Augúrio
+        ativacao: nenhuma
+        condicao: Ao conjurar uma magia que causa dano; afeta as criaturas atingidas.
+        consome: [1]
+        alcance: qualquer
+        save: {atr: for, cd: spellcasting, sucesso: nada}
+        efeitos: [Preso pelo Augúrio]
+    efeitos:
+      - {nome: Preso pelo Augúrio, status: [restrained], duracao: [rodada, 1]}
+  Fantasmas Corrosivos:
+    id: fantasmas-corrosivos
+    img: icons/magic/death/undead-ghosts-trio-blue.webp
+    nota: Adicione Fantasmas da Cova (compêndio de Magias) como sempre preparada; não conta no limite.
+  Sinapse Cósmica:
+    id: sinapse-cosmica
+    img: icons/magic/light/explosion-star-small-teal-purple.webp
+    usos: {max: "1", rec: lr}
+    atividades:
+      - tipo: utility
+        nome: Sinapse Cósmica
+        ativacao: especial
+        condicao: Ao conjurar magia de 5º nível ou menos da sua lista, sem gastar espaço.
+        consome: [1, "@frenesi"]
+        alcance: self
+    nota: Gaste o uso, conjure a magia sem consumir espaço (desmarque o consumo na janela) e ganhe 1 ponto de Frenesi.

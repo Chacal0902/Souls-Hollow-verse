@@ -1,0 +1,57 @@
+img: icons/magic/death/skull-horned-worn-fire-blue.webp
+caracteristicas:
+  Miasma:
+    id: miasma
+    img: icons/magic/death/skull-flames-white-blue.webp
+    atividades:
+      - tipo: cast
+        nome: Toque Arrepiante
+        ativacao: acao
+        magia: toque arrepiante
+      - tipo: cast
+        nome: Poupar os Moribundos
+        ativacao: acao
+        magia: poupar os moribundos
+      - tipo: damage
+        nome: Bônus de Miasma
+        ativacao: nenhuma
+        condicao: Truques de dano necrótico.
+        alcance: qualquer
+        dano: ["@abilities.wis.mod necrotic"]
+    nota: Prefira arrastar os dois truques do SRD para a ficha; os botões acima também os conjuram.
+  "Canalizar Divindade: Espadas do Coveiro":
+    id: espadas-do-coveiro-cd
+    img: icons/magic/death/bones-crossed-gray.webp
+    atividades:
+      - tipo: save
+        nome: Espadas do Coveiro
+        ativacao: acao
+        consome: ["@cd-clerigo"]
+        alcance: self
+        area: {emanacao: 15}
+        save: {atr: des, cd: spellcasting, sucesso: metade}
+        dano: ["2d10 + @classes.cleric.levels necrotic"]
+        efeitos: [Envenenado pelas Espadas]
+    efeitos:
+      - {nome: Envenenado pelas Espadas, status: [poisoned], duracao: [rodada, 1]}
+  Senhor dos Esqueletos:
+    id: senhor-dos-esqueletos
+    img: icons/magic/death/undead-skeleton-lich-armor.webp
+    nota: Animar Mortos cria um esqueleto extra, e os seus têm PV extras iguais ao seu nível de clérigo.
+  Primeiro dos Mortos:
+    id: primeiro-dos-mortos
+    img: icons/magic/death/skull-humanoid-crown-white-blue.webp
+    usos: {max: "1", rec: lr}
+    efeitos:
+      - nome: Primeiro dos Mortos
+        passivo: true
+        mudancas: [[system.traits.di.value, necrotic, add]]
+    atividades:
+      - tipo: utility
+        nome: Erguer os Mortos
+        ativacao: reacao
+        condicao: Quando uma criatura morre a até 30 pés.
+        consome: [1]
+        alcance: 30
+        duracao: {unidade: hora, valor: 1}
+    nota: A criatura se ergue como zumbi ou esqueleto (bestiário SRD) sob seu controle por 1 hora.

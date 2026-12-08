@@ -1,0 +1,86 @@
+img: icons/creatures/abilities/wolf-howl-moon-white.webp
+caracteristicas:
+  Forma da Fera:
+    id: forma-da-fera
+    img: icons/creatures/claws/claw-hooked-barbed.webp
+    efeitos:
+      - nome: Forma da Fera (Fúria)
+        durante: furia
+        mudancas: [[system.attributes.movement.bonus, "+10", add]]
+    atividades:
+      - tipo: attack
+        nome: Garra
+        ativacao: bonus
+        condicao: Durante a Fúria.
+        alcance: 5
+        ataque: {atr: "", tipo: melee, classe: unarmed}
+        dano: ["1d8 + max(@abilities.str.mod, @abilities.dex.mod) slashing"]
+      - tipo: attack
+        nome: Garra (Fera Sem Volta)
+        ativacao: bonus
+        condicao: Durante a Fúria, a partir do 14º nível.
+        alcance: 5
+        ataque: {atr: "", tipo: melee, classe: unarmed}
+        dano: ["1d8 + max(@abilities.str.mod, @abilities.dex.mod) slashing", "2d6 slashing"]
+        visibilidade: 14
+    nota: As garras têm acuidade (Força ou Destreza). Some o dano da Fúria. Cada acerto em Retomada recupera +1 PV.
+  Sangue Embriagado:
+    id: sangue-embriagado
+    img: icons/magic/death/mouth-bite-fangs-vampire.webp
+    atividades:
+      - tipo: heal
+        nome: Embriaguez de Sangue
+        ativacao: nenhuma
+        condicao: Ao reduzir uma criatura a 0 PV durante a Fúria.
+        alcance: self
+        cura: "@classes.barbarian.levels"
+        temporario: true
+  Pele de Fera:
+    id: pele-de-fera
+    img: icons/creatures/mammals/beast-horned-scaled-glowing-orange.webp
+    efeitos:
+      - nome: Pele de Fera (Fúria)
+        durante: furia
+        mudancas:
+          - [system.traits.dr.value, acid, add]
+          - [system.traits.dr.value, bludgeoning, add]
+          - [system.traits.dr.value, cold, add]
+          - [system.traits.dr.value, force, add]
+          - [system.traits.dr.value, lightning, add]
+          - [system.traits.dr.value, necrotic, add]
+          - [system.traits.dr.value, piercing, add]
+          - [system.traits.dr.value, poison, add]
+          - [system.traits.dr.value, radiant, add]
+          - [system.traits.dr.value, slashing, add]
+          - [system.traits.dr.value, thunder, add]
+          - [system.traits.dv.value, fire, add]
+  Rugido:
+    id: rugido
+    img: icons/creatures/abilities/bear-roar-bite-brown.webp
+    atividades:
+      - tipo: save
+        nome: Rugido
+        ativacao: bonus
+        condicao: Uma vez por Fúria.
+        alcance: self
+        area: {emanacao: 20}
+        save: {atr: sab, cd: "8 + @prof + @abilities.str.mod", sucesso: nada}
+        efeitos: [Amedrontado pelo Rugido]
+    efeitos:
+      - {nome: Amedrontado pelo Rugido, status: [frightened], duracao: [rodada, 1]}
+  Fera Sem Volta:
+    id: fera-sem-volta
+    img: icons/creatures/mammals/bull-horns-eyes-glowin-orange.webp
+    efeitos:
+      - nome: Fera Sem Volta (Fúria)
+        durante: furia
+        mudancas:
+          - [system.traits.size, lg, override]
+          - [system.attributes.movement.ignoredDifficultTerrain, all, add]
+    atividades:
+      - tipo: save
+        nome: Fim da Fúria (SAB CD 15)
+        ativacao: nenhuma
+        alcance: self
+        save: {atr: sab, cd: "15", sucesso: nada}
+    nota: Em falha, fica 1 minuto sem reconhecer aliados (o Mestre controla).

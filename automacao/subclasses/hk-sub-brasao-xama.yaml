@@ -1,0 +1,52 @@
+img: icons/magic/symbols/runes-star-orange-purple.webp
+concede: {3: [mec-carretel-seda]}
+caracteristicas:
+  Runas de Seda:
+    id: runas-de-seda
+    img: icons/magic/symbols/runes-star-orange-purple.webp
+    atividades:
+      - {tipo: utility, nome: 2 Seda → 1 ponto de feitiçaria, ativacao: nenhuma, consome: ["@seda=2", "@feiticaria=-1"], alcance: self}
+      - {tipo: damage, nome: Runa no feitiço (+1d6), ativacao: nenhuma, condicao: "Magia de dano de 1º nível ou maior.", consome: ["@seda"], alcance: qualquer, dano: ["1d6"]}
+    nota: O dado extra usa o tipo de dano da magia.
+  Golpe Rúnico:
+    id: golpe-runico
+    img: icons/magic/symbols/rune-sigil-red-orange.webp
+    atividades:
+      - tipo: attack
+        nome: Golpe Rúnico
+        ativacao: acao
+        alcance: 5
+        ataque: {atr: car, tipo: melee, classe: weapon, base: true}
+        dano: []
+    efeitos:
+      - nome: Golpe Rúnico
+        passivo: true
+        desc: Seus ataques corpo a corpo podem usar Carisma e causam dano de força.
+    nota: Nas suas armas corpo a corpo, troque o atributo do ataque para Carisma e o tipo de dano para força.
+  Runa Explosiva:
+    id: runa-explosiva
+    img: icons/magic/symbols/rune-sigil-black-pink.webp
+    atividades:
+      - tipo: save
+        nome: Runa Explosiva (2 Seda)
+        ativacao: bonus
+        consome: ["@seda=2"]
+        alcance: 30
+        area: {esfera: 10}
+        save: {atr: des, cd: spellcasting, sucesso: metade}
+        dano: ["3d8 force"]
+    nota: A runa explode no fim do seu próximo turno; role o teste nessa hora.
+  Alma de Caracol:
+    id: alma-de-caracol
+    img: icons/magic/light/projectile-beams-salvo-white.webp
+    atividades:
+      - {tipo: cast, nome: Rajada de Alma, ativacao: acao, magia: "rajada de alma (espírito vingativo)"}
+      - {tipo: cast, nome: Grito Uivante, ativacao: acao, magia: grito uivante}
+      - {tipo: cast, nome: Mergulho Desolado, ativacao: acao, magia: mergulho desolado}
+    nota: Adicione as três magias do compêndio como conhecidas; elas não contam no seu limite.
+  Xamã Supremo:
+    id: xama-supremo
+    img: icons/magic/symbols/star-rising-purple.webp
+    usos: {max: "1", rec: lr}
+    atividades:
+      - {tipo: utility, nome: Xamã Supremo (6 Seda), ativacao: especial, condicao: "Conjure magia de 6º nível ou menos sem espaço.", consome: [1, "@seda=6"], alcance: self}

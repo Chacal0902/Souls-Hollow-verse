@@ -231,6 +231,9 @@ def activity(owner_key, kind, spec):
         a["activation"]["type"] = ACTIVATION.get(act, act)
     if spec.get("condicao"):
         a["activation"]["condition"] = spec["condicao"]
+    if spec.get("visibilidade"):
+        a["visibility"]["level"]["min"] = int(spec["visibilidade"])
+        a["visibility"]["identifier"] = spec.get("_classe", "")
     if spec.get("flavor"):
         a["description"]["chatFlavor"] = spec["flavor"]
 

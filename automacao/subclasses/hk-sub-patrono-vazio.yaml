@@ -1,0 +1,83 @@
+img: icons/creatures/eyes/void-single-black-purple.webp
+caracteristicas:
+  Sombra Viva:
+    id: sombra-viva
+    img: icons/magic/perception/silhouette-stealth-shadow.webp
+    usos: {max: "@prof", rec: lr}
+    atividades:
+      - tipo: teleport
+        nome: Manto de Sombra
+        ativacao: bonus
+        consome: [1]
+        alcance: self
+        distancia: 15
+        efeitos: [Manto de Sombra]
+      - tipo: teleport
+        nome: Manto de Sombra (já tinha o traço)
+        ativacao: bonus
+        consome: [1]
+        alcance: self
+        distancia: 30
+        efeitos: [Manto de Sombra]
+    efeitos:
+      - nome: Manto de Sombra
+        duracao: [turno, 1]
+        img: icons/magic/perception/silhouette-stealth-shadow.webp
+        desc: Você atravessa criaturas e ataques enquanto dispara como sombra.
+    nota: Funciona como o traço Manto de Sombra do Recipiente. Se já tiver o traço, use a versão de 30 pés.
+  Grito do Vazio:
+    id: grito-do-vazio
+    img: icons/magic/sonic/scream-wail-shout-teal.webp
+    nota: Suas magias de bruxo dispensam componente verbal, e você pode trocar o tipo de dano delas para necrótico.
+  Feitiços Sombrios:
+    id: feiticos-sombrios
+    img: icons/magic/unholy/beam-ringed-impact-purple.webp
+    atividades:
+      - {tipo: cast, nome: Alma Sombria, ativacao: acao, magia: alma sombria}
+      - {tipo: cast, nome: Mergulho Sombrio, ativacao: acao, magia: mergulho sombrio}
+    nota: Adicione as duas magias do compêndio como conhecidas (os botões acima também as conjuram).
+  Coração do Vazio:
+    id: coracao-do-vazio
+    img: icons/creatures/eyes/void-single-black-purple.webp
+    efeitos:
+      - nome: Coração do Vazio
+        passivo: true
+        mudancas: [[system.traits.di.value, psychic, add], [system.traits.ci.value, charmed, add]]
+    nota: Criaturas do Vazio o reconhecem como parente e não atacam, a menos que você ataque primeiro.
+  Senhor das Sombras:
+    id: senhor-das-sombras
+    img: icons/creatures/tentacles/tentacles-thing-green.webp
+    usos: {max: "1", rec: lr}
+    atividades:
+      - tipo: utility
+        nome: Massa de Vazio
+        ativacao: acao
+        consome: [1]
+        alcance: self
+        duracao: {unidade: minuto, valor: 1}
+        efeitos: [Massa de Vazio]
+      - tipo: attack
+        nome: Tentáculo do Vazio
+        ativacao: acao
+        alcance: 15
+        alvo: {tipo: criatura, qtd: 3}
+        ataque: {atr: car, tipo: melee, classe: spell}
+        dano: ["3d8 necrotic"]
+    efeitos:
+      - nome: Massa de Vazio
+        duracao: [minuto, 1]
+        img: icons/creatures/tentacles/tentacles-thing-green.webp
+        mudancas:
+          - [system.attributes.movement.speeds.fly, 40, upgrade]
+          - [system.traits.dr.value, acid, add]
+          - [system.traits.dr.value, bludgeoning, add]
+          - [system.traits.dr.value, cold, add]
+          - [system.traits.dr.value, fire, add]
+          - [system.traits.dr.value, force, add]
+          - [system.traits.dr.value, lightning, add]
+          - [system.traits.dr.value, necrotic, add]
+          - [system.traits.dr.value, piercing, add]
+          - [system.traits.dr.value, poison, add]
+          - [system.traits.dr.value, psychic, add]
+          - [system.traits.dr.value, slashing, add]
+          - [system.traits.dr.value, thunder, add]

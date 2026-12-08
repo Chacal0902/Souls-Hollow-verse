@@ -144,10 +144,11 @@ def build_effects(owner_key, specs):
     return effs, by_name
 
 
-def build_activities(owner_key, specs, eff_ids, links_out):
+def build_activities(owner_key, specs, eff_ids, links_out, classe=""):
     acts = []
     for i, sp in enumerate(specs or []):
         sp = dict(sp)
+        sp["_classe"] = classe
         sp.setdefault("ordem", (i + 1) * 100000)
         if sp.get("consome") is not None:
             cs = sp["consome"] if isinstance(sp["consome"], list) else [sp["consome"]]
@@ -190,12 +191,12 @@ def resolve_spell_ref(name):
 
 
 def feature_doc(key, nome, desc_html, spec, *, ftype="class", subtype="", requirements="", level=None,
-                img_default="icons/svg/book.svg", folder_id=None, extra_html=""):
+                img_default="icons/svg/book.svg", folder_id=None, extra_html="", classe=""):
     spec = spec or {}
     owner = f"feat:{key}"
     effs, eff_ids = build_effects(owner, spec.get("efeitos"))
     links = []
-    acts = build_activities(owner, spec.get("atividades"), eff_ids, links)
+    acts = build_activities(owner, spec.get("atividades"), eff_ids, links, classe)
     html = desc_html + extra_html + nota_html(spec.get("nota"))
     system = core.feat_system(
         spec.get("id") or slug(nome), html, ftype=ftype, subtype=subtype, requirements=requirements,
@@ -298,7 +299,7 @@ def build_subclasses():
                     desc = "".join(p(x) for x in ft["desc"].split("\n"))
                     doc = feature_doc(key, nome, desc, fs, ftype="class", requirements=e["nome"],
                                       level=int(lvl), img_default=spec.get("img", "icons/svg/book.svg"),
-                                      folder_id=sub_folder["_id"])
+                                      folder_id=sub_folder["_id"], classe=cls)
                     add(pack, doc, key)
                     grants.setdefault(int(lvl), []).append(uuid(pack, doc["_id"]))
             for extra in set(car_spec) - seen:
