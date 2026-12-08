@@ -41,3 +41,9 @@ Vídeos indicados pelo Renan (todos do canal **Um Cara que Analisa**). As transc
 
 ## Referências de formato (PDFs do Renan)
 Usados só como modelo de estrutura e balanceamento: Compêndio de Raças, Homebrew – Raças, Half-Demon, Meio-Dragão, Suplemento Viltrumita (raça + subclasse), Caminho da Agulha (tradição monástica), Mestre dos Escudos, Cavaleiro da Morte, Psicomaquia.
+
+## Atualização 0.2.0
+
+- Bloodborne: https://bloodborne.wiki.fextralife.com/Bosses e https://bloodborne.wiki.fextralife.com/Enemies
+- Silksong (ordem e locais dos chefes): https://www.nintendolife.com/guides/hollow-knight-silksong-all-bosses-in-order-locations-and-rewards e https://hollowknight.wiki/w/Bosses_(Silksong)
+- Elden Ring, Dark Souls 1-3 e Hollow Knight: listas de chefes e inimigos das wikis Fextralife e hollowknight.wiki. Estatísticas e textos são adaptações próprias para 5e.
