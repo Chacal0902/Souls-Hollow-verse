@@ -1,0 +1,270 @@
+{
+ "_id": "7m2dujhAJY8khMtl",
+ "name": "Chama Negra",
+ "type": "spell",
+ "img": "icons/magic/fire/flame-burning-skeleton-explosion.webp",
+ "system": {
+  "description": {
+   "value": "<p>Chama negra dos apóstolos, que queima até deuses.</p><p>Uma criatura faz Destreza: 5d8 de necrótico e não pode recuperar PV até o início do seu próximo turno; metade e sem esse efeito em sucesso.</p><p><strong><em>Usando um Espaço de Magia de Nível Superior.</em></strong> +1d8 por nível acima do 3º.</p><p><strong>Tradição:</strong> Encantamento da Pele Divina. <strong>Listas:</strong> Clérigo, Bruxo.</p><p class=\"shv-fonte\"><small>Original: Black Flame · Jogo: ER</small></p>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "activation": {
+   "type": "action",
+   "value": null,
+   "condition": ""
+  },
+  "duration": {
+   "value": "",
+   "units": "inst",
+   "special": ""
+  },
+  "target": {
+   "affects": {
+    "choice": false,
+    "count": "1",
+    "type": "creature",
+    "special": ""
+   },
+   "template": {
+    "contiguous": false,
+    "units": "ft",
+    "type": "",
+    "stationary": false,
+    "size": "",
+    "count": "",
+    "width": "",
+    "height": ""
+   }
+  },
+  "range": {
+   "value": "60",
+   "units": "ft",
+   "special": ""
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [],
+   "max": ""
+  },
+  "level": 3,
+  "school": "nec",
+  "properties": [
+   "vocal",
+   "somatic",
+   "material"
+  ],
+  "materials": {
+   "value": "selo de pele",
+   "consumed": false,
+   "cost": 0,
+   "supply": 0
+  },
+  "method": "spell",
+  "prepared": 0,
+  "identifier": "chama-negra",
+  "activities": {
+   "VJRnAhhSibjS75Ds": {
+    "type": "save",
+    "name": "Chama Negra",
+    "activation": {
+     "type": "action",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": []
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [
+     {
+      "_id": "HEYMl39nby6cJLio",
+      "onSave": false
+     }
+    ],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "self",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 100000,
+    "img": null,
+    "save": {
+     "ability": [
+      "dex"
+     ],
+     "dc": {
+      "calculation": "spellcasting",
+      "formula": ""
+     },
+     "bonus": "",
+     "visible": true
+    },
+    "behaviors": [],
+    "flags": {},
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "damage": {
+     "onSave": "half",
+     "parts": [
+      {
+       "number": 5,
+       "denomination": 8,
+       "bonus": "",
+       "custom": {
+        "enabled": false,
+        "formula": ""
+       },
+       "types": [
+        "necrotic"
+       ],
+       "modifiers": [],
+       "scaling": {
+        "number": 1,
+        "mode": "whole",
+        "formula": ""
+       }
+      }
+     ]
+    },
+    "_id": "VJRnAhhSibjS75Ds"
+   }
+  },
+  "sourceClass": ""
+ },
+ "effects": [
+  {
+   "_id": "HEYMl39nby6cJLio",
+   "name": "Queimado pela Chama Negra",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "system": {
+    "changes": [],
+    "rider": {
+     "statuses": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": false
+   },
+   "disabled": false,
+   "transfer": false,
+   "duration": {
+    "value": 1,
+    "units": "rounds",
+    "expiry": "turnStart",
+    "expired": false
+   },
+   "description": "Não pode recuperar PV.",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!7m2dujhAJY8khMtl.HEYMl39nby6cJLio"
+  }
+ ],
+ "folder": "ZGudlRMVgD017rTJ",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "er-mag-chama-negra",
+   "classes": [
+    "cleric",
+    "warlock"
+   ],
+   "tradicao": "Encantamento da Pele Divina"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!7m2dujhAJY8khMtl"
+}

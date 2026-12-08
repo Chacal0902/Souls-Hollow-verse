@@ -713,3 +713,290 @@ bb-item-mascara-gaiola:
     mudancas:
     - [system.bonuses.spell.dc, '+1', add]
     - [system.skills.prc.roll.mode, -1, add]
+
+# --- conteúdo 0.2.0 ---
+er-item-mao-malenia:
+  base: longsword
+  bonus: 2
+  propriedades_extra: [fin]
+  usos:
+    max: '1'
+    rec: [sr, lr]
+  atividades:
+  - tipo: save
+    nome: Dança da Ave Aquática
+    ativacao: acao
+    alcance: self
+    area: {cone: 15}
+    save: {atr: des, cd: '18', sucesso: metade}
+    dano: [6d8 slashing]
+    consome: [1]
+er-item-noite-chama:
+  base: longsword
+  bonus: 2
+  usos:
+    max: '1'
+    rec: [sr, lr]
+  atividades:
+  - tipo: save
+    nome: Chama
+    ativacao: acao
+    alcance: self
+    area: {cone: 15}
+    save: {atr: des, cd: '17', sucesso: metade}
+    dano: [6d6 fire]
+    consome: [1]
+  - tipo: save
+    nome: Noite
+    ativacao: acao
+    alcance: self
+    area: {linha: 60}
+    save: {atr: des, cd: '17', sucesso: metade}
+    dano: [6d6 force]
+    consome: [1]
+er-item-lamina-blasfema:
+  base: greatsword
+  bonus: 2
+  dano_extra:
+  - [1d6, fire]
+  usos:
+    max: '1'
+    rec: [sr, lr]
+  atividades:
+  - tipo: save
+    nome: Chama do Devorador
+    ativacao: acao
+    alcance: self
+    area: {linha: 30}
+    save: {atr: des, cd: '18', sucesso: metade}
+    dano: [6d8 fire]
+    consome: [1]
+  - {tipo: heal, nome: Devorar (abate), ativacao: nenhuma, alcance: self, cura: 1d8}
+er-item-espadas-flagelo:
+  base: greatsword
+  bonus: 2
+  usos:
+    max: '1'
+    rec: [sr, lr]
+  atividades:
+  - tipo: save
+    nome: Atração Estelar
+    ativacao: acao
+    alcance: self
+    area: {emanacao: 20}
+    save: {atr: for, cd: '18', sucesso: metade}
+    dano: [6d8 force]
+    consome: [1]
+    efeitos: [Puxado pela Gravidade]
+  efeitos:
+  - nome: Puxado pela Gravidade
+    status: [prone]
+    duracao: [rodada, 1]
+er-item-presa-sabujo:
+  base: scimitar
+  bonus: 1
+  acumulo: sangramento:1
+  usos:
+    max: '1'
+    rec: [sr, lr]
+  atividades:
+  - tipo: utility
+    nome: Passo do Sabujo
+    ativacao: bonus
+    consome: [1]
+    alcance: self
+er-item-uchigatana:
+  base: longsword
+  propriedades_extra: [fin]
+  nota: O Acúmulo de Sangramento só ocorre em acerto crítico; aplique pelo menu do acúmulo.
+er-item-espada-enxertada:
+  base: greatsword
+  bonus: 1
+  usos:
+    max: '1'
+    rec: [sr, lr]
+  atividades:
+  - tipo: utility
+    nome: Juramento de Lealdade
+    ativacao: bonus
+    consome: [1]
+    alcance: self
+    efeitos: [Juramento de Lealdade]
+  efeitos:
+  - nome: Juramento de Lealdade
+    duracao: [minuto, 1]
+    mudancas:
+    - [system.bonuses.mwak.damage, '+2', add]
+er-item-lanca-mohgwyn:
+  base: spear
+  bonus: 2
+  acumulo: sangramento:1
+  propriedades_extra: [rch]
+  usos:
+    max: '1'
+    rec: [lr]
+  atividades:
+  - tipo: save
+    nome: Juramento de Sangue
+    ativacao: acao
+    alcance: self
+    area: {emanacao: 20}
+    save: {atr: des, cd: '18', sucesso: metade}
+    dano: [8d6 fire]
+    consome: [1]
+er-item-haste-eleonora:
+  base: longsword
+  bonus: 1
+  acumulo: sangramento:1
+  propriedades_extra: [rch]
+  usos:
+    max: '1'
+    rec: [sr, lr]
+  atividades:
+  - tipo: save
+    nome: Dança Sangrenta
+    ativacao: acao
+    alcance: self
+    area: {emanacao: 10}
+    save: {atr: des, cd: '16', sucesso: metade}
+    dano: [2d8 slashing, 2d8 fire]
+    consome: [1]
+  nota: Base de espada longa com Alcance para simular a glaive dupla.
+er-item-matadeus:
+  base: greatsword
+  bonus: 2
+  dano_extra:
+  - [1d6, necrotic]
+  usos:
+    max: '1'
+    rec: [sr, lr]
+  atividades:
+  - tipo: save
+    nome: Chama Negra
+    ativacao: acao
+    alcance: self
+    area: {linha: 30}
+    save: {atr: des, cd: '18', sucesso: metade}
+    dano: [6d8 necrotic]
+    consome: [1]
+er-item-laminas-rellana:
+  base: shortsword
+  bonus: 2
+  dano_extra:
+  - [1d4, fire]
+  usos:
+    max: '1'
+    rec: [sr, lr]
+  atividades:
+  - tipo: save
+    nome: Lua e Chama
+    ativacao: acao
+    alcance: self
+    area: {cone: 20}
+    save: {atr: des, cd: '18', sucesso: metade}
+    dano: [4d8 fire, 4d8 cold]
+    consome: [1]
+er-item-tartaruga-verde:
+  tipo: trinket
+  img: icons/commodities/treasure/token-runed-circle-green.webp
+  usos:
+    max: '1'
+    rec: [sr, lr]
+  atividades:
+  - tipo: heal
+    nome: Fôlego Renovado
+    ativacao: especial
+    consome: [1]
+    alcance: self
+    cura: 1d8 + @abilities.con.mod
+er-item-fragmento-alexander:
+  tipo: trinket
+  img: icons/consumables/drinks/alcohol-jar-spirits-gray.webp
+  efeitos:
+  - {nome: Fragmento de Alexander, passivo: true, desc: +2 de dano em artes de arma e Cinzas de Guerra (aplique manualmente).}
+er-item-icone-godfrey:
+  tipo: trinket
+  img: icons/equipment/neck/pendant-faceted-blue.webp
+  efeitos:
+  - {nome: Ícone de Godfrey, passivo: true, desc: +1d8 no ataque carregado (um ataque só no turno).}
+er-item-crista-dragao:
+  tipo: trinket
+  img: icons/equipment/shield/heater-steel-sword-yellow-black.webp
+  efeitos:
+  - nome: Escudo-Crista
+    passivo: true
+    mudancas:
+    - [system.traits.dr.value, slashing, add]
+    - [system.traits.dr.value, piercing, add]
+    - [system.traits.dr.value, bludgeoning, add]
+er-item-frasco-prodigioso:
+  tipo: consumable
+  subtipo: potion
+  img: icons/consumables/potions/bottle-bulb-corked-glowing-red.webp
+  usos:
+    max: '1'
+    rec: [lr]
+  atividades:
+  - tipo: utility
+    nome: Beber Mistura
+    ativacao: bonus
+    consome: [1]
+    alcance: self
+    efeitos: [Lágrima Carmesim Rachada]
+  efeitos:
+  - nome: Lágrima Carmesim Rachada
+    duracao: [minuto, 1]
+    mudancas:
+    - [system.bonuses.mwak.damage, +1d6, add]
+    - [system.bonuses.rwak.damage, +1d6, add]
+er-item-pote-fogo:
+  tipo: consumable
+  subtipo: trinket
+  quantidade: 3
+  img: icons/consumables/drinks/clay-jar-glowing-orange-blue.webp
+  usos: {max: '1'}
+  destroi: true
+  atividades:
+  - tipo: save
+    nome: Arremessar
+    consome: [1]
+    alcance: 30
+    area: {esfera: 5}
+    save: {atr: des, cd: '12', sucesso: metade}
+    dano: [2d6 fire]
+er-item-bolos-neutralizantes:
+  tipo: consumable
+  subtipo: food
+  quantidade: 3
+  img: icons/consumables/food/berries-ration-round-red.webp
+  usos: {max: '1'}
+  destroi: true
+  atividades:
+  - tipo: utility
+    nome: Comer
+    ativacao: bonus
+    consome: [1]
+    alcance: self
+    acumulo: {remover: 2}
+er-item-apito-torrent:
+  tipo: ring
+  img: icons/equipment/finger/ring-band-engraved-silver.webp
+  usos:
+    max: '1'
+    rec: [sr, lr]
+  atividades:
+  - tipo: utility
+    nome: Chamar Torrent
+    consome: [1]
+    alcance: self
+er-item-lagrima-larva:
+  tipo: consumable
+  subtipo: trinket
+  img: icons/commodities/gems/gem-rough-drop-blue.webp
+  usos: {max: '1'}
+  destroi: true
+  atividades:
+  - tipo: utility
+    nome: Renascer
+    consome: [1]
+    alcance: self
