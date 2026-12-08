@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.2.0
+
+Expansão de conteúdo com base nas wikis de cada jogo.
+
+- Bestiário: de 76 para 291 criaturas. Inimigos comuns e chefes que faltavam nos quatro universos, incluindo
+  Shadow of the Erdtree, as DLCs de Dark Souls, The Old Hunters e os três atos de Silksong.
+- Itens: de 48 para 134 (armas de truque, armas lendárias, talismãs, anéis, amuletos, ferramentas de Hornet e consumíveis).
+- Magias: de 36 para 72. Talentos: de 20 para 40. Antecedentes: de 33 para 46.
+- Lore: 93 regiões, 56 facções e 49 divindades no total.
+- Bestiário agora lê `acoes_bonus` (ações bônus na ficha) e `pericias` (proficiência e especialização).
+
 ## 0.1.0
 
 Primeira versão.

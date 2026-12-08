@@ -626,73 +626,6 @@
  },
  "items": [
   {
-   "_id": "ssedbpP4EFiDqArE",
-   "name": "Clones",
-   "type": "feat",
-   "img": "icons/svg/aura.svg",
-   "system": {
-    "description": {
-     "value": "<p>Ação bônus (Recarga 5-6): cria 2 cópias com 1 PV que agem na mesma iniciativa.</p>",
-     "chat": ""
-    },
-    "source": {
-     "custom": "",
-     "rules": "2024",
-     "book": "Souls Hollow Verse",
-     "page": "",
-     "license": "",
-     "revision": 1
-    },
-    "uses": {
-     "max": "1",
-     "recovery": [
-      {
-       "period": "recharge",
-       "formula": "5",
-       "type": "recoverAll"
-      }
-     ],
-     "spent": 0
-    },
-    "type": {
-     "value": "monster",
-     "subtype": ""
-    },
-    "prerequisites": {
-     "level": null,
-     "items": [],
-     "repeatable": false
-    },
-    "properties": [
-     "trait"
-    ],
-    "requirements": "",
-    "identifier": "clones",
-    "activities": {},
-    "advancement": {},
-    "enchant": {}
-   },
-   "effects": [],
-   "sort": 100000,
-   "ownership": {
-    "default": 0
-   },
-   "flags": {},
-   "_stats": {
-    "duplicateSource": null,
-    "coreVersion": "14.369",
-    "systemId": "dnd5e",
-    "systemVersion": "6.1.2",
-    "createdTime": 1796083200000,
-    "modifiedTime": 1796083200000,
-    "lastModifiedBy": "shvbuilder000000",
-    "exportSource": null,
-    "compendiumSource": null
-   },
-   "_key": "!actors.items!Pv1gLi32oeoVTjoV.ssedbpP4EFiDqArE",
-   "folder": null
-  },
-  {
    "_id": "0AD3X7zIBnqzbU1D",
    "name": "Fogo Fantasma",
    "type": "feat",
@@ -814,7 +747,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 200000,
+   "sort": 100000,
    "ownership": {
     "default": 0
    },
@@ -955,7 +888,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 300000,
+   "sort": 200000,
    "ownership": {
     "default": 0
    },
@@ -972,6 +905,160 @@
     "compendiumSource": null
    },
    "_key": "!actors.items!Pv1gLi32oeoVTjoV.TtDIffxsyfOF1dyd",
+   "folder": null
+  },
+  {
+   "_id": "5i4iATGIRxJYDjpW",
+   "name": "Clones",
+   "type": "feat",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": {
+     "value": "<p>(Recarga 5-6): cria 2 cópias com 1 PV que agem na mesma iniciativa.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "max": "1",
+     "recovery": [
+      {
+       "period": "recharge",
+       "formula": "5",
+       "type": "recoverAll"
+      }
+     ],
+     "spent": 0
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [],
+    "requirements": "",
+    "identifier": "clones",
+    "activities": {
+     "5MskY31nbo4DWk4G": {
+      "type": "utility",
+      "name": "",
+      "_id": "5MskY31nbo4DWk4G",
+      "activation": {
+       "type": "bonus",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": [
+        {
+         "type": "itemUses",
+         "value": "1",
+         "target": "",
+         "scaling": {}
+        }
+       ]
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "sort": 100000,
+      "roll": {
+       "prompt": false,
+       "visible": false,
+       "name": "",
+       "formula": ""
+      },
+      "img": null,
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "behaviors": [],
+      "flags": {}
+     }
+    },
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!Pv1gLi32oeoVTjoV.5i4iATGIRxJYDjpW",
    "folder": null
   }
  ],

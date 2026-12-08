@@ -212,7 +212,7 @@
      "max": null,
      "mode": 0
     },
-    "value": 0,
+    "value": 1,
     "bonuses": {
      "check": "",
      "passive": ""
@@ -774,67 +774,6 @@
    "folder": null
   },
   {
-   "_id": "coEJqvyZMXTpmoos",
-   "name": "Cópias",
-   "type": "feat",
-   "img": "icons/svg/aura.svg",
-   "system": {
-    "description": {
-     "value": "<p>Ação bônus: cria 3 cópias com 1 PV que também atiram. Teleporta ao cair a metade dos PV.</p>",
-     "chat": ""
-    },
-    "source": {
-     "custom": "",
-     "rules": "2024",
-     "book": "Souls Hollow Verse",
-     "page": "",
-     "license": "",
-     "revision": 1
-    },
-    "uses": {
-     "spent": 0,
-     "recovery": [],
-     "max": ""
-    },
-    "type": {
-     "value": "monster",
-     "subtype": ""
-    },
-    "prerequisites": {
-     "level": null,
-     "items": [],
-     "repeatable": false
-    },
-    "properties": [
-     "trait"
-    ],
-    "requirements": "",
-    "identifier": "copias",
-    "activities": {},
-    "advancement": {},
-    "enchant": {}
-   },
-   "effects": [],
-   "sort": 200000,
-   "ownership": {
-    "default": 0
-   },
-   "flags": {},
-   "_stats": {
-    "duplicateSource": null,
-    "coreVersion": "14.369",
-    "systemId": "dnd5e",
-    "systemVersion": "6.1.2",
-    "createdTime": 1796083200000,
-    "modifiedTime": 1796083200000,
-    "lastModifiedBy": "shvbuilder000000",
-    "exportSource": null,
-    "compendiumSource": null
-   },
-   "_key": "!actors.items!5WShpzLfaoqYpC5e.coEJqvyZMXTpmoos",
-   "folder": null
-  },
-  {
    "_id": "OSWFCB3RgGT2Hyvl",
    "name": "Lança de Cristal",
    "type": "feat",
@@ -991,7 +930,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 300000,
+   "sort": 200000,
    "ownership": {
     "default": 0
    },
@@ -1173,7 +1112,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 400000,
+   "sort": 300000,
    "ownership": {
     "default": 0
    },
@@ -1190,6 +1129,147 @@
     "compendiumSource": null
    },
    "_key": "!actors.items!5WShpzLfaoqYpC5e.oyctUjFQqXlIwap9",
+   "folder": null
+  },
+  {
+   "_id": "LNAm4yOQA7hKpYUW",
+   "name": "Cópias",
+   "type": "feat",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": {
+     "value": "<p>Cria 3 cópias com 1 PV que também atiram. Teleporta ao cair a metade dos PV.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [],
+    "requirements": "",
+    "identifier": "copias",
+    "activities": {
+     "yF525HtvR28vjNtN": {
+      "type": "utility",
+      "name": "",
+      "_id": "yF525HtvR28vjNtN",
+      "activation": {
+       "type": "bonus",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "sort": 100000,
+      "roll": {
+       "prompt": false,
+       "visible": false,
+       "name": "",
+       "formula": ""
+      },
+      "img": null,
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "behaviors": [],
+      "flags": {}
+     }
+    },
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 400000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!5WShpzLfaoqYpC5e.LNAm4yOQA7hKpYUW",
    "folder": null
   }
  ],

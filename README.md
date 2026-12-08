@@ -9,13 +9,13 @@ Módulo de Foundry VTT (v14, sistema dnd5e 6.x, regras 2024) com conteúdo inspi
 | Compêndio | O que tem |
 |---|---|
 | Classes e Subclasses | 38 subclasses com 212 características automatizadas (atividades, efeitos, usos, escalas, magias concedidas) |
-| Espécies e Antecedentes | 44 espécies com linhagens e traços, 33 antecedentes no formato 2024 |
-| Talentos | 20 talentos |
-| Magias | 36 magias novas (feitiçarias, encantamentos, piromancias, milagres, rituais de sangue, feitiços de alma) |
-| Itens | 48 itens: armas de truque, armas lendárias, anéis, talismãs, frascos e consumíveis |
+| Espécies e Antecedentes | 44 espécies com linhagens e traços, 46 antecedentes no formato 2024 |
+| Talentos | 40 talentos |
+| Magias | 72 magias novas (feitiçarias, encantamentos, piromancias, milagres, rituais de sangue, feitiços de alma) |
+| Itens | 134 itens: armas de truque, armas lendárias, anéis, talismãs, frascos e consumíveis |
 | Mecânicas | Carretel de Seda, Reserva de ALMA, Discernimento, Frenesi, Esvaziamento, frascos e Acúmulos de Status |
-| Bestiário | 76 criaturas e chefes com ataques, testes, áreas, recargas, ações e resistências lendárias |
-| Lore e Regras | Guia do módulo, regras variantes e lore de regiões, facções e divindades |
+| Bestiário | 291 criaturas e chefes com ataques, testes, áreas, recargas, ações bônus, reações, ações e resistências lendárias |
+| Lore e Regras | Guia do módulo, regras variantes e lore de 93 regiões, 56 facções e 49 divindades |
 
 ### Automação do script
 

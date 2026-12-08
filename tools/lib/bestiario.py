@@ -503,6 +503,16 @@ def _item_traco(actor_key, actor_id, grupo, ordem, entrada, sistema):
     return _embed(actor_id, doc)
 
 
+PERICIAS = {"acrobacia": "acr", "adestrar animais": "ani", "arcanismo": "arc", "atletismo": "ath",
+            "enganação": "dec", "história": "his", "intuição": "ins", "intimidação": "itm",
+            "investigação": "inv", "medicina": "med", "natureza": "nat", "percepção": "prc",
+            "atuação": "prf", "persuasão": "per", "religião": "rel", "prestidigitação": "slt",
+            "furtividade": "ste", "sobrevivência": "sur"}
+PERICIA_ATR = {"acr": "dex", "ani": "wis", "arc": "int", "ath": "str", "dec": "cha", "his": "int", "ins": "wis",
+               "itm": "cha", "inv": "int", "med": "wis", "nat": "int", "prc": "wis", "prf": "cha", "per": "cha",
+               "rel": "int", "slt": "dex", "ste": "dex", "sur": "wis"}
+
+
 def npc_doc(e, folder_id, img_por_tipo=None, extra_html=""):
     key = e["id"]
     aid = make_id("actor", key)
@@ -545,6 +555,14 @@ def npc_doc(e, folder_id, img_por_tipo=None, extra_html=""):
             s["skills"]["prc"]["value"] = 2
         elif dif >= prof:
             s["skills"]["prc"]["value"] = 1
+    # perícias: "Percepção +5, Furtividade +7"
+    for nome_p, bonus_p in re.findall(r"([A-Za-zÀ-ú]+(?: [A-Za-zÀ-ú]+)?)\s*\+(\d+)", e.get("pericias", "") or ""):
+        chave = PERICIAS.get(nome_p.strip().lower())
+        if not chave:
+            continue
+        atr_p = s["skills"][chave].get("ability") or PERICIA_ATR[chave]
+        dif = int(bonus_p) - (s["abilities"][atr_p]["value"] - 10) // 2
+        s["skills"][chave]["value"] = 2 if dif >= prof * 2 else 1
     # tipo, tamanho, alinhamento
     tam = TAMANHO.get(e.get("tamanho", "médio").split()[0].lower(), "med")
     s["traits"]["size"] = tam
@@ -602,6 +620,9 @@ def npc_doc(e, folder_id, img_por_tipo=None, extra_html=""):
         ordem += 100000
     for a in e.get("acoes", []):
         items.append(_item_acao(key, aid, "acao", ordem, a, "acao"))
+        ordem += 100000
+    for a in e.get("acoes_bonus", []) or []:
+        items.append(_item_acao(key, aid, "bonus", ordem, a, "bonus"))
         ordem += 100000
     for a in e.get("reacoes", []) or []:
         items.append(_item_acao(key, aid, "reacao", ordem, a, "reacao"))

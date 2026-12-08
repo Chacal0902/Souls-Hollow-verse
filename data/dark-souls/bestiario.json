@@ -2070,10 +2070,6 @@
         {
           "nome": "Resistência Lendária (4/dia)",
           "desc": "Se falhar num teste de resistência, pode escolher ter sucesso."
-        },
-        {
-          "nome": "Marca de Kalameet",
-          "desc": "Ação bônus (1 vez): criatura a 60 pés tem desvantagem em testes de resistência por 1 minuto."
         }
       ],
       "acoes": [
@@ -2112,7 +2108,13 @@
           "desc": "Linha de 60 pés; Destreza CD 22: 36 (8d8) fogo, metade em sucesso."
         }
       ],
-      "imunidades": "fogo"
+      "imunidades": "fogo",
+      "acoes_bonus": [
+        {
+          "nome": "Marca de Kalameet",
+          "desc": "(1 vez): criatura a 60 pés tem desvantagem em testes de resistência por 1 minuto."
+        }
+      ]
     },
     {
       "id": "ds-mon-pinwheel",
@@ -2144,12 +2146,7 @@
       "nd": "4",
       "sentidos": "Percepção passiva 10",
       "idiomas": "—",
-      "tracos": [
-        {
-          "nome": "Clones",
-          "desc": "Ação bônus (Recarga 5-6): cria 2 cópias com 1 PV que agem na mesma iniciativa."
-        }
-      ],
+      "tracos": [],
       "acoes": [
         {
           "nome": "Fogo Fantasma",
@@ -2164,7 +2161,13 @@
         "tipo": "npc"
       },
       "recompensa": "15.000 almas, Máscara de Pai/Mãe/Filho",
-      "imunidades": "veneno"
+      "imunidades": "veneno",
+      "acoes_bonus": [
+        {
+          "nome": "Clones",
+          "desc": "(Recarga 5-6): cria 2 cópias com 1 PV que agem na mesma iniciativa."
+        }
+      ]
     },
     {
       "id": "ds-mon-nito",
@@ -3614,10 +3617,6 @@
         {
           "nome": "Resistência Lendária (1/dia)",
           "desc": "Se falhar num teste de resistência, pode escolher ter sucesso."
-        },
-        {
-          "nome": "Cópias",
-          "desc": "Ação bônus: cria 3 cópias com 1 PV que também atiram. Teleporta ao cair a metade dos PV."
         }
       ],
       "acoes": [
@@ -3633,7 +3632,14 @@
       "foundry": {
         "tipo": "npc"
       },
-      "recompensa": "8.000 almas, Alma do Sábio"
+      "recompensa": "8.000 almas, Alma do Sábio",
+      "acoes_bonus": [
+        {
+          "nome": "Cópias",
+          "desc": "Cria 3 cópias com 1 PV que também atiram. Teleporta ao cair a metade dos PV."
+        }
+      ],
+      "pericias": "Arcanismo +8"
     },
     {
       "id": "ds-mon-diaconos",
@@ -4538,10 +4544,6 @@
         {
           "nome": "Postura",
           "desc": "Quando sofre um acerto crítico ou falha num teste de resistência de Força, fica Exposto: o próximo ataque corpo a corpo contra ele até o fim do próximo turno tem vantagem e causa +2d6."
-        },
-        {
-          "nome": "Lâmina do Abismo",
-          "desc": "Ação bônus (Recarga 5-6): a arma causa +2d8 de fogo por 1 minuto."
         }
       ],
       "acoes": [
@@ -4558,7 +4560,13 @@
         "tipo": "npc"
       },
       "recompensa": "3.000 almas",
-      "resistencias": "necrótico"
+      "resistencias": "necrótico",
+      "acoes_bonus": [
+        {
+          "nome": "Lâmina do Abismo",
+          "desc": "(Recarga 5-6): a arma causa +2d8 de fogo por 1 minuto."
+        }
+      ]
     },
     {
       "id": "ds-mon-arvore-amaldicoada",
