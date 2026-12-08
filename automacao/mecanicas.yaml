@@ -1,0 +1,272 @@
+# Recursos e itens das regras variantes (pack "Mecânicas").
+# A chave é o id usado em "concede" das subclasses e raças.
+
+mec-carretel-seda:
+  nome: Carretel de Seda
+  universo: hollow-knight
+  id: seda
+  img: icons/commodities/cloth/thread-spindle-white.webp
+  desc: >-
+    Seu carretel guarda 3 + bônus de proficiência pontos de Seda. Você ganha 1 ponto a cada acerto corpo a corpo,
+    uma vez por turno (o módulo conta isso sozinho se a opção estiver ligada). Gaste Seda nas habilidades de
+    Seda das suas características. **Atar**: ação bônus, 3 Seda, recupera 2d6 + mod. de Destreza PV de uma vez
+    e remove 1 ponto de acúmulo de status. Carretel cheio por mais de 1 hora no Assombro: teste de Sabedoria CD 12
+    ou fica encantado pela Mãe Seda.
+  comeca_vazio: 0
+  usos: {max: "3 + @prof"}
+  atividades:
+    - tipo: heal
+      nome: Atar
+      ativacao: bonus
+      consome: [3]
+      alcance: self
+      cura: "2d6 + @abilities.dex.mod"
+      acumulo: {remover: 1}
+    - tipo: utility
+      nome: Ganhar 1 Seda
+      ativacao: nenhuma
+      consome: [-1]
+  nota: >-
+    Os usos do item são a Seda disponível. "Ganhar 1 Seda" devolve um ponto. Habilidades de subclasse que custam
+    Seda gastam deste item automaticamente.
+
+mec-reserva-alma:
+  nome: Reserva de ALMA
+  universo: hollow-knight
+  id: alma
+  img: icons/magic/light/orb-lightbulb-gray.webp
+  desc: >-
+    Sua reserva guarda 3 + bônus de proficiência pontos de ALMA. Você ganha 1 ponto a cada acerto corpo a corpo
+    (máximo 1 por turno, 2 com o amuleto Coletor de Alma). A reserva zera no descanso longo. **Focar**: ação bônus,
+    3 ALMA, recupera 1d8 + metade do seu nível em PV; se sofrer dano antes do seu próximo turno, a cura é perdida
+    (aplique só se não for interrompido). **Feitiços de Alma**: magias da tradição Alma podem ser conjuradas
+    gastando ALMA igual a 2 × o nível da magia, uma vez por turno.
+  usos: {max: "3 + @prof", rec: "lr:loseAll"}
+  atividades:
+    - tipo: heal
+      nome: Focar
+      ativacao: bonus
+      consome: [3]
+      alcance: self
+      cura: "1d8 + floor(@details.level / 2)"
+    - tipo: utility
+      nome: Ganhar 1 ALMA
+      ativacao: nenhuma
+      consome: [-1]
+
+mec-discernimento:
+  nome: Discernimento
+  universo: bloodborne
+  id: discernimento
+  img: icons/magic/perception/eye-ringed-glow-angry-teal.webp
+  desc: >-
+    Recurso de 0 a 20 (os usos disponíveis deste item). Ganhe 1 ao ver um Grande Ser, derrotar um chefe pela
+    primeira vez ou ler um segredo proibido. Gaste 1 para rolar novamente um teste de Inteligência ou Sabedoria
+    (uma vez por descanso). Com 5+ você percebe coisas ocultas aos outros; com 15+ vê as Amygdalas. Com 0, fica
+    mais perto da fera: +1 de dano corpo a corpo e desvantagem contra efeitos de Fera.
+  comeca_vazio: 20
+  usos: {max: "20"}
+  atividades:
+    - tipo: utility
+      nome: Gastar 1 (rolar de novo)
+      ativacao: especial
+      consome: [1]
+    - tipo: utility
+      nome: Ganhar 1 Discernimento
+      ativacao: nenhuma
+      consome: [-1]
+  nota: Começa em 0 (todos os usos gastos). Use "Ganhar 1 Discernimento" quando o Mestre conceder.
+
+mec-frenesi:
+  nome: Frenesi
+  universo: bloodborne
+  id: frenesi
+  img: icons/magic/perception/eye-tendrils-web-purple.webp
+  desc: >-
+    Efeitos de frenesi pedem teste de resistência de Sabedoria. Em falha, você acumula 1 ponto. Com 3 pontos, o
+    frenesi dispara: 1d10 de dano psíquico para cada 10 pontos de Discernimento (mínimo 1d10) + 10% dos PV
+    máximos, e os pontos zeram. Sedativo remove 2 pontos.
+  comeca_vazio: 0
+  usos: {max: "3"}
+  atividades:
+    - tipo: utility
+      nome: Acumular 1 ponto
+      ativacao: nenhuma
+      consome: [1]
+    - tipo: damage
+      nome: Frenesi Dispara
+      ativacao: nenhuma
+      consome: [-3]
+      alcance: self
+      dano: ["1d10 + floor(@attributes.hp.max / 10) psychic"]
+    - tipo: utility
+      nome: Sedativo (remove 2)
+      ativacao: bonus
+      consome: [-2]
+  nota: >-
+    Aqui os usos gastos são os pontos de Frenesi. Com Discernimento 10 ou mais, aumente a quantidade de d10 do
+    dano na janela de rolagem (1d10 a cada 10 pontos).
+
+mec-esvaziamento:
+  nome: Esvaziamento
+  universo: dark-souls
+  id: esvaziamento
+  img: icons/magic/death/skull-humanoid-crown-white-blue.webp
+  desc: >-
+    Cada renascimento dá 1 nível (máximo 5). 1: aparência ressecada (desvantagem em Persuasão). 2: -1 em testes
+    de Sabedoria. 3: perde uma lembrança importante. 4: desvantagem em testes de Inteligência. 5: vira um
+    Esvaziado e passa ao Mestre. Uma Humanidade ou Efígie Humana remove todos os níveis; cumprir um objetivo
+    pessoal remove 1. Uma vez por sessão, interpretar seu propósito ignora o próximo nível.
+  comeca_vazio: 0
+  usos: {max: "5"}
+  atividades:
+    - tipo: utility
+      nome: Ganhar 1 nível
+      ativacao: nenhuma
+      consome: [1]
+    - tipo: utility
+      nome: Humanidade (remove todos)
+      ativacao: bonus
+      consome: [-5]
+    - tipo: utility
+      nome: Objetivo cumprido (remove 1)
+      ativacao: nenhuma
+      consome: [-1]
+  efeitos:
+    - nome: "Esvaziamento 1: Ressecado"
+      passivo: true
+      desativado: true
+      mudancas: [[system.skills.per.roll.mode, -1, add]]
+    - nome: "Esvaziamento 2: Mente Turva"
+      passivo: true
+      desativado: true
+      mudancas: [[system.abilities.wis.check.roll.bonus, "-1", add]]
+    - nome: "Esvaziamento 4: Memória Rasgada"
+      passivo: true
+      desativado: true
+      mudancas: [[system.abilities.int.check.roll.mode, -1, add]]
+  nota: Ligue os efeitos de cada nível na aba Efeitos conforme os níveis acumulados.
+
+mec-frasco-estus:
+  nome: Frasco de Estus
+  universo: dark-souls
+  tipo_item: consumable
+  subtipo: potion
+  id: frasco-estus
+  img: icons/consumables/potions/potion-bottle-corked-fancy-orange.webp
+  desc: >-
+    Ação bônus: recupera 2d8 + mod. de Constituição PV. Cargas: 3 (5 no 5º nível, 7 no 11º, 9 no 17º). Recarrega
+    no descanso longo num ponto de descanso. Fragmentos de Estus dão +1 carga; Ossos Undead dão +1d8 de cura.
+  usos: {max: "min(9, 3 + 2 * floor((@details.level + 1) / 6))", rec: lr}
+  atividades:
+    - tipo: heal
+      nome: Beber
+      ativacao: bonus
+      consome: [1]
+      alcance: self
+      cura: "2d8 + @abilities.con.mod"
+
+mec-frasco-lagrimas:
+  nome: Frasco Sagrado das Lágrimas Carmesins
+  universo: elden-ring
+  tipo_item: consumable
+  subtipo: potion
+  id: frasco-lagrimas-carmesins
+  img: icons/consumables/potions/bottle-round-corked-red.webp
+  desc: >-
+    Ação bônus: recupera 2d8 + mod. de Constituição PV. Cargas: 3 (5 no 5º nível, 7 no 11º, 9 no 17º). Recarrega
+    no descanso longo num Local de Graça. Sementes Douradas dão +1 carga; Lágrimas Sagradas dão +1d8 de cura.
+  usos: {max: "min(9, 3 + 2 * floor((@details.level + 1) / 6))", rec: lr}
+  atividades:
+    - tipo: heal
+      nome: Beber
+      ativacao: bonus
+      consome: [1]
+      alcance: self
+      cura: "2d8 + @abilities.con.mod"
+
+mec-frasco-ceruleo:
+  nome: Frasco Cerúleo / Frasco de Cinza
+  universo: comum
+  tipo_item: consumable
+  subtipo: potion
+  id: frasco-ceruleo
+  img: icons/consumables/potions/bottle-round-corked-blue.webp
+  desc: >-
+    Ação bônus: recupera um espaço de magia de nível até metade do bônus de proficiência (arredondado para cima).
+    Divide as cargas com o frasco de vida: no descanso, escolha a proporção entre os dois.
+  usos: {max: "2", rec: lr}
+  atividades:
+    - tipo: utility
+      nome: Beber
+      ativacao: bonus
+      consome: [1]
+      alcance: self
+  nota: Recupere o espaço na aba Magias. Ajuste o máximo de cargas conforme a divisão feita com o frasco de vida.
+
+mec-frasco-sangue:
+  nome: Frasco de Sangue
+  universo: bloodborne
+  tipo_item: consumable
+  subtipo: potion
+  id: frasco-sangue
+  quantidade: 5
+  img: icons/consumables/potions/potion-tube-corked-red.webp
+  desc: >-
+    Consumível (um caçador carrega até 20). Ação bônus: recupera 3d8 PV. Se você foi atingido no turno anterior,
+    a cura recebe +1d8 (Retomada).
+  usos: {max: "1"}
+  destroi: true
+  atividades:
+    - tipo: heal
+      nome: Injetar
+      ativacao: bonus
+      consome: [1]
+      alcance: self
+      cura: "3d8"
+    - tipo: heal
+      nome: Injetar com Retomada
+      ativacao: bonus
+      consome: [1]
+      alcance: self
+      cura: "4d8"
+
+mec-acumulos:
+  nome: Acúmulos de Status
+  universo: comum
+  id: acumulos
+  img: icons/skills/wounds/blood-drip-droplet-red.webp
+  desc: >-
+    Uma arma ou magia com "Acúmulo X (n)" dá n pontos do status X ao alvo quando acerta. Com 3 pontos (ou o limite
+    do Mestre), o efeito dispara e os pontos zeram; sem novos pontos, eles caem 1 no fim de cada turno.
+    Sangramento: 10% dos PV máximos + 2d6 cortante (máx. 50). Veneno: envenenado 1 minuto, 1d6 por turno (2d6
+    Toxina). Podridão Escarlate: 1d10 de veneno por turno, CON CD 15 encerra. Congelamento: 2d8 de frio, metade do
+    deslocamento e vulnerável ao próximo golpe. Loucura: 3d6 psíquico e atordoado até o fim do próximo turno.
+    Sono: incapacitado e caído. Morte: CON CD 18 ou cai a 0 PV. Maldição: petrificado.
+  atividades:
+    - {tipo: damage, nome: "Disparo: Sangramento", ativacao: nenhuma, alcance: self,
+       dano: ["min(50, floor(@attributes.hp.max / 10) + 2d6) slashing"]}
+    - {tipo: utility, nome: "Disparo: Veneno", ativacao: nenhuma, alcance: self, efeitos: [Envenenado (acúmulo)]}
+    - {tipo: utility, nome: "Disparo: Toxina", ativacao: nenhuma, alcance: self, efeitos: [Intoxicado (acúmulo)]}
+    - {tipo: utility, nome: "Disparo: Podridão Escarlate", ativacao: nenhuma, alcance: self, efeitos: [Podridão Escarlate]}
+    - {tipo: damage, nome: "Disparo: Congelamento", ativacao: nenhuma, alcance: self, dano: ["2d8 cold"],
+       efeitos: [Congelado]}
+    - {tipo: damage, nome: "Disparo: Loucura", ativacao: nenhuma, alcance: self, dano: ["3d6 psychic"],
+       efeitos: [Enlouquecido]}
+    - {tipo: utility, nome: "Disparo: Sono", ativacao: nenhuma, alcance: self, efeitos: [Sono (acúmulo)]}
+    - {tipo: save, nome: "Disparo: Morte", ativacao: nenhuma, alcance: self, save: {atr: con, cd: "18", sucesso: nada}}
+    - {tipo: utility, nome: "Disparo: Maldição", ativacao: nenhuma, alcance: self, efeitos: [Amaldiçoado (petrificado)]}
+  efeitos:
+    - {nome: Envenenado (acúmulo), status: [poisoned], duracao: [minuto, 1], desc: "1d6 de dano de veneno no início de cada turno."}
+    - {nome: Intoxicado (acúmulo), status: [poisoned], duracao: [minuto, 1], desc: "2d6 de dano de veneno no início de cada turno."}
+    - {nome: Podridão Escarlate, status: [poisoned], duracao: [minuto, 1], desc: "1d10 de veneno no início de cada turno; CON CD 15 no fim de cada turno encerra. Magia de cura de 2º nível ou menor não remove."}
+    - nome: Congelado
+      duracao: [rodada, 1]
+      mudancas: [[system.attributes.movement.multiplier, 0.5, multiply]]
+      desc: Deslocamento pela metade; o próximo golpe sofrido causa dano dobrado.
+    - {nome: Enlouquecido, status: [stunned], duracao: [rodada, 1]}
+    - {nome: Sono (acúmulo), status: [incapacitated, prone], duracao: [rodada, 1], desc: "Termina ao sofrer dano."}
+    - {nome: Amaldiçoado (petrificado), status: [petrified], desc: "Até restauração maior ou Pedra Purgante."}
+  nota: >-
+    O script do módulo conta os pontos em cada criatura e dispara sozinho quando um ataque marcado com acúmulo
+    acerta. Este item serve para disparar à mão ou em criaturas criadas fora do módulo.

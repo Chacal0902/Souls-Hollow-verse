@@ -1,0 +1,286 @@
+{
+ "_id": "y0O2D9mcuzgviazb",
+ "name": "Lâmina de Sangue",
+ "type": "feat",
+ "img": "icons/skills/melee/strike-sword-blood-red.webp",
+ "system": {
+  "description": {
+   "value": "<p>Como ação bônus, você corta a si mesmo (perde 1d4 PV) e forma uma lâmina de sangue coagulado: arma corpo a corpo com acuidade, 1d8 cortante + Acúmulo de Sangramento (1). Ela conta como mágica e usa Carisma para ataque e dano.</p><section class=\"secret\" id=\"secret-21oqKbYTHXv8PMVC\"><p><strong>Nota do Foundry</strong></p><p>A lâmina conta como mágica e tem acuidade (o ataque já usa Carisma). Aplique o dano de \"Cortar-se\" a você mesmo.</p></section>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [],
+   "max": ""
+  },
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "level": 3,
+   "items": [],
+   "repeatable": false
+  },
+  "properties": [],
+  "requirements": "Patrono: A Mãe Formless",
+  "identifier": "lamina-de-sangue",
+  "activities": {
+   "TAvxnJ4MjZwRD525": {
+    "type": "damage",
+    "name": "Cortar-se (1d4)",
+    "_id": "TAvxnJ4MjZwRD525",
+    "sort": 100000,
+    "activation": {
+     "type": "bonus",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": []
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "self",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "damage": {
+     "critical": {
+      "allow": false,
+      "bonus": ""
+     },
+     "parts": [
+      {
+       "number": 1,
+       "denomination": 4,
+       "bonus": "",
+       "custom": {
+        "enabled": false,
+        "formula": ""
+       },
+       "types": [],
+       "modifiers": [],
+       "scaling": {
+        "number": 1,
+        "mode": "",
+        "formula": ""
+       }
+      }
+     ]
+    },
+    "img": null,
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {}
+   },
+   "MbcjVXPmea5s7ugz": {
+    "type": "attack",
+    "name": "Lâmina de Sangue",
+    "_id": "MbcjVXPmea5s7ugz",
+    "sort": 200000,
+    "activation": {
+     "type": "action",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": []
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [],
+    "range": {
+     "override": false,
+     "units": "ft",
+     "special": "",
+     "value": "5"
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "attack": {
+     "ability": "cha",
+     "bonus": "",
+     "critical": {
+      "threshold": null
+     },
+     "flat": false,
+     "type": {
+      "value": "melee",
+      "classification": "weapon"
+     }
+    },
+    "damage": {
+     "critical": {
+      "bonus": ""
+     },
+     "includeBase": false,
+     "parts": [
+      {
+       "number": 1,
+       "denomination": 8,
+       "bonus": "@abilities.cha.mod",
+       "custom": {
+        "enabled": false,
+        "formula": ""
+       },
+       "types": [
+        "slashing"
+       ],
+       "modifiers": [],
+       "scaling": {
+        "number": 1,
+        "mode": "",
+        "formula": ""
+       }
+      }
+     ]
+    },
+    "img": null,
+    "appliedEffects": [
+     "4awBYMh85YMXFJDS"
+    ],
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "flags": {
+     "souls-hollow-verse": {
+      "acumulo": {
+       "tipo": "sangramento",
+       "valor": 1
+      }
+     }
+    },
+    "behaviors": []
+   }
+  },
+  "advancement": {},
+  "enchant": {}
+ },
+ "effects": [],
+ "folder": "1RSDAf09kgeSAED9",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "er-sub-mae-formless:lamina-de-sangue"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!y0O2D9mcuzgviazb"
+}

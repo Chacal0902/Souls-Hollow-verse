@@ -1,0 +1,80 @@
+img: icons/magic/holy/saint-glass-portrait-halo.webp
+caracteristicas:
+  Princípio da Causalidade:
+    id: principio-da-causalidade
+    img: icons/magic/control/energy-stream-link-white.webp
+    usos: {max: "max(1, @abilities.wis.mod)", rec: lr}
+    atividades:
+      - tipo: utility
+        nome: Elo Dourado
+        ativacao: reacao
+        condicao: Quando uma criatura a até 30 pés causa dano a um aliado.
+        consome: [1]
+        alcance: 30
+        alvo: {tipo: criatura, qtd: 1}
+        duracao: {unidade: rodada, valor: 1}
+        efeitos: [Elo Dourado]
+      - tipo: damage
+        nome: Dano do Elo
+        ativacao: nenhuma
+        condicao: Na próxima vez que a criatura ligada for atingida.
+        alcance: qualquer
+        dano: ["1d8 radiant"]
+    efeitos:
+      - nome: Elo Dourado
+        duracao: [rodada, 1]
+        img: icons/magic/control/energy-stream-link-white.webp
+        desc: Na próxima vez que for atingida, sofre 1d8 de dano radiante extra.
+  "Canalizar Divindade: Fundamentalismo":
+    id: fundamentalismo
+    img: icons/magic/light/explosion-glow-spiral-yellow.webp
+    atividades:
+      - tipo: save
+        nome: Anéis Dourados
+        ativacao: acao
+        consome: ["@cd-clerigo"]
+        alcance: self
+        area: {emanacao: 15}
+        alvo: {tipo: inimigo}
+        save: {atr: sab, cd: spellcasting, sucesso: nada}
+        dano: ["2d10 + @classes.cleric.levels radiant"]
+        efeitos: [Preso pela Ordem]
+    efeitos:
+      - nome: Preso pela Ordem
+        duracao: [rodada, 1]
+        img: icons/magic/light/explosion-glow-spiral-yellow.webp
+        desc: Não pode se teletransportar nem ficar invisível até o fim do próximo turno do clérigo.
+    nota: Criaturas de deuses exteriores (sangue, podridão, chama frenética) fazem o teste com desvantagem.
+  Lei da Regressão:
+    id: lei-da-regressao
+    img: icons/magic/symbols/circle-ouroboros.webp
+    usos: {max: "1", rec: lr}
+    atividades:
+      - tipo: utility
+        nome: Regressão
+        ativacao: acao
+        consome: [1]
+        alcance: self
+        area: {emanacao: 10}
+        rolagem: {nome: Teste de conjuração (contra magias acima do nível do espaço), formula: "1d20 + @abilities.wis.mod"}
+    nota: >-
+      Funciona como dissipar magia contra todos os efeitos na área, com nível de espaço igual a metade do seu
+      nível de clérigo (arredondado para cima). Para efeitos de nível maior, use a rolagem.
+  Anel Restaurado:
+    id: anel-restaurado
+    img: icons/magic/life/ankh-gold-blue.webp
+    usos: {max: "1", rec: lr}
+    efeitos:
+      - nome: Anel Restaurado
+        passivo: true
+        mudancas: [[system.traits.dr.value, necrotic, add], [system.traits.dr.value, psychic, add]]
+    atividades:
+      - tipo: heal
+        nome: Segurar a Queda
+        ativacao: reacao
+        condicao: Quando um aliado a 30 pés cairia a 0 PV.
+        consome: [1]
+        alcance: 30
+        alvo: {tipo: aliado, qtd: 1}
+        cura: "@classes.cleric.levels"
+    nota: Use a cura logo depois do dano que levaria o aliado a 0 PV, deixando-o com PV iguais ao seu nível.

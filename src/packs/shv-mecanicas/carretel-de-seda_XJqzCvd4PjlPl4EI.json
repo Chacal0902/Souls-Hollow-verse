@@ -1,0 +1,263 @@
+{
+ "_id": "XJqzCvd4PjlPl4EI",
+ "name": "Carretel de Seda",
+ "type": "feat",
+ "img": "icons/commodities/cloth/thread-spindle-white.webp",
+ "system": {
+  "description": {
+   "value": "<p>Seu carretel guarda 3 + bônus de proficiência pontos de Seda. Você ganha 1 ponto a cada acerto corpo a corpo, uma vez por turno (o módulo conta isso sozinho se a opção estiver ligada). Gaste Seda nas habilidades de Seda das suas características. <strong>Atar</strong>: ação bônus, 3 Seda, recupera 2d6 + mod. de Destreza PV de uma vez e remove 1 ponto de acúmulo de status. Carretel cheio por mais de 1 hora no Assombro: teste de Sabedoria CD 12 ou fica encantado pela Mãe Seda.</p><section class=\"secret\" id=\"secret-l27QdJU1ZNUrZKxD\"><p><strong>Nota do Foundry</strong></p><p>Os usos do item são a Seda disponível. \"Ganhar 1 Seda\" devolve um ponto. Habilidades de subclasse que custam Seda gastam deste item automaticamente.</p></section>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [
+    {
+     "period": "lr",
+     "type": "recoverAll"
+    }
+   ],
+   "max": "3 + @prof"
+  },
+  "type": {
+   "value": "feat",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "level": null,
+   "items": [],
+   "repeatable": false
+  },
+  "properties": [],
+  "requirements": "",
+  "identifier": "seda",
+  "activities": {
+   "84EVgp5UTN7UQG6m": {
+    "type": "heal",
+    "_id": "84EVgp5UTN7UQG6m",
+    "activation": {
+     "type": "bonus",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": [
+      {
+       "type": "itemUses",
+       "value": "3",
+       "target": "",
+       "scaling": {}
+      }
+     ]
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "self",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 100000,
+    "healing": {
+     "number": 2,
+     "denomination": 6,
+     "bonus": "@abilities.dex.mod",
+     "custom": {
+      "enabled": false,
+      "formula": ""
+     },
+     "types": [
+      "healing"
+     ],
+     "modifiers": [],
+     "scaling": {
+      "number": 1,
+      "mode": "",
+      "formula": ""
+     }
+    },
+    "name": "Atar",
+    "img": null,
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {
+     "souls-hollow-verse": {
+      "acumulo": {
+       "remover": 1
+      }
+     }
+    }
+   },
+   "TjrcPtvkdh3PkcO8": {
+    "type": "utility",
+    "name": "Ganhar 1 Seda",
+    "_id": "TjrcPtvkdh3PkcO8",
+    "activation": {
+     "type": "",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": [
+      {
+       "type": "itemUses",
+       "value": "-1",
+       "target": "",
+       "scaling": {}
+      }
+     ]
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "self",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 200000,
+    "roll": {
+     "prompt": false,
+     "visible": false,
+     "name": "",
+     "formula": ""
+    },
+    "img": null,
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {}
+   }
+  },
+  "advancement": {},
+  "enchant": {}
+ },
+ "effects": [],
+ "folder": "Ud3VEgfTYLNkYOfz",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "mec-carretel-seda"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!XJqzCvd4PjlPl4EI"
+}

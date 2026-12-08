@@ -1,0 +1,58 @@
+img: icons/magic/unholy/strike-beam-blood-large-red-teal.webp
+escalas:
+  - {id: sangue-combustivel, nome: Pontos por sangue, tipo: number, valores: {3: 2, 5: 3, 9: 4, 13: 5, 17: 6}, dica: Igual ao bônus de proficiência.}
+caracteristicas:
+  Sangue Como Combustível:
+    id: sangue-como-combustivel
+    img: icons/skills/wounds/blood-drip-droplet-red.webp
+    usos: {max: "@prof", rec: lr}
+    atividades:
+      - tipo: damage
+        nome: Queimar Sangue
+        ativacao: nenhuma
+        consome: [1, "@feiticaria=-1"]
+        alcance: self
+        dano: ["2d4"]
+    nota: Cada uso troca 2d4 PV (aplique a você) por 1 ponto de feitiçaria.
+  Lâmina Escarlate:
+    id: lamina-escarlate
+    img: icons/skills/melee/blood-slash-foam-red.webp
+    atividades:
+      - tipo: utility
+        nome: Ferida Escarlate
+        ativacao: nenhuma
+        condicao: Ao conjurar uma magia que causa dano.
+        alcance: qualquer
+        alvo: {tipo: criatura, qtd: 1}
+        acumulo: {tipo: sangramento, valor: 1}
+  Sangue Real:
+    id: sangue-real
+    img: icons/magic/unholy/strike-beam-blood-large-red-purple.webp
+    atividades:
+      - tipo: utility
+        nome: Recuperar 2 pontos
+        ativacao: nenhuma
+        condicao: Uma vez por turno, quando uma criatura a 30 pés sangra.
+        consome: ["@feiticaria=-2"]
+        alcance: self
+    nota: Em vez dos pontos, você pode recuperar um espaço de magia de 1º nível (na aba Magias).
+  Gelo de Cainhurst:
+    id: gelo-de-cainhurst
+    img: icons/magic/water/snowflake-ice-blue.webp
+    efeitos:
+      - nome: Gelo de Cainhurst
+        passivo: true
+        mudancas: [[system.traits.dr.value, cold, add], [system.traits.dr.value, necrotic, add]]
+    nota: Você pode trocar o tipo de dano de qualquer magia para necrótico (na janela de dano).
+  Rainha Imortal:
+    id: rainha-imortal
+    img: icons/magic/life/heart-broken-red.webp
+    usos: {max: "1", rec: lr}
+    atividades:
+      - tipo: heal
+        nome: Reconstituir-se
+        ativacao: especial
+        condicao: Quando cairia a 0 PV; você volta no início do próximo turno a até 30 pés.
+        consome: [1]
+        alcance: self
+        cura: "floor(@attributes.hp.max / 2)"

@@ -1,0 +1,63 @@
+img: icons/skills/wounds/blood-cells-vessel-red-orange.webp
+caracteristicas:
+  Transfusão:
+    id: transfusao
+    img: icons/skills/wounds/blood-cells-vessel-red.webp
+    atividades:
+      - tipo: damage
+        nome: Doar Sangue
+        ativacao: nenhuma
+        condicao: Ao conjurar magia de cura; até seu nível de clérigo.
+        alcance: self
+        dano: ["@classes.cleric.levels"]
+      - tipo: heal
+        nome: Cura Extra
+        ativacao: nenhuma
+        alcance: 60
+        alvo: {tipo: criatura, qtd: 1}
+        cura: "@classes.cleric.levels"
+    nota: Diminua os dois valores na janela se quiser doar menos que o máximo.
+  "Canalizar Divindade: Sangue Santo":
+    id: sangue-santo
+    img: icons/magic/life/heart-cross-strong-flame-purple-orange.webp
+    atividades:
+      - tipo: heal
+        nome: Sangue Santo (curar)
+        ativacao: acao
+        consome: ["@cd-clerigo"]
+        alcance: 30
+        alvo: {tipo: criatura, qtd: 6}
+        cura: "2d8 + @classes.cleric.levels"
+      - tipo: save
+        nome: Sangue Santo (ferir)
+        ativacao: acao
+        consome: ["@cd-clerigo"]
+        alcance: 30
+        alvo: {tipo: criatura, qtd: 6}
+        save: {atr: con, cd: spellcasting, sucesso: metade}
+        dano: ["2d8 + @classes.cleric.levels necrotic"]
+    nota: Você escolhe por criatura. Use uma das atividades e, para as demais criaturas, repita a outra sem gastar de novo (desmarque o consumo).
+  Sangue que Lembra:
+    id: sangue-que-lembra
+    img: icons/magic/life/heart-glowing-red.webp
+    atividades:
+      - tipo: utility
+        nome: Conceder Retomada
+        ativacao: nenhuma
+        condicao: Ao curar uma criatura.
+        alcance: 60
+        alvo: {tipo: criatura, qtd: 1}
+        efeitos: [Retomada]
+    efeitos:
+      - {nome: Retomada, status: [shvRetomada], duracao: [rodada, 1]}
+  Ministro Supremo:
+    id: ministro-supremo
+    img: icons/magic/holy/chalice-glowing-gold.webp
+    usos: {max: "1", rec: lr}
+    atividades:
+      - tipo: cast
+        nome: Cura Completa
+        ativacao: acao
+        consome: [1]
+        magia: cura completa
+    nota: O alvo ganha 1 Discernimento.

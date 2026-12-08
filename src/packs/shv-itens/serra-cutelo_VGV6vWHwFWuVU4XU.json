@@ -1,0 +1,429 @@
+{
+ "_id": "VGV6vWHwFWuVU4XU",
+ "name": "Serra-Cutelo",
+ "type": "weapon",
+ "img": "icons/weapons/swords/scimitar-guard-wood.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Arma de truque, incomum</em></p><blockquote class=\"shv-epigrafe\"><p><em>A arma de truque clássica: um cutelo serrilhado que se estende numa serra longa.</em></p></blockquote><p>Forma 1 (cutelo): 1d8 cortante, leve. Forma 2 (estendida): 1d10 cortante, alcance. Contra feras, +1d6. Trocar de forma conta como Transformar Arma.</p><p><strong>Dano:</strong> 1d8 / 1d10 cortante</p><p class=\"shv-fonte\"><small>Original: Saw Cleaver · Jogo: BB</small></p><section class=\"secret\" id=\"secret-2lUUWPmSo4IzxzDW\"><p><strong>Nota do Foundry</strong></p><p>Forma 1 é o ataque normal (cimitarra). A forma 2 tem alcance. Trocar de forma conta como Transformar Arma.</p></section>",
+   "chat": ""
+  },
+  "price": {
+   "value": 400,
+   "denomination": "gp"
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "identified": true,
+  "unidentified": {
+   "description": ""
+  },
+  "container": null,
+  "quantity": 1,
+  "weight": {
+   "value": 3,
+   "units": "lb"
+  },
+  "rarity": "uncommon",
+  "attunement": "",
+  "attuned": false,
+  "equipped": false,
+  "cover": null,
+  "crewed": false,
+  "range": {
+   "value": null,
+   "long": null,
+   "units": "ft",
+   "reach": null
+  },
+  "uses": {
+   "max": "",
+   "spent": 0,
+   "recovery": []
+  },
+  "damage": {
+   "versatile": {
+    "number": null,
+    "denomination": null,
+    "bonus": "",
+    "types": [],
+    "custom": {
+     "enabled": true,
+     "formula": ""
+    },
+    "scaling": {
+     "mode": "",
+     "number": null,
+     "formula": ""
+    }
+   },
+   "base": {
+    "number": 1,
+    "denomination": 6,
+    "types": [
+     "slashing"
+    ],
+    "custom": {
+     "enabled": false
+    },
+    "scaling": {
+     "number": 1
+    },
+    "bonus": ""
+   }
+  },
+  "armor": {
+   "value": null
+  },
+  "hp": {
+   "value": null,
+   "max": null,
+   "dt": null,
+   "conditions": ""
+  },
+  "type": {
+   "value": "martialM",
+   "baseItem": "scimitar"
+  },
+  "magicalBonus": null,
+  "properties": [
+   "fin",
+   "lgt",
+   "mgc"
+  ],
+  "proficient": null,
+  "activities": {
+   "m8EyFVGnNnc1qqGD": {
+    "type": "attack",
+    "activation": {
+     "type": "action",
+     "value": 1,
+     "condition": "",
+     "override": false
+    },
+    "consumption": {
+     "targets": [],
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "concentration": false,
+     "value": "",
+     "units": "inst",
+     "special": "",
+     "override": false
+    },
+    "effects": [],
+    "range": {
+     "value": "5",
+     "units": "ft",
+     "special": "",
+     "override": false
+    },
+    "target": {
+     "template": {
+      "count": "",
+      "contiguous": false,
+      "type": "",
+      "size": "",
+      "width": "",
+      "height": "",
+      "units": ""
+     },
+     "affects": {
+      "count": "",
+      "type": "",
+      "choice": false,
+      "special": ""
+     },
+     "prompt": false,
+     "override": false
+    },
+    "attack": {
+     "ability": "",
+     "bonus": "",
+     "critical": {
+      "threshold": null
+     },
+     "flat": false,
+     "type": {
+      "value": "melee",
+      "classification": "weapon"
+     }
+    },
+    "damage": {
+     "critical": {
+      "bonus": ""
+     },
+     "includeBase": true,
+     "parts": []
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 0,
+    "_id": "m8EyFVGnNnc1qqGD",
+    "name": "",
+    "img": "",
+    "appliedEffects": []
+   },
+   "aOuc8BfVaH2a83pa": {
+    "type": "attack",
+    "name": "Forma 2: Serra Estendida",
+    "_id": "aOuc8BfVaH2a83pa",
+    "sort": 100000,
+    "activation": {
+     "type": "action",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": []
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [],
+    "range": {
+     "override": true,
+     "units": "ft",
+     "special": "",
+     "value": "10"
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "attack": {
+     "ability": "",
+     "bonus": "",
+     "critical": {
+      "threshold": null
+     },
+     "flat": false,
+     "type": {
+      "value": "melee",
+      "classification": "weapon"
+     }
+    },
+    "damage": {
+     "critical": {
+      "bonus": ""
+     },
+     "includeBase": false,
+     "parts": [
+      {
+       "number": 1,
+       "denomination": 10,
+       "bonus": "@mod",
+       "custom": {
+        "enabled": false,
+        "formula": ""
+       },
+       "types": [
+        "slashing"
+       ],
+       "modifiers": [],
+       "scaling": {
+        "number": 1,
+        "mode": "",
+        "formula": ""
+       }
+      }
+     ]
+    },
+    "img": null,
+    "appliedEffects": [
+     "4awBYMh85YMXFJDS"
+    ],
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "flags": {},
+    "behaviors": []
+   },
+   "Pr939Csh0oHDYLzG": {
+    "type": "damage",
+    "name": "Contra feras (+1d6)",
+    "_id": "Pr939Csh0oHDYLzG",
+    "sort": 200000,
+    "activation": {
+     "type": "",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": []
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "self",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "damage": {
+     "critical": {
+      "allow": false,
+      "bonus": ""
+     },
+     "parts": [
+      {
+       "number": 1,
+       "denomination": 6,
+       "bonus": "",
+       "custom": {
+        "enabled": false,
+        "formula": ""
+       },
+       "types": [
+        "slashing"
+       ],
+       "modifiers": [],
+       "scaling": {
+        "number": 1,
+        "mode": "",
+        "formula": ""
+       }
+      }
+     ]
+    },
+    "img": null,
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {}
+   }
+  },
+  "ammunition": {},
+  "mastery": "nick",
+  "identifier": "serra-cutelo"
+ },
+ "effects": [],
+ "folder": "LYHTeD8LEUiiuHc3",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "bb-item-serra-cutelo"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!VGV6vWHwFWuVU4XU"
+}

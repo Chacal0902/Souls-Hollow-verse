@@ -1,0 +1,52 @@
+img: icons/skills/movement/feet-winged-sandals-tan.webp
+concede: {3: [mec-carretel-seda]}
+caracteristicas:
+  Agulha Ligeira:
+    id: agulha-ligeira
+    img: icons/commodities/cloth/thread-spindle-white-needle.webp
+    atividades:
+      - tipo: attack
+        nome: Rajada da Agulha (ataque extra)
+        ativacao: nenhuma
+        condicao: Terceiro golpe da Rajada de Golpes com a agulha.
+        alcance: 5
+        ataque: {atr: dex, tipo: melee, classe: weapon}
+        dano: ["@scale.monk.die piercing"]
+    nota: A espada curta conta como arma de monge. Na Rajada de Golpes, faça três ataques; o extra causa só o dado de Artes Marciais.
+  Fio Ágil:
+    id: fio-agil
+    img: icons/commodities/cloth/thread-spindle-white-grey.webp
+    atividades:
+      - {tipo: utility, nome: Seda no lugar de Foco, ativacao: nenhuma, condicao: Uma vez por turno., consome: ["@seda", "@foco=-1"], alcance: self}
+    nota: Gaste 1 Seda e devolva 1 ponto de Foco logo antes de usar a habilidade de monge.
+  Esquiva Tecida:
+    id: esquiva-tecida
+    img: icons/magic/air/wind-stream-blue-gray.webp
+    atividades:
+      - {tipo: utility, nome: Atravessar (1 Seda por criatura), ativacao: nenhuma, condicao: Ao usar Passo do Vento., consome: ["@seda=-1"], alcance: self}
+    nota: Você atravessa criaturas; use uma vez para cada criatura atravessada.
+  Ritmo Andarilho:
+    id: ritmo-andarilho
+    img: icons/skills/melee/blade-tips-triple-steel.webp
+    atividades:
+      - tipo: damage
+        nome: Terceiro Acerto (+2d8)
+        ativacao: nenhuma
+        condicao: Ao acertar três ataques no mesmo turno (no último).
+        consome: ["@foco=-1"]
+        alcance: self
+        dano: ["2d8"]
+  Tempestade de Agulhas:
+    id: tempestade-de-agulhas
+    img: icons/skills/melee/spear-tips-quintuple-orange.webp
+    usos: {max: "1", rec: lr}
+    atividades:
+      - tipo: attack
+        nome: Tempestade de Agulhas (10 ataques)
+        ativacao: acao
+        consome: [1]
+        alcance: 10
+        alvo: {tipo: criatura, qtd: 10}
+        ataque: {atr: dex, tipo: melee, classe: weapon}
+        dano: ["1d6 + @abilities.dex.mod piercing"]
+    nota: Distribua os 10 ataques entre criaturas a 10 pés. Se sua agulha tiver bônus mágico ou dado de Artes Marciais maior, ataque com a arma.

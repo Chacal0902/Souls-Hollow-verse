@@ -1,0 +1,329 @@
+{
+ "_id": "xSurvpjXfoYz5uec",
+ "name": "Ferrão Escarlate",
+ "type": "feat",
+ "img": "icons/magic/symbols/rune-sigil-white-pink.webp",
+ "system": {
+  "description": {
+   "value": "<p>Uma vez por descanso curto ou longo, ao acertar um ataque com arma, você pode infligir a Podridão Escarlate: o alvo faz um teste de resistência de Constituição (CD 8 + bônus de proficiência + mod. de Constituição) ou sofre 1d4 de dano de veneno no início de cada turno por 1 minuto (repete o teste ao fim de cada turno).</p>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [
+    {
+     "period": "sr",
+     "type": "recoverAll"
+    },
+    {
+     "period": "lr",
+     "type": "recoverAll"
+    }
+   ],
+   "max": "1"
+  },
+  "type": {
+   "value": "race",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "level": null,
+   "items": [],
+   "repeatable": false
+  },
+  "properties": [],
+  "requirements": "Parente da Podridão",
+  "identifier": "ferrao-escarlate",
+  "activities": {
+   "8PCUsq2vZmfBB8pY": {
+    "type": "save",
+    "name": "Ferrão Escarlate",
+    "activation": {
+     "type": "",
+     "value": null,
+     "override": false,
+     "condition": "Ao acertar um ataque com arma."
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": [
+      {
+       "type": "itemUses",
+       "value": "1",
+       "target": "",
+       "scaling": {}
+      }
+     ]
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [
+     {
+      "_id": "tH5AQmnSCF5ZpBGU",
+      "onSave": false
+     }
+    ],
+    "range": {
+     "override": false,
+     "units": "ft",
+     "special": "",
+     "value": "5"
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 100000,
+    "img": null,
+    "save": {
+     "ability": [
+      "con"
+     ],
+     "dc": {
+      "calculation": "",
+      "formula": "8 + @prof + @abilities.con.mod"
+     },
+     "bonus": "",
+     "visible": true
+    },
+    "behaviors": [],
+    "flags": {},
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "damage": {
+     "onSave": "none",
+     "parts": []
+    },
+    "_id": "8PCUsq2vZmfBB8pY"
+   },
+   "vopW2D8OUnfJpD9S": {
+    "type": "damage",
+    "name": "Podridão (início do turno)",
+    "_id": "vopW2D8OUnfJpD9S",
+    "sort": 200000,
+    "activation": {
+     "type": "",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": []
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [],
+    "range": {
+     "override": false,
+     "units": "any",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "damage": {
+     "critical": {
+      "allow": false,
+      "bonus": ""
+     },
+     "parts": [
+      {
+       "number": 1,
+       "denomination": 4,
+       "bonus": "",
+       "custom": {
+        "enabled": false,
+        "formula": ""
+       },
+       "types": [
+        "poison"
+       ],
+       "modifiers": [],
+       "scaling": {
+        "number": 1,
+        "mode": "",
+        "formula": ""
+       }
+      }
+     ]
+    },
+    "img": null,
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {}
+   }
+  },
+  "advancement": {},
+  "enchant": {}
+ },
+ "effects": [
+  {
+   "_id": "tH5AQmnSCF5ZpBGU",
+   "name": "Podridão Escarlate (Ferrão)",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "system": {
+    "changes": [],
+    "rider": {
+     "statuses": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": false
+   },
+   "disabled": false,
+   "transfer": false,
+   "duration": {
+    "value": 60,
+    "units": "seconds",
+    "expiry": "turnStart",
+    "expired": false
+   },
+   "description": "1d4 de veneno no início de cada turno; repete o teste no fim de cada turno.",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [
+    "poisoned"
+   ],
+   "sort": 0,
+   "flags": {},
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!xSurvpjXfoYz5uec.tH5AQmnSCF5ZpBGU"
+  }
+ ],
+ "folder": "D1PsCXMv0z4AqJ8R",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "er-raca-parente-podridao:ferrao-escarlate"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!xSurvpjXfoYz5uec"
+}

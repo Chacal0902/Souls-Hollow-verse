@@ -1,0 +1,47 @@
+img: icons/magic/light/explosion-star-glow-silhouette.webp
+caracteristicas:
+  "Canalizar Divindade: Luz Pálida":
+    id: luz-palida
+    img: icons/magic/light/beam-rays-yellow-blue-large.webp
+    atividades:
+      - tipo: save
+        nome: Luz Pálida
+        ativacao: acao
+        consome: ["@cd-paladino"]
+        alcance: self
+        area: {emanacao: 30}
+        alvo: {tipo: criatura, especial: infectadas pela Radiância ou ligadas ao Vazio}
+        save: {atr: sab, cd: spellcasting, sucesso: nada}
+        efeitos: [Cegado pela Luz Pálida]
+    efeitos:
+      - {nome: Cegado pela Luz Pálida, status: [blinded], duracao: [rodada, 1]}
+  Ordem Real:
+    id: ordem-real
+    img: icons/magic/control/control-influence-crown-gold.webp
+    nota: Vantagem em Persuasão e Intimidação com insetos que respeitam a coroa (marque na rolagem).
+  Aura da Coroa:
+    id: aura-da-coroa
+    img: icons/magic/holy/barrier-shield-winged-blue.webp
+    nota: Você e aliados a 10 pés (30 no 18º) têm vantagem em testes contra doenças e encantamento, incluindo a Infecção.
+  Selo Real:
+    id: selo-real
+    img: icons/magic/symbols/rune-sigil-rough-white-teal.webp
+    usos: {max: "1", rec: lr}
+    atividades:
+      - {tipo: cast, nome: Aprisionamento (1 hora), ativacao: acao, consome: [1], magia: aprisionamento}
+    nota: Duração de 1 hora e sem componentes materiais. Aprisionamento não está no SRD 5.2; use a sua cópia da magia.
+  Rei Pálido Encarnado:
+    id: rei-palido-encarnado
+    img: icons/magic/holy/projectiles-blades-salvo-yellow.webp
+    usos: {max: "1", rec: lr}
+    atividades:
+      - {tipo: utility, nome: Rei Pálido, ativacao: bonus, consome: [1], alcance: self, duracao: {unidade: minuto, valor: 1}, efeitos: [Rei Pálido]}
+      - tipo: damage
+        nome: Lâminas de Luz (início do turno)
+        ativacao: nenhuma
+        alcance: self
+        area: {emanacao: 10}
+        alvo: {tipo: inimigo}
+        dano: ["3d8 radiant"]
+    efeitos:
+      - {nome: Rei Pálido, duracao: [minuto, 1], img: icons/magic/holy/projectiles-blades-salvo-yellow.webp, desc: "Você pode usar Destruição Divina duas vezes por turno."}

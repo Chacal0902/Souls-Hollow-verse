@@ -1,0 +1,55 @@
+img: icons/magic/earth/lava-stone-fire-eye.webp
+caracteristicas:
+  Chama na Palma:
+    id: chama-na-palma
+    img: icons/magic/fire/flame-burning-hand-orange.webp
+    efeitos:
+      - nome: Chama na Palma
+        passivo: true
+        mudancas: [[system.traits.dr.value, fire, add]]
+    nota: "Ao rolar dano de magia de fogo, use \"r1\" nos dados (ex.: 8d6r1) para rerrolar os 1."
+  Brasa do Caos:
+    id: brasa-do-caos
+    img: icons/magic/earth/explosion-lava-orange.webp
+    atividades:
+      - tipo: damage
+        nome: Chão de Lava (1 ponto)
+        ativacao: nenhuma
+        condicao: Ao conjurar magia de fogo de área; criaturas que entram ou começam o turno ali.
+        consome: ["@feiticaria"]
+        alcance: qualquer
+        area: {cubo: 10}
+        duracao: {unidade: minuto, valor: 1}
+        dano: ["2d6 fire"]
+  Chicote do Caos:
+    id: chicote-do-caos
+    img: icons/magic/fire/beam-strike-whip-red.webp
+    atividades:
+      - tipo: save
+        nome: Chicote do Caos (2 pontos)
+        ativacao: bonus
+        consome: ["@feiticaria=2"]
+        alcance: self
+        area: {linha: 30}
+        save: {atr: des, cd: spellcasting, sucesso: metade}
+        dano: ["3d8 fire"]
+    nota: Quem falhar é puxado 10 pés na sua direção.
+  Filho da Bruxa:
+    id: filho-da-bruxa
+    img: icons/magic/fire/elemental-fire-flying.webp
+    efeitos:
+      - nome: Filho da Bruxa
+        passivo: true
+        mudancas: [[system.traits.di.value, fire, add]]
+    nota: Suas magias de fogo ignoram resistência a fogo e tratam imunidade como resistência.
+  Tempestade do Caos:
+    id: tempestade-do-caos
+    img: icons/magic/earth/volcano-explosion-lava-yellow.webp
+    usos: {max: "1", rec: lr}
+    atividades:
+      - tipo: cast
+        nome: Tempestade de Fogo do Caos (9º)
+        ativacao: acao
+        consome: [1]
+        magia: tempestade de fogo do caos
+        nivel_magia: 9

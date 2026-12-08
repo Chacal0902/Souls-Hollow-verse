@@ -1,0 +1,365 @@
+{
+ "_id": "ejlFqnWvEHKamDVp",
+ "name": "Corpo de Cristal",
+ "type": "feat",
+ "img": "icons/magic/defensive/armor-stone-skin.webp",
+ "system": {
+  "description": {
+   "value": "<p>Como ação bônus, você cobre sua pele de cristal por 1 minuto: +2 de CA e resistência a dano cortante, perfurante e de concussão não mágicos, mas deslocamento -10 pés. Uma vez por descanso longo, ou gastando um espaço de magia de 3º nível ou maior.</p>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [
+    {
+     "period": "lr",
+     "type": "recoverAll"
+    }
+   ],
+   "max": "1"
+  },
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "level": 10,
+   "items": [],
+   "repeatable": false
+  },
+  "properties": [],
+  "requirements": "Tradição da Pedra-Brilhante",
+  "identifier": "corpo-de-cristal",
+  "activities": {
+   "9gRvSALjfmG6YLVv": {
+    "type": "utility",
+    "name": "Cobrir-se de Cristal",
+    "_id": "9gRvSALjfmG6YLVv",
+    "activation": {
+     "type": "bonus",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": [
+      {
+       "type": "itemUses",
+       "value": "1",
+       "target": "",
+       "scaling": {}
+      }
+     ]
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "minute",
+     "concentration": false,
+     "override": false,
+     "value": "1",
+     "special": ""
+    },
+    "effects": [
+     {
+      "_id": "riWXAZ4cO5x7rVgo"
+     }
+    ],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "self",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 100000,
+    "roll": {
+     "prompt": false,
+     "visible": false,
+     "name": "",
+     "formula": ""
+    },
+    "img": null,
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {}
+   },
+   "j3eeagySYxCKoDoG": {
+    "type": "utility",
+    "name": "Cobrir-se de Cristal (espaço de 3º+)",
+    "_id": "j3eeagySYxCKoDoG",
+    "activation": {
+     "type": "bonus",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": [
+      {
+       "type": "spellSlots",
+       "value": "1",
+       "target": "3",
+       "scaling": {}
+      }
+     ]
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "minute",
+     "concentration": false,
+     "override": false,
+     "value": "1",
+     "special": ""
+    },
+    "effects": [
+     {
+      "_id": "riWXAZ4cO5x7rVgo"
+     }
+    ],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "self",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 200000,
+    "roll": {
+     "prompt": false,
+     "visible": false,
+     "name": "",
+     "formula": ""
+    },
+    "img": null,
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {}
+   }
+  },
+  "advancement": {},
+  "enchant": {}
+ },
+ "effects": [
+  {
+   "_id": "riWXAZ4cO5x7rVgo",
+   "name": "Corpo de Cristal",
+   "img": "icons/magic/defensive/armor-stone-skin.webp",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.attributes.ac.bonus",
+      "value": "+2",
+      "type": "add",
+      "phase": "initial",
+      "priority": null,
+      "_id": "G5opb9QihuxqiARx",
+      "conditions": "{}",
+      "replacement": ""
+     },
+     {
+      "key": "system.traits.dr.value",
+      "value": "bludgeoning",
+      "type": "add",
+      "phase": "initial",
+      "priority": null,
+      "_id": "Ob9G8VstLap5RMfh",
+      "conditions": "{}",
+      "replacement": ""
+     },
+     {
+      "key": "system.traits.dr.value",
+      "value": "piercing",
+      "type": "add",
+      "phase": "initial",
+      "priority": null,
+      "_id": "PlrlAu9sAIceceFc",
+      "conditions": "{}",
+      "replacement": ""
+     },
+     {
+      "key": "system.traits.dr.value",
+      "value": "slashing",
+      "type": "add",
+      "phase": "initial",
+      "priority": null,
+      "_id": "8fjqV7hvB1yG2BVX",
+      "conditions": "{}",
+      "replacement": ""
+     },
+     {
+      "key": "system.traits.dr.bypasses",
+      "value": "mgc",
+      "type": "add",
+      "phase": "initial",
+      "priority": null,
+      "_id": "vMUe62tSm1jonCaU",
+      "conditions": "{}",
+      "replacement": ""
+     },
+     {
+      "key": "system.attributes.movement.bonus",
+      "value": "-10",
+      "type": "add",
+      "phase": "initial",
+      "priority": null,
+      "_id": "FWEy0u6hihJN2Iew",
+      "conditions": "{}",
+      "replacement": ""
+     }
+    ],
+    "rider": {
+     "statuses": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": false
+   },
+   "disabled": false,
+   "transfer": false,
+   "duration": {
+    "value": 60,
+    "units": "seconds",
+    "expiry": "turnStart",
+    "expired": false
+   },
+   "description": "",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!ejlFqnWvEHKamDVp.riWXAZ4cO5x7rVgo"
+  }
+ ],
+ "folder": "c7vrE9iw4S7FJF8s",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "er-sub-pedra-brilhante:corpo-de-cristal"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!ejlFqnWvEHKamDVp"
+}

@@ -1,0 +1,63 @@
+img: icons/magic/perception/eye-ringed-glow-angry-red.webp
+caracteristicas:
+  Orbe do Olho Vermelho:
+    id: orbe-do-olho-vermelho
+    img: icons/commodities/gems/gem-faceted-radiant-red.webp
+    usos: {max: "1", rec: lr}
+    atividades:
+      - tipo: utility
+        nome: Invadir
+        ativacao: {tipo: minuto, valor: 1}
+        consome: [1]
+        alcance: self
+        duracao: {unidade: minuto, valor: 1}
+        efeitos: [Sombra Vermelha]
+    efeitos:
+      - nome: Sombra Vermelha
+        duracao: [minuto, 1]
+        img: icons/commodities/gems/gem-faceted-radiant-red.webp
+        mudancas: [[system.skills.ste.roll.mode, 1, add]]
+        desc: Você chega como uma sombra vermelha, em penumbra.
+    nota: Teletransporte até um ponto visto nas últimas 24 horas, a até 1 km. No 17º nível, os usos passam a voltar no descanso curto (Mestre Invasor).
+  Golpe Traiçoeiro:
+    id: golpe-traicoeiro
+    img: icons/skills/melee/strike-blade-knife-white-red.webp
+    atividades:
+      - tipo: damage
+        nome: Contra Exposto (+1d6)
+        ativacao: nenhuma
+        alcance: qualquer
+        dano: ["1d6"]
+    nota: Você pode aplicar Ataque Furtivo contra criaturas com a condição Exposto mesmo sem vantagem.
+  Disfarce de Aliado:
+    id: disfarce-de-aliado
+    img: icons/magic/control/mouth-smile-deception-purple.webp
+    atividades:
+      - tipo: cast
+        nome: Disfarçar-se (à vontade)
+        ativacao: acao
+        magia: disfarçar-se
+    nota: Só para parecer alguém que o alvo considera aliado. Quem desconfiar faz Intuição contra sua Enganação.
+  Roubo de Humanidade:
+    id: roubo-de-humanidade
+    img: icons/magic/life/heart-shadow-red.webp
+    atividades:
+      - tipo: heal
+        nome: Roubar Humanidade
+        ativacao: nenhuma
+        condicao: Ao reduzir uma criatura a 0 PV.
+        alcance: self
+        cura: "2 * @classes.rogue.levels"
+        efeitos: [Embalo do Invasor]
+    efeitos:
+      - nome: Embalo do Invasor
+        mudancas:
+          - [system.rolls.attack.mwak.mode, 1, add]
+          - [system.rolls.attack.rwak.mode, 1, add]
+        desc: Vantagem no próximo ataque (apague o efeito depois dele).
+  Mestre Invasor:
+    id: mestre-invasor
+    img: icons/magic/perception/eye-ringed-glow-angry-red.webp
+    nota: >-
+      No Orbe do Olho Vermelho, mude a recuperação para descanso curto. Leve até três aliados; ao chegar, todos
+      ganham uma rodada surpresa se não forem notados.

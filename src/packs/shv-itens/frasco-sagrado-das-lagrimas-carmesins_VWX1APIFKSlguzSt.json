@@ -1,0 +1,183 @@
+{
+ "_id": "VWX1APIFKSlguzSt",
+ "name": "Frasco Sagrado das Lágrimas Carmesins",
+ "type": "consumable",
+ "img": "icons/consumables/potions/bottle-round-corked-red.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Consumível recarregável, incomum</em></p><blockquote class=\"shv-epigrafe\"><p><em>Frasco que se enche de lágrimas que curam ao descansar na Graça.</em></p></blockquote><p>Ação bônus: recupera 2d8 + mod. de Con PV. Cargas conforme a regra variante Frascos. Pode ser reforçado com Lágrimas Sagradas (+1d8).</p><p><strong>Cargas:</strong> 3 a 9</p><p><strong>Veja também:</strong> @UUID[Compendium.souls-hollow-verse.shv-lore.JournalEntry.1w8ys1Jol6gcp74F.JournalEntryPage.hrCRWPJCzjxuwrD2]{Frascos de Cura}</p><p class=\"shv-fonte\"><small>Original: Flask of Crimson Tears · Jogo: ER</small></p>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "quantity": 1,
+  "weight": {
+   "value": 0.5,
+   "units": "lb"
+  },
+  "price": {
+   "value": 200,
+   "denomination": "gp"
+  },
+  "rarity": "uncommon",
+  "identified": true,
+  "unidentified": {
+   "description": ""
+  },
+  "type": {
+   "value": "potion",
+   "subtype": ""
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [
+    {
+     "period": "lr",
+     "type": "recoverAll"
+    }
+   ],
+   "max": "min(9, 3 + 2 * floor((@details.level + 1) / 6))",
+   "autoDestroy": false
+  },
+  "properties": [
+   "mgc"
+  ],
+  "activities": {
+   "E9ora2Pb2fdclAju": {
+    "type": "heal",
+    "_id": "E9ora2Pb2fdclAju",
+    "activation": {
+     "type": "bonus",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": [
+      {
+       "type": "itemUses",
+       "value": "1",
+       "target": "",
+       "scaling": {}
+      }
+     ]
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "self",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 100000,
+    "healing": {
+     "number": 2,
+     "denomination": 8,
+     "bonus": "@abilities.con.mod",
+     "custom": {
+      "enabled": false,
+      "formula": ""
+     },
+     "types": [
+      "healing"
+     ],
+     "modifiers": [],
+     "scaling": {
+      "number": 1,
+      "mode": "",
+      "formula": ""
+     }
+    },
+    "name": "Beber",
+    "img": null,
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {}
+   }
+  },
+  "identifier": "frasco-sagrado-das-lagrimas-carmesins",
+  "attunement": "",
+  "attuned": false,
+  "equipped": false,
+  "container": null,
+  "magicalBonus": null
+ },
+ "effects": [],
+ "folder": "scOZB5Hfrv4p2TKP",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "er-item-frasco-sagrado"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!VWX1APIFKSlguzSt"
+}

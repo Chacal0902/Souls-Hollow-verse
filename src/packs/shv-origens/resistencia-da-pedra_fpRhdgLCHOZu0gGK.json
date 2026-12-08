@@ -1,0 +1,173 @@
+{
+ "_id": "fpRhdgLCHOZu0gGK",
+ "name": "Resistência da Pedra",
+ "type": "feat",
+ "img": "icons/magic/symbols/rune-sigil-white-pink.webp",
+ "system": {
+  "description": {
+   "value": "<p>Quando sofre dano, você pode usar sua reação para reduzi-lo em 1d12 + mod. de Constituição. Uma vez por descanso curto ou longo.</p>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [
+    {
+     "period": "sr",
+     "type": "recoverAll"
+    },
+    {
+     "period": "lr",
+     "type": "recoverAll"
+    }
+   ],
+   "max": "1"
+  },
+  "type": {
+   "value": "race",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "level": null,
+   "items": [],
+   "repeatable": false
+  },
+  "properties": [],
+  "requirements": "Meio-Gigante",
+  "identifier": "resistencia-da-pedra",
+  "activities": {
+   "yf92HdD7xUu4lVso": {
+    "type": "heal",
+    "_id": "yf92HdD7xUu4lVso",
+    "activation": {
+     "type": "reaction",
+     "value": null,
+     "override": false,
+     "condition": "Quando sofre dano: reduza o dano neste valor (aplique como cura)."
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": [
+      {
+       "type": "itemUses",
+       "value": "1",
+       "target": "",
+       "scaling": {}
+      }
+     ]
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "self",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 100000,
+    "healing": {
+     "number": 1,
+     "denomination": 12,
+     "bonus": "@abilities.con.mod",
+     "custom": {
+      "enabled": false,
+      "formula": ""
+     },
+     "types": [
+      "healing"
+     ],
+     "modifiers": [],
+     "scaling": {
+      "number": 1,
+      "mode": "",
+      "formula": ""
+     }
+    },
+    "name": "Resistência da Pedra (redução)",
+    "img": null,
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {}
+   }
+  },
+  "advancement": {},
+  "enchant": {}
+ },
+ "effects": [],
+ "folder": "5OcsYKgRO0TSu1MX",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "ds-raca-gigante:resistencia-da-pedra"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!fpRhdgLCHOZu0gGK"
+}

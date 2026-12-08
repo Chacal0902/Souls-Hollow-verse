@@ -1,0 +1,50 @@
+img: icons/magic/unholy/hand-claw-fog-green.webp
+concede: {3: [mec-carretel-seda]}
+caracteristicas:
+  Chicote Amaldiçoado:
+    id: chicote-amaldicoado
+    img: icons/magic/nature/root-vine-entangled-hand.webp
+    atividades:
+      - tipo: attack
+        nome: Chicote Vivo
+        ativacao: acao
+        alcance: 15
+        ataque: {atr: car, tipo: melee, classe: weapon}
+        dano: ["1d8 + @abilities.cha.mod necrotic"]
+      - {tipo: utility, nome: Ganhar 1 Seda (acerto), ativacao: nenhuma, consome: ["@seda=-1"], alcance: self}
+  Atar Amaldiçoado:
+    id: atar-amaldicoado
+    img: icons/magic/unholy/hand-claw-fog-green.webp
+    atividades:
+      - tipo: save
+        nome: Atar Amaldiçoado
+        ativacao: nenhuma
+        condicao: Quando Ata; dano igual à cura recebida.
+        alcance: self
+        area: {emanacao: 10}
+        save: {atr: con, cd: spellcasting, sucesso: metade}
+        dano: ["2d6 + @abilities.dex.mod necrotic"]
+    nota: O dano é igual à cura que você recebeu; ajuste o valor na janela se for diferente.
+  Laço Vivo:
+    id: laco-vivo
+    img: icons/magic/nature/root-vine-entangle-foot-green.webp
+    nota: Ao acertar com o chicote, puxe o alvo 10 pés ou puxe-se até ele.
+  Maldição Partilhada:
+    id: maldicao-partilhada
+    img: icons/magic/control/voodoo-doll-pain-damage-green.webp
+    atividades:
+      - tipo: damage
+        nome: Partilhar a Maldição
+        ativacao: reacao
+        condicao: Ao sofrer dano necrótico ou de veneno; alvo atingido por você neste turno ou no anterior.
+        alcance: qualquer
+        alvo: {tipo: criatura, qtd: 1}
+        dano: ["1 necrotic"]
+    nota: Transfira metade do dano sofrido; ajuste o valor (e o tipo) na janela e cure-se da mesma metade.
+  Ninhada:
+    id: ninhada
+    img: icons/creatures/invertebrates/wasp-swarm-attack.webp
+    usos: {max: "1", rec: lr}
+    atividades:
+      - {tipo: cast, nome: Praga de Insetos, ativacao: acao, consome: [1], magia: praga de insetos}
+    nota: Você e seus aliados ficam imunes ao enxame.

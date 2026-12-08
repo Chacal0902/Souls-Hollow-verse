@@ -1,0 +1,145 @@
+{
+ "_id": "NFsMBTtzZffuVdLu",
+ "name": "Ferrão dos Sonhos",
+ "type": "feat",
+ "img": "icons/magic/control/sleep-bubble-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p>Você tem um Ferrão dos Sonhos (foco). Tocando uma criatura adormecida, inconsciente ou morta há até 1 dia, você pode entrar no sonho dela por 1 minuto (como <em>sonho</em>, sem limite de distância).</p><section class=\"secret\" id=\"secret-aRKjzokMfMzBom91\"><p><strong>Nota do Foundry</strong></p><p>Funciona como a magia sonho, sem limite de distância, por 1 minuto.</p></section>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [],
+   "max": ""
+  },
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "level": 3,
+   "items": [],
+   "repeatable": false
+  },
+  "properties": [],
+  "requirements": "Domínio dos Sonhos",
+  "identifier": "ferrao-dos-sonhos",
+  "activities": {
+   "G6ImfPcMXOQi6HaX": {
+    "type": "utility",
+    "name": "Entrar no Sonho",
+    "_id": "G6ImfPcMXOQi6HaX",
+    "activation": {
+     "type": "action",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": []
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "minute",
+     "concentration": false,
+     "override": false,
+     "value": "1",
+     "special": ""
+    },
+    "effects": [],
+    "range": {
+     "override": false,
+     "units": "touch",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "1",
+      "type": "creature",
+      "special": "adormecida"
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 100000,
+    "roll": {
+     "prompt": false,
+     "visible": false,
+     "name": "",
+     "formula": ""
+    },
+    "img": null,
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {}
+   }
+  },
+  "advancement": {},
+  "enchant": {}
+ },
+ "effects": [],
+ "folder": "98EvUYEwnIQsaMnL",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "hk-sub-dominio-sonhos:ferrao-dos-sonhos"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!NFsMBTtzZffuVdLu"
+}

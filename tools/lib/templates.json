@@ -1,0 +1,1774 @@
+{
+ "activities": {
+  "heal": {
+   "type": "heal",
+   "_id": "UdbUwbvrWwgDuNy9",
+   "activation": {
+    "type": "action",
+    "value": null,
+    "override": false,
+    "condition": ""
+   },
+   "consumption": {
+    "scaling": {
+     "allowed": false
+    },
+    "spellSlot": true,
+    "targets": [
+     {
+      "type": "itemUses",
+      "value": "1",
+      "target": "",
+      "scaling": {}
+     }
+    ]
+   },
+   "description": {
+    "chatFlavor": "",
+    "value": "<p>As a &amp;Reference[Magic] action, you point your Holy Symbol at another creature you can see within 30 feet of yourself and focus divine energy at it. Roll 1d8 and add your Wisdom modifier. You either restore Hit Points to the creature equal to that total or force the creature to make a Constitution saving throw. On a failed save, the creature takes Necrotic or Radiant damage (your choice) equal to that total. On a successful save, the creature takes half as much damage (round down).</p><p>You roll an additional d8 when you reach Cleric levels 7 (2d8), 13 (3d8), and 18 (4d8).</p>"
+   },
+   "duration": {
+    "units": "inst",
+    "concentration": false,
+    "override": false,
+    "expiry": null
+   },
+   "effects": [],
+   "range": {
+    "override": false,
+    "units": "ft",
+    "special": "",
+    "value": "30"
+   },
+   "target": {
+    "template": {
+     "contiguous": false,
+     "units": "ft",
+     "type": "",
+     "stationary": false
+    },
+    "affects": {
+     "choice": false,
+     "count": "1",
+     "type": "creature",
+     "special": ""
+    },
+    "override": false,
+    "prompt": false
+   },
+   "uses": {
+    "spent": 0,
+    "recovery": [],
+    "max": ""
+   },
+   "sort": 0,
+   "healing": {
+    "number": null,
+    "denomination": 8,
+    "types": [
+     "healing"
+    ],
+    "custom": {
+     "enabled": true,
+     "formula": "(@scale.channel-divinity-cleric.spark)d8 + @abilities.wis.mod"
+    },
+    "scaling": {
+     "number": 1
+    },
+    "bonus": "@abilities.wis.mod",
+    "modifiers": []
+   },
+   "name": "Divine Spark: Heal",
+   "img": "",
+   "visibility": {
+    "level": {
+     "min": null,
+     "max": null
+    },
+    "identifier": "",
+    "requireMagic": true,
+    "requireAttunement": false,
+    "requireIdentification": false
+   },
+   "behaviors": [],
+   "flags": {}
+  },
+  "save": {
+   "type": "save",
+   "name": "Sear Undead",
+   "activation": {
+    "type": "action",
+    "value": null,
+    "override": false,
+    "condition": ""
+   },
+   "consumption": {
+    "scaling": {
+     "allowed": false
+    },
+    "spellSlot": true,
+    "targets": [
+     {
+      "type": "itemUses",
+      "value": "1",
+      "target": "",
+      "scaling": {}
+     }
+    ]
+   },
+   "description": {
+    "chatFlavor": "",
+    "value": "<p>As a &amp;Reference[Magic] action, you present your Holy Symbol and censure Undead creatures. Each Undead of your choice within 30 feet of you must make a Wisdom saving throw. If the creature fails its save, it has the &amp;Reference[Frightened apply=false] and &amp;Reference[Incapacitated apply=false] conditions for 1 minute. For that duration, it tries to move as far from you as it can on its turns. This effect ends early on the creature if it takes any damage, if you have the Incapacitated condition, or if you die.</p><p>Whenever you use Turn Undead, you can roll a number of d8s equal to your Wisdom modifier (minimum of 1d8, currently [[lookup @abilities.wis.mod]]) and add the rolls together. Each Undead that fails its saving throw against that use of Turn Undead takes Radiant damage equal to the roll's total. This damage doesn't end the turn effect.</p>"
+   },
+   "duration": {
+    "units": "inst",
+    "concentration": false,
+    "override": false,
+    "expiry": null
+   },
+   "effects": [
+    {
+     "_id": "iUeSbfduM7K8XrCF",
+     "uuid": null,
+     "onSave": false,
+     "level": {
+      "min": null,
+      "max": null
+     }
+    }
+   ],
+   "range": {
+    "override": false,
+    "units": "ft",
+    "special": "",
+    "value": "30"
+   },
+   "target": {
+    "template": {
+     "contiguous": false,
+     "units": "ft",
+     "type": "",
+     "stationary": false
+    },
+    "affects": {
+     "choice": false,
+     "count": "",
+     "type": "creature",
+     "special": "Undead of your choice"
+    },
+    "override": false,
+    "prompt": false
+   },
+   "uses": {
+    "spent": 0,
+    "recovery": [],
+    "max": ""
+   },
+   "sort": 100000,
+   "img": "systems/dnd5e/icons/svg/trait-damage-immunities.svg",
+   "save": {
+    "ability": [
+     "wis"
+    ],
+    "dc": {
+     "calculation": "spellcasting",
+     "formula": ""
+    },
+    "bonus": "",
+    "visible": true
+   },
+   "behaviors": [],
+   "flags": {},
+   "visibility": {
+    "identifier": "cleric",
+    "level": {
+     "min": 5,
+     "max": null
+    },
+    "requireAttunement": false,
+    "requireIdentification": false,
+    "requireMagic": true
+   },
+   "damage": {
+    "onSave": "none",
+    "parts": [
+     {
+      "custom": {
+       "enabled": true,
+       "formula": "(max(1, @abilities.wis.mod))d8"
+      },
+      "number": null,
+      "denomination": null,
+      "bonus": "",
+      "modifiers": [],
+      "types": [
+       "radiant"
+      ],
+      "scaling": {
+       "number": 1
+      }
+     }
+    ]
+   },
+   "_id": "rprxorXdFoHbRERZ"
+  },
+  "utility": {
+   "type": "utility",
+   "name": "Resistances",
+   "_id": "KAgnJeRtqjDeYJ2S",
+   "activation": {
+    "type": "reaction",
+    "value": null,
+    "override": false,
+    "condition": "When you take damage"
+   },
+   "consumption": {
+    "scaling": {
+     "allowed": false
+    },
+    "spellSlot": true,
+    "targets": []
+   },
+   "description": {
+    "chatFlavor": "",
+    "value": ""
+   },
+   "duration": {
+    "units": "inst",
+    "concentration": false,
+    "override": false,
+    "value": "1",
+    "expiry": "turnEnd"
+   },
+   "effects": [
+    {
+     "_id": "Pjc7rcLjRcREMOTE",
+     "uuid": "Compendium.dnd5e.effects.ActiveEffect.LgYCf64lsSs9CMJT",
+     "level": {
+      "min": null,
+      "max": null
+     }
+    },
+    {
+     "_id": "24NaoTGDrvREMOTE",
+     "uuid": "Compendium.dnd5e.effects.ActiveEffect.O6zfaImuJIxdGHdF",
+     "level": {
+      "min": null,
+      "max": null
+     }
+    },
+    {
+     "_id": "ZptgYdV9WAREMOTE",
+     "uuid": "Compendium.dnd5e.effects.ActiveEffect.O9xghs0pD5GnHYhZ",
+     "level": {
+      "min": null,
+      "max": null
+     }
+    },
+    {
+     "_id": "DDpB4Ul4EEREMOTE",
+     "uuid": "Compendium.dnd5e.effects.ActiveEffect.QM7b36MGNpZhgazC",
+     "level": {
+      "min": null,
+      "max": null
+     }
+    },
+    {
+     "_id": "K5LB8u8cnLREMOTE",
+     "uuid": "Compendium.dnd5e.effects.ActiveEffect.6iFyLFsU5Hm6DujQ",
+     "level": {
+      "min": null,
+      "max": null
+     }
+    },
+    {
+     "_id": "q9XQfJfH0xREMOTE",
+     "uuid": "Compendium.dnd5e.effects.ActiveEffect.ReKGnHejsakwCPu6",
+     "level": {
+      "min": null,
+      "max": null
+     }
+    },
+    {
+     "_id": "plXrolA13vREMOTE",
+     "uuid": "Compendium.dnd5e.effects.ActiveEffect.Ov6uH9J75Acwill4",
+     "level": {
+      "min": null,
+      "max": null
+     }
+    },
+    {
+     "_id": "WjDpStnF6PREMOTE",
+     "uuid": "Compendium.dnd5e.effects.ActiveEffect.IdNNpjW2XJ9FdmCh",
+     "level": {
+      "min": null,
+      "max": null
+     }
+    },
+    {
+     "_id": "TASoBW2XxTREMOTE",
+     "uuid": "Compendium.dnd5e.effects.ActiveEffect.ym9IrYvM7nCXrS7w",
+     "level": {
+      "min": null,
+      "max": null
+     }
+    },
+    {
+     "_id": "xK1PCem4upREMOTE",
+     "uuid": "Compendium.dnd5e.effects.ActiveEffect.gs15XxV40R4iHoxD",
+     "level": {
+      "min": null,
+      "max": null
+     }
+    },
+    {
+     "_id": "hQ6MBiuXbaREMOTE",
+     "uuid": "Compendium.dnd5e.effects.ActiveEffect.cTO4X1NnWJAe35E2",
+     "level": {
+      "min": null,
+      "max": null
+     }
+    },
+    {
+     "_id": "nJzalyy2XUREMOTE",
+     "uuid": "Compendium.dnd5e.effects.ActiveEffect.cwurJ5JjwCud9ix8",
+     "level": {
+      "min": null,
+      "max": null
+     }
+    },
+    {
+     "_id": "jBS3DZGDxkREMOTE",
+     "uuid": "Compendium.dnd5e.effects.ActiveEffect.QascUtAkYgBnGi9C",
+     "level": {
+      "min": null,
+      "max": null
+     }
+    }
+   ],
+   "range": {
+    "override": false,
+    "units": "self",
+    "special": ""
+   },
+   "target": {
+    "template": {
+     "contiguous": false,
+     "units": "ft",
+     "type": "",
+     "stationary": false
+    },
+    "affects": {
+     "choice": false,
+     "count": "",
+     "type": "self",
+     "special": ""
+    },
+    "override": false,
+    "prompt": false
+   },
+   "uses": {
+    "spent": 0,
+    "recovery": [],
+    "max": ""
+   },
+   "sort": 0,
+   "roll": {
+    "prompt": false,
+    "visible": false,
+    "name": "",
+    "formula": ""
+   },
+   "img": "systems/dnd5e/icons/svg/rosa-shield.svg",
+   "visibility": {
+    "level": {
+     "min": null,
+     "max": null
+    },
+    "identifier": "",
+    "requireAttunement": false,
+    "requireIdentification": false,
+    "requireMagic": false
+   },
+   "behaviors": [],
+   "flags": {}
+  },
+  "attack": {
+   "type": "attack",
+   "name": "Hurl Hammer",
+   "_id": "ArjEe6ID0twOfNfA",
+   "sort": 0,
+   "activation": {
+    "type": "action",
+    "value": null,
+    "override": false,
+    "condition": ""
+   },
+   "consumption": {
+    "scaling": {
+     "allowed": false
+    },
+    "spellSlot": true,
+    "targets": [
+     {
+      "type": "activityUses",
+      "value": "1"
+     }
+    ]
+   },
+   "description": {
+    "chatFlavor": "On Hit: [[/save ability=con dc=17]] vs Stunned"
+   },
+   "duration": {
+    "units": "inst",
+    "concentration": false,
+    "override": false
+   },
+   "effects": [
+    {
+     "_id": "4awBYMh85YMXFJDS",
+     "level": {
+      "min": null,
+      "max": null
+     }
+    }
+   ],
+   "range": {
+    "override": true,
+    "units": "ft",
+    "special": "long range of 60 feet",
+    "value": "20"
+   },
+   "target": {
+    "template": {
+     "contiguous": false,
+     "units": "ft",
+     "type": "radius",
+     "size": "30",
+     "count": ""
+    },
+    "affects": {
+     "choice": false,
+     "count": "",
+     "type": "creatureOrObject",
+     "special": "Excluding self"
+    },
+    "override": false,
+    "prompt": false
+   },
+   "uses": {
+    "spent": 0,
+    "recovery": [
+     {
+      "period": "dawn",
+      "type": "formula",
+      "formula": "1d4 + 1"
+     }
+    ],
+    "max": "5"
+   },
+   "attack": {
+    "critical": {
+     "threshold": null
+    },
+    "flat": false,
+    "type": {
+     "value": "ranged",
+     "classification": ""
+    },
+    "ability": "",
+    "bonus": ""
+   },
+   "damage": {
+    "critical": {
+     "bonus": ""
+    },
+    "includeBase": false,
+    "parts": []
+   },
+   "img": "",
+   "appliedEffects": [
+    "4awBYMh85YMXFJDS"
+   ],
+   "visibility": {
+    "requireAttunement": true,
+    "level": {
+     "min": null,
+     "max": null
+    },
+    "identifier": "",
+    "requireMagic": true,
+    "requireIdentification": true
+   }
+  },
+  "enchant": {
+   "type": "enchant",
+   "name": "Ammunition of Slaying",
+   "_id": "ImH9UxTuyMRjiYzp",
+   "sort": 0,
+   "activation": {
+    "type": "action",
+    "value": null,
+    "override": false,
+    "condition": ""
+   },
+   "consumption": {
+    "scaling": {
+     "allowed": false
+    },
+    "spellSlot": true,
+    "targets": []
+   },
+   "description": {
+    "chatFlavor": ""
+   },
+   "duration": {
+    "units": "inst",
+    "concentration": false,
+    "override": false
+   },
+   "effects": [
+    {
+     "_id": "4GIkMFeZQHZnfjvq",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "riders": {
+      "activity": [
+       "FXPI8uOLJuWDUTax"
+      ],
+      "effect": [],
+      "item": []
+     }
+    },
+    {
+     "_id": "70bFeuTndNorjLBe",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "riders": {
+      "activity": [
+       "FXPI8uOLJuWDUTax"
+      ],
+      "effect": [],
+      "item": []
+     }
+    },
+    {
+     "_id": "o4aDyFCK0ekd9w8j",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "riders": {
+      "activity": [
+       "FXPI8uOLJuWDUTax"
+      ],
+      "effect": [],
+      "item": []
+     }
+    },
+    {
+     "_id": "AvExH8PizzJN0jSM",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "riders": {
+      "activity": [
+       "FXPI8uOLJuWDUTax"
+      ],
+      "effect": [],
+      "item": []
+     }
+    },
+    {
+     "_id": "VRMET3XgPTjBG91L",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "riders": {
+      "activity": [
+       "FXPI8uOLJuWDUTax"
+      ],
+      "effect": [],
+      "item": []
+     }
+    },
+    {
+     "_id": "ku2JX8rDga8GUBul",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "riders": {
+      "activity": [
+       "FXPI8uOLJuWDUTax"
+      ],
+      "effect": [],
+      "item": []
+     }
+    },
+    {
+     "_id": "ZssaQ07jWS7jFiej",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "riders": {
+      "activity": [
+       "FXPI8uOLJuWDUTax"
+      ],
+      "effect": [],
+      "item": []
+     }
+    },
+    {
+     "_id": "3JnW3nSByOVKu1LW",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "riders": {
+      "activity": [
+       "FXPI8uOLJuWDUTax"
+      ],
+      "effect": [],
+      "item": []
+     }
+    },
+    {
+     "_id": "ulADMO3yope7gn5R",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "riders": {
+      "activity": [
+       "FXPI8uOLJuWDUTax"
+      ],
+      "effect": [],
+      "item": []
+     }
+    },
+    {
+     "_id": "MKSR9zEe2s3qVILa",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "riders": {
+      "activity": [
+       "FXPI8uOLJuWDUTax"
+      ],
+      "effect": [],
+      "item": []
+     }
+    },
+    {
+     "_id": "cFNisqoGRSTHYDI4",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "riders": {
+      "activity": [
+       "FXPI8uOLJuWDUTax"
+      ],
+      "effect": [],
+      "item": []
+     }
+    },
+    {
+     "_id": "3mSYXVx987sezjuS",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "riders": {
+      "activity": [
+       "FXPI8uOLJuWDUTax"
+      ],
+      "effect": [],
+      "item": []
+     }
+    },
+    {
+     "_id": "BsXM9mDyGJ1R754S",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "riders": {
+      "activity": [
+       "FXPI8uOLJuWDUTax"
+      ],
+      "effect": [],
+      "item": []
+     }
+    },
+    {
+     "_id": "4NXhqKrNtDQjBcc8",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "riders": {
+      "activity": [
+       "FXPI8uOLJuWDUTax"
+      ],
+      "effect": [],
+      "item": []
+     }
+    }
+   ],
+   "range": {
+    "override": false,
+    "units": "self",
+    "special": ""
+   },
+   "target": {
+    "template": {
+     "contiguous": false,
+     "units": "ft",
+     "type": ""
+    },
+    "affects": {
+     "choice": false,
+     "count": "",
+     "type": ""
+    },
+    "override": false,
+    "prompt": true
+   },
+   "uses": {
+    "spent": 0,
+    "recovery": [],
+    "max": ""
+   },
+   "enchant": {
+    "identifier": ""
+   },
+   "restrictions": {
+    "allowMagical": false,
+    "categories": [],
+    "properties": [],
+    "type": ""
+   },
+   "img": "",
+   "appliedEffects": [
+    "4GIkMFeZQHZnfjvq",
+    "70bFeuTndNorjLBe",
+    "o4aDyFCK0ekd9w8j",
+    "AvExH8PizzJN0jSM",
+    "VRMET3XgPTjBG91L",
+    "ku2JX8rDga8GUBul",
+    "ZssaQ07jWS7jFiej",
+    "3JnW3nSByOVKu1LW",
+    "ulADMO3yope7gn5R",
+    "MKSR9zEe2s3qVILa",
+    "cFNisqoGRSTHYDI4",
+    "3mSYXVx987sezjuS",
+    "BsXM9mDyGJ1R754S",
+    "4NXhqKrNtDQjBcc8"
+   ]
+  },
+  "damage": {
+   "type": "damage",
+   "name": "Extra Damage",
+   "_id": "nN5gsB6AcSQ4uQPN",
+   "sort": 0,
+   "activation": {
+    "type": "special",
+    "value": null,
+    "override": false,
+    "condition": ""
+   },
+   "consumption": {
+    "scaling": {
+     "allowed": false
+    },
+    "spellSlot": true,
+    "targets": []
+   },
+   "description": {
+    "chatFlavor": "",
+    "value": "<p>If you use [[/item Reckless Attack]], you can forgo any Advantage on one Strength-based attack roll of your choice on your turn. The chosen attack roll mustn't have Disadvantage. If the chosen attack roll hits, the target takes an extra [[lookup @scale.brutal-strike.damage]]{1d10} damage of the same type dealt by the weapon or Unarmed Strike.</p>"
+   },
+   "duration": {
+    "units": "inst",
+    "concentration": false,
+    "override": false,
+    "expiry": null
+   },
+   "effects": [],
+   "range": {
+    "override": false,
+    "units": "self",
+    "special": ""
+   },
+   "target": {
+    "template": {
+     "contiguous": false,
+     "units": "ft",
+     "type": "",
+     "stationary": false
+    },
+    "affects": {
+     "choice": false,
+     "count": "",
+     "type": "creature",
+     "special": ""
+    },
+    "override": false,
+    "prompt": false
+   },
+   "uses": {
+    "spent": 0,
+    "recovery": [],
+    "max": ""
+   },
+   "damage": {
+    "critical": {
+     "allow": true,
+     "bonus": ""
+    },
+    "parts": [
+     {
+      "custom": {
+       "enabled": true,
+       "formula": "@scale.brutal-strike.damage"
+      },
+      "number": null,
+      "denomination": 0,
+      "bonus": "",
+      "modifiers": [],
+      "types": [
+       "bludgeoning",
+       "piercing",
+       "slashing",
+       "acid",
+       "cold",
+       "fire",
+       "force",
+       "lightning",
+       "necrotic",
+       "poison",
+       "psychic",
+       "radiant",
+       "thunder"
+      ],
+      "scaling": {
+       "number": 1
+      }
+     }
+    ]
+   },
+   "img": "",
+   "visibility": {
+    "level": {
+     "min": null,
+     "max": null
+    },
+    "identifier": "",
+    "requireAttunement": false,
+    "requireIdentification": false,
+    "requireMagic": false
+   },
+   "behaviors": [],
+   "flags": {}
+  },
+  "cast": {
+   "type": "cast",
+   "spell": {
+    "uuid": "Compendium.dnd-players-handbook.spells.Item.phbsplPrestidigi",
+    "challenge": {
+     "override": false
+    },
+    "properties": [],
+    "spellbook": false,
+    "ability": ""
+   },
+   "_id": "lw35fEVbZZCAR086",
+   "img": "",
+   "sort": 0,
+   "activation": {
+    "type": "minute",
+    "override": true,
+    "condition": "",
+    "value": 10
+   },
+   "behaviors": [],
+   "consumption": {
+    "scaling": {
+     "allowed": false
+    },
+    "spellSlot": true,
+    "targets": []
+   },
+   "description": {
+    "value": "<p>You can spend 10 minutes casting <em>Prestidigitation</em> to create a Tiny clockwork device (AC 5, 1 HP), such as a toy, fire starter, or music box. When you create the device, you determine its function by choosing one effect from <em>Prestidigitation</em>; the device produces that effect whenever you or another creature takes a Bonus Action to activate it with a touch. If the chosen effect has options within it, you choose one of those options for the device when you create it. For example, if you choose the spell\u2019s ignite-extinguish effect, you determine whether the device ignites or extinguishes fire; the device doesn\u2019t do both. You can have three such devices in existence at a time, and each falls apart 8 hours after its creation or when you dismantle it with a touch as a &amp;Reference[Utilize] action.</p>",
+    "chatFlavor": ""
+   },
+   "duration": {
+    "units": "hour",
+    "expiry": null,
+    "concentration": false,
+    "override": true,
+    "value": "8"
+   },
+   "flags": {},
+   "range": {
+    "units": "self",
+    "override": false
+   },
+   "target": {
+    "template": {
+     "contiguous": false,
+     "stationary": false,
+     "units": "ft",
+     "type": ""
+    },
+    "affects": {
+     "choice": false,
+     "type": ""
+    },
+    "override": false,
+    "prompt": true
+   },
+   "uses": {
+    "spent": 0,
+    "recovery": [],
+    "max": ""
+   },
+   "visibility": {
+    "level": {
+     "min": null,
+     "max": null
+    },
+    "requireAttunement": false,
+    "requireIdentification": false,
+    "requireMagic": false,
+    "identifier": ""
+   },
+   "name": ""
+  },
+  "check": {
+   "type": "check",
+   "name": "Use Scroll",
+   "_id": "mrK57dSVtwgDGh3F",
+   "img": "",
+   "sort": 100000,
+   "activation": {
+    "type": "",
+    "override": false,
+    "condition": "When you attemp to use a Spell Scroll higher than level 1"
+   },
+   "behaviors": [],
+   "consumption": {
+    "scaling": {
+     "allowed": true,
+     "max": "9"
+    },
+    "spellSlot": true,
+    "targets": []
+   },
+   "description": {
+    "value": "<p>You can use any <em>Spell Scroll,</em> using Intelligence as your spellcasting ability for the spell. If the spell is a cantrip or a level 1 spell, you can cast it reliably. If the scroll contains a higher-level spell, you must first succeed on an Intelligence (Arcana) check (DC 10 plus the spell\u2019s level). On a successful check, you cast the spell from the scroll. On a failed check, the scroll disintegrates.</p>",
+    "chatFlavor": ""
+   },
+   "duration": {
+    "units": "inst",
+    "expiry": null,
+    "concentration": false,
+    "override": false
+   },
+   "effects": [],
+   "flags": {},
+   "range": {
+    "units": "self",
+    "override": false,
+    "special": ""
+   },
+   "target": {
+    "template": {
+     "contiguous": false,
+     "stationary": false,
+     "units": "ft",
+     "type": ""
+    },
+    "affects": {
+     "choice": false,
+     "type": ""
+    },
+    "override": false,
+    "prompt": true
+   },
+   "uses": {
+    "spent": 0,
+    "recovery": [],
+    "max": ""
+   },
+   "visibility": {
+    "level": {
+     "min": null,
+     "max": null
+    },
+    "requireAttunement": false,
+    "requireIdentification": false,
+    "requireMagic": false,
+    "identifier": ""
+   },
+   "check": {
+    "associated": [
+     "arc"
+    ],
+    "dc": {
+     "calculation": "",
+     "formula": "10 + @scaling"
+    },
+    "visible": true,
+    "ability": "",
+    "bonus": ""
+   }
+  },
+  "forward": {
+   "type": "forward",
+   "name": "Cast with Wild Shape",
+   "_id": "DAfohNzTZ8clKwXi",
+   "img": "",
+   "sort": 200000,
+   "activation": {
+    "type": "action",
+    "override": false,
+    "condition": ""
+   },
+   "behaviors": [],
+   "consumption": {
+    "scaling": {
+     "allowed": false
+    },
+    "spellSlot": true,
+    "targets": [
+     {
+      "type": "itemUses",
+      "value": "1",
+      "target": "feat:wild-shape",
+      "scaling": {}
+     }
+    ]
+   },
+   "description": {
+    "value": "",
+    "chatFlavor": ""
+   },
+   "flags": {},
+   "uses": {
+    "spent": 0,
+    "recovery": [],
+    "max": ""
+   },
+   "visibility": {
+    "level": {
+     "min": null,
+     "max": null
+    },
+    "requireAttunement": false,
+    "requireIdentification": false,
+    "requireMagic": false,
+    "identifier": ""
+   },
+   "activity": {
+    "id": "iS5gQuNiriMwrrWg"
+   }
+  },
+  "transform": {
+   "type": "transform",
+   "_id": "46YUClJmy4DjUyW7",
+   "sort": 0,
+   "activation": {
+    "type": "bonus",
+    "override": false,
+    "condition": ""
+   },
+   "consumption": {
+    "scaling": {
+     "allowed": false
+    },
+    "spellSlot": true,
+    "targets": [
+     {
+      "type": "itemUses",
+      "value": "1",
+      "target": "",
+      "scaling": {}
+     }
+    ]
+   },
+   "description": {
+    "chatFlavor": "",
+    "value": ""
+   },
+   "duration": {
+    "units": "hour",
+    "concentration": false,
+    "override": false,
+    "value": "floor(@classes.druid.levels / 2)",
+    "expiry": null
+   },
+   "effects": [],
+   "range": {
+    "units": "self",
+    "override": false,
+    "special": ""
+   },
+   "target": {
+    "template": {
+     "contiguous": false,
+     "units": "ft",
+     "type": "",
+     "stationary": false
+    },
+    "affects": {
+     "choice": false,
+     "type": "self",
+     "special": ""
+    },
+    "override": false,
+    "prompt": true
+   },
+   "uses": {
+    "spent": 0,
+    "recovery": [],
+    "max": ""
+   },
+   "profiles": [
+    {
+     "cr": "0.25",
+     "name": "CR \u00bc",
+     "_id": "1bmphNX1PGLZiPM5",
+     "uuid": null,
+     "sizes": [],
+     "types": [
+      "beast"
+     ],
+     "movement": [
+      "fly"
+     ],
+     "level": {
+      "min": null,
+      "max": 3
+     }
+    },
+    {
+     "cr": "0.5",
+     "name": "CR \u00bd",
+     "_id": "6SSHRda5Pf6fCKCf",
+     "uuid": null,
+     "sizes": [],
+     "types": [
+      "beast"
+     ],
+     "movement": [
+      "fly"
+     ],
+     "level": {
+      "min": 4,
+      "max": 7
+     }
+    },
+    {
+     "cr": "1",
+     "name": "CR 1",
+     "_id": "BBW6hlzISRpioLLK",
+     "uuid": null,
+     "sizes": [],
+     "types": [
+      "beast"
+     ],
+     "movement": [],
+     "level": {
+      "min": 8,
+      "max": null
+     }
+    }
+   ],
+   "settings": null,
+   "transform": {
+    "customize": false,
+    "mode": "cr",
+    "preset": "wildshape",
+    "formless": false
+   },
+   "name": "",
+   "img": "",
+   "visibility": {
+    "identifier": "druid",
+    "level": {
+     "min": null,
+     "max": null
+    },
+    "requireAttunement": false,
+    "requireIdentification": false,
+    "requireMagic": false
+   },
+   "behaviors": [],
+   "flags": {}
+  },
+  "summon": {
+   "type": "summon",
+   "name": "Find Familiar (Expanded Options)",
+   "sort": -50000,
+   "activation": {
+    "type": "action",
+    "value": 1,
+    "override": false,
+    "condition": ""
+   },
+   "consumption": {
+    "scaling": {
+     "allowed": false
+    },
+    "spellSlot": true,
+    "targets": []
+   },
+   "description": {
+    "chatFlavor": "",
+    "value": ""
+   },
+   "duration": {
+    "units": "inst",
+    "concentration": false,
+    "override": false,
+    "value": "",
+    "expiry": null
+   },
+   "effects": [
+    {
+     "_id": "Ziuu5P6LoAvevtuN",
+     "uuid": null,
+     "level": {
+      "min": null,
+      "max": null
+     }
+    },
+    {
+     "_id": "VxM3FsirIcd3Of7q",
+     "uuid": null,
+     "level": {
+      "min": null,
+      "max": null
+     }
+    }
+   ],
+   "range": {
+    "override": false,
+    "value": "10",
+    "units": "ft",
+    "special": ""
+   },
+   "target": {
+    "template": {
+     "contiguous": false,
+     "units": "ft",
+     "type": "",
+     "stationary": false
+    },
+    "affects": {
+     "choice": false,
+     "count": "1",
+     "type": "space",
+     "special": ""
+    },
+    "override": false,
+    "prompt": false
+   },
+   "uses": {
+    "spent": 0,
+    "recovery": [],
+    "max": ""
+   },
+   "bonuses": {
+    "ac": "",
+    "hd": "",
+    "hp": "",
+    "attackDamage": "",
+    "saveDamage": "",
+    "healing": ""
+   },
+   "creatureSizes": [],
+   "creatureTypes": [
+    "celestial",
+    "fey",
+    "fiend"
+   ],
+   "match": {
+    "attacks": false,
+    "proficiency": false,
+    "saves": true,
+    "disposition": true,
+    "ability": "cha"
+   },
+   "profiles": [
+    {
+     "count": "",
+     "name": "",
+     "_id": "Rr8F49wXgEzvI3Je",
+     "uuid": "Compendium.dnd-monster-manual.actors.Actor.mmImp00000000000",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "types": []
+    },
+    {
+     "count": "",
+     "name": "",
+     "_id": "Cg8B2qkwRo7qh7oZ",
+     "uuid": "Compendium.dnd-monster-manual.actors.Actor.mmPseudodragon00",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "types": []
+    },
+    {
+     "count": "",
+     "name": "",
+     "_id": "8NAn0ZR5HRnRJvqs",
+     "uuid": "Compendium.dnd-monster-manual.actors.Actor.mmQuasit00000000",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "types": []
+    },
+    {
+     "count": "",
+     "name": "",
+     "_id": "Gik7lMg53Gno0nSf",
+     "uuid": "Compendium.dnd-monster-manual.actors.Actor.mmSphinxOfWonder",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "types": []
+    },
+    {
+     "count": "",
+     "name": "",
+     "_id": "m5hfZoWAcEjKrkxo",
+     "uuid": "Compendium.dnd-monster-manual.actors.Actor.mmSkeleton000000",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "types": []
+    },
+    {
+     "count": "",
+     "name": "",
+     "_id": "mDue5EQkMxi5G6Pf",
+     "uuid": "Compendium.dnd-monster-manual.actors.Actor.mmSlaadTadpole00",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "types": []
+    },
+    {
+     "count": "",
+     "name": "",
+     "_id": "U60QGv6hzjT15bFK",
+     "uuid": "Compendium.dnd-monster-manual.actors.Actor.mmSprite00000000",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "types": []
+    },
+    {
+     "count": "",
+     "name": "",
+     "_id": "ZtrQLBrDRmN97IvI",
+     "uuid": "Compendium.dnd-monster-manual.actors.Actor.mmVenomousSnake0",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "types": []
+    }
+   ],
+   "summon": {
+    "prompt": true,
+    "mode": ""
+   },
+   "img": "",
+   "visibility": {
+    "level": {
+     "min": null,
+     "max": null
+    },
+    "identifier": "",
+    "requireMagic": true,
+    "requireAttunement": false,
+    "requireIdentification": false
+   },
+   "tempHP": "",
+   "flags": {},
+   "_id": "VuSBWUN8wdL0B4fZ",
+   "behaviors": []
+  },
+  "teleport": {
+   "type": "teleport",
+   "name": "Cloud's Jaunt",
+   "_id": "t4npBWLqABsnPZwL",
+   "sort": 0,
+   "activation": {
+    "type": "bonus",
+    "value": null,
+    "override": false,
+    "condition": ""
+   },
+   "consumption": {
+    "scaling": {
+     "allowed": false
+    },
+    "spellSlot": true,
+    "targets": [
+     {
+      "type": "itemUses",
+      "value": "1",
+      "target": "",
+      "scaling": {}
+     }
+    ]
+   },
+   "description": {
+    "chatFlavor": "",
+    "value": ""
+   },
+   "duration": {
+    "units": "inst",
+    "concentration": false,
+    "override": false,
+    "expiry": null
+   },
+   "effects": [],
+   "range": {
+    "override": false,
+    "units": "ft",
+    "special": "",
+    "value": "30"
+   },
+   "target": {
+    "template": {
+     "contiguous": false,
+     "units": "ft",
+     "type": "",
+     "stationary": false
+    },
+    "affects": {
+     "choice": false,
+     "count": "",
+     "type": "self",
+     "special": "Unoccupied space"
+    },
+    "override": false,
+    "prompt": false
+   },
+   "uses": {
+    "spent": 0,
+    "recovery": [],
+    "max": ""
+   },
+   "img": "",
+   "visibility": {
+    "level": {
+     "min": null,
+     "max": null
+    },
+    "identifier": "",
+    "requireAttunement": false,
+    "requireIdentification": false,
+    "requireMagic": false
+   },
+   "behaviors": [],
+   "flags": {},
+   "teleport": {
+    "override": false,
+    "units": "ft"
+   }
+  }
+ },
+ "advancements": {
+  "HitPoints": {
+   "_id": "LfwDqrjK9TQZpwDU",
+   "type": "HitPoints",
+   "configuration": {},
+   "value": {},
+   "flags": {},
+   "hint": ""
+  },
+  "ItemGrant": {
+   "_id": "IeCvD9wvP0cOa6kt",
+   "type": "ItemGrant",
+   "configuration": {
+    "items": [
+     {
+      "uuid": "Compendium.dnd5e.classes24.Item.phbmnkMartialArt",
+      "optional": false,
+      "sort": 0
+     },
+     {
+      "uuid": "Compendium.dnd5e.classes24.Item.phbmnkUnarmoredD",
+      "optional": false,
+      "sort": 0
+     },
+     {
+      "uuid": "Compendium.dnd5e.classes24.Item.phbmnkUnarmedStr",
+      "optional": false,
+      "sort": 0
+     }
+    ],
+    "optional": false,
+    "spell": null,
+    "sorting": "m"
+   },
+   "value": {},
+   "level": 1,
+   "flags": {},
+   "hint": "",
+   "name": "Class Features"
+  },
+  "AbilityScoreImprovement": {
+   "_id": "bwCLOdauuzoHofil",
+   "type": "AbilityScoreImprovement",
+   "configuration": {
+    "points": 2,
+    "fixed": {
+     "str": 0,
+     "dex": 0,
+     "con": 0,
+     "int": 0,
+     "wis": 0,
+     "cha": 0
+    },
+    "cap": 2,
+    "locked": [],
+    "recommendation": null
+   },
+   "value": {
+    "type": "asi"
+   },
+   "level": 4,
+   "flags": {},
+   "hint": "",
+   "name": ""
+  },
+  "ScaleValue": {
+   "_id": "ddtuQmULKmXOQU4i",
+   "type": "ScaleValue",
+   "configuration": {
+    "identifier": "die",
+    "type": "dice",
+    "distance": {
+     "units": ""
+    },
+    "scale": {
+     "1": {
+      "faces": 6
+     },
+     "5": {
+      "faces": 8
+     },
+     "11": {
+      "faces": 10
+     },
+     "17": {
+      "faces": 12
+     }
+    }
+   },
+   "value": {},
+   "hint": "",
+   "flags": {},
+   "name": "Martial Arts",
+   "classRestriction": ""
+  },
+  "Subclass": {
+   "_id": "OGo9kMbx7cFuGx00",
+   "type": "Subclass",
+   "configuration": {},
+   "value": {
+    "document": null,
+    "uuid": null
+   },
+   "level": 3,
+   "hint": "<p>You gain a Monk subclass of your choice. The Warrior of Mercy, Warrior of Shadow, Warrior of the Elements, and Warrior of the Open Hand subclasses are detailed after this class\u2019s description. A subclass is a specialization that grants you features at certain Monk levels. For the rest of your career, you gain each of your subclass\u2019s features that are of your Monk level or lower.</p>",
+   "flags": {},
+   "classRestriction": "",
+   "name": ""
+  },
+  "Trait": {
+   "_id": "Sz3XH2IWUeXzTNib",
+   "type": "Trait",
+   "configuration": {
+    "mode": "default",
+    "allowReplacements": false,
+    "grants": [
+     "saves:str",
+     "saves:dex"
+    ],
+    "choices": []
+   },
+   "value": {
+    "chosen": []
+   },
+   "level": 1,
+   "hint": "",
+   "classRestriction": "primary",
+   "flags": {},
+   "name": "Saving Throw Proficiencies"
+  },
+  "ModifyItem": {
+   "name": "",
+   "type": "ModifyItem",
+   "_id": "1U7h5E43e41OlMn2",
+   "configuration": {
+    "changes": [
+     {
+      "_id": "uWjhNHYBWtrl7Fz4",
+      "uuid": null,
+      "identifiers": [
+       "weapon:unarmed-strike"
+      ]
+     }
+    ]
+   },
+   "flags": {},
+   "value": {
+    "modified": []
+   },
+   "level": 6,
+   "hint": ""
+  },
+  "ItemChoice": {
+   "_id": "g88kf6OtX8abBt5c",
+   "type": "ItemChoice",
+   "configuration": {
+    "choices": {
+     "2": {
+      "count": 1,
+      "replacement": false
+     }
+    },
+    "allowDrops": true,
+    "type": "feat",
+    "pool": [
+     {
+      "uuid": "Compendium.dnd5e.classes24.Item.phbfstBlessedWar",
+      "sort": 0
+     }
+    ],
+    "spell": null,
+    "restriction": {
+     "type": "feat",
+     "subtype": "fightingStyle",
+     "list": [],
+     "school": []
+    },
+    "sorting": "a"
+   },
+   "value": {
+    "added": {},
+    "replaced": {}
+   },
+   "hint": "<p>You gain a Fighting Style feat of your choice. Instead of choosing one of those feats, you can choose the option below.</p>",
+   "name": "Fighting Style",
+   "flags": {}
+  },
+  "Size": {
+   "_id": "GYp1vi82hSEoe3mO",
+   "type": "Size",
+   "configuration": {
+    "sizes": [
+     "sm"
+    ]
+   },
+   "level": 0,
+   "hint": "Small (about 2-3 feet tall)",
+   "value": {},
+   "name": "",
+   "flags": {}
+  }
+ },
+ "effect": {
+  "name": "Slowed",
+  "img": "icons/magic/control/debuff-energy-snare-purple-pink.webp",
+  "origin": "Compendium.dnd5e.classes24.Item.phbmnkStunningSt",
+  "transfer": false,
+  "_id": "cj9HhBNKtF6iOsH4",
+  "type": "base",
+  "system": {
+   "changes": [
+    {
+     "key": "system.attributes.movement.multiplier",
+     "value": 0.5,
+     "priority": null,
+     "type": "multiply",
+     "phase": "initial",
+     "_id": "DvtgKfRbYGoqUZPq",
+     "conditions": "{}",
+     "replacement": ""
+    }
+   ],
+   "rider": {
+    "statuses": []
+   },
+   "origin": {
+    "actor": null,
+    "behavior": null,
+    "effect": null,
+    "item": null,
+    "message": null
+   },
+   "conditions": "{}",
+   "magical": false
+  },
+  "disabled": false,
+  "duration": {
+   "value": null,
+   "units": "rounds",
+   "expiry": "sourceStart",
+   "expired": false
+  },
+  "description": "",
+  "tint": "#ffffff",
+  "statuses": [],
+  "sort": 0,
+  "flags": {
+   "dnd5e": {
+    "riders": {}
+   }
+  },
+  "_stats": {
+   "compendiumSource": null,
+   "duplicateSource": null,
+   "coreVersion": "14.369",
+   "systemId": "dnd5e",
+   "systemVersion": "6.0.6",
+   "createdTime": 1792691451182,
+   "modifiedTime": 1792691451182,
+   "lastModifiedBy": "dnd5ebuilder0000",
+   "exportSource": null
+  },
+  "start": null,
+  "showIcon": 1,
+  "folder": null,
+  "_key": "!items.effects!phbmnkStunningSt.cj9HhBNKtF6iOsH4"
+ }
+}

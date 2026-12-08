@@ -1,0 +1,152 @@
+{
+ "_id": "7F2MV6TD2aCoXTSR",
+ "name": "Esquiva Tecida",
+ "type": "feat",
+ "img": "icons/magic/air/wind-stream-blue-gray.webp",
+ "system": {
+  "description": {
+   "value": "<p>Quando usa Passo do Vento, você pode atravessar criaturas e, para cada uma que atravessar, ganha 1 Seda.</p><section class=\"secret\" id=\"secret-xmUFTGgy15XUVOxi\"><p><strong>Nota do Foundry</strong></p><p>Você atravessa criaturas; use uma vez para cada criatura atravessada.</p></section>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [],
+   "max": ""
+  },
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "level": 6,
+   "items": [],
+   "repeatable": false
+  },
+  "properties": [],
+  "requirements": "Brasão do Andarilho",
+  "identifier": "esquiva-tecida",
+  "activities": {
+   "zHtxaR2TJs7iculX": {
+    "type": "utility",
+    "name": "Atravessar (1 Seda por criatura)",
+    "_id": "zHtxaR2TJs7iculX",
+    "activation": {
+     "type": "",
+     "value": null,
+     "override": false,
+     "condition": "Ao usar Passo do Vento."
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": [
+      {
+       "type": "itemUses",
+       "value": "@seda=-1",
+       "target": "",
+       "scaling": {}
+      }
+     ]
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "self",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 100000,
+    "roll": {
+     "prompt": false,
+     "visible": false,
+     "name": "",
+     "formula": ""
+    },
+    "img": null,
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {}
+   }
+  },
+  "advancement": {},
+  "enchant": {}
+ },
+ "effects": [],
+ "folder": "m96wIOyQRX7UxCgW",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "hk-sub-brasao-andarilho:esquiva-tecida"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!7F2MV6TD2aCoXTSR"
+}

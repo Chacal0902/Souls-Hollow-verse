@@ -1,0 +1,172 @@
+{
+ "_id": "ZqUzfNMSy9kW69Uk",
+ "name": "Brasa do Caos",
+ "type": "feat",
+ "img": "icons/magic/earth/explosion-lava-orange.webp",
+ "system": {
+  "description": {
+   "value": "<p>Quando conjura uma magia de fogo de área, você pode gastar 1 ponto de feitiçaria para deixar o chão em lava por 1 minuto em uma área de 10 pés: criaturas que entram ou começam o turno ali sofrem 2d6 de dano de fogo.</p>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [],
+   "max": ""
+  },
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "level": 3,
+   "items": [],
+   "repeatable": false
+  },
+  "properties": [],
+  "requirements": "Origem: Piromante do Caos",
+  "identifier": "brasa-do-caos",
+  "activities": {
+   "1rP7xi7DKuPE8yXN": {
+    "type": "damage",
+    "name": "Chão de Lava (1 ponto)",
+    "_id": "1rP7xi7DKuPE8yXN",
+    "sort": 100000,
+    "activation": {
+     "type": "",
+     "value": null,
+     "override": false,
+     "condition": "Ao conjurar magia de fogo de área; criaturas que entram ou começam o turno ali."
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": [
+      {
+       "type": "itemUses",
+       "value": "@font-of-magic",
+       "target": "",
+       "scaling": {}
+      }
+     ]
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "minute",
+     "concentration": false,
+     "override": false,
+     "value": "1",
+     "special": ""
+    },
+    "effects": [],
+    "range": {
+     "override": false,
+     "units": "any",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "cube",
+      "stationary": false,
+      "size": "10",
+      "count": "1",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "damage": {
+     "critical": {
+      "allow": false,
+      "bonus": ""
+     },
+     "parts": [
+      {
+       "number": 2,
+       "denomination": 6,
+       "bonus": "",
+       "custom": {
+        "enabled": false,
+        "formula": ""
+       },
+       "types": [
+        "fire"
+       ],
+       "modifiers": [],
+       "scaling": {
+        "number": 1,
+        "mode": "",
+        "formula": ""
+       }
+      }
+     ]
+    },
+    "img": null,
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {}
+   }
+  },
+  "advancement": {},
+  "enchant": {}
+ },
+ "effects": [],
+ "folder": "YwovmOApL56OEVaR",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "ds-sub-piromante-caos:brasa-do-caos"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!ZqUzfNMSy9kW69Uk"
+}

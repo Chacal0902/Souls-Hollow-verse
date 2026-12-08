@@ -1,0 +1,564 @@
+{
+  "universo": "dark-souls",
+  "categoria": "classes",
+  "intro": "Subclasses da Era do Fogo. Mesma convenção de níveis das regras 2024.",
+  "entradas": [
+    {
+      "id": "ds-sub-cavaleiro-abismo",
+      "nome": "Andarilho do Abismo",
+      "nome_original": "Abysswalker",
+      "jogo": "DS1/DS3",
+      "tags": [
+        "guerreiro",
+        "abismo",
+        "acrobacia",
+        "espada grande"
+      ],
+      "resumo": "Guerreiros que imitam a lenda do cavaleiro que caminhou no Abismo: saltos impossíveis, espadas grandes e uma escuridão que se agarra ao braço.",
+      "classe_base": "Guerreiro",
+      "niveis": {
+        "3": [
+          {
+            "nome": "Salto do Lobo",
+            "desc": "Quando usa a ação Ataque com uma arma pesada ou versátil, você pode substituir um ataque por um salto de até 15 pés (não provoca ataques de oportunidade) seguido do ataque, com +1d8 de dano."
+          },
+          {
+            "nome": "Pacto do Abismo",
+            "desc": "Você é imune à condição amedrontado causada por criaturas do Abismo e tem resistência a dano necrótico."
+          }
+        ],
+        "7": [
+          {
+            "nome": "Mão Sombria",
+            "desc": "Quando é atingido por uma magia que exige um teste de resistência, você pode usar sua reação para ganhar vantagem nele; se passar, sofre metade do dano que sofreria em sucesso."
+          }
+        ],
+        "10": [
+          {
+            "nome": "Giro Abissal",
+            "desc": "Ação: ataque todas as criaturas a 10 pés com uma única rolagem de ataque contra cada uma; acertos causam +2d8 de necrótico. Uma vez por descanso curto."
+          }
+        ],
+        "15": [
+          {
+            "nome": "Caminhar no Abismo",
+            "desc": "Você enxerga normalmente em escuridão mágica e pode respirar e se mover no Abismo como se fosse terreno comum."
+          }
+        ],
+        "18": [
+          {
+            "nome": "Lenda do Lobo",
+            "desc": "Uma vez por descanso longo, por 1 minuto, você se cobre de escuridão: seus ataques causam +2d8 de necrótico, cada acerto recupera 5 PV e você pode usar Salto do Lobo em todos os ataques."
+          }
+        ]
+      },
+      "relacoes": [
+        "ds-fac-vigilantes-do-abismo",
+        "ds-mon-artorias"
+      ],
+      "foundry": {
+        "tipo": "subclass",
+        "classe": "fighter"
+      }
+    },
+    {
+      "id": "ds-sub-feiticaria-cristal",
+      "nome": "Tradição Cristalina",
+      "nome_original": "Crystal Sorcery",
+      "jogo": "DS1/DS3",
+      "tags": [
+        "mago",
+        "cristal",
+        "seath",
+        "imortalidade"
+      ],
+      "resumo": "A feitiçaria nascida do dragão albino sem escamas que traiu os dragões: cristal, imortalidade e loucura.",
+      "classe_base": "Mago",
+      "niveis": {
+        "3": [
+          {
+            "nome": "Catalisador de Cristal",
+            "desc": "Suas magias de dano de força ou frio causam +1 de dano por dado de dano de 1 ou 2 (reroll limitado: trate 1 e 2 como 3). Você aprende *Flecha da Alma* (ver magias) sem que conte no limite de truques."
+          },
+          {
+            "nome": "Escamas de Cristal",
+            "desc": "Quando conjura uma magia de abjuração, você ganha PV temporários iguais a 2 × nível da magia + mod. de Int."
+          }
+        ],
+        "6": [
+          {
+            "nome": "Lança Cristalina",
+            "desc": "Uma vez por turno, ao causar dano com uma magia de 1º nível ou maior, você pode fazer o dano ignorar resistência e reduzir a CA do alvo em 1 até o fim do seu próximo turno."
+          }
+        ],
+        "10": [
+          {
+            "nome": "Cristal Vivo",
+            "desc": "Uma vez por descanso longo, você invoca um Golem de Cristal (use estatísticas de *convocar constructo* de 4º nível) sem espaço de magia por 1 hora."
+          }
+        ],
+        "14": [
+          {
+            "nome": "Imortalidade Primordial",
+            "desc": "Uma vez por descanso longo, quando cairia a 0 PV, você vira cristal: fica com 1 PV, imune a dano até o fim do seu próximo turno e então recupera 4d10 PV. Se o Mestre usar a regra de Esvaziamento, ganha 1 nível."
+          }
+        ]
+      },
+      "relacoes": [
+        "ds-mon-seath"
+      ],
+      "foundry": {
+        "tipo": "subclass",
+        "classe": "wizard"
+      }
+    },
+    {
+      "id": "ds-sub-dominio-sol",
+      "nome": "Domínio da Luz Solar",
+      "nome_original": "Sunlight Domain",
+      "jogo": "DS1",
+      "tags": [
+        "clérigo",
+        "sol",
+        "raio",
+        "cooperação"
+      ],
+      "resumo": "Clérigos-guerreiros do deus esquecido do sol e do trovão, que levam raio aos inimigos e esperança aos companheiros.",
+      "classe_base": "Clérigo",
+      "magias_expandidas": {
+        "3": [
+          "benção",
+          "onda trovejante",
+          "arma espiritual",
+          "esfera flamejante"
+        ],
+        "5": [
+          "relâmpago",
+          "sinal de esperança"
+        ],
+        "7": [
+          "guardião da fé",
+          "tempestade de gelo"
+        ],
+        "9": [
+          "coluna de chamas",
+          "círculo de poder"
+        ]
+      },
+      "niveis": {
+        "3": [
+          {
+            "nome": "Treino do Primogênito",
+            "desc": "Você tem proficiência com armas marciais e armaduras pesadas."
+          },
+          {
+            "nome": "Canalizar Divindade: Lança de Raio Solar",
+            "desc": "Ação: lance uma lança de raio em linha de 60 pés: teste de Destreza, 2d10 + nível de clérigo de dano de relâmpago (metade em sucesso). Criaturas de metal têm desvantagem."
+          }
+        ],
+        "6": [
+          {
+            "nome": "Medalha do Sol",
+            "desc": "Quando um aliado a 30 pés derrota um inimigo de ND igual ou maior que metade do seu nível, você recupera um uso de Canalizar Divindade (uma vez por descanso longo)."
+          }
+        ],
+        "17": [
+          {
+            "nome": "Grande Lança de Raio",
+            "desc": "Sua Lança de Raio Solar causa o dobro do dano e você pode lançá-la como ação bônus uma vez por descanso longo."
+          }
+        ]
+      },
+      "relacoes": [
+        "ds-fac-luz-solar",
+        "ds-div-primogenito"
+      ],
+      "foundry": {
+        "tipo": "subclass",
+        "classe": "cleric"
+      }
+    },
+    {
+      "id": "ds-sub-piromante-caos",
+      "nome": "Origem: Piromante do Caos",
+      "nome_original": "Chaos Pyromancer",
+      "jogo": "DS1/DS3",
+      "tags": [
+        "feiticeiro",
+        "fogo",
+        "caos",
+        "lava"
+      ],
+      "resumo": "Feiticeiros cuja chama nasceu da tentativa da Bruxa de Izalith de recriar a Primeira Chama: fogo que deixa lava viva para trás.",
+      "classe_base": "Feiticeiro",
+      "magias_expandidas": {
+        "3": [
+          "mãos flamejantes",
+          "escudo arcano",
+          "esfera flamejante",
+          "calor metálico"
+        ],
+        "5": [
+          "bola de fogo",
+          "proteção contra energia"
+        ],
+        "7": [
+          "muralha de fogo",
+          "escudo de fogo"
+        ],
+        "9": [
+          "coluna de chamas",
+          "imolação"
+        ]
+      },
+      "niveis": {
+        "3": [
+          {
+            "nome": "Chama na Palma",
+            "desc": "Você pode usar uma Chama de Piromancia (a chama na sua mão) como foco. Quando conjura uma magia de fogo, rerrole qualquer 1 nos dados de dano. Você tem resistência a fogo."
+          },
+          {
+            "nome": "Brasa do Caos",
+            "desc": "Quando conjura uma magia de fogo de área, você pode gastar 1 ponto de feitiçaria para deixar o chão em lava por 1 minuto em uma área de 10 pés: criaturas que entram ou começam o turno ali sofrem 2d6 de dano de fogo."
+          }
+        ],
+        "6": [
+          {
+            "nome": "Chicote do Caos",
+            "desc": "Ação bônus, 2 pontos de feitiçaria: linha de 30 pés de chamas que causa 3d8 de fogo (Destreza para metade) e puxa as criaturas que falharem 10 pés em sua direção."
+          }
+        ],
+        "14": [
+          {
+            "nome": "Filho da Bruxa",
+            "desc": "Você é imune a fogo. Suas magias de fogo ignoram resistência a fogo e tratam imunidade como resistência."
+          }
+        ],
+        "18": [
+          {
+            "nome": "Tempestade do Caos",
+            "desc": "Uma vez por descanso longo, conjure *Tempestade de Fogo do Caos* (ver magias) como magia de 9º nível sem espaço de magia."
+          }
+        ]
+      },
+      "relacoes": [
+        "ds-div-bruxa-de-izalith",
+        "ds-fac-filhas-do-caos"
+      ],
+      "foundry": {
+        "tipo": "subclass",
+        "classe": "sorcerer"
+      }
+    },
+    {
+      "id": "ds-sub-serpente-primordial",
+      "nome": "Patrono: Serpente Primordial",
+      "nome_original": "Primordial Serpent",
+      "jogo": "DS1",
+      "tags": [
+        "bruxo",
+        "serpente",
+        "manipulação",
+        "destino"
+      ],
+      "resumo": "Um pacto com uma das grandes serpentes que sussurram aos mortos-vivos o que devem fazer com a chama.",
+      "classe_base": "Bruxo",
+      "magias_expandidas": {
+        "3": [
+          "enfeitiçar pessoa",
+          "comando",
+          "sugestão",
+          "detectar pensamentos"
+        ],
+        "5": [
+          "clarividência",
+          "falar com os mortos"
+        ],
+        "7": [
+          "confusão",
+          "localizar criatura"
+        ],
+        "9": [
+          "sonho",
+          "geas"
+        ]
+      },
+      "niveis": {
+        "3": [
+          {
+            "nome": "Sussurro Serpentino",
+            "desc": "Você conhece *amizade* e pode falar telepaticamente com qualquer criatura a 30 pés que entenda um idioma. Tem vantagem em testes de Enganação e Persuasão sobre destino, profecia e propósito."
+          },
+          {
+            "nome": "Escolha de Lado",
+            "desc": "Escolha Luz (Frampt) ou Escuridão (Kaathe). Luz: uma vez por descanso curto, um aliado a 30 pés soma 1d6 a um teste de resistência. Escuridão: uma vez por descanso curto, ao acertar, você rouba 1d6 + mod. de Car PV do alvo (necrótico)."
+          }
+        ],
+        "6": [
+          {
+            "nome": "Corpo Longo",
+            "desc": "Como ação bônus, por 1 minuto, seu alcance aumenta em 10 pés e você pode atravessar espaços de 1 pé de largura. Uma vez por descanso curto."
+          }
+        ],
+        "10": [
+          {
+            "nome": "Sangue Frio",
+            "desc": "Você é imune a veneno e à condição encantado."
+          }
+        ],
+        "14": [
+          {
+            "nome": "Tentação Primordial",
+            "desc": "Uma vez por descanso longo, conjure *dominar monstro* sem espaço de magia. O alvo acredita que a ordem é o próprio destino dele."
+          }
+        ]
+      },
+      "relacoes": [
+        "ds-div-frampt",
+        "ds-div-kaathe"
+      ],
+      "foundry": {
+        "tipo": "subclass",
+        "classe": "warlock"
+      }
+    },
+    {
+      "id": "ds-sub-lua-negra",
+      "nome": "Juramento da Lua Negra",
+      "nome_original": "Oath of the Darkmoon",
+      "jogo": "DS1/DS3",
+      "tags": [
+        "paladino",
+        "vingança",
+        "lua",
+        "punição"
+      ],
+      "resumo": "Paladinos que caçam os que pecaram contra os deuses, guiados por um deus da lua que se finge de sol.",
+      "classe_base": "Paladino",
+      "magias_expandidas": {
+        "3": [
+          "marca do caçador",
+          "raio guia"
+        ],
+        "5": [
+          "passo nebuloso",
+          "ver invisibilidade"
+        ],
+        "9": [
+          "luz do dia",
+          "velocidade"
+        ],
+        "13": [
+          "porta dimensional",
+          "localizar criatura"
+        ],
+        "17": [
+          "vidência",
+          "teletransporte por círculo"
+        ]
+      },
+      "niveis": {
+        "3": [
+          {
+            "nome": "Canalizar Divindade: Marca do Pecador",
+            "desc": "Ação bônus: marque uma criatura a 60 pés por 1 minuto. Você tem vantagem em ataques contra ela e sabe sua direção. Se ela tiver ferido um aliado seu ou um servo dos deuses, seus acertos causam +1d8 radiante."
+          },
+          {
+            "nome": "Arco da Lua",
+            "desc": "Você tem proficiência com arcos longos e pode usar Destruição Divina com ataques à distância."
+          }
+        ],
+        "7": [
+          {
+            "nome": "Aura da Caçada",
+            "desc": "Criaturas hostis a 10 pés (30 no 18º) não podem fazer a ação Desengajar."
+          }
+        ],
+        "15": [
+          {
+            "nome": "Perseguição Implacável",
+            "desc": "Quando a criatura marcada se move para longe de você, você pode usar a reação para se teletransportar até 30 pés para perto dela."
+          }
+        ],
+        "20": [
+          {
+            "nome": "Lâmina do Sol Sombrio",
+            "desc": "Uma vez por descanso longo, por 1 minuto: voo 60 pés, seus ataques causam +2d8 radiante e a criatura marcada não pode se teletransportar nem ficar invisível."
+          }
+        ]
+      },
+      "relacoes": [
+        "ds-fac-lua-negra"
+      ],
+      "foundry": {
+        "tipo": "subclass",
+        "classe": "paladin"
+      }
+    },
+    {
+      "id": "ds-sub-espirito-invasor",
+      "nome": "Espírito Invasor",
+      "nome_original": "Dark Spirit",
+      "jogo": "DS1/DS2/DS3",
+      "tags": [
+        "ladino",
+        "invasão",
+        "emboscada",
+        "orbe vermelho"
+      ],
+      "resumo": "Ladinos que usam um orbe de olho vermelho para atravessar as fronteiras entre mundos e emboscar quem caminha sozinho.",
+      "classe_base": "Ladino",
+      "niveis": {
+        "3": [
+          {
+            "nome": "Orbe do Olho Vermelho",
+            "desc": "Uma vez por descanso longo, você pode passar 1 minuto concentrado para se teletransportar até um ponto que tenha visto nas últimas 24 horas a até 1 km, chegando como uma sombra vermelha (você fica com penumbra e vantagem em Furtividade por 1 minuto)."
+          },
+          {
+            "nome": "Golpe Traiçoeiro",
+            "desc": "Você pode aplicar Ataque Furtivo contra uma criatura que esteja Exposta (regras variantes) mesmo sem vantagem, e seus ataques contra criaturas Expostas causam +1d6."
+          }
+        ],
+        "9": [
+          {
+            "nome": "Disfarce de Aliado",
+            "desc": "Você pode conjurar *disfarçar-se* à vontade, mas só para parecer alguém que o alvo considera aliado. Uma criatura que desconfiar faz Intuição contra sua Enganação."
+          }
+        ],
+        "13": [
+          {
+            "nome": "Roubo de Humanidade",
+            "desc": "Quando reduz uma criatura a 0 PV, você recupera PV iguais a 2 × seu nível de ladino e ganha vantagem no próximo ataque."
+          }
+        ],
+        "17": [
+          {
+            "nome": "Mestre Invasor",
+            "desc": "Você pode usar Orbe do Olho Vermelho uma vez por descanso curto, levar até três aliados e, ao chegar, todos ganham uma rodada surpresa se não forem notados."
+          }
+        ]
+      },
+      "foundry": {
+        "tipo": "subclass",
+        "classe": "rogue"
+      }
+    },
+    {
+      "id": "ds-sub-caminho-esvaziado",
+      "nome": "Caminho do Esvaziado",
+      "nome_original": "Path of the Hollow",
+      "jogo": "DS1/DS2/DS3",
+      "tags": [
+        "bárbaro",
+        "esvaziamento",
+        "loucura",
+        "morte"
+      ],
+      "resumo": "Bárbaros que abraçam o esvaziamento, lutando como cascas furiosas, quase sem medo e quase sem nome.",
+      "classe_base": "Bárbaro",
+      "niveis": {
+        "3": [
+          {
+            "nome": "Fúria Oca",
+            "desc": "Durante a Fúria, você é imune às condições amedrontado e encantado. Se o Mestre usar Esvaziamento, cada nível que você tem soma +1 no dano da Fúria."
+          },
+          {
+            "nome": "Corpo de Casca",
+            "desc": "Você tem resistência a dano necrótico, e magias de cura curam você normalmente mesmo que seja morto-vivo."
+          }
+        ],
+        "6": [
+          {
+            "nome": "Resiliência do Esvaziado",
+            "desc": "Uma vez por descanso longo, quando cairia a 0 PV durante a Fúria, você fica com PV iguais ao seu nível de bárbaro."
+          }
+        ],
+        "10": [
+          {
+            "nome": "Uivo Sem Nome",
+            "desc": "Ação: criaturas a 30 pés fazem teste de Sabedoria ou ficam amedrontadas por 1 minuto (repetem ao fim de cada turno). Uma vez por descanso curto."
+          }
+        ],
+        "14": [
+          {
+            "nome": "Casca Eterna",
+            "desc": "Enquanto em Fúria, você não morre por falhar em testes contra morte; só morre se a Fúria terminar com você a 0 PV. Ao terminar, faça um teste de resistência de Constituição CD 15 ou ganhe 1 nível de Esvaziamento."
+          }
+        ]
+      },
+      "relacoes": [
+        "cm-regras-esvaziamento"
+      ],
+      "foundry": {
+        "tipo": "subclass",
+        "classe": "barbarian"
+      }
+    },
+    {
+      "id": "ds-sub-dominio-morte",
+      "nome": "Domínio do Primeiro dos Mortos",
+      "nome_original": "Gravelord Domain",
+      "jogo": "DS1",
+      "tags": [
+        "clérigo",
+        "morte",
+        "miasma",
+        "nito"
+      ],
+      "resumo": "Clérigos de Nito, o primeiro a achar uma alma de lorde, senhor da morte e do miasma.",
+      "classe_base": "Clérigo",
+      "magias_expandidas": {
+        "3": [
+          "falsa vida",
+          "raio adoecente",
+          "cegueira/surdez",
+          "raio do enfraquecimento"
+        ],
+        "5": [
+          "animar mortos",
+          "falar com os mortos"
+        ],
+        "7": [
+          "malogro",
+          "proteção contra a morte"
+        ],
+        "9": [
+          "névoa mortal",
+          "contágio"
+        ]
+      },
+      "niveis": {
+        "3": [
+          {
+            "nome": "Miasma",
+            "desc": "Você conhece *toque arrepiante* e *poupar os moribundos*. Seus truques de dano necrótico causam +mod. de Sabedoria."
+          },
+          {
+            "nome": "Canalizar Divindade: Espadas do Coveiro",
+            "desc": "Ação: lâminas de osso brotam do chão num raio de 15 pés ao seu redor. Criaturas fazem teste de Destreza: 2d10 + nível de clérigo de necrótico (metade em sucesso); em falha, também ficam envenenadas até o fim do seu próximo turno."
+          }
+        ],
+        "6": [
+          {
+            "nome": "Senhor dos Esqueletos",
+            "desc": "Quando conjura *animar mortos*, você cria um esqueleto extra, e os seus têm PV extras iguais ao seu nível de clérigo."
+          }
+        ],
+        "17": [
+          {
+            "nome": "Primeiro dos Mortos",
+            "desc": "Você é imune a necrótico. Uma vez por descanso longo, quando uma criatura morre a 30 pés, você pode erguê-la como zumbi ou esqueleto sob seu controle por 1 hora, sem espaço de magia."
+          }
+        ]
+      },
+      "relacoes": [
+        "ds-div-nito",
+        "ds-fac-tumulo-nito"
+      ],
+      "foundry": {
+        "tipo": "subclass",
+        "classe": "cleric"
+      }
+    }
+  ]
+}

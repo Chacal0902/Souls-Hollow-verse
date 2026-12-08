@@ -1,0 +1,58 @@
+img: icons/skills/melee/strike-scythe-fire-green.webp
+concede: {3: [mec-carretel-seda]}
+caracteristicas:
+  Foice Larga:
+    id: foice-larga
+    img: icons/skills/melee/strike-scythe-fire-green.webp
+    nota: >-
+      Glaives e foices têm alcance de 10 pés para você. Um ataque pode atingir duas criaturas adjacentes entre si:
+      uma rolagem de ataque, dano rolado em separado (marque os dois alvos antes de rolar).
+  Colheita:
+    id: colheita
+    img: icons/commodities/cloth/thread-spindle-white.webp
+    atividades:
+      - {tipo: utility, nome: Ganhar 1 Seda (acerto), ativacao: nenhuma, consome: ["@seda=-1"], alcance: self}
+      - {tipo: utility, nome: Ganhar 2 Seda (abate), ativacao: nenhuma, consome: ["@seda=-2"], alcance: self}
+  Modo Colheita:
+    id: modo-colheita
+    img: icons/commodities/cloth/thread-spindle-white-grey.webp
+    atividades:
+      - {tipo: utility, nome: Entrar em Colheita, ativacao: nenhuma, condicao: Quando Ata., alcance: self, duracao: {unidade: minuto, valor: 1}, efeitos: [Modo Colheita]}
+      - {tipo: damage, nome: Fio Cortante, ativacao: nenhuma, condicao: "A cada acerto, em outra criatura a 10 pés.", alcance: 10, alvo: {tipo: criatura, qtd: 1}, dano: ["1d6 force"]}
+    efeitos:
+      - {nome: Modo Colheita, duracao: [minuto, 1], desc: "Cada acerto gera 1 Seda extra e solta um fio cortante."}
+  Golpe Descendente:
+    id: golpe-descendente
+    img: icons/skills/movement/arrow-down-pink.webp
+    atividades:
+      - tipo: damage
+        nome: Golpe Descendente (+2d10)
+        ativacao: nenhuma
+        condicao: Ao cair 10+ pés sobre uma criatura (ataque com vantagem).
+        alcance: 5
+        dano: ["2d10"]
+      - tipo: damage
+        nome: Estilhaços (metade, a 5 pés)
+        ativacao: nenhuma
+        alcance: self
+        area: {raio: 5}
+        dano: ["1d10"]
+    nota: As criaturas a 5 pés do alvo sofrem metade do dano total do golpe; ajuste o valor na janela.
+  Ceifa Total:
+    id: ceifa-total
+    img: icons/skills/melee/strike-weapons-orange.webp
+    usos: {max: "1", rec: [sr, lr]}
+    atividades:
+      - tipo: damage
+        nome: Ceifa Total (+3d8 por acerto)
+        ativacao: acao
+        consome: [1, "@seda=4"]
+        alcance: self
+        area: {emanacao: 10}
+        dano: ["3d8 slashing"]
+    nota: Ataque cada criatura no seu alcance; role o dano extra em cada acerto.
+  Ceifador de Almas:
+    id: ceifador-de-almas
+    img: icons/magic/death/skeleton-skull-soul-blue.webp
+    atividades:
+      - {tipo: heal, nome: Colher Alma, ativacao: nenhuma, condicao: "Ao reduzir uma criatura de ND 1+ a 0 PV.", alcance: self, cura: "@classes.fighter.levels"}

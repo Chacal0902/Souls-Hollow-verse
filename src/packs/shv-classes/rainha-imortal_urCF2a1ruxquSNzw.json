@@ -1,0 +1,169 @@
+{
+ "_id": "urCF2a1ruxquSNzw",
+ "name": "Rainha Imortal",
+ "type": "feat",
+ "img": "icons/magic/life/heart-broken-red.webp",
+ "system": {
+  "description": {
+   "value": "<p>Uma vez por descanso longo, quando cairia a 0 PV, você se desfaz em sangue e se reconstitui no início do seu próximo turno a até 30 pés com metade dos PV máximos.</p>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [
+    {
+     "period": "lr",
+     "type": "recoverAll"
+    }
+   ],
+   "max": "1"
+  },
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "level": 18,
+   "items": [],
+   "repeatable": false
+  },
+  "properties": [],
+  "requirements": "Origem: Sangue-Vil",
+  "identifier": "rainha-imortal",
+  "activities": {
+   "gMS7h3ILFAFldjOq": {
+    "type": "heal",
+    "_id": "gMS7h3ILFAFldjOq",
+    "activation": {
+     "type": "special",
+     "value": null,
+     "override": false,
+     "condition": "Quando cairia a 0 PV; você volta no início do próximo turno a até 30 pés."
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": [
+      {
+       "type": "itemUses",
+       "value": "1",
+       "target": "",
+       "scaling": {}
+      }
+     ]
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "self",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 100000,
+    "healing": {
+     "number": null,
+     "denomination": null,
+     "bonus": "",
+     "custom": {
+      "enabled": true,
+      "formula": "floor(@attributes.hp.max/2)"
+     },
+     "types": [
+      "healing"
+     ],
+     "modifiers": [],
+     "scaling": {
+      "number": 1,
+      "mode": "",
+      "formula": ""
+     }
+    },
+    "name": "Reconstituir-se",
+    "img": null,
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {}
+   }
+  },
+  "advancement": {},
+  "enchant": {}
+ },
+ "effects": [],
+ "folder": "zYqM5ywIZc0flNC3",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "bb-sub-hemomante:rainha-imortal"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!urCF2a1ruxquSNzw"
+}

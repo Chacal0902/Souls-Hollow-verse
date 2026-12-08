@@ -1,0 +1,85 @@
+img: icons/creatures/mammals/wolf-shadow-black.webp
+caracteristicas:
+  Salto do Lobo:
+    id: salto-do-lobo
+    img: icons/creatures/abilities/cougar-pounce-stalk-black.webp
+    atividades:
+      - tipo: damage
+        nome: Dano do Salto (+1d8)
+        ativacao: nenhuma
+        condicao: Ao trocar um ataque da ação Ataque por um salto de até 15 pés, com arma pesada ou versátil.
+        alcance: self
+        dano: ["1d8"]
+    nota: O salto não provoca ataques de oportunidade. O dado extra usa o tipo de dano da arma.
+  Pacto do Abismo:
+    id: pacto-do-abismo
+    img: icons/magic/unholy/orb-glowing-purple.webp
+    efeitos:
+      - nome: Pacto do Abismo
+        passivo: true
+        mudancas: [[system.traits.dr.value, necrotic, add]]
+    nota: Imune a amedrontado quando a fonte for uma criatura do Abismo (marque na hora do teste).
+  Mão Sombria:
+    id: mao-sombria
+    img: icons/magic/unholy/hand-claw-fog-green.webp
+    atividades:
+      - tipo: utility
+        nome: Mão Sombria
+        ativacao: reacao
+        condicao: Quando é alvo de uma magia que exige teste de resistência.
+        alcance: self
+        duracao: {unidade: turno, valor: 1}
+        efeitos: [Mão Sombria]
+    efeitos:
+      - nome: Mão Sombria
+        duracao: [turno, 1]
+        mudancas: [[system.rolls.ability.save.mode, 1, add]]
+        desc: Vantagem no teste; em sucesso, sofre só metade do dano que sofreria em sucesso.
+  Giro Abissal:
+    id: giro-abissal
+    img: icons/magic/unholy/beam-ringed-impact-purple.webp
+    usos: {max: "1", rec: [sr, lr]}
+    atividades:
+      - tipo: damage
+        nome: Giro Abissal (+2d8 por acerto)
+        ativacao: acao
+        consome: [1]
+        alcance: self
+        area: {emanacao: 10}
+        alvo: {tipo: criatura}
+        dano: ["2d8 necrotic"]
+    nota: Faça uma rolagem de ataque com a arma contra cada criatura a 10 pés; role este dano extra em cada acerto.
+  Caminhar no Abismo:
+    id: caminhar-no-abismo
+    img: icons/magic/perception/eye-ringed-glow-angry-teal.webp
+    efeitos:
+      - nome: Caminhar no Abismo
+        passivo: true
+        desc: Enxerga normalmente em escuridão mágica; respira e se move no Abismo como em terreno comum.
+    nota: Para a escuridão mágica, dê ao token o modo de visão "Visão no Escuro" ou "Visão Verdadeira" do Foundry.
+  Lenda do Lobo:
+    id: lenda-do-lobo
+    img: icons/creatures/abilities/wolf-howl-moon-purple.webp
+    usos: {max: "1", rec: lr}
+    atividades:
+      - tipo: utility
+        nome: Lenda do Lobo
+        ativacao: bonus
+        consome: [1]
+        alcance: self
+        duracao: {unidade: minuto, valor: 1}
+        efeitos: [Lenda do Lobo]
+      - tipo: heal
+        nome: Acerto Sombrio (5 PV)
+        ativacao: nenhuma
+        alcance: self
+        cura: "5"
+    efeitos:
+      - nome: Lenda do Lobo
+        duracao: [minuto, 1]
+        img: icons/creatures/abilities/wolf-howl-moon-purple.webp
+        mudancas:
+          - [system.rolls.damage.mwak.bonus, "+2d8[necrotic]", add]
+          - [system.rolls.damage.rwak.bonus, "+2d8[necrotic]", add]
+        desc: Cada acerto recupera 5 PV e você pode usar o Salto do Lobo em todos os ataques.
+    nota: O texto não diz o tipo de ação para ativar; o módulo usa ação bônus.

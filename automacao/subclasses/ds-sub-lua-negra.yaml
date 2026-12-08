@@ -1,0 +1,68 @@
+img: icons/magic/nature/symbol-moon-stars-white.webp
+caracteristicas:
+  "Canalizar Divindade: Marca do Pecador":
+    id: marca-do-pecador
+    img: icons/magic/perception/eye-ringed-glow-angry-red.webp
+    atividades:
+      - tipo: utility
+        nome: Marca do Pecador
+        ativacao: bonus
+        consome: ["@cd-paladino"]
+        alcance: 60
+        alvo: {tipo: criatura, qtd: 1}
+        duracao: {unidade: minuto, valor: 1}
+        efeitos: [Pecador Marcado]
+      - tipo: damage
+        nome: Castigo ao Pecador (+1d8)
+        ativacao: nenhuma
+        condicao: A criatura marcada feriu um aliado seu ou um servo dos deuses.
+        alcance: qualquer
+        dano: ["1d8 radiant"]
+    efeitos:
+      - nome: Pecador Marcado
+        duracao: [minuto, 1]
+        img: icons/magic/perception/eye-ringed-glow-angry-red.webp
+        desc: O paladino tem vantagem em ataques contra esta criatura e sabe em que direção ela está.
+  Arco da Lua:
+    id: arco-da-lua
+    img: icons/skills/ranged/arrow-flying-spiral-blue.webp
+    efeitos:
+      - nome: Arco da Lua
+        passivo: true
+        mudancas: [[system.traits.weaponProf.value, longbow, add]]
+    nota: Você pode usar Destruição Divina com ataques à distância.
+  Aura da Caçada:
+    id: aura-da-cacada
+    img: icons/magic/control/debuff-chains-shackles-movement-blue.webp
+    nota: Criaturas hostis a 10 pés (30 no 18º nível) não podem usar a ação Desengajar.
+  Perseguição Implacável:
+    id: perseguicao-implacavel
+    img: icons/magic/movement/trail-streak-impact-blue.webp
+    atividades:
+      - tipo: teleport
+        nome: Perseguir
+        ativacao: reacao
+        condicao: Quando a criatura marcada se afasta de você.
+        alcance: self
+        distancia: 30
+  Lâmina do Sol Sombrio:
+    id: lamina-do-sol-sombrio
+    img: icons/magic/light/beam-rays-magenta-large.webp
+    usos: {max: "1", rec: lr}
+    atividades:
+      - tipo: utility
+        nome: Sol Sombrio
+        ativacao: bonus
+        consome: [1]
+        alcance: self
+        duracao: {unidade: minuto, valor: 1}
+        efeitos: [Sol Sombrio]
+    efeitos:
+      - nome: Sol Sombrio
+        duracao: [minuto, 1]
+        img: icons/magic/light/beam-rays-magenta-large.webp
+        mudancas:
+          - [system.attributes.movement.speeds.fly, 60, upgrade]
+          - [system.rolls.damage.mwak.bonus, "+2d8[radiant]", add]
+          - [system.rolls.damage.rwak.bonus, "+2d8[radiant]", add]
+        desc: A criatura marcada não pode se teletransportar nem ficar invisível.

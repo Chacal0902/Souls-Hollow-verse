@@ -1,0 +1,92 @@
+img: icons/magic/fire/flame-burning-eye.webp
+caracteristicas:
+  Olhos Amarelos:
+    id: olhos-amarelos
+    img: icons/magic/fire/flame-burning-eye.webp
+    efeitos:
+      - nome: Olhos Amarelos
+        passivo: true
+        mudancas: [[system.traits.dr.value, fire, add], [system.traits.dr.value, psychic, add]]
+    nota: >-
+      Ao causar dano de fogo com magia, você pode converter metade em psíquico (divida na janela de dano) e dar
+      Acúmulo de Loucura (1) a um alvo pelo menu do módulo.
+  Contágio Frenético:
+    id: contagio-frenetico
+    img: icons/magic/fire/projectile-smoke-swirl-red.webp
+    atividades:
+      - tipo: utility
+        nome: Ganhar 1 ponto de feitiçaria
+        ativacao: nenhuma
+        condicao: Quando a Loucura dispara numa criatura a 30 pés (uma vez por turno).
+        consome: ["@feiticaria=-1"]
+        alcance: self
+  Chama Que Une:
+    id: chama-que-une
+    img: icons/magic/fire/explosion-fireball-medium-purple-pink.webp
+    atividades:
+      - tipo: utility
+        nome: Chama Que Une (2 pontos)
+        ativacao: nenhuma
+        condicao: Ao conjurar uma magia de fogo de área.
+        consome: ["@feiticaria=2"]
+        alcance: qualquer
+        alvo: {tipo: criatura, especial: criaturas que falharam no teste}
+        duracao: {unidade: rodada, valor: 1}
+        efeitos: [Mente Incendiada]
+    efeitos:
+      - nome: Mente Incendiada
+        duracao: [rodada, 1]
+        img: icons/magic/fire/explosion-fireball-medium-purple-pink.webp
+        mudancas: [[system.abilities.wis.check.roll.mode, -1, add]]
+  Coroa Frenética:
+    id: coroa-frenetica
+    img: icons/magic/control/control-influence-crown-yellow.webp
+    usos: {max: "1", rec: lr}
+    atividades:
+      - tipo: save
+        nome: Coroa Frenética
+        ativacao: bonus
+        consome: [1]
+        alcance: self
+        area: {emanacao: 15}
+        duracao: {unidade: minuto, valor: 1}
+        save: {atr: sab, cd: spellcasting, sucesso: nada}
+        dano: ["3d6 psychic"]
+        efeitos: [Sem Reações (Coroa)]
+      - tipo: save
+        nome: Coroa Frenética (5 pontos)
+        ativacao: bonus
+        consome: ["@feiticaria=5"]
+        alcance: self
+        area: {emanacao: 15}
+        duracao: {unidade: minuto, valor: 1}
+        save: {atr: sab, cd: spellcasting, sucesso: nada}
+        dano: ["3d6 psychic"]
+        efeitos: [Sem Reações (Coroa)]
+    efeitos:
+      - nome: Sem Reações (Coroa)
+        duracao: [rodada, 1]
+        img: icons/magic/control/control-influence-crown-yellow.webp
+        desc: Não pode fazer reações até o início do próprio turno.
+    nota: Use a mesma atividade a cada criatura que começar o turno na área (o primeiro uso gasta o recurso; repita pelo cartão no chat).
+  Senhor da Chama Frenética:
+    id: senhor-chama-frenetica
+    img: icons/magic/fire/elemental-fire-flying.webp
+    usos: {max: "1", rec: lr}
+    atividades:
+      - tipo: utility
+        nome: Farol de Caos
+        ativacao: acao
+        consome: [1]
+        alcance: self
+        duracao: {unidade: minuto, valor: 1}
+        efeitos: [Farol de Caos]
+    efeitos:
+      - nome: Farol de Caos
+        duracao: [minuto, 1]
+        img: icons/magic/fire/elemental-fire-flying.webp
+        mudancas:
+          - [system.traits.di.value, fire, add]
+          - [system.traits.di.value, psychic, add]
+          - [system.attributes.movement.speeds.fly, 30, upgrade]
+    nota: Suas magias de fogo ignoram resistência enquanto durar. Ao terminar, aplique 2 níveis de exaustão.

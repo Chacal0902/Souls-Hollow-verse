@@ -1,0 +1,91 @@
+img: icons/skills/melee/strike-sword-gray.webp
+caracteristicas:
+  Carregar o Ferrão:
+    id: folego
+    img: icons/skills/melee/hand-grip-sword-orange.webp
+    usos: {max: "@prof", rec: [sr, lr]}
+    atividades:
+      - tipo: utility
+        nome: Carregar (movimento)
+        ativacao: nenhuma
+        condicao: Gaste todo o seu deslocamento do turno.
+        alcance: self
+        efeitos: [Ferrão Carregado]
+      - tipo: utility
+        nome: Carregar (ação bônus, Golpe Rápido)
+        ativacao: bonus
+        alcance: self
+        efeitos: [Ferrão Carregado]
+        visibilidade: 10
+      - tipo: utility
+        nome: Recuperar 1 Fôlego
+        ativacao: nenhuma
+        condicao: Ao rolar iniciativa ou acertar um crítico (Fôlego Firme, 7º).
+        consome: [-1]
+        alcance: self
+        visibilidade: 7
+    efeitos:
+      - nome: Ferrão Carregado
+        img: icons/skills/melee/hand-grip-sword-orange.webp
+        desc: A próxima Arte do Ferrão não gasta Fôlego (desmarque o consumo ao usá-la).
+    nota: Os usos deste item são o Fôlego, gasto pelas Artes do Ferrão.
+  Artes do Ferrão:
+    id: artes-do-ferrao
+    img: icons/skills/melee/strike-sword-gray.webp
+    escalas: []
+    atividades:
+      - tipo: utility
+        nome: Golpe Ciclone
+        ativacao: acao
+        consome: ["@folego"]
+        alcance: self
+        area: {emanacao: 5}
+        alvo: {tipo: criatura}
+        img: icons/magic/air/wind-swirl-gray-blue.webp
+      - tipo: damage
+        nome: Golpe Rasgante (+2d8)
+        ativacao: acao
+        consome: ["@folego"]
+        alcance: 20
+        alvo: {tipo: criatura, qtd: 1}
+        dano: ["2d8"]
+        img: icons/skills/movement/figure-running-gray.webp
+      - tipo: damage
+        nome: Grande Golpe (+3d8)
+        ativacao: acao
+        consome: ["@folego"]
+        alcance: 5
+        alvo: {tipo: criatura, qtd: 1}
+        dano: ["3d8"]
+        efeitos: [Vantagem do Grande Golpe]
+        img: icons/skills/melee/strike-flail-destructive-yellow.webp
+      - tipo: damage
+        nome: Grande Mestre (+2d8 extras)
+        ativacao: nenhuma
+        alcance: self
+        dano: ["2d8"]
+        visibilidade: 18
+    efeitos:
+      - nome: Vantagem do Grande Golpe
+        duracao: [turno, 1]
+        mudancas: [[system.rolls.attack.mwak.mode, 1, add]]
+    nota: >-
+      Golpe Ciclone: um ataque contra cada criatura a 5 pés (10 pés no 18º); acertos empurram 5 pés. Golpe
+      Rasgante: mova até 20 pés em linha reta e ataque no fim. Grande Golpe: ataque com vantagem que também remove 1
+      de Postura. Os dados extras usam o tipo de dano da arma.
+  Fôlego Firme:
+    id: folego-firme
+    img: icons/magic/air/air-burst-spiral-blue-gray.webp
+    nota: Use "Recuperar 1 Fôlego" (no item Carregar o Ferrão) quando rolar iniciativa e quando acertar um crítico.
+  Golpe Rápido:
+    id: golpe-rapido
+    img: icons/skills/movement/arrow-upward-blue.webp
+    nota: A atividade "Carregar (ação bônus)" aparece no item Carregar o Ferrão a partir do 10º nível.
+  Mestre de Três Escolas:
+    id: mestre-de-tres-escolas
+    img: icons/skills/melee/weapons-crossed-swords-white-blue.webp
+    nota: Uma vez por turno, emende outra Arte diferente na mesma ação, gastando 1 Fôlego.
+  Grande Mestre:
+    id: grande-mestre
+    img: icons/skills/melee/sword-winged-holy-orange.webp
+    nota: Use "Grande Mestre (+2d8 extras)" junto de cada Arte. O Golpe Ciclone passa a atingir criaturas a 10 pés.

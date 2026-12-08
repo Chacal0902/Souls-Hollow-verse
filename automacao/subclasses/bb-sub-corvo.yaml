@@ -1,0 +1,56 @@
+img: icons/creatures/birds/corvid-flying-wings-purple.webp
+caracteristicas:
+  Lâminas do Corvo:
+    id: laminas-do-corvo
+    img: icons/skills/melee/weapons-crossed-daggers-orange.webp
+    atividades:
+      - tipo: utility
+        nome: Acertou as duas
+        ativacao: nenhuma
+        condicao: Ao acertar os dois ataques de duas armas leves no mesmo alvo.
+        alcance: qualquer
+        alvo: {tipo: criatura, qtd: 1}
+        acumulo: {tipo: sangramento, valor: 1}
+    nota: Você soma o modificador de atributo ao dano da mão secundária (ajuste a arma ou use o estilo de combate).
+  Faro de Sangue:
+    id: faro-de-sangue
+    img: icons/skills/wounds/blood-cells-vessel-red.webp
+    nota: Você sabe se uma criatura a 30 pés matou alguém nas últimas 24 horas e se está embriagada de sangue.
+  Passo de Penas:
+    id: passo-de-penas
+    img: icons/commodities/materials/feather-black-blue.webp
+    atividades:
+      - tipo: teleport
+        nome: Passo de Penas
+        ativacao: nenhuma
+        condicao: Ao usar a ação Desengajar.
+        alcance: self
+        distancia: 15
+    nota: A primeira criatura que atacar o espaço deixado tem desvantagem no próximo ataque.
+  Sentença:
+    id: sentenca
+    img: icons/creatures/birds/corvid-call-sound-glowing.webp
+    atividades:
+      - tipo: damage
+        nome: Sentença (+2d6)
+        ativacao: nenhuma
+        condicao: Ataque Furtivo contra quem matou alguém nas últimas 24 horas.
+        alcance: qualquer
+        dano: ["2d6"]
+  Último Corvo:
+    id: ultimo-corvo
+    img: icons/creatures/birds/corvid-flying-wings-purple.webp
+    usos: {max: "1", rec: lr}
+    atividades:
+      - tipo: utility
+        nome: Último Corvo
+        ativacao: bonus
+        consome: [1]
+        alcance: self
+        duracao: {unidade: minuto, valor: 1}
+        efeitos: [Último Corvo]
+    efeitos:
+      - nome: Último Corvo
+        duracao: [minuto, 1]
+        desc: Ataque Furtivo uma vez em cada turno de outra criatura, não só no seu.
+    nota: O texto não diz o tipo de ação; o módulo usa ação bônus.

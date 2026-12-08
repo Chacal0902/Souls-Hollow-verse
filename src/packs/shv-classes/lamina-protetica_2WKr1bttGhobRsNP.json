@@ -1,0 +1,152 @@
+{
+ "_id": "2WKr1bttGhobRsNP",
+ "name": "Lâmina Protética",
+ "type": "feat",
+ "img": "icons/skills/melee/maneuver-sword-katana-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p>Você pode usar uma espada longa ou cimitarra como arma de monge e usar Destreza com ela. Quando faz a ação Ataque com ela, pode gastar 1 ponto de foco/ki para fazer um ataque extra como parte da mesma ação.</p><section class=\"secret\" id=\"secret-aK8AEAZBgRiVNr0L\"><p><strong>Nota do Foundry</strong></p><p>Espada longa e cimitarra contam como armas de monge para você e usam Destreza.</p></section>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [],
+   "max": ""
+  },
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "level": 3,
+   "items": [],
+   "repeatable": false
+  },
+  "properties": [],
+  "requirements": "Caminho da Valquíria Escarlate",
+  "identifier": "lamina-protetica",
+  "activities": {
+   "ZeqDi98gg2f27P7u": {
+    "type": "utility",
+    "name": "Ataque Extra (1 Foco)",
+    "_id": "ZeqDi98gg2f27P7u",
+    "activation": {
+     "type": "",
+     "value": null,
+     "override": false,
+     "condition": "Como parte da ação Ataque com a espada longa ou cimitarra."
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": [
+      {
+       "type": "itemUses",
+       "value": "@monks-focus",
+       "target": "",
+       "scaling": {}
+      }
+     ]
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "self",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 100000,
+    "roll": {
+     "prompt": false,
+     "visible": false,
+     "name": "",
+     "formula": ""
+    },
+    "img": null,
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {}
+   }
+  },
+  "advancement": {},
+  "enchant": {}
+ },
+ "effects": [],
+ "folder": "Y0iOiCNObx5TSQTO",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "er-sub-valquiria-escarlate:lamina-protetica"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!2WKr1bttGhobRsNP"
+}

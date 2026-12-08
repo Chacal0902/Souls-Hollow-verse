@@ -1,0 +1,165 @@
+{
+ "_id": "I9BapWotU4QQH2P5",
+ "name": "Maldição Partilhada",
+ "type": "feat",
+ "img": "icons/magic/control/voodoo-doll-pain-damage-green.webp",
+ "system": {
+  "description": {
+   "value": "<p>Quando sofre dano necrótico ou veneno, pode usar a reação para transferir metade a uma criatura que você acertou neste ou no turno anterior.</p><section class=\"secret\" id=\"secret-zZuMipSvPPLRSFDF\"><p><strong>Nota do Foundry</strong></p><p>Transfira metade do dano sofrido; ajuste o valor (e o tipo) na janela e cure-se da mesma metade.</p></section>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [],
+   "max": ""
+  },
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "level": 10,
+   "items": [],
+   "repeatable": false
+  },
+  "properties": [],
+  "requirements": "Brasão da Bruxa",
+  "identifier": "maldicao-partilhada",
+  "activities": {
+   "AfQcm8n4N7AZGrUH": {
+    "type": "damage",
+    "name": "Partilhar a Maldição",
+    "_id": "AfQcm8n4N7AZGrUH",
+    "sort": 100000,
+    "activation": {
+     "type": "reaction",
+     "value": null,
+     "override": false,
+     "condition": "Ao sofrer dano necrótico ou de veneno; alvo atingido por você neste turno ou no anterior."
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": []
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [],
+    "range": {
+     "override": false,
+     "units": "any",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "1",
+      "type": "creature",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "damage": {
+     "critical": {
+      "allow": false,
+      "bonus": ""
+     },
+     "parts": [
+      {
+       "number": null,
+       "denomination": null,
+       "bonus": "",
+       "custom": {
+        "enabled": true,
+        "formula": "1"
+       },
+       "types": [
+        "necrotic"
+       ],
+       "modifiers": [],
+       "scaling": {
+        "number": 1,
+        "mode": "",
+        "formula": ""
+       }
+      }
+     ]
+    },
+    "img": null,
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {}
+   }
+  },
+  "advancement": {},
+  "enchant": {}
+ },
+ "effects": [],
+ "folder": "sUViCX42NDlDnvv3",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "hk-sub-brasao-bruxa:maldicao-partilhada"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!I9BapWotU4QQH2P5"
+}

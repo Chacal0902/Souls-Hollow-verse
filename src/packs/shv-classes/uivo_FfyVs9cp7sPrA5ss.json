@@ -1,0 +1,253 @@
+{
+ "_id": "FfyVs9cp7sPrA5ss",
+ "name": "Uivo",
+ "type": "feat",
+ "img": "icons/creatures/abilities/wolf-howl-moon-white.webp",
+ "system": {
+  "description": {
+   "value": "<p>Ação bônus: aliados a 30 pés ganham +1d4 em ataques até o fim do próximo turno. Usos = bônus de proficiência por descanso longo.</p>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [
+    {
+     "period": "lr",
+     "type": "recoverAll"
+    }
+   ],
+   "max": "@prof"
+  },
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "level": 10,
+   "items": [],
+   "repeatable": false
+  },
+  "properties": [],
+  "requirements": "Brasão da Fera",
+  "identifier": "uivo-fera",
+  "activities": {
+   "ykVmQwHzeyPjw0oO": {
+    "type": "utility",
+    "name": "Uivo",
+    "_id": "ykVmQwHzeyPjw0oO",
+    "activation": {
+     "type": "bonus",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": [
+      {
+       "type": "itemUses",
+       "value": "1",
+       "target": "",
+       "scaling": {}
+      }
+     ]
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [
+     {
+      "_id": "DtFGsxVsdwsoINan"
+     }
+    ],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "radius",
+      "stationary": false,
+      "size": "30",
+      "count": "1",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "ally",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 100000,
+    "roll": {
+     "prompt": false,
+     "visible": false,
+     "name": "",
+     "formula": ""
+    },
+    "img": null,
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {}
+   }
+  },
+  "advancement": {},
+  "enchant": {}
+ },
+ "effects": [
+  {
+   "_id": "DtFGsxVsdwsoINan",
+   "name": "Uivo da Fera",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.rolls.attack.mwak.bonus",
+      "value": "+1d4",
+      "type": "add",
+      "phase": "initial",
+      "priority": null,
+      "_id": "dnbL2JlyCrtSDyUz",
+      "conditions": "{}",
+      "replacement": ""
+     },
+     {
+      "key": "system.rolls.attack.rwak.bonus",
+      "value": "+1d4",
+      "type": "add",
+      "phase": "initial",
+      "priority": null,
+      "_id": "ggxGYIvWQrnY1Em0",
+      "conditions": "{}",
+      "replacement": ""
+     },
+     {
+      "key": "system.rolls.attack.msak.bonus",
+      "value": "+1d4",
+      "type": "add",
+      "phase": "initial",
+      "priority": null,
+      "_id": "B1SN6ZCx0kh8Mamx",
+      "conditions": "{}",
+      "replacement": ""
+     },
+     {
+      "key": "system.rolls.attack.rsak.bonus",
+      "value": "+1d4",
+      "type": "add",
+      "phase": "initial",
+      "priority": null,
+      "_id": "soXIfNfqYhxNYgMR",
+      "conditions": "{}",
+      "replacement": ""
+     }
+    ],
+    "rider": {
+     "statuses": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": false
+   },
+   "disabled": false,
+   "transfer": false,
+   "duration": {
+    "value": 1,
+    "units": "rounds",
+    "expiry": "turnStart",
+    "expired": false
+   },
+   "description": "",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!FfyVs9cp7sPrA5ss.DtFGsxVsdwsoINan"
+  }
+ ],
+ "folder": "y9jIP7E6bwOjvoy5",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "hk-sub-brasao-fera:uivo"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!FfyVs9cp7sPrA5ss"
+}

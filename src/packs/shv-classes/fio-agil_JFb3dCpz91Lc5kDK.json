@@ -1,0 +1,158 @@
+{
+ "_id": "JFb3dCpz91Lc5kDK",
+ "name": "Fio Ágil",
+ "type": "feat",
+ "img": "icons/commodities/cloth/thread-spindle-white-grey.webp",
+ "system": {
+  "description": {
+   "value": "<p>Você ganha o carretel de Seda (regras variantes). Gastar 1 Seda substitui 1 ponto de foco/ki uma vez por turno.</p><section class=\"secret\" id=\"secret-hk4xLXRLNNgKbZzx\"><p><strong>Nota do Foundry</strong></p><p>Gaste 1 Seda e devolva 1 ponto de Foco logo antes de usar a habilidade de monge.</p></section>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [],
+   "max": ""
+  },
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "level": 3,
+   "items": [],
+   "repeatable": false
+  },
+  "properties": [],
+  "requirements": "Brasão do Andarilho",
+  "identifier": "fio-agil",
+  "activities": {
+   "3lfcSSOSH8R3dVRa": {
+    "type": "utility",
+    "name": "Seda no lugar de Foco",
+    "_id": "3lfcSSOSH8R3dVRa",
+    "activation": {
+     "type": "",
+     "value": null,
+     "override": false,
+     "condition": "Uma vez por turno."
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": [
+      {
+       "type": "itemUses",
+       "value": "@seda",
+       "target": "",
+       "scaling": {}
+      },
+      {
+       "type": "itemUses",
+       "value": "@foco=-1",
+       "target": "",
+       "scaling": {}
+      }
+     ]
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "self",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 100000,
+    "roll": {
+     "prompt": false,
+     "visible": false,
+     "name": "",
+     "formula": ""
+    },
+    "img": null,
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {}
+   }
+  },
+  "advancement": {},
+  "enchant": {}
+ },
+ "effects": [],
+ "folder": "m96wIOyQRX7UxCgW",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "hk-sub-brasao-andarilho:fio-agil"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!JFb3dCpz91Lc5kDK"
+}

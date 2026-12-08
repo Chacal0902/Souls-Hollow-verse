@@ -1,0 +1,48 @@
+img: icons/magic/control/sleep-bubble-purple.webp
+caracteristicas:
+  Ferrão dos Sonhos:
+    id: ferrao-dos-sonhos
+    img: icons/magic/control/sleep-bubble-purple.webp
+    atividades:
+      - tipo: utility
+        nome: Entrar no Sonho
+        ativacao: acao
+        alcance: toque
+        alvo: {tipo: criatura, qtd: 1, especial: adormecida, inconsciente ou morta há até 1 dia}
+        duracao: {unidade: minuto, valor: 1}
+    nota: Funciona como a magia sonho, sem limite de distância, por 1 minuto.
+  "Canalizar Divindade: Essência":
+    id: essencia
+    img: icons/magic/light/orbs-firefly-hand-yellow.webp
+    atividades:
+      - tipo: heal
+        nome: Colher Essência
+        ativacao: acao
+        consome: ["@cd-clerigo"]
+        alcance: self
+        area: {emanacao: 30}
+        alvo: {tipo: aliado}
+        cura: "2d6 + @classes.cleric.levels"
+        temporario: true
+        efeitos: [Clareza do Sonho]
+    efeitos:
+      - nome: Clareza do Sonho
+        mudancas: [[system.abilities.wis.check.roll.mode, 1, add], [system.abilities.wis.save.roll.mode, 1, add]]
+        desc: Vantagem no próximo teste de Sabedoria (apague depois de usar).
+  Portal de Sonho:
+    id: portal-de-sonho
+    img: icons/environment/wilderness/portal.webp
+    usos: {max: "1", rec: lr}
+    atividades:
+      - {tipo: utility, nome: Criar Portal, ativacao: acao, consome: [1], alcance: self}
+      - {tipo: teleport, nome: Atravessar o Portal, ativacao: acao, alcance: self, alvo: {tipo: aliado, qtd: 5}, distancia: 5280}
+    nota: O teletransporte leva você e até cinco aliados ao portal, de qualquer lugar no mesmo plano.
+  Despertar o Ferrão:
+    id: despertar-o-ferrao
+    img: icons/magic/perception/orb-crystal-ball-scrying.webp
+    usos: {max: "1", rec: lr}
+    atividades:
+      - {tipo: utility, nome: Batalha no Sonho, ativacao: acao, consome: [1], alcance: toque, efeitos: [Atordoado pelo Despertar]}
+    efeitos:
+      - {nome: Atordoado pelo Despertar, status: [stunned], duracao: [minuto, 1]}
+    nota: O Mestre cria a versão sonho da criatura; se o grupo vencer, aplique o atordoamento à criatura real.

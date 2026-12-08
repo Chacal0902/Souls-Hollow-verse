@@ -1,0 +1,423 @@
+{
+ "_id": "lAYleA3w89iD7G6p",
+ "name": "Grande Runa",
+ "type": "equipment",
+ "img": "icons/magic/symbols/runes-carved-stone-yellow.webp",
+ "system": {
+  "activities": {},
+  "uses": {
+   "spent": 0,
+   "recovery": [],
+   "max": ""
+  },
+  "description": {
+   "value": "<p><em>Item maravilhoso, artefato (requer sintonia)</em></p><blockquote class=\"shv-epigrafe\"><p><em>Fragmento do Anel Prístino que um semideus carregava.</em></p></blockquote><p>Precisa ser restaurada numa Torre Divina. Ativa com um Arco Rúnico (consumível) até a próxima morte. Exemplos: Godrick (+1 em todos os atributos); Radahn (+10% PV e +2 CA); Morgott (+25% PV máximos); Rykard (cura 2d8 ao derrotar inimigos); Mohg (invocados ganham +2 em ataques); Malenia (Sede de Vida: cura 1d6 por acerto).</p><p class=\"shv-fonte\"><small>Original: Great Rune · Jogo: ER</small></p><section class=\"secret\" id=\"secret-pGZJBzKWWQWx0bfC\"><p><strong>Nota do Foundry</strong></p><p>Ligue o efeito da runa ativa com o Arco Rúnico; desligue ao morrer.</p></section>",
+   "chat": ""
+  },
+  "identifier": "grande-runa",
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "identified": true,
+  "unidentified": {
+   "description": ""
+  },
+  "container": null,
+  "quantity": 1,
+  "weight": {
+   "value": 0,
+   "units": "lb"
+  },
+  "price": {
+   "value": 0,
+   "denomination": "gp"
+  },
+  "rarity": "artifact",
+  "attunement": "required",
+  "attuned": false,
+  "equipped": false,
+  "armor": {
+   "value": null,
+   "magicalBonus": null,
+   "dex": null
+  },
+  "cover": null,
+  "crewed": false,
+  "hp": {
+   "value": null,
+   "max": null,
+   "dt": null,
+   "conditions": ""
+  },
+  "type": {
+   "value": "wondrous",
+   "baseItem": ""
+  },
+  "properties": [
+   "mgc"
+  ],
+  "strength": null,
+  "proficient": null
+ },
+ "effects": [
+  {
+   "_id": "PxnIOjuZCEnIzqak",
+   "name": "Runa de Godrick",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "system": {
+    "changes": [],
+    "rider": {
+     "statuses": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": false
+   },
+   "disabled": true,
+   "transfer": true,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "+1 em todos os atributos (ajuste na ficha).",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!lAYleA3w89iD7G6p.PxnIOjuZCEnIzqak"
+  },
+  {
+   "_id": "GPzPV4qTANpYLVb2",
+   "name": "Runa de Radahn",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.attributes.ac.bonus",
+      "value": "+2",
+      "type": "add",
+      "phase": "initial",
+      "priority": null,
+      "_id": "mlsXxc8JSHHomLLk",
+      "conditions": "{}",
+      "replacement": ""
+     },
+     {
+      "key": "system.attributes.hp.bonuses.overall",
+      "value": "floor(@attributes.hp.max / 10)",
+      "type": "add",
+      "phase": "initial",
+      "priority": null,
+      "_id": "PBn5LfKqCCsaYQtw",
+      "conditions": "{}",
+      "replacement": ""
+     }
+    ],
+    "rider": {
+     "statuses": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": false
+   },
+   "disabled": true,
+   "transfer": true,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!lAYleA3w89iD7G6p.GPzPV4qTANpYLVb2"
+  },
+  {
+   "_id": "Sn6pTVpJJjYhcPwc",
+   "name": "Runa de Morgott",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.attributes.hp.bonuses.overall",
+      "value": "floor(@attributes.hp.max / 4)",
+      "type": "add",
+      "phase": "initial",
+      "priority": null,
+      "_id": "DcjOimyn0qNw3Vrh",
+      "conditions": "{}",
+      "replacement": ""
+     }
+    ],
+    "rider": {
+     "statuses": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": false
+   },
+   "disabled": true,
+   "transfer": true,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!lAYleA3w89iD7G6p.Sn6pTVpJJjYhcPwc"
+  },
+  {
+   "_id": "aa0DOgxoltXUBvyJ",
+   "name": "Runa de Rykard",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "system": {
+    "changes": [],
+    "rider": {
+     "statuses": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": false
+   },
+   "disabled": true,
+   "transfer": true,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "Cura 2d8 ao derrotar inimigos.",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!lAYleA3w89iD7G6p.aa0DOgxoltXUBvyJ"
+  },
+  {
+   "_id": "rJAzlr4lsV5ljz5Q",
+   "name": "Runa de Mohg",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "system": {
+    "changes": [],
+    "rider": {
+     "statuses": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": false
+   },
+   "disabled": true,
+   "transfer": true,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "Invocados ganham +2 em ataques.",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!lAYleA3w89iD7G6p.rJAzlr4lsV5ljz5Q"
+  },
+  {
+   "_id": "9E7qUu1rAZ7fM8Sf",
+   "name": "Runa de Malenia",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "system": {
+    "changes": [],
+    "rider": {
+     "statuses": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": false
+   },
+   "disabled": true,
+   "transfer": true,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "Sede de Vida: cura 1d6 por acerto.",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!lAYleA3w89iD7G6p.9E7qUu1rAZ7fM8Sf"
+  }
+ ],
+ "folder": "scOZB5Hfrv4p2TKP",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "er-item-grande-runa"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!lAYleA3w89iD7G6p"
+}

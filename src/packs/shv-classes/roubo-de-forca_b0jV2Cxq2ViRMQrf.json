@@ -1,0 +1,308 @@
+{
+ "_id": "b0jV2Cxq2ViRMQrf",
+ "name": "Roubo de Força",
+ "type": "feat",
+ "img": "icons/magic/control/buff-strength-muscle-damage-orange.webp",
+ "system": {
+  "description": {
+   "value": "<p>Ao enxertar um membro de uma criatura com uma característica especial (resistência a um tipo de dano, deslocamento de escalada ou natação, ou visão no escuro), escolha uma delas: você a ganha enquanto o enxerto durar.</p><section class=\"secret\" id=\"secret-vPncfWRUoIq46Wnf\"><p><strong>Nota do Foundry</strong></p><p>Ligue o efeito que corresponde à característica roubada (um por enxerto) e ajuste o valor se precisar.</p></section>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [],
+   "max": ""
+  },
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "level": 6,
+   "items": [],
+   "repeatable": false
+  },
+  "properties": [],
+  "requirements": "Caminho do Enxerto",
+  "identifier": "roubo-de-forca",
+  "activities": {},
+  "advancement": {},
+  "enchant": {}
+ },
+ "effects": [
+  {
+   "_id": "DqwjvCdbAQhAMiLV",
+   "name": "Enxerto: resistência",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.traits.dr.value",
+      "value": "fire",
+      "type": "add",
+      "phase": "initial",
+      "priority": null,
+      "_id": "oAUo5Hit37TnFibp",
+      "conditions": "{}",
+      "replacement": ""
+     }
+    ],
+    "rider": {
+     "statuses": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": false
+   },
+   "disabled": true,
+   "transfer": true,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "Troque o tipo de dano para o do membro enxertado.",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!b0jV2Cxq2ViRMQrf.DqwjvCdbAQhAMiLV"
+  },
+  {
+   "_id": "t83ZgM21acfDrqga",
+   "name": "Enxerto: escalada",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.attributes.movement.speeds.climb",
+      "value": "@attributes.movement.walk",
+      "type": "upgrade",
+      "phase": "initial",
+      "priority": null,
+      "_id": "wg9PNYNIJIbf1VxA",
+      "conditions": "{}",
+      "replacement": ""
+     }
+    ],
+    "rider": {
+     "statuses": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": false
+   },
+   "disabled": true,
+   "transfer": true,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!b0jV2Cxq2ViRMQrf.t83ZgM21acfDrqga"
+  },
+  {
+   "_id": "VRzLq36Sk7pWoiRT",
+   "name": "Enxerto: natação",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.attributes.movement.speeds.swim",
+      "value": "@attributes.movement.walk",
+      "type": "upgrade",
+      "phase": "initial",
+      "priority": null,
+      "_id": "b8pVS8927IJ9gDEA",
+      "conditions": "{}",
+      "replacement": ""
+     }
+    ],
+    "rider": {
+     "statuses": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": false
+   },
+   "disabled": true,
+   "transfer": true,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!b0jV2Cxq2ViRMQrf.VRzLq36Sk7pWoiRT"
+  },
+  {
+   "_id": "7JRkHsewXCJDrHU7",
+   "name": "Enxerto: visão no escuro",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.attributes.senses.ranges.darkvision",
+      "value": 60,
+      "type": "upgrade",
+      "phase": "initial",
+      "priority": null,
+      "_id": "A4qrJovm6gvlvNAy",
+      "conditions": "{}",
+      "replacement": ""
+     }
+    ],
+    "rider": {
+     "statuses": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": false
+   },
+   "disabled": true,
+   "transfer": true,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!b0jV2Cxq2ViRMQrf.7JRkHsewXCJDrHU7"
+  }
+ ],
+ "folder": "QGidchVqDrlp8scL",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "er-sub-enxerto:roubo-de-forca"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!b0jV2Cxq2ViRMQrf"
+}

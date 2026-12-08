@@ -1,0 +1,167 @@
+{
+ "_id": "ZwF3TUjIroYFn6op",
+ "name": "Montaria Dourada",
+ "type": "feat",
+ "img": "icons/environment/creatures/horse-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>Você conhece <em>encontrar montaria</em> e pode conjurá-la sem espaço de magia uma vez por descanso longo; a montaria é um cavalo espectral dourado que pode andar sobre o ar por 1 rodada a cada vez que você usa Destruição Divina montado.</p><section class=\"secret\" id=\"secret-SZYlSvYX8St4PDC9\"><p><strong>Nota do Foundry</strong></p><p>Você também conhece a magia e pode conjurá-la com espaço normalmente. Montado, cada Destruição Divina deixa a montaria andar no ar por 1 rodada.</p></section>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [
+    {
+     "period": "lr",
+     "type": "recoverAll"
+    }
+   ],
+   "max": "1"
+  },
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "level": 3,
+   "items": [],
+   "repeatable": false
+  },
+  "properties": [],
+  "requirements": "Juramento da Árvore Áurea",
+  "identifier": "montaria-dourada",
+  "activities": {
+   "bU1xmqsTA9N48fcn": {
+    "type": "cast",
+    "spell": {
+     "uuid": "Compendium.dnd5e.spells24.Item.phbsplFindSteed0",
+     "challenge": {
+      "override": false,
+      "attack": null,
+      "save": null
+     },
+     "properties": [
+      "vocal",
+      "somatic",
+      "material"
+     ],
+     "spellbook": true,
+     "ability": "",
+     "level": null
+    },
+    "_id": "bU1xmqsTA9N48fcn",
+    "img": null,
+    "sort": 100000,
+    "activation": {
+     "type": "action",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "behaviors": [],
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": false,
+     "targets": [
+      {
+       "type": "itemUses",
+       "value": "1",
+       "target": "",
+       "scaling": {}
+      }
+     ]
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "flags": {},
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "self",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "name": "Encontrar Montaria",
+    "effects": []
+   }
+  },
+  "advancement": {},
+  "enchant": {}
+ },
+ "effects": [],
+ "folder": "MM3pZsMgqmayWiSH",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "er-sub-cavaleiro-arvore:montaria-dourada"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!ZwF3TUjIroYFn6op"
+}

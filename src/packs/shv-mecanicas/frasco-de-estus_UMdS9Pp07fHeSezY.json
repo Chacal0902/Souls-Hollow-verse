@@ -1,0 +1,177 @@
+{
+ "_id": "UMdS9Pp07fHeSezY",
+ "name": "Frasco de Estus",
+ "type": "consumable",
+ "img": "icons/consumables/potions/potion-bottle-corked-fancy-orange.webp",
+ "system": {
+  "description": {
+   "value": "<p>Ação bônus: recupera 2d8 + mod. de Constituição PV. Cargas: 3 (5 no 5º nível, 7 no 11º, 9 no 17º). Recarrega no descanso longo num ponto de descanso. Fragmentos de Estus dão +1 carga; Ossos Undead dão +1d8 de cura.</p>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "quantity": 1,
+  "weight": {
+   "value": 0.5,
+   "units": "lb"
+  },
+  "price": {
+   "value": 0,
+   "denomination": "gp"
+  },
+  "rarity": "common",
+  "identified": true,
+  "type": {
+   "value": "potion",
+   "subtype": ""
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [
+    {
+     "period": "lr",
+     "type": "recoverAll"
+    }
+   ],
+   "max": "min(9, 3 + 2 * floor((@details.level + 1) / 6))",
+   "autoDestroy": false
+  },
+  "properties": [],
+  "activities": {
+   "LCUicniH772k0ACW": {
+    "type": "heal",
+    "_id": "LCUicniH772k0ACW",
+    "activation": {
+     "type": "bonus",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": [
+      {
+       "type": "itemUses",
+       "value": "1",
+       "target": "",
+       "scaling": {}
+      }
+     ]
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "self",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 100000,
+    "healing": {
+     "number": 2,
+     "denomination": 8,
+     "bonus": "@abilities.con.mod",
+     "custom": {
+      "enabled": false,
+      "formula": ""
+     },
+     "types": [
+      "healing"
+     ],
+     "modifiers": [],
+     "scaling": {
+      "number": 1,
+      "mode": "",
+      "formula": ""
+     }
+    },
+    "name": "Beber",
+    "img": null,
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {}
+   }
+  },
+  "identifier": "frasco-estus",
+  "attunement": "",
+  "equipped": false,
+  "container": null,
+  "magicalBonus": null
+ },
+ "effects": [],
+ "folder": "0cHyLbTtwqdLi3P0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "mec-frasco-estus"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!UMdS9Pp07fHeSezY"
+}

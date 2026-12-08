@@ -1,0 +1,376 @@
+# Automação dos itens do database.
+# base: arma/escudo do SRD 5.2 copiada como ponto de partida (dano, propriedades, maestria).
+# tipo: ring | wondrous | trinket | shield | consumable | loot (para itens que não são armas).
+# bonus: bônus mágico. atividades/efeitos como em automacao/LEIAME.md; efeitos "passivo" valem equipado.
+# formas: atividades extras para armas de truque (a forma 1 é o ataque normal da arma).
+
+bb-item-frasco-sangue:
+  tipo: consumable
+  subtipo: potion
+  quantidade: 5
+  img: icons/consumables/potions/potion-tube-corked-red.webp
+  usos: {max: "1"}
+  destroi: true
+  atividades:
+    - {tipo: heal, nome: Injetar, ativacao: bonus, consome: [1], alcance: self, cura: "3d8"}
+    - {tipo: heal, nome: Injetar com Retomada, ativacao: bonus, consome: [1], alcance: self, cura: "4d8"}
+bb-item-bala-mercurio:
+  tipo: consumable
+  subtipo: ammo
+  quantidade: 20
+  img: icons/commodities/metal/fragments-steel-barbed.webp
+  atividades:
+    - {tipo: damage, nome: Fabricar 5 balas (1d6 PV), ativacao: bonus, alcance: self, dano: ["1d6"]}
+  nota: Aplique o dano a você e some 5 à quantidade.
+bb-item-serra-cutelo:
+  base: scimitar
+  img: icons/weapons/swords/scimitar-guard-wood.webp
+  atividades:
+    - {tipo: attack, nome: "Forma 2: Serra Estendida", ataque: {tipo: melee, classe: weapon}, alcance: 10,
+       dano: ["1d10 + @mod slashing"]}
+    - {tipo: damage, nome: Contra feras (+1d6), ativacao: nenhuma, alcance: self, dano: ["1d6 slashing"]}
+  nota: Forma 1 é o ataque normal (cimitarra). A forma 2 tem alcance. Trocar de forma conta como Transformar Arma.
+bb-item-machado-cacador:
+  base: battleaxe
+  atividades:
+    - {tipo: attack, nome: "Forma 2: Haste (duas mãos)", ataque: {tipo: melee, classe: weapon}, alcance: 10,
+       dano: ["1d12 + @mod slashing"]}
+    - {tipo: attack, nome: Giro do Machado, ataque: {tipo: melee, classe: weapon}, alcance: self, area: {emanacao: 10},
+       dano: ["1d12 + @mod slashing"]}
+  nota: Forma 1 é 1d10 cortante (machado de batalha usado com duas mãos). O giro ataca cada criatura a 10 pés.
+bb-item-lamina-ludwig:
+  base: longsword
+  atividades:
+    - {tipo: attack, nome: "Forma 2: Espada Grande", ataque: {tipo: melee, classe: weapon}, alcance: 5, dano: ["2d6 + @mod slashing"]}
+    - {tipo: damage, nome: Contra feras (+1d6), ativacao: nenhuma, alcance: self, dano: ["1d6 slashing"]}
+bb-item-chikage:
+  base: longsword
+  bonus: 1
+  atividades:
+    - {tipo: enchant, nome: "Forma 2: Sangue", ativacao: bonus, alcance: self, encantar: {tipo: weapon, proprio: true},
+       duracao: {unidade: minuto, valor: 1}, efeitos: [Chikage Desembainhada]}
+    - {tipo: damage, nome: Custo de sangue (início do turno), ativacao: nenhuma, alcance: self, dano: ["1d4"]}
+  efeitos:
+    - nome: Chikage Desembainhada
+      encantamento: true
+      mudancas:
+        - [name, "{} (Sangue)", override]
+        - [system.damage.parts, [["2d6", "necrotic"]], add]
+        - [flags.souls-hollow-verse.acumulo, sangramento:1, override]
+  nota: Na forma de sangue você perde 1d4 PV no início de cada turno.
+bb-item-espada-lunar:
+  base: greatsword
+  bonus: 2
+  dano_extra: [["2d6", "force"]]
+  usos: {max: "1", rec: [sr, lr]}
+  atividades:
+    - {tipo: save, nome: Onda de Luz Lunar, ativacao: acao, consome: [1], alcance: self, area: {linha: 60},
+       save: {atr: des, cd: "18", sucesso: metade}, dano: ["8d8 force"]}
+bb-item-lamina-corvo:
+  base: shortsword
+  atividades:
+    - {tipo: attack, nome: Adaga da mão secundária, ataque: {tipo: melee, classe: weapon}, ativacao: bonus, alcance: 5, dano: ["1d4 + @mod piercing"]}
+    - {tipo: attack, nome: "Forma 2: Lâmina Única", ataque: {tipo: melee, classe: weapon}, alcance: 5, dano: ["1d8 + @mod slashing"]}
+    - {tipo: damage, nome: Ataque Furtivo com ela (+1d6), ativacao: nenhuma, alcance: self, dano: ["1d6"]}
+bb-item-pistola:
+  base: pistol
+bb-item-sino-mensageiro:
+  tipo: wondrous
+  img: icons/sundries/lights/lantern-iron-lit-yellow.webp
+  usos: {max: "1", rec: lr}
+  atividades:
+    - {tipo: cast, nome: Chamado do Além, ativacao: acao, consome: [1], magia: chamado do além}
+bb-item-gema-sangue:
+  tipo: wondrous
+  img: icons/commodities/gems/gem-rough-cushion-red.webp
+  atividades:
+    - {tipo: enchant, nome: "Encaixar: +1 de dano (incomum)", ativacao: {tipo: minuto, valor: 10}, alcance: toque,
+       encantar: {tipo: weapon}, efeitos: [Gema de Sangue Incomum]}
+    - {tipo: enchant, nome: "Encaixar: +1d4 elemental (rara)", ativacao: {tipo: minuto, valor: 10}, alcance: toque,
+       encantar: {tipo: weapon}, efeitos: [Gema de Sangue Rara]}
+    - {tipo: enchant, nome: "Encaixar: Acúmulo (muito rara)", ativacao: {tipo: minuto, valor: 10}, alcance: toque,
+       encantar: {tipo: weapon}, efeitos: [Gema de Sangue Muito Rara]}
+  efeitos:
+    - {nome: Gema de Sangue Incomum, encantamento: true, mudancas: [[system.damage.base.bonus, "+1", add]]}
+    - {nome: Gema de Sangue Rara, encantamento: true, mudancas: [[system.damage.parts, [["1d4", "fire"]], add]], desc: "Troque o tipo elemental se quiser."}
+    - {nome: Gema de Sangue Muito Rara, encantamento: true, mudancas: [[flags.souls-hollow-verse.acumulo, sangramento:1, override]]}
+  nota: Use só a atividade da raridade da sua gema.
+bb-item-runa-caryll:
+  tipo: trinket
+  img: icons/magic/symbols/rune-sigil-horned-white-purple.webp
+  efeitos:
+    - {nome: "Runa: Abraço", passivo: true, desativado: true, mudancas: [[system.rolls.ability.save.bonus, "+1", add]]}
+    - {nome: "Runa: Lua", passivo: true, desativado: true, desc: "+10% de Ecos de Sangue."}
+    - {nome: "Runa: Oedon", passivo: true, desativado: true, desc: "Suas balas recuperam 1d4 PV ao acertar."}
+    - {nome: "Runa: Olho", passivo: true, desativado: true, desc: "+1 Discernimento."}
+  nota: Ligue os efeitos das runas gravadas (até três).
+ds-item-estus:
+  tipo: consumable
+  subtipo: potion
+  img: icons/consumables/potions/potion-bottle-corked-fancy-orange.webp
+  usos: {max: "min(9, 3 + 2 * floor((@details.level + 1) / 6))", rec: lr}
+  atividades:
+    - {tipo: heal, nome: Beber, ativacao: bonus, consome: [1], alcance: self, cura: "2d8 + @abilities.con.mod"}
+ds-item-humanidade:
+  tipo: consumable
+  subtipo: food
+  img: icons/magic/light/orb-shadow-blue.webp
+  usos: {max: "1"}
+  destroi: true
+  atividades:
+    - {tipo: heal, nome: Consumir Humanidade, ativacao: acao, consome: [1, "@esvaziamento=-5"], alcance: self, cura: "@attributes.hp.max"}
+ds-item-brasa:
+  tipo: consumable
+  subtipo: food
+  img: icons/magic/fire/flame-burning-embers-yellow.webp
+  usos: {max: "1"}
+  destroi: true
+  atividades:
+    - {tipo: heal, nome: Consumir Brasa, ativacao: bonus, consome: [1], alcance: self, cura: "@details.level", temporario: true}
+    - {tipo: heal, nome: Consumir Brasa (Sem-Chama), ativacao: bonus, consome: [1], alcance: self, cura: "2 * @details.level", temporario: true}
+ds-item-anel-artorias:
+  tipo: ring
+  img: icons/equipment/finger/ring-band-engraved-scrolls-silver.webp
+  efeitos:
+    - {nome: Anel de Artorias, passivo: true, mudancas: [[system.traits.dr.value, necrotic, add]],
+       desc: "Entra e se move no Abismo; enxerga em escuridão mágica a 30 pés."}
+ds-item-anel-havel:
+  tipo: ring
+  img: icons/equipment/finger/ring-band-studded-silver.webp
+  efeitos:
+    - {nome: Anel de Havel, passivo: true, mudancas: [[system.attributes.encumbrance.multipliers.overall, 2, multiply]],
+       desc: "Ignora a penalidade de Força de armaduras pesadas."}
+ds-item-espada-luar:
+  base: greatsword
+  bonus: 2
+  dano_extra: [["2d6", "force"]]
+  ataque_atr: int
+  usos: {max: "1", rec: [sr, lr]}
+  atividades:
+    - {tipo: save, nome: Onda de Luar, ativacao: acao, consome: [1], alcance: self, area: {linha: 60},
+       save: {atr: des, cd: "18", sucesso: metade}, dano: ["8d6 force"]}
+ds-item-espada-artorias:
+  base: greatsword
+  bonus: 2
+  dano_extra: [["1d8", "necrotic"]]
+  atividades:
+    - {tipo: damage, nome: Contra criaturas do Abismo (+2d8 radiante), ativacao: nenhuma, alcance: self, dano: ["2d8 radiant"]}
+  nota: Contra criaturas do Abismo, o dado necrótico vira 2d8 radiante (role este em vez do necrótico).
+ds-item-escudo-grande-lobo:
+  base: shield
+  bonus: 1
+  usos: {max: "1", rec: [sr, lr]}
+  atividades:
+    - {tipo: utility, nome: Proteção do Lobo, ativacao: reacao, consome: [1], alcance: 5, alvo: {tipo: criatura, qtd: 2},
+       efeitos: [Proteção do Lobo]}
+  efeitos:
+    - {nome: Proteção do Lobo, duracao: [turno, 1], desc: "Imune ao dano do efeito de área que provocou a reação."}
+ds-item-chama-piromancia:
+  tipo: trinket
+  img: icons/magic/fire/flame-burning-hand-orange.webp
+  efeitos:
+    - {nome: Chama Reforçada +1, passivo: true, desativado: true,
+       mudancas: [[system.rolls.attack.rsak.bonus, "+1", add], [system.rolls.attack.msak.bonus, "+1", add], [system.bonuses.spell.dc, "+1", add]]}
+    - {nome: Chama Reforçada +2, passivo: true, desativado: true,
+       mudancas: [[system.rolls.attack.rsak.bonus, "+2", add], [system.rolls.attack.msak.bonus, "+2", add], [system.bonuses.spell.dc, "+2", add]]}
+  nota: O bônus vale só para magias de fogo; ligue o efeito ao conjurá-las se quiser rigor.
+ds-item-talisma:
+  tipo: trinket
+  img: icons/magic/holy/saint-glass-portrait-halo.webp
+ds-item-orbe-vermelho:
+  tipo: wondrous
+  img: icons/commodities/gems/gem-faceted-radiant-red.webp
+  usos: {max: "3"}
+  atividades:
+    - {tipo: utility, nome: Invadir, ativacao: {tipo: minuto, valor: 1}, consome: [1], alcance: self}
+ds-item-pedra-dragao:
+  tipo: wondrous
+  img: icons/commodities/stone/ore-chunk-magma-brown.webp
+  usos: {max: "1", rec: lr}
+  atividades:
+    - {tipo: utility, nome: Forma Dracônica, ativacao: acao, consome: [1], alcance: self, duracao: {unidade: minuto, valor: 1}, efeitos: [Forma Dracônica]}
+    - {tipo: save, nome: Sopro do Dragão Ancestral, ativacao: acao, alcance: self, area: {cone: 30}, save: {atr: des, cd: "16", sucesso: metade}, dano: ["8d6 fire"]}
+  efeitos:
+    - {nome: Forma Dracônica, duracao: [minuto, 1], mudancas: [[system.attributes.ac.bonus, "+2", add]]}
+ds-item-alma-lorde:
+  tipo: wondrous
+  img: icons/magic/light/orb-container-orange.webp
+  efeitos:
+    - {nome: "Alma de Gwyn", passivo: true, desativado: true, mudancas: [[system.traits.dr.value, lightning, add]]}
+    - {nome: "Alma da Bruxa", passivo: true, desativado: true, mudancas: [[system.traits.dr.value, fire, add]]}
+    - {nome: "Alma de Nito", passivo: true, desativado: true, mudancas: [[system.traits.dr.value, necrotic, add]]}
+    - {nome: "Alma do Pigmeu", passivo: true, desativado: true, mudancas: [[system.traits.dr.value, psychic, add]]}
+  nota: Ligue o efeito do lorde e aplique o +2 em atributo na ficha (máx. 22).
+er-item-frasco-sagrado:
+  tipo: consumable
+  subtipo: potion
+  img: icons/consumables/potions/bottle-round-corked-red.webp
+  usos: {max: "min(9, 3 + 2 * floor((@details.level + 1) / 6))", rec: lr}
+  atividades:
+    - {tipo: heal, nome: Beber, ativacao: bonus, consome: [1], alcance: self, cura: "2d8 + @abilities.con.mod"}
+er-item-frasco-ceruleo:
+  tipo: consumable
+  subtipo: potion
+  img: icons/consumables/potions/bottle-round-corked-blue.webp
+  usos: {max: "2", rec: lr}
+  atividades:
+    - {tipo: utility, nome: Beber, ativacao: bonus, consome: [1], alcance: self}
+er-item-sino-invocacao:
+  tipo: wondrous
+  img: icons/sundries/lights/lantern-bullseye-signal-copper.webp
+  usos: {max: "1", rec: [sr, lr]}
+  atividades:
+    - {tipo: utility, nome: Invocar Cinza Espiritual, ativacao: acao, consome: [1], alcance: 30, duracao: {unidade: minuto, valor: 1}}
+  nota: Invoque a criatura da cinza equipada do bestiário (lobos, esqueletos, cavaleiro banido...).
+er-item-cinza-guerra:
+  tipo: wondrous
+  img: icons/magic/symbols/runes-etched-steel-blade.webp
+  usos: {max: "1", rec: [sr, lr]}
+  atividades:
+    - {tipo: utility, nome: Usar a técnica gravada, ativacao: acao, consome: [1], alcance: self}
+  nota: As técnicas estão na característica Cinzas de Guerra da subclasse Mestre das Cinzas de Guerra.
+er-item-agulha-desengrenada:
+  tipo: wondrous
+  img: icons/commodities/cloth/thread-spindle-white-needle.webp
+  efeitos:
+    - {nome: Agulha Desengrenada, passivo: true, mudancas: [[system.traits.ci.value, charmed, add]],
+       desc: "Imune à Chama Frenética, à Podridão Escarlate e a encantamentos de deuses exteriores."}
+  nota: A imunidade a encantado aqui vale para tudo; restrinja a deuses exteriores se quiser rigor.
+er-item-faca-negra:
+  base: dagger
+  bonus: 2
+  dano_extra: [["1d6", "necrotic"]]
+  usos: {max: "1", rec: lr}
+  atividades:
+    - {tipo: save, nome: Lâmina do Destino, ativacao: acao, consome: [1], alcance: self, area: {linha: 30},
+       save: {atr: des, cd: "17", sucesso: metade}, dano: ["6d8 necrotic"]}
+er-item-anel-ranni:
+  tipo: ring
+  img: icons/equipment/finger/ring-cabochon-copper-blue.webp
+  usos: {max: "1", rec: lr}
+  efeitos:
+    - {nome: Anel da Lua Escura, passivo: true, mudancas: [[system.attributes.ac.bonus, "+2", add], [system.rolls.ability.save.bonus, "+2", add]]}
+    - {nome: Silenciado pela Lua Escura, duracao: [rodada, 1], desc: "Não pode conjurar magias até o fim do próximo turno do portador."}
+  atividades:
+    - {tipo: cast, nome: Raio de Gelo, ativacao: acao, magia: raio de gelo}
+    - {tipo: cast, nome: Cone de Frio, ativacao: acao, consome: [1], magia: cone de frio}
+    - {tipo: utility, nome: Silenciar quem falhou, ativacao: nenhuma, alcance: qualquer, efeitos: [Silenciado pela Lua Escura]}
+er-item-lamina-lunar:
+  base: greatsword
+  bonus: 2
+  dano_extra: [["2d6", "cold"]]
+  acumulo: congelamento:1
+  usos: {max: "1", rec: [sr, lr]}
+  atividades:
+    - {tipo: enchant, nome: Acender a Lâmina, ativacao: bonus, alcance: self, encantar: {tipo: weapon, proprio: true},
+       duracao: {unidade: minuto, valor: 1}, efeitos: [Lâmina Acesa]}
+    - {tipo: save, nome: Onda Lunar, ativacao: acao, consome: [1], alcance: self, area: {linha: 60},
+       save: {atr: con, cd: "18", sucesso: metade}, dano: ["8d8 cold"]}
+  efeitos:
+    - {nome: Lâmina Acesa, encantamento: true, duracao: [minuto, 1], mudancas: [[system.damage.parts, [["1d6", "force"]], add]]}
+er-item-katana-rios:
+  base: longsword
+  bonus: 1
+  propriedades_extra: [fin]
+  acumulo: sangramento:1
+  atividades:
+    - {tipo: save, nome: Empilhador de Corpos (corte), ativacao: acao, alcance: self, area: {cone: 15},
+       save: {atr: des, cd: "16", sucesso: metade}, dano: ["3d8 slashing"], usos: {max: "1", rec: [sr]}}
+  nota: São três cortes; repita o teste três vezes. Cada falha dá Acúmulo de Sangramento (1). Recarga 5-6 vira 1 uso por descanso curto.
+er-item-moonveil:
+  base: longsword
+  bonus: 1
+  dano_extra: [["1d6", "force"]]
+  usos: {max: "1", rec: [sr, lr]}
+  atividades:
+    - {tipo: save, nome: Corte Transitório, ativacao: acao, consome: [1], alcance: self, area: {linha: 30},
+       save: {atr: des, cd: "15", sucesso: metade}, dano: ["4d8 force"]}
+er-item-talisma-erdtree:
+  tipo: trinket
+  img: icons/magic/nature/tree-roots-glow-yellow.webp
+  efeitos:
+    - nome: Favor da Térvore
+      passivo: true
+      mudancas: [[system.attributes.hp.bonuses.level, "+1", add], [system.abilities.con.save.roll.bonus, "+1", add]]
+er-item-runa-dourada:
+  tipo: consumable
+  subtipo: trinket
+  img: icons/commodities/currency/coins-plain-stack-gold.webp
+  usos: {max: "1"}
+  destroi: true
+  atividades:
+    - {tipo: utility, nome: Esmagar, ativacao: acao, consome: [1], alcance: self}
+er-item-grande-runa:
+  tipo: wondrous
+  img: icons/magic/symbols/runes-carved-stone-yellow.webp
+  efeitos:
+    - {nome: "Runa de Godrick", passivo: true, desativado: true, desc: "+1 em todos os atributos (ajuste na ficha)."}
+    - {nome: "Runa de Radahn", passivo: true, desativado: true, mudancas: [[system.attributes.ac.bonus, "+2", add], [system.attributes.hp.bonuses.overall, "floor(@attributes.hp.max / 10)", add]]}
+    - {nome: "Runa de Morgott", passivo: true, desativado: true, mudancas: [[system.attributes.hp.bonuses.overall, "floor(@attributes.hp.max / 4)", add]]}
+    - {nome: "Runa de Rykard", passivo: true, desativado: true, desc: "Cura 2d8 ao derrotar inimigos."}
+    - {nome: "Runa de Mohg", passivo: true, desativado: true, desc: "Invocados ganham +2 em ataques."}
+    - {nome: "Runa de Malenia", passivo: true, desativado: true, desc: "Sede de Vida: cura 1d6 por acerto."}
+  nota: Ligue o efeito da runa ativa com o Arco Rúnico; desligue ao morrer.
+er-item-reliquia-nightreign:
+  tipo: trinket
+  img: icons/commodities/gems/gem-fragments-teal.webp
+  efeitos:
+    - {nome: "Relíquia: Resistência", passivo: true, desativado: true, mudancas: [[system.rolls.ability.save.bonus, "+1d4", add]]}
+    - {nome: "Relíquia: Anoitecer", passivo: true, desativado: true, mudancas: [[system.attributes.movement.bonus, "+10", add]]}
+  nota: Ligue os efeitos escolhidos ao sintonizar.
+hk-item-ferrao:
+  base: shortsword
+  nota: "Melhorias: Afiado (+1), Canalizado (+2), Espiral (+3), Puro (+3 e +1d6). Ajuste o bônus mágico na aba Detalhes."
+hk-item-ferrao-dos-sonhos:
+  tipo: wondrous
+  img: icons/magic/control/sleep-bubble-purple.webp
+  usos: {max: "3"}
+  atividades:
+    - {tipo: utility, nome: Tocar com o Ferrão, ativacao: acao, alcance: toque, alvo: {tipo: criatura, qtd: 1}}
+    - {tipo: utility, nome: Coletar Essência, ativacao: nenhuma, consome: [-1], alcance: self}
+    - {tipo: utility, nome: Criar Portal de Sonho (3 Essências), ativacao: acao, consome: [3], alcance: self}
+  nota: Os usos são as Essências. O item começa sem essências (use "Coletar Essência").
+hk-item-amuletos:
+  tipo: trinket
+  img: icons/equipment/neck/amulet-carved-stone-spiral-blue.webp
+  efeitos:
+    - {nome: "Concha Robusta (2)", passivo: true, desativado: true, mudancas: [[system.attributes.ac.bonus, "+1", add]]}
+    - {nome: "Força Frágil (3)", passivo: true, desativado: true, mudancas: [[system.rolls.damage.mwak.bonus, "+1d6", add]]}
+    - {nome: "Marca de Orgulho (3)", passivo: true, desativado: true, desc: "+5 pés de alcance corpo a corpo."}
+    - {nome: "Coletor de Alma (2)", passivo: true, desativado: true, desc: "+1 ALMA por acerto."}
+    - {nome: "Foco Rápido (3)", passivo: true, desativado: true, desc: "Focar como ação livre uma vez por turno."}
+    - {nome: "Coração Firme (2)", passivo: true, desativado: true, desc: "+1d8 PV máximos a cada 5 níveis."}
+  nota: Ligue os amuletos equipados, respeitando os Entalhes do talento Portador de Amuletos.
+hk-item-fragmento-mascara:
+  tipo: trinket
+  img: icons/equipment/head/mask-carved-bird-grey-pink.webp
+  nota: Junte 4 para +5 PV máximos permanentes (aumente o PV máximo na ficha).
+hk-item-fragmento-carretel:
+  tipo: trinket
+  img: icons/commodities/cloth/thread-spindle-white-grey.webp
+  nota: Junte 2 para +1 de Seda máxima (some 1 no máximo do Carretel de Seda).
+hk-item-agulha-tecela:
+  base: shortsword
+  bonus: 2
+  propriedades_extra: [thr]
+  alcance_arremesso: [30, 60]
+  atividades:
+    - {tipo: utility, nome: Seda extra (1 por turno), ativacao: nenhuma, consome: ["@seda=-1"], alcance: self}
+hk-item-rosario:
+  tipo: loot
+  img: icons/commodities/currency/coins-plain-stack-gold.webp
+  quantidade: 100
+hk-item-ferramenta-bumerangue:
+  tipo: wondrous
+  img: icons/skills/ranged/arrow-flying-spiral-blue.webp
+  usos: {max: "5", rec: lr}
+  atividades:
+    - {tipo: attack, nome: Bumerangue, ativacao: bonus, consome: [1], alcance: 60, alvo: {tipo: criatura, qtd: 2},
+       ataque: {atr: dex, tipo: ranged, classe: weapon}, dano: ["2d6 slashing"]}
+hk-item-ferramenta-armadilha:
+  tipo: wondrous
+  img: icons/environment/traps/trap-jaw-steel.webp
+  usos: {max: "4", rec: lr}
+  atividades:
+    - {tipo: damage, nome: Armar Espinhos, ativacao: bonus, consome: [1], alcance: 30, area: {cubo: 10}, dano: ["2d4 piercing"]}
+  nota: A área vira terreno difícil; o dano vale para quem entra nela.

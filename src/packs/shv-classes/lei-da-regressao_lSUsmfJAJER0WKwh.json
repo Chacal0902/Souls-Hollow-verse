@@ -1,0 +1,157 @@
+{
+ "_id": "lSUsmfJAJER0WKwh",
+ "name": "Lei da Regressão",
+ "type": "feat",
+ "img": "icons/magic/symbols/circle-ouroboros.webp",
+ "system": {
+  "description": {
+   "value": "<p>Ação: você encerra magias e efeitos mágicos sobre criaturas em 10 pés (como <em>dissipar magia</em> contra todas, usando seu nível de clérigo/2 arredondado para cima como nível de espaço). Uma vez por descanso longo.</p><section class=\"secret\" id=\"secret-DIbWKMETTIoz1nYg\"><p><strong>Nota do Foundry</strong></p><p>Funciona como dissipar magia contra todos os efeitos na área, com nível de espaço igual a metade do seu nível de clérigo (arredondado para cima). Para efeitos de nível maior, use a rolagem.</p></section>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [
+    {
+     "period": "lr",
+     "type": "recoverAll"
+    }
+   ],
+   "max": "1"
+  },
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "level": 6,
+   "items": [],
+   "repeatable": false
+  },
+  "properties": [],
+  "requirements": "Domínio da Ordem Dourada",
+  "identifier": "lei-da-regressao",
+  "activities": {
+   "a7ApxOCiOJFdTOVl": {
+    "type": "utility",
+    "name": "Regressão",
+    "_id": "a7ApxOCiOJFdTOVl",
+    "activation": {
+     "type": "action",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": [
+      {
+       "type": "itemUses",
+       "value": "1",
+       "target": "",
+       "scaling": {}
+      }
+     ]
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "radius",
+      "stationary": false,
+      "size": "10",
+      "count": "1",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 100000,
+    "roll": {
+     "prompt": false,
+     "visible": true,
+     "name": "Teste de conjuração (contra magias acima do nível do espaço)",
+     "formula": "1d20 + @abilities.wis.mod"
+    },
+    "img": null,
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {}
+   }
+  },
+  "advancement": {},
+  "enchant": {}
+ },
+ "effects": [],
+ "folder": "u0ohhwtOZwww5oib",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "er-sub-ordem-dourada:lei-da-regressao"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!lSUsmfJAJER0WKwh"
+}

@@ -1,0 +1,63 @@
+img: icons/magic/death/skull-humanoid-white-blue.webp
+caracteristicas:
+  Fúria Oca:
+    id: furia-oca
+    img: icons/magic/death/skull-humanoid-white-blue.webp
+    efeitos:
+      - nome: Fúria Oca
+        durante: furia
+        mudancas:
+          - [system.traits.ci.value, frightened, add]
+          - [system.traits.ci.value, charmed, add]
+    nota: Com a regra de Esvaziamento, some +1 ao dano da Fúria por nível de Esvaziamento (veja o item Esvaziamento).
+  Corpo de Casca:
+    id: corpo-de-casca
+    img: icons/magic/death/hand-withered-gray.webp
+    efeitos:
+      - nome: Corpo de Casca
+        passivo: true
+        mudancas: [[system.traits.dr.value, necrotic, add]]
+  Resiliência do Esvaziado:
+    id: resiliencia-do-esvaziado
+    img: icons/magic/death/skeleton-skull-soul-blue.webp
+    usos: {max: "1", rec: lr}
+    atividades:
+      - tipo: heal
+        nome: Recusar a Morte
+        ativacao: especial
+        condicao: Quando cairia a 0 PV durante a Fúria.
+        consome: [1]
+        alcance: self
+        cura: "@classes.barbarian.levels"
+    nota: Você fica com PV iguais ao seu nível de bárbaro (cure a partir de 0).
+  Uivo Sem Nome:
+    id: uivo-sem-nome
+    img: icons/magic/sonic/scream-wail-shout-teal.webp
+    usos: {max: "1", rec: [sr, lr]}
+    atividades:
+      - tipo: save
+        nome: Uivo Sem Nome
+        ativacao: acao
+        consome: [1]
+        alcance: self
+        area: {emanacao: 30}
+        save: {atr: sab, cd: "8 + @prof + @abilities.str.mod", sucesso: nada}
+        efeitos: [Pavor do Esvaziado]
+    efeitos:
+      - nome: Pavor do Esvaziado
+        status: [frightened]
+        duracao: [minuto, 1]
+        desc: Repete o teste no fim de cada turno.
+    nota: O texto não fixa a CD; o módulo usa 8 + proficiência + Força, como a CD de Golpe Brutal do bárbaro.
+  Casca Eterna:
+    id: casca-eterna
+    img: icons/magic/death/undead-skeleton-rags-fire-green.webp
+    atividades:
+      - tipo: save
+        nome: Fim da Fúria (CON CD 15)
+        ativacao: nenhuma
+        alcance: self
+        save: {atr: con, cd: "15", sucesso: nada}
+    nota: >-
+      Durante a Fúria você não morre por falhar nos testes contra a morte; só morre se a Fúria acabar com você a 0
+      PV. Ao terminar, faça o teste: em falha, ganhe 1 nível de Esvaziamento.

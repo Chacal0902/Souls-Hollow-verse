@@ -1,0 +1,681 @@
+{
+  "universo": "hollow-knight",
+  "categoria": "classes",
+  "intro": "Subclasses de Hallownest e de Pharloom. Os Brasões (Crests) de Silksong viram subclasses de classes diferentes. Mesma convenção de níveis das regras 2024.",
+  "entradas": [
+    {
+      "id": "hk-sub-artes-ferrao",
+      "nome": "Mestre das Artes do Ferrão",
+      "nome_original": "Nailmaster",
+      "jogo": "HK",
+      "tags": [
+        "guerreiro",
+        "ferrão",
+        "artes",
+        "mestres"
+      ],
+      "resumo": "Guerreiros treinados por um dos três mestres do ferrão, com golpes carregados que rasgam o ar.",
+      "classe_base": "Guerreiro",
+      "niveis": {
+        "3": [
+          {
+            "nome": "Carregar o Ferrão",
+            "desc": "Você pode gastar a ação de movimento inteira (deslocamento 0 no turno) para carregar a arma; o próximo ataque usa uma Arte do Ferrão sem custo. Fora isso, cada Arte custa 1 uso de Fôlego (usos = bônus de proficiência, recupera em descanso curto)."
+          },
+          {
+            "nome": "Artes do Ferrão",
+            "desc": "Você aprende as três artes:\n• Golpe Ciclone: ação; ataque contra cada criatura a 5 pés; acertos empurram 5 pés.\n• Golpe Rasgante: ação; mova até 20 pés em linha reta e ataque uma criatura no fim; o ataque causa +2d8.\n• Grande Golpe: ação; um ataque com vantagem que causa +3d8 e remove 1 de Postura."
+          }
+        ],
+        "7": [
+          {
+            "nome": "Fôlego Firme",
+            "desc": "Você recupera 1 uso de Fôlego quando rola iniciativa e quando acerta um crítico."
+          }
+        ],
+        "10": [
+          {
+            "nome": "Golpe Rápido",
+            "desc": "Você pode carregar o ferrão como ação bônus em vez de gastar o movimento."
+          }
+        ],
+        "15": [
+          {
+            "nome": "Mestre de Três Escolas",
+            "desc": "Uma vez por turno, ao usar uma Arte, você pode emendar outra Arte diferente como parte da mesma ação, gastando 1 Fôlego."
+          }
+        ],
+        "18": [
+          {
+            "nome": "Grande Mestre",
+            "desc": "Suas Artes causam +2d8 extras e o Golpe Ciclone atinge criaturas a 10 pés."
+          }
+        ]
+      },
+      "foundry": {
+        "tipo": "subclass",
+        "classe": "fighter"
+      }
+    },
+    {
+      "id": "hk-sub-patrono-vazio",
+      "nome": "Patrono: O Vazio",
+      "nome_original": "The Void",
+      "jogo": "HK",
+      "tags": [
+        "bruxo",
+        "vazio",
+        "abismo",
+        "sombras"
+      ],
+      "resumo": "Não um deus, mas a escuridão viva do Abismo, que se move junto quando muitos ocos se unem numa vontade só.",
+      "classe_base": "Bruxo",
+      "magias_expandidas": {
+        "3": [
+          "braços de Hadar",
+          "escuridão",
+          "raio de enfraquecimento",
+          "passo nebuloso"
+        ],
+        "5": [
+          "fome de Hadar",
+          "toque vampírico"
+        ],
+        "7": [
+          "tentáculos negros de Evard",
+          "porta dimensional"
+        ],
+        "9": [
+          "névoa mortal",
+          "contato extraplanar"
+        ]
+      },
+      "niveis": {
+        "3": [
+          {
+            "nome": "Sombra Viva",
+            "desc": "Você aprende *Manto de Sombra* (como o traço de Recipiente, usos = bônus de proficiência por descanso longo). Se já o tiver, o teletransporte passa a 30 pés."
+          },
+          {
+            "nome": "Grito do Vazio",
+            "desc": "Suas magias de bruxo podem ser conjuradas sem componente verbal. Ao conjurar uma magia que causa dano, você pode trocar o tipo para necrótico."
+          }
+        ],
+        "6": [
+          {
+            "nome": "Feitiços Sombrios",
+            "desc": "Você aprende as versões sombrias: *Alma Sombria* (como *Rajada de Alma*, ver magias, mas 3d10 necrótico e atravessa criaturas em linha) e *Mergulho Sombrio* (como *Mergulho Desolado*, necrótico)."
+          }
+        ],
+        "10": [
+          {
+            "nome": "Coração do Vazio",
+            "desc": "Você é imune a dano psíquico e à condição encantado; criaturas do Vazio o reconhecem como parente e não o atacam a menos que você ataque primeiro."
+          }
+        ],
+        "14": [
+          {
+            "nome": "Senhor das Sombras",
+            "desc": "Uma vez por descanso longo, por 1 minuto, você se torna uma massa de vazio: voo 40 pés, resistência a todo dano exceto radiante, e tentáculos (alcance 15 pés, 3d8 necrótico, até três alvos por ação)."
+          }
+        ]
+      },
+      "relacoes": [
+        "hk-reg-abismo",
+        "hk-raca-recipiente"
+      ],
+      "foundry": {
+        "tipo": "subclass",
+        "classe": "warlock"
+      }
+    },
+    {
+      "id": "hk-sub-dominio-sonhos",
+      "nome": "Domínio dos Sonhos",
+      "nome_original": "Dream Domain",
+      "jogo": "HK",
+      "tags": [
+        "clérigo",
+        "sonhos",
+        "luz",
+        "mariposas"
+      ],
+      "resumo": "Clérigos que guardam os sonhos dos mortos e a luz esquecida, herdeiros dos videntes das mariposas.",
+      "classe_base": "Clérigo",
+      "magias_expandidas": {
+        "3": [
+          "sono",
+          "raio guia",
+          "detectar pensamentos",
+          "sugestão"
+        ],
+        "5": [
+          "falar com os mortos",
+          "padrão hipnótico"
+        ],
+        "7": [
+          "confusão",
+          "olho arcano"
+        ],
+        "9": [
+          "sonho",
+          "contato extraplanar"
+        ]
+      },
+      "niveis": {
+        "3": [
+          {
+            "nome": "Ferrão dos Sonhos",
+            "desc": "Você tem um Ferrão dos Sonhos (foco). Tocando uma criatura adormecida, inconsciente ou morta há até 1 dia, você pode entrar no sonho dela por 1 minuto (como *sonho*, sem limite de distância)."
+          },
+          {
+            "nome": "Canalizar Divindade: Essência",
+            "desc": "Ação: colha a essência de sonhos ao redor; você e aliados a 30 pés ganham PV temporários iguais a 2d6 + nível de clérigo e vantagem no próximo teste de Sabedoria."
+          }
+        ],
+        "6": [
+          {
+            "nome": "Portal de Sonho",
+            "desc": "Uma vez por descanso longo, crie um Portal de Sonho num lugar; depois, como ação, você e até cinco aliados podem se teletransportar para ele de qualquer lugar no mesmo plano."
+          }
+        ],
+        "17": [
+          {
+            "nome": "Despertar o Ferrão",
+            "desc": "Uma vez por descanso longo, você pode entrar em combate dentro do sonho de uma criatura: o grupo enfrenta a 'versão sonho' dela (o Mestre cria); se vencerem, a criatura real fica atordoada por 1 minuto."
+          }
+        ]
+      },
+      "relacoes": [
+        "hk-raca-mariposa",
+        "hk-div-radiancia"
+      ],
+      "foundry": {
+        "tipo": "subclass",
+        "classe": "cleric"
+      }
+    },
+    {
+      "id": "hk-sub-juramento-palido",
+      "nome": "Juramento Pálido",
+      "nome_original": "Oath of the Pale King",
+      "jogo": "HK",
+      "tags": [
+        "paladino",
+        "rei pálido",
+        "luz",
+        "dever"
+      ],
+      "resumo": "Paladinos que juram pelo Rei Pálido, a luz branca e fria que deu mentes aos insetos e as manteve sob controle.",
+      "classe_base": "Paladino",
+      "magias_expandidas": {
+        "3": [
+          "escudo da fé",
+          "comando"
+        ],
+        "5": [
+          "zona da verdade",
+          "auxílio"
+        ],
+        "9": [
+          "luz do dia",
+          "proteção contra energia"
+        ],
+        "13": [
+          "guardião da fé",
+          "banimento"
+        ],
+        "17": [
+          "muralha de força",
+          "círculo de poder"
+        ]
+      },
+      "niveis": {
+        "3": [
+          {
+            "nome": "Canalizar Divindade: Luz Pálida",
+            "desc": "Ação: luz branca em 30 pés. Criaturas infectadas pela Radiância ou ligadas ao Vazio fazem teste de Sabedoria ou ficam cegas até o fim do seu próximo turno."
+          },
+          {
+            "nome": "Ordem Real",
+            "desc": "Você tem vantagem em Persuasão e Intimidação com insetos que respeitem a coroa."
+          }
+        ],
+        "7": [
+          {
+            "nome": "Aura da Coroa",
+            "desc": "Você e aliados a 10 pés (30 no 18º) têm vantagem em testes de resistência contra doenças e encantamento, incluindo a Infecção."
+          }
+        ],
+        "15": [
+          {
+            "nome": "Selo Real",
+            "desc": "Uma vez por descanso longo, conjure *aprisionamento* com duração de 1 hora, sem componentes materiais."
+          }
+        ],
+        "20": [
+          {
+            "nome": "Rei Pálido Encarnado",
+            "desc": "Uma vez por descanso longo, por 1 minuto: lâminas de luz giram ao seu redor (criaturas hostis que começam o turno a 10 pés sofrem 3d8 radiante) e você pode usar Destruição Divina duas vezes por turno."
+          }
+        ]
+      },
+      "relacoes": [
+        "hk-div-rei-palido",
+        "hk-fac-cavaleiros-rei"
+      ],
+      "foundry": {
+        "tipo": "subclass",
+        "classe": "paladin"
+      }
+    },
+    {
+      "id": "hk-sub-brasao-cacadora",
+      "nome": "Brasão da Caçadora",
+      "nome_original": "Hunter Crest",
+      "jogo": "SS",
+      "tags": [
+        "patrulheiro",
+        "silksong",
+        "agulha",
+        "equilíbrio"
+      ],
+      "resumo": "O brasão básico dos caçadores de Pharloom: técnica limpa, agulha veloz e ferramentas na cintura.",
+      "classe_base": "Patrulheiro",
+      "magias_expandidas": {
+        "3": [
+          "golpe constritor"
+        ],
+        "5": [
+          "passo nebuloso"
+        ],
+        "9": [
+          "velocidade"
+        ],
+        "13": [
+          "liberdade de movimento"
+        ],
+        "17": [
+          "passagem pelas árvores"
+        ]
+      },
+      "niveis": {
+        "3": [
+          {
+            "nome": "Agulha da Caçadora",
+            "desc": "Você usa uma agulha (espada curta) como arma de patrulheiro com acuidade; ao acertar, ganha 1 Seda (regras variantes; máximo uma vez por turno). Você recebe o carretel de Seda mesmo sem ser Sangue de Tecelão."
+          },
+          {
+            "nome": "Ferramentas da Caça",
+            "desc": "Você tem um número de 'cargas de ferramenta' igual ao seu nível de patrulheiro, recarregadas em descanso longo. Como ação bônus, gaste 1 carga: arremesse um alfinete (1d6 perfurante, 60 pés), arme uma armadilha (2d6 perfurante, impede) ou lance um bumerangue (1d8 cortante, volta)."
+          }
+        ],
+        "7": [
+          {
+            "nome": "Investida Afiada",
+            "desc": "Uma vez por turno, mova-se até 15 pés em linha reta antes de um ataque com a agulha: se acertar, +1d8 e você ganha 1 Seda extra."
+          }
+        ],
+        "11": [
+          {
+            "nome": "Instinto da Caçadora",
+            "desc": "Quando atar (Seda), você também ganha vantagem no próximo ataque e +10 pés de deslocamento até o fim do turno."
+          }
+        ],
+        "15": [
+          {
+            "nome": "Caçadora Suprema",
+            "desc": "Seus ataques com agulha causam +1d8 contra criaturas Expostas, e Atar custa 2 Seda."
+          }
+        ]
+      },
+      "relacoes": [
+        "cm-regras-seda"
+      ],
+      "foundry": {
+        "tipo": "subclass",
+        "classe": "ranger"
+      }
+    },
+    {
+      "id": "hk-sub-brasao-ceifeiro",
+      "nome": "Brasão do Ceifeiro",
+      "nome_original": "Reaper Crest",
+      "jogo": "SS",
+      "tags": [
+        "guerreiro",
+        "foice",
+        "seda",
+        "golpes amplos"
+      ],
+      "resumo": "O brasão dos coletores de Greymoor: foice larga, golpes lentos e amplos, e uma colheita generosa de seda.",
+      "classe_base": "Guerreiro",
+      "niveis": {
+        "3": [
+          {
+            "nome": "Foice Larga",
+            "desc": "Você usa glaives e foices com alcance de 10 pés e pode atingir duas criaturas adjacentes entre si com o mesmo ataque (uma rolagem, dano separado)."
+          },
+          {
+            "nome": "Colheita",
+            "desc": "Ao acertar, você ganha 1 Seda (regras variantes). Quando reduz uma criatura a 0 PV, ganha 2 Seda."
+          }
+        ],
+        "7": [
+          {
+            "nome": "Modo Colheita",
+            "desc": "Quando Ata, você entra em Colheita por 1 minuto: cada acerto gera 1 Seda extra e solta um fio que causa 1d6 de força a outra criatura a 10 pés."
+          }
+        ],
+        "10": [
+          {
+            "nome": "Golpe Descendente",
+            "desc": "Ao cair 10+ pés sobre uma criatura, ataque com vantagem e +2d10; criaturas a 5 pés dela sofrem metade."
+          }
+        ],
+        "15": [
+          {
+            "nome": "Ceifa Total",
+            "desc": "Uma vez por descanso curto, gaste 4 Seda: ataque todas as criaturas no seu alcance; acertos causam +3d8 cortante."
+          }
+        ],
+        "18": [
+          {
+            "nome": "Ceifador de Almas",
+            "desc": "Você recupera PV iguais ao seu nível de guerreiro sempre que reduz uma criatura de ND 1+ a 0 PV."
+          }
+        ]
+      },
+      "relacoes": [
+        "hk-fac-ceifeiros"
+      ],
+      "foundry": {
+        "tipo": "subclass",
+        "classe": "fighter"
+      }
+    },
+    {
+      "id": "hk-sub-brasao-andarilho",
+      "nome": "Brasão do Andarilho",
+      "nome_original": "Wanderer Crest",
+      "jogo": "SS",
+      "tags": [
+        "monge",
+        "velocidade",
+        "golpes rápidos",
+        "seda"
+      ],
+      "resumo": "Um brasão de golpes curtos e muito rápidos, feito para quem prefere cem cortes a um só.",
+      "classe_base": "Monge",
+      "niveis": {
+        "3": [
+          {
+            "nome": "Agulha Ligeira",
+            "desc": "Sua agulha (espada curta) é arma de monge. Ao usar Rajada de Golpes com ela, você faz três ataques em vez de dois, mas cada ataque extra causa só o dado de Artes Marciais (sem modificador)."
+          },
+          {
+            "nome": "Fio Ágil",
+            "desc": "Você ganha o carretel de Seda (regras variantes). Gastar 1 Seda substitui 1 ponto de foco/ki uma vez por turno."
+          }
+        ],
+        "6": [
+          {
+            "nome": "Esquiva Tecida",
+            "desc": "Quando usa Passo do Vento, você pode atravessar criaturas e, para cada uma que atravessar, ganha 1 Seda."
+          }
+        ],
+        "11": [
+          {
+            "nome": "Ritmo Andarilho",
+            "desc": "Se você acertar três ataques no mesmo turno, o último causa +2d8 e você recupera 1 ponto de foco/ki."
+          }
+        ],
+        "17": [
+          {
+            "nome": "Tempestade de Agulhas",
+            "desc": "Uma vez por descanso longo, como ação, faça 10 ataques com a agulha distribuídos entre criaturas a 10 pés."
+          }
+        ]
+      },
+      "foundry": {
+        "tipo": "subclass",
+        "classe": "monk"
+      }
+    },
+    {
+      "id": "hk-sub-brasao-fera",
+      "nome": "Brasão da Fera",
+      "nome_original": "Beast Crest",
+      "jogo": "SS",
+      "tags": [
+        "bárbaro",
+        "fúria",
+        "garras",
+        "seda"
+      ],
+      "resumo": "Um brasão selvagem: garras de seda, fúria que cura e nenhum cuidado com a própria pele.",
+      "classe_base": "Bárbaro",
+      "niveis": {
+        "3": [
+          {
+            "nome": "Garras de Seda",
+            "desc": "Durante a Fúria, sua arma ou mãos ganham garras de seda: +1d6 de dano cortante e cada acerto gera 1 Seda."
+          },
+          {
+            "nome": "Atar Furioso",
+            "desc": "Durante a Fúria, Atar não cura na hora: em vez disso, você entra em frenesi por 3 turnos e cada acerto recupera 1d6 + mod. de Con PV."
+          }
+        ],
+        "6": [
+          {
+            "nome": "Investida da Fera",
+            "desc": "Durante a Fúria, ao usar Disparada, você pode atacar cada criatura pela qual passar (uma vez cada)."
+          }
+        ],
+        "10": [
+          {
+            "nome": "Uivo",
+            "desc": "Ação bônus: aliados a 30 pés ganham +1d4 em ataques até o fim do próximo turno. Usos = bônus de proficiência por descanso longo."
+          }
+        ],
+        "14": [
+          {
+            "nome": "Fera de Pharloom",
+            "desc": "Durante a Fúria, você é imune à condição amedrontada e suas garras causam +2d6."
+          }
+        ]
+      },
+      "foundry": {
+        "tipo": "subclass",
+        "classe": "barbarian"
+      }
+    },
+    {
+      "id": "hk-sub-brasao-bruxa",
+      "nome": "Brasão da Bruxa",
+      "nome_original": "Witch Crest",
+      "jogo": "SS",
+      "tags": [
+        "bruxo",
+        "maldição",
+        "chicote",
+        "vermes"
+      ],
+      "resumo": "O brasão de quem foi tocado por uma maldição antiga: a arma vira um chicote vivo que se alimenta do que acerta.",
+      "classe_base": "Bruxo",
+      "magias_expandidas": {
+        "3": [
+          "infligir ferimentos",
+          "perdição",
+          "raio de enfraquecimento",
+          "teia"
+        ],
+        "5": [
+          "rogar maldição",
+          "toque vampírico"
+        ],
+        "7": [
+          "praga",
+          "tentáculos negros de Evard"
+        ],
+        "9": [
+          "contágio",
+          "praga de insetos"
+        ]
+      },
+      "niveis": {
+        "3": [
+          {
+            "nome": "Chicote Amaldiçoado",
+            "desc": "Sua arma do pacto pode ser um chicote vivo (alcance 15 pés, 1d8 + Car de dano necrótico). Ao acertar, você ganha 1 Seda."
+          },
+          {
+            "nome": "Atar Amaldiçoado",
+            "desc": "Quando Ata, criaturas a 10 pés sofrem dano necrótico igual à cura que você recebeu (Constituição para metade)."
+          }
+        ],
+        "6": [
+          {
+            "nome": "Laço Vivo",
+            "desc": "Ao acertar com o chicote, você pode puxar o alvo 10 pés ou se puxar até ele."
+          }
+        ],
+        "10": [
+          {
+            "nome": "Maldição Partilhada",
+            "desc": "Quando sofre dano necrótico ou veneno, pode usar a reação para transferir metade a uma criatura que você acertou neste ou no turno anterior."
+          }
+        ],
+        "14": [
+          {
+            "nome": "Ninhada",
+            "desc": "Uma vez por descanso longo, conjure *praga de insetos* sem espaço; você e aliados ficam imunes a ela."
+          }
+        ]
+      },
+      "foundry": {
+        "tipo": "subclass",
+        "classe": "warlock"
+      }
+    },
+    {
+      "id": "hk-sub-brasao-arquiteto",
+      "nome": "Brasão do Arquiteto",
+      "nome_original": "Architect Crest",
+      "jogo": "SS",
+      "tags": [
+        "artífice",
+        "engrenagens",
+        "ferramentas",
+        "construtos"
+      ],
+      "resumo": "Brasão dos construtores da Cidadela: uma broca na mão, ferramentas sempre carregadas e engrenagens que obedecem.",
+      "classe_base": "Artífice",
+      "niveis": {
+        "3": [
+          {
+            "nome": "Broca de Engrenagem",
+            "desc": "Você cria uma broca-agulha (arma com Inteligência, 1d8 perfurante); ataques com vantagem contra criaturas com armadura natural ou de metal."
+          },
+          {
+            "nome": "Oficina Portátil",
+            "desc": "Suas Ferramentas (regras de Seda) recarregam em descanso curto, e você pode gastar Seda em vez de cargas de ferramenta (1 Seda = 1 carga)."
+          }
+        ],
+        "5": [
+          {
+            "nome": "Ataque Extra",
+            "desc": "Você pode atacar duas vezes com a ação Ataque."
+          }
+        ],
+        "9": [
+          {
+            "nome": "Autômato Fiel",
+            "desc": "Você constrói um pequeno Arquiteto de engrenagem (use o Defensor de Aço do Artífice Ferreiro de Batalha, com aparência de inseto mecânico)."
+          }
+        ],
+        "15": [
+          {
+            "nome": "Décimo Segundo Arquiteto",
+            "desc": "Seu autômato ganha +2 de CA e ataque de broca 2d8; você pode reparar qualquer constructo com 10 minutos de trabalho."
+          }
+        ]
+      },
+      "foundry": {
+        "tipo": "subclass",
+        "classe": "artificer"
+      }
+    },
+    {
+      "id": "hk-sub-brasao-xama",
+      "nome": "Brasão do Xamã",
+      "nome_original": "Shaman Crest",
+      "jogo": "SS",
+      "tags": [
+        "feiticeiro",
+        "runas",
+        "seda",
+        "magia"
+      ],
+      "resumo": "O brasão dos xamãs caracol: habilidades de seda mais fortes, runas que explodem e golpes que viram feitiço.",
+      "classe_base": "Feiticeiro",
+      "magias_expandidas": {
+        "3": [
+          "mísseis mágicos",
+          "onda trovejante",
+          "esfera flamejante",
+          "raio ardente"
+        ],
+        "5": [
+          "bola de fogo",
+          "relâmpago"
+        ],
+        "7": [
+          "tempestade de gelo",
+          "escudo de fogo"
+        ],
+        "9": [
+          "cone de frio",
+          "telecinésia"
+        ]
+      },
+      "niveis": {
+        "3": [
+          {
+            "nome": "Runas de Seda",
+            "desc": "Você ganha o carretel de Seda. Pode gastar 2 Seda em vez de 1 ponto de feitiçaria. Suas magias de dano de 1º nível ou maior ganham +1d6 se gastar 1 Seda ao conjurar."
+          },
+          {
+            "nome": "Golpe Rúnico",
+            "desc": "Seus ataques corpo a corpo podem usar Carisma e causam dano de força."
+          }
+        ],
+        "6": [
+          {
+            "nome": "Runa Explosiva",
+            "desc": "Ação bônus, 2 Seda: coloque uma runa num ponto a 30 pés; ela explode no fim do seu próximo turno (3d8 de força, 10 pés, Destreza para metade)."
+          }
+        ],
+        "14": [
+          {
+            "nome": "Alma de Caracol",
+            "desc": "Você aprende *Rajada de Alma*, *Grito Uivante* e *Mergulho Desolado* (ver magias), que não contam no seu limite."
+          }
+        ],
+        "18": [
+          {
+            "nome": "Xamã Supremo",
+            "desc": "Uma vez por descanso longo, conjure uma magia de 6º nível ou menos sem espaço, gastando 6 Seda."
+          }
+        ]
+      },
+      "relacoes": [
+        "hk-fac-xamas-caracol"
+      ],
+      "foundry": {
+        "tipo": "subclass",
+        "classe": "sorcerer"
+      }
+    }
+  ]
+}

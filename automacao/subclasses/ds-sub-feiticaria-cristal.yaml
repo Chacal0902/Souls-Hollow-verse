@@ -1,0 +1,86 @@
+img: icons/commodities/gems/gem-fragments-turquoise.webp
+caracteristicas:
+  Catalisador de Cristal:
+    id: catalisador-de-cristal
+    img: icons/commodities/gems/gem-rough-cushion-blue.webp
+    nota: >-
+      Em magias de dano de força ou frio, trate resultados 1 e 2 nos dados de dano como 3 (na janela de dano,
+      acrescente o modificador "min3" aos dados, ex.: 3d10min3). A magia Flecha da Alma está no compêndio de
+      Magias; ela não conta no limite de truques.
+  Escamas de Cristal:
+    id: escamas-de-cristal
+    img: icons/magic/defensive/shield-barrier-glowing-triangle-blue.webp
+    atividades:
+      - tipo: heal
+        nome: Escamas de Cristal
+        ativacao: nenhuma
+        condicao: Ao conjurar uma magia de abjuração (escolha o nível do espaço na janela).
+        alcance: self
+        cura: "2 + @abilities.int.mod ^2"
+        temporario: true
+        escalonavel: 9
+    nota: A cura em PV temporários vale 2 × nível da magia + mod. de Int. Ajuste o nível na janela (a fórmula começa no 1º).
+  Lança Cristalina:
+    id: lanca-cristalina
+    img: icons/magic/light/beam-rays-blue-small.webp
+    atividades:
+      - tipo: utility
+        nome: Perfurar Defesas
+        ativacao: nenhuma
+        condicao: Uma vez por turno, ao causar dano com magia de 1º nível ou maior.
+        alcance: qualquer
+        alvo: {tipo: criatura, qtd: 1}
+        efeitos: [Cristal Cravado]
+    efeitos:
+      - nome: Cristal Cravado
+        duracao: [rodada, 1]
+        mudancas: [[system.attributes.ac.bonus, "-1", add]]
+    nota: O dano dessa magia ignora resistência.
+  Cristal Vivo:
+    id: cristal-vivo
+    img: icons/creatures/magical/construct-golem-stone-blue.webp
+    usos: {max: "1", rec: lr}
+    atividades:
+      - tipo: cast
+        nome: Golem de Cristal
+        ativacao: acao
+        consome: [1]
+        magia: convocar constructo
+        nivel_magia: 4
+    nota: Convocar Constructo não está no SRD 5.2; se você não tiver a magia, use o Golem de Cristal do bestiário com duração de 1 hora.
+  Imortalidade Primordial:
+    id: imortalidade-primordial
+    img: icons/commodities/gems/gem-faceted-radiant-teal.webp
+    usos: {max: "1", rec: lr}
+    atividades:
+      - tipo: utility
+        nome: Virar Cristal
+        ativacao: especial
+        condicao: Quando cairia a 0 PV.
+        consome: [1]
+        alcance: self
+        efeitos: [Forma de Cristal]
+      - tipo: heal
+        nome: Despertar do Cristal
+        ativacao: nenhuma
+        alcance: self
+        cura: "4d10"
+    efeitos:
+      - nome: Forma de Cristal
+        duracao: [rodada, 1]
+        mudancas:
+          - [system.traits.di.value, acid, add]
+          - [system.traits.di.value, bludgeoning, add]
+          - [system.traits.di.value, cold, add]
+          - [system.traits.di.value, fire, add]
+          - [system.traits.di.value, force, add]
+          - [system.traits.di.value, lightning, add]
+          - [system.traits.di.value, necrotic, add]
+          - [system.traits.di.value, piercing, add]
+          - [system.traits.di.value, poison, add]
+          - [system.traits.di.value, psychic, add]
+          - [system.traits.di.value, radiant, add]
+          - [system.traits.di.value, slashing, add]
+          - [system.traits.di.value, thunder, add]
+        desc: Fica com 1 PV e imune a dano até o fim do próximo turno; depois recupera 4d10 PV.
+    nota: Com a regra de Esvaziamento, ganhe 1 nível ao usar.

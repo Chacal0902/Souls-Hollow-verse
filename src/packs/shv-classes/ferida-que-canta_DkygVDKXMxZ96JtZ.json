@@ -1,0 +1,219 @@
+{
+ "_id": "DkygVDKXMxZ96JtZ",
+ "name": "Ferida que Canta",
+ "type": "feat",
+ "img": "icons/skills/wounds/blood-spurt-spray-red.webp",
+ "system": {
+  "description": {
+   "value": "<p>Quando você causa dano a uma criatura com uma magia de bruxo ou com sua arma do pacto, ela ganha Acúmulo de Sangramento (1). Quando uma criatura sangra (o efeito dispara) a até 30 pés, você ganha PV temporários iguais ao seu nível de bruxo.</p><section class=\"secret\" id=\"secret-ddy4Vqpu8AqWw88g\"><p><strong>Nota do Foundry</strong></p><p>Magias de bruxo e a arma do pacto que causam dano dão Acúmulo de Sangramento (1); o módulo conta os pontos.</p></section>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [],
+   "max": ""
+  },
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "level": 3,
+   "items": [],
+   "repeatable": false
+  },
+  "properties": [],
+  "requirements": "Patrono: A Mãe Formless",
+  "identifier": "ferida-que-canta",
+  "activities": {
+   "JfQmlOb9BJqQnKdm": {
+    "type": "heal",
+    "_id": "JfQmlOb9BJqQnKdm",
+    "activation": {
+     "type": "",
+     "value": null,
+     "override": false,
+     "condition": "Quando uma criatura sangra (o acúmulo dispara) a até 30 pés."
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": []
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "self",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 100000,
+    "healing": {
+     "number": null,
+     "denomination": null,
+     "bonus": "",
+     "custom": {
+      "enabled": true,
+      "formula": "@classes.warlock.levels"
+     },
+     "types": [
+      "temphp"
+     ],
+     "modifiers": [],
+     "scaling": {
+      "number": 1,
+      "mode": "",
+      "formula": ""
+     }
+    },
+    "name": "Canto do Sangue",
+    "img": null,
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {}
+   }
+  },
+  "advancement": {},
+  "enchant": {}
+ },
+ "effects": [
+  {
+   "_id": "AWPWYa986CuFfOEK",
+   "name": "Ferida que Canta",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "flags.souls-hollow-verse.acumuloMagia",
+      "value": "sangramento:1",
+      "type": "override",
+      "phase": "initial",
+      "priority": null,
+      "_id": "b9vqhN4Nq8V300ld",
+      "conditions": "{}",
+      "replacement": ""
+     }
+    ],
+    "rider": {
+     "statuses": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": false
+   },
+   "disabled": false,
+   "transfer": true,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!DkygVDKXMxZ96JtZ.AWPWYa986CuFfOEK"
+  }
+ ],
+ "folder": "1RSDAf09kgeSAED9",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "er-sub-mae-formless:ferida-que-canta"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!DkygVDKXMxZ96JtZ"
+}

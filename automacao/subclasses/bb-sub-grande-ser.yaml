@@ -1,0 +1,76 @@
+img: icons/creatures/tentacles/tentacles-octopus-black-pink.webp
+concede: {3: [mec-discernimento, mec-frenesi]}
+caracteristicas:
+  Olhos Por Dentro:
+    id: olhos-por-dentro
+    img: icons/magic/perception/third-eye-blue-red.webp
+    efeitos:
+      - nome: Telepatia Cósmica
+        passivo: true
+        mudancas: [[system.traits.languages.communication.telepathy.value, 30, upgrade]]
+    atividades:
+      - tipo: utility
+        nome: Gastar 1 Discernimento (rolar de novo)
+        ativacao: especial
+        condicao: Rolagem de ataque de magia ou teste de resistência de Sabedoria.
+        consome: ["@discernimento"]
+        alcance: self
+      - tipo: utility
+        nome: Ganhar 2 Discernimento (uma vez)
+        ativacao: nenhuma
+        consome: ["@discernimento=-2"]
+        alcance: self
+    nota: Use "Ganhar 2 Discernimento" uma vez ao receber esta característica.
+  Chamado do Além:
+    id: chamado-do-alem-patrono
+    img: icons/magic/light/explosion-star-glow-blue-purple.webp
+    usos: {max: "1", rec: lr}
+    atividades:
+      - tipo: cast
+        nome: Chamado do Além (sem espaço)
+        ativacao: acao
+        consome: [1]
+        magia: chamado do além
+    nota: Você também aprende a magia; arraste-a do compêndio de Magias para a ficha.
+  Mente Inviolável:
+    id: mente-inviolavel
+    img: icons/magic/perception/eye-tendrils-web-purple.webp
+    efeitos:
+      - nome: Mente Inviolável
+        passivo: true
+        mudancas: [[system.traits.dr.value, psychic, add]]
+    nota: "Vantagem contra Frenesi: marque na hora do teste."
+  Braço Cósmico:
+    id: braco-cosmico
+    img: icons/creatures/tentacles/tentacles-suctioncups-pink.webp
+    usos: {max: "1", rec: [sr, lr]}
+    atividades:
+      - tipo: utility
+        nome: Materializar Tentáculos
+        ativacao: bonus
+        consome: [1]
+        alcance: self
+        duracao: {unidade: minuto, valor: 1}
+        efeitos: [Braço Cósmico]
+      - tipo: attack
+        nome: Tentáculo
+        ativacao: acao
+        alcance: 10
+        ataque: {atr: car, tipo: melee, classe: spell}
+        dano: ["2d6 psychic"]
+    efeitos:
+      - {nome: Braço Cósmico, duracao: [minuto, 1], img: icons/creatures/tentacles/tentacles-suctioncups-pink.webp}
+  Filho do Cosmos:
+    id: filho-do-cosmos
+    img: icons/magic/light/explosion-star-glow-purple.webp
+    usos: {max: "1", rec: lr}
+    atividades:
+      - tipo: save
+        nome: Abrir os Olhos do Cosmos
+        ativacao: acao
+        consome: [1]
+        alcance: self
+        area: {emanacao: 60}
+        save: {atr: sab, cd: spellcasting, sucesso: metade}
+        dano: ["10d8 psychic"]
+    nota: Em falha, a criatura ganha 3 pontos de Frenesi (que disparam na hora); em sucesso, 1 ponto.

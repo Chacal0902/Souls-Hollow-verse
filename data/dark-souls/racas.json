@@ -1,0 +1,280 @@
+{
+  "universo": "dark-souls",
+  "categoria": "racas",
+  "intro": "Na Era do Fogo, quase todo herói é um morto-vivo marcado pelo Sinal Negro. As raças abaixo cobrem os três jogos: de Lordran a Drangleic e Lothric, e até o fim do mundo na Cidade Anelada.",
+  "entradas": [
+    {
+      "id": "ds-raca-morto-vivo",
+      "nome": "Morto-Vivo",
+      "nome_original": "Undead",
+      "jogo": "DS1/DS2/DS3",
+      "tags": ["humano", "sinal negro", "maldição", "esvaziamento"],
+      "resumo": "Humanos marcados pelo Sinal Negro: não morrem de verdade, voltam sempre, e a cada volta perdem um pouco de si até se esvaziarem.",
+      "citacao": "Morri de novo. Ainda lembro do meu nome? Lembro. Por enquanto. — morto-vivo no Asilo",
+      "lore": "Quando a Primeira Chama enfraquece, o Sinal Negro surge na pele dos humanos. Eles se tornam mortos-vivos: revivem a cada morte, mas perdem memória e propósito até virarem Esvaziados, cascas agressivas. Reinos inteiros os prendem em asilos. As três sub-raças representam as três eras da maldição.",
+      "atributos": {"con": 1, "escolha": "+1 em mais um atributo; a sub-raça soma o resto"},
+      "idade": "Param de envelhecer quando a maldição surge. O corpo resseca à medida que se esvaziam.",
+      "tendencia": "Qualquer. Quem perde o propósito tende a Caótico Neutro.",
+      "tamanho": "Médio",
+      "tipo_criatura": "Humanoide (morto-vivo para efeitos de magia de cura e de expulsão, ver traço)",
+      "deslocamento": {"caminhada": 30},
+      "idiomas": "Comum e um idioma à escolha",
+      "tracos": [
+        {"nome": "Sinal Negro", "desc": "Quando morre, você não vai para o pós-vida: renasce na última fogueira em que descansou (ou onde o Mestre decidir) após 1d4 horas, sem os itens de moeda temática (Almas) que carregava, que ficam como uma mancha no local da morte. Cada renascimento dá 1 nível de Esvaziamento (regra variante)."},
+        {"nome": "Natureza Dúbia", "desc": "Magias e efeitos que afetam mortos-vivos, como *expulsar mortos-vivos*, afetam você, mas você tem vantagem no teste de resistência contra eles. Você não precisa respirar."},
+        {"nome": "Teimosia do Sinal", "desc": "Você tem vantagem em testes de resistência contra morte. Uma vez por descanso longo, quando rolar um 1 em um teste de resistência contra morte, trate-o como 10."}
+      ],
+      "subracas": [
+        {"nome": "Morto-Vivo Escolhido (Lordran)", "atributos": {"for": 1}, "desc": "Da era de Gwyn, fugiu do Asilo do Norte em busca de tocar os sinos do despertar.", "tracos": [
+          {"nome": "Vigor do Peregrino", "desc": "Você tem proficiência em Atletismo e com escudos. Uma vez por descanso curto, pode usar a ação Esquivar como ação bônus."}
+        ]},
+        {"nome": "Portador da Maldição (Drangleic)", "atributos": {"sab": 1}, "desc": "Da era dos reinos que nasciam e caíam ao redor do trono vazio de Drangleic.", "tracos": [
+          {"nome": "Persistência", "desc": "Quando cai a 0 pontos de vida mas não morre, você pode gastar um Dado de Vida e recuperar essa quantidade de PV em vez de cair inconsciente. Uma vez por descanso longo."},
+          {"nome": "Memórias Alheias", "desc": "Você tem proficiência em História. Uma vez por descanso longo, tocando um objeto antigo, pode ter um vislumbre de quem o usou (como *psicometria* limitada, a critério do Mestre)."}
+        ]},
+        {"nome": "Sem-Chama (Lothric)", "atributos": {"des": 1}, "desc": "Cinza que não foi digna de acender a chama, levantada pelos sinos para trazer os Lordes de volta aos tronos.", "tracos": [
+          {"nome": "Cinza que Arde", "desc": "Você tem resistência a dano necrótico. Quando derrota uma criatura de ND 1 ou mais, ganha pontos de vida temporários iguais ao seu bônus de proficiência."},
+          {"nome": "Brasa", "desc": "Ao consumir uma Brasa (item), você ganha pontos de vida temporários iguais ao seu nível até seu próximo descanso longo."}
+        ]}
+      ],
+      "nomes": ["Oscar", "Solaire", "Lucatiel", "Anri", "Horace", "Siegward", "Laurentius", "Andre", "Lautrec", "Patches (cuidado)"],
+      "relacoes": ["cm-regras-esvaziamento", "ds-reg-asilo-do-norte"],
+      "foundry": {"tipo": "race"}
+    },
+    {
+      "id": "ds-raca-gigante",
+      "nome": "Meio-Gigante",
+      "nome_original": "Giant-blood",
+      "jogo": "DS1/DS2",
+      "tags": ["gigante", "forja", "guerra", "drangleic"],
+      "resumo": "Mestiços dos gigantes que serviam aos deuses como ferreiros e guardas, ou dos gigantes de além-mar que guerrearam contra Drangleic.",
+      "citacao": "Rei Vendrick levou o que era nosso. A gente ainda lembra. — mestiço gigante",
+      "lore": "Os gigantes de Lordran forjavam e guardavam portões para os deuses. Em Drangleic, outros gigantes vieram do mar para recuperar algo roubado e foram derrotados com o poder de suas próprias almas. Mestiços carregam força enorme e memória longa.",
+      "atributos": {"for": 2, "con": 1},
+      "idade": "Vivem até 300 anos.",
+      "tendencia": "Leal; cumprem pactos até o fim.",
+      "tamanho": "Médio (2,2 a 2,6 m)",
+      "tipo_criatura": "Humanoide (gigante)",
+      "deslocamento": {"caminhada": 30},
+      "idiomas": "Comum e Gigante",
+      "tracos": [
+        {"nome": "Constituição Poderosa", "desc": "Você conta como uma categoria maior para carga e para empurrar, arrastar ou levantar."},
+        {"nome": "Mão de Ferreiro", "desc": "Você tem proficiência com ferramentas de ferreiro e pode usar sua ação para reparar uma arma ou armadura danificada."},
+        {"nome": "Resistência da Pedra", "desc": "Quando sofre dano, você pode usar sua reação para reduzi-lo em 1d12 + mod. de Constituição. Uma vez por descanso curto ou longo."}
+      ],
+      "relacoes": ["ds-mon-gigante-de-drangleic"],
+      "foundry": {"tipo": "race"}
+    },
+    {
+      "id": "ds-raca-homem-serpente",
+      "nome": "Homem-Serpente",
+      "nome_original": "Serpent Man",
+      "jogo": "DS1/DS3",
+      "tags": ["serpente", "sen", "templo", "kingseeker"],
+      "resumo": "Guerreiros de pele escamosa e cabeça de cobra, criados para servir às serpentes primordiais e guardar fortalezas cheias de armadilhas.",
+      "citacao": "Sssó um tolo passa sem olhar o chão. — guarda da Fortaleza de Sen",
+      "lore": "Os homens-serpente servem às serpentes primordiais Frampt e Kaathe, que manipulam mortos-vivos para alimentar ou apagar a chama. Alguns foram enviados para provar heróis na Fortaleza de Sen; outros, mais tarde, foram usados em Drangleic e Lothric como mercenários.",
+      "atributos": {"des": 2, "con": 1},
+      "idade": "Vivem cerca de 100 anos.",
+      "tendencia": "Neutros; obedecem a quem tem a serpente mais alta.",
+      "tamanho": "Médio",
+      "tipo_criatura": "Humanoide",
+      "deslocamento": {"caminhada": 30, "escalada": 20},
+      "sentidos": "Percepção às cegas 10 pés (3 m)",
+      "idiomas": "Comum e Dracônico",
+      "tracos": [
+        {"nome": "Sangue Frio", "desc": "Você tem resistência a dano de veneno e vantagem em testes de resistência contra veneno."},
+        {"nome": "Bote", "desc": "Sua mordida é uma arma natural de 1d6 de dano perfurante. Como ação bônus, você pode mordê-lo a até 10 pés de alcance. Usos iguais ao bônus de proficiência por descanso longo."},
+        {"nome": "Olho para Armadilhas", "desc": "Você tem vantagem em testes para encontrar e desarmar armadilhas mecânicas."}
+      ],
+      "relacoes": ["ds-div-frampt", "ds-div-kaathe", "ds-reg-fortaleza-de-sen"],
+      "foundry": {"tipo": "race"}
+    },
+    {
+      "id": "ds-raca-corviano",
+      "nome": "Corviano",
+      "nome_original": "Corvian",
+      "jogo": "DS3",
+      "tags": ["corvo", "pintura", "ariandel", "frio"],
+      "resumo": "Pessoas-corvo que vivem no mundo pintado de Ariandel, divididos entre os que esperam a queima do quadro e os que temem o fogo.",
+      "citacao": "O quadro apodrece. Precisamos de fogo, e de uma nova pintora. — corviano andarilho",
+      "lore": "Os corvianos surgiram no Mundo Pintado de Ariandel, refúgio de rejeitados. Lá, a podridão avança e alguns acreditam que só o fogo e um novo quadro trarão um lar digno. Outros enlouqueceram e cantam presos em igrejas geladas.",
+      "atributos": {"des": 2, "sab": 1},
+      "idade": "Vivem cerca de 70 anos.",
+      "tendencia": "Neutros.",
+      "tamanho": "Médio",
+      "tipo_criatura": "Humanoide",
+      "deslocamento": {"caminhada": 30},
+      "idiomas": "Comum e Aurano",
+      "tracos": [
+        {"nome": "Asas Rotas", "desc": "Você não sofre dano de queda de até 30 pés e, ao saltar, pode planar 10 pés horizontais para cada 5 pés de queda."},
+        {"nome": "Mundo Gelado", "desc": "Você tem resistência a dano de frio e ignora terreno difícil causado por neve ou gelo."},
+        {"nome": "Grito Corviano", "desc": "Como ação, você solta um guincho. Criaturas à sua escolha a até 15 pés fazem teste de resistência de Sabedoria (CD 8 + proficiência + mod. de Sabedoria) ou ficam amedrontadas até o fim do seu próximo turno. Uma vez por descanso curto ou longo."}
+      ],
+      "relacoes": ["ds-reg-ariandel"],
+      "foundry": {"tipo": "race"}
+    },
+    {
+      "id": "ds-raca-pigmeu-anelado",
+      "nome": "Pigmeu da Cidade Anelada",
+      "nome_original": "Pygmy",
+      "jogo": "DS3",
+      "tags": ["escuridão", "humanidade", "abismo", "fim do mundo"],
+      "resumo": "Descendentes diretos do Pigmeu Furtivo que achou a Alma Sombria, presos pelos deuses numa cidade no fim do mundo.",
+      "citacao": "Nos deram uma cidade bonita para não olharmos para a cerca. — senhor pigmeu",
+      "lore": "Na origem de tudo, quatro seres acharam almas de lorde na Primeira Chama. O quarto, um pigmeu esquecido, achou a Alma Sombria: a origem da humanidade. Os deuses temiam esse poder e deram aos seus descendentes uma cidade isolada, a Cidade Anelada, vigiada por um selo e uma filha de deus. No fim dos tempos, essa cidade é tudo o que restou, coberta pelas cinzas de todos os reinos.",
+      "atributos": {"int": 1, "car": 2},
+      "idade": "Muito longevos; os senhores pigmeus são antiquíssimos.",
+      "tendencia": "Neutros; amargos com os deuses.",
+      "tamanho": "Pequeno",
+      "tipo_criatura": "Humanoide",
+      "deslocamento": {"caminhada": 25},
+      "sentidos": "Visão no escuro 60 pés (18 m)",
+      "idiomas": "Comum e Língua dos Senhores Pigmeus",
+      "tracos": [
+        {"nome": "Sangue Sombrio", "desc": "Você tem resistência a dano necrótico e conhece o truque *toque arrepiante*. Carisma é seu atributo de conjuração."},
+        {"nome": "Humanidade Densa", "desc": "Uma vez por descanso longo, quando uma criatura a até 30 pés falhar em um teste de resistência, você pode fazê-la rolar 1d4 e subtrair do resultado."},
+        {"nome": "Furtivo", "desc": "Você pode tentar se esconder mesmo quando estiver apenas levemente obscurecido."}
+      ],
+      "relacoes": ["ds-div-pigmeu-furtivo", "ds-reg-cidade-anelada"],
+      "foundry": {"tipo": "race"}
+    },
+    {
+      "id": "ds-raca-nascido-caos",
+      "nome": "Nascido do Caos",
+      "nome_original": "Chaos-born",
+      "jogo": "DS1/DS3",
+      "tags": ["caos", "fogo", "demônio", "piromancia", "izalith"],
+      "resumo": "Descendentes das Filhas do Caos e dos piromantes que serviram a Izalith, com brasas por baixo da pele.",
+      "citacao": "A Bruxa quis criar uma chama. Criou a gente. — piromante do Grande Pântano",
+      "lore": "A Bruxa de Izalith tentou recriar a Primeira Chama e criou a Chama do Caos, que gerou demônios e consumiu a própria família. Desse desastre nasceu a piromancia. Os nascidos do caos são humanos tocados por essa chama: alguns fazem pactos com as filhas aranha, outros fogem da linhagem.",
+      "atributos": {"int": 1, "car": 2},
+      "idade": "Como humanos.",
+      "tendencia": "Caóticos.",
+      "tamanho": "Médio",
+      "tipo_criatura": "Humanoide",
+      "deslocamento": {"caminhada": 30},
+      "sentidos": "Visão no escuro 60 pés (18 m)",
+      "idiomas": "Comum e Ígneo",
+      "tracos": [
+        {"nome": "Brasa Interna", "desc": "Você tem resistência a dano de fogo."},
+        {"nome": "Chama na Palma", "desc": "Você conhece o truque *produzir chama*. No 3º nível, *repreensão infernal*; no 5º nível, *calor metálico*, cada um uma vez por descanso longo. Carisma é seu atributo de conjuração."},
+        {"nome": "Instinto Demoníaco", "desc": "Você tem vantagem em testes de Carisma ao lidar com demônios do Caos, e eles hesitam em atacá-lo primeiro."}
+      ],
+      "relacoes": ["ds-div-bruxa-de-izalith", "ds-reg-izalith"],
+      "foundry": {"tipo": "race"}
+    },
+    {
+      "id": "ds-raca-sangue-dragao",
+      "nome": "Descendente Dracônico",
+      "nome_original": "Drakeblood",
+      "jogo": "DS1/DS2/DS3",
+      "tags": ["dragão", "transcendência", "culto", "arquidragão"],
+      "resumo": "Humanos que seguem o Caminho do Dragão ou bebem sangue de dragão, buscando se tornar seres imortais como os antigos dragões.",
+      "citacao": "Os dragões não morreram. Eles só esperaram a gente ficar à altura. — cavaleiro do Pico",
+      "lore": "Os dragões eternos reinavam antes da Era do Fogo. Mesmo extintos, inspiraram cultos: os que rezam no Pico do Arquidragão, os Cavaleiros do Sangue de Dragão, e os que se transformam com pedras de dragão. A sub-raça indica o caminho seguido.",
+      "atributos": {"con": 2},
+      "idade": "Como humanos; os devotos mais antigos param de envelhecer.",
+      "tendencia": "Leal; disciplina extrema.",
+      "tamanho": "Médio",
+      "tipo_criatura": "Humanoide",
+      "deslocamento": {"caminhada": 30},
+      "idiomas": "Comum e Dracônico",
+      "tracos": [
+        {"nome": "Escamas da Pedra", "desc": "Você tem resistência a um tipo de dano entre fogo, raio ou relâmpago (escolha ao criar)."},
+        {"nome": "Sopro", "desc": "Como ação, cone de 15 pés do tipo escolhido; teste de Destreza (CD 8 + proficiência + mod. de Con), 2d6 de dano (3d6 no 6º, 4d6 no 11º, 5d6 no 16º nível). Uma vez por descanso curto ou longo."}
+      ],
+      "subracas": [
+        {"nome": "Peregrino do Caminho do Dragão", "atributos": {"sab": 1}, "desc": "Reza em silêncio, imitando a postura dos dragões.", "tracos": [
+          {"nome": "Silêncio Dracônico", "desc": "Você tem vantagem em testes de resistência contra encantamento e não pode ser forçado a falar por magia."}
+        ]},
+        {"nome": "Cavaleiro do Sangue de Dragão", "atributos": {"for": 1}, "desc": "Bebe sangue de dragão para endurecer a pele.", "tracos": [
+          {"nome": "Sangue Quente", "desc": "Uma vez por descanso longo, como ação bônus, você ganha pontos de vida temporários iguais a 2 × seu nível."}
+        ]}
+      ],
+      "relacoes": ["ds-fac-caminho-do-dragao", "ds-reg-pico-do-arquidragao"],
+      "foundry": {"tipo": "race"}
+    },
+    {
+      "id": "ds-raca-filho-divino",
+      "nome": "Linhagem Divina",
+      "nome_original": "Godblood",
+      "jogo": "DS1/DS3",
+      "tags": ["deuses", "anor londo", "sol", "lua", "realeza"],
+      "resumo": "Raros descendentes dos deuses de Anor Londo, misturados com humanos ao longo das eras, como os príncipes de Lothric.",
+      "citacao": "Meu bisavô era um raio. Eu sou só uma faísca. — cavaleiro de Anor Londo",
+      "lore": "Gwyn e sua família tiveram filhos e se misturaram com humanos para manter o domínio. Lothric e Lorian, os príncipes que deveriam suceder a chama, têm sangue de deus e de feitiço. A linhagem dá luz e grandeza, mas também a fraqueza de quem foi criado para um destino que não escolheu.",
+      "atributos": {"car": 2, "sab": 1},
+      "idade": "Vivem até 500 anos.",
+      "tendencia": "Leal.",
+      "tamanho": "Médio",
+      "tipo_criatura": "Humanoide (celestial, para efeitos que o Mestre considerar adequados)",
+      "deslocamento": {"caminhada": 30},
+      "idiomas": "Comum e Celestial",
+      "tracos": [
+        {"nome": "Presença Divina", "desc": "Você tem proficiência em Persuasão ou Intimidação."},
+        {"nome": "Aura Antiga", "desc": "Você tem resistência a dano radiante."}
+      ],
+      "subracas": [
+        {"nome": "Sangue Solar", "desc": "Descende de Gwyn, o Senhor da Luz Solar.", "tracos": [
+          {"nome": "Lança de Raio", "desc": "Você conhece *rajada de fogo* (o dano vira de relâmpago). No 3º nível conjura *passo nebuloso* (você vira um clarão) e no 5º *relâmpago* uma vez cada por descanso longo. Carisma é seu atributo de conjuração."}
+        ]},
+        {"nome": "Sangue Lunar", "desc": "Descende de Gwyndolin ou de outros deuses noturnos de Anor Londo.", "tracos": [
+          {"nome": "Ilusão do Sol Escuro", "desc": "Você conhece *ilusão menor*. No 3º nível conjura *imagem silenciosa* e no 5º *padrão hipnótico* uma vez cada por descanso longo. Inteligência é seu atributo de conjuração."}
+        ]}
+      ],
+      "relacoes": ["ds-div-gwyn", "ds-div-gwyndolin", "ds-reg-anor-londo"],
+      "foundry": {"tipo": "race"}
+    },
+    {
+      "id": "ds-raca-micelideo",
+      "nome": "Cogumelídeo de Darkroot",
+      "nome_original": "Mushroom Person",
+      "jogo": "DS1",
+      "tags": ["fungo", "floresta", "cômico", "pacífico"],
+      "resumo": "Pessoas-cogumelo do Jardim de Darkroot, de soco devastador e humor ainda mais pesado.",
+      "citacao": "Eu sou um cogumelo de família. Meu filho também. Aquele que você chutou. — matriarca cogumelídea",
+      "lore": "No Jardim de Darkroot, uma família de cogumelos ambulantes vive em paz, desde que ninguém pise em ninguém. São lentos, mas um único soco basta para derrubar um cavaleiro.",
+      "atributos": {"con": 2, "for": 1},
+      "idade": "Vivem até 40 anos; se reproduzem por esporos.",
+      "tendencia": "Neutro Bom (até alguém mexer com a família).",
+      "tamanho": "Pequeno (filhote) ou Médio (adulto)",
+      "tipo_criatura": "Planta",
+      "deslocamento": {"caminhada": 25},
+      "idiomas": "Comum (com sotaque) e Silvestre",
+      "tracos": [
+        {"nome": "Punho de Terra", "desc": "Seus ataques desarmados causam 1d8 + mod. de Força de dano de concussão. Uma vez por descanso curto, ao acertar, o alvo Grande ou menor é derrubado."},
+        {"nome": "Corpo de Fungo", "desc": "Você tem resistência a dano de veneno e é imune à doença. Você não precisa respirar."},
+        {"nome": "Esporos Calmantes", "desc": "Você conhece *amizade* como truque (como *amigos*, sem a hostilidade ao final). Constituição é seu atributo de conjuração."},
+        {"nome": "Lento", "desc": "Seu deslocamento não é reduzido por armadura pesada."}
+      ],
+      "relacoes": ["ds-reg-darkroot"],
+      "foundry": {"tipo": "race"}
+    },
+    {
+      "id": "ds-raca-tocado-abismo",
+      "nome": "Tocado pelo Abismo",
+      "nome_original": "Abyss-touched",
+      "jogo": "DS1/DS3",
+      "tags": ["abismo", "humanidade", "corrupção", "oolacile"],
+      "resumo": "Humanos que sobreviveram ao contato com o Abismo, a escuridão crua que devorou Oolacile e New Londo.",
+      "citacao": "Ele olhou para dentro de mim. Agora eu enxergo no escuro, e o escuro me enxerga de volta. — sobrevivente de Oolacile",
+      "lore": "O Abismo é humanidade descontrolada, escuridão que engole reinos. Oolacile foi consumida quando o pigmeu antigo Manus foi despertado; New Londo foi inundada para conter os Espectros. Os Vigilantes do Abismo juraram caçar quem é tocado por ele. Os sobreviventes carregam uma escuridão que pode ser arma ou ruína.",
+      "atributos": {"con": 1, "car": 1, "int": 1},
+      "idade": "Como humanos.",
+      "tendencia": "Tendem a Caótico.",
+      "tamanho": "Médio",
+      "tipo_criatura": "Humanoide",
+      "deslocamento": {"caminhada": 30},
+      "sentidos": "Visão no escuro 60 pés (18 m); enxerga em escuridão mágica até 10 pés",
+      "idiomas": "Comum",
+      "tracos": [
+        {"nome": "Caminhar no Abismo", "desc": "Você tem vantagem em testes de resistência contra a condição amedrontado e resistência a dano necrótico."},
+        {"nome": "Braço Sombrio", "desc": "Uma vez por descanso curto ou longo, ao acertar um ataque corpo a corpo, você causa 2d6 de dano necrótico extra, e o alvo não recupera PV até o início do seu próximo turno."},
+        {"nome": "Vigiado", "desc": "Membros dos Vigilantes do Abismo e da Ordem de Artorias sentem sua presença como um cheiro ruim; têm vantagem em testes para notá-lo."}
+      ],
+      "relacoes": ["ds-reg-oolacile", "ds-fac-vigilantes-do-abismo"],
+      "foundry": {"tipo": "race"}
+    }
+  ]
+}

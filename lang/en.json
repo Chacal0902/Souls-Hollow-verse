@@ -1,0 +1,141 @@
+{
+  "SHV": {
+    "Acumulo": {
+      "Titulo": "Status buildup",
+      "AplicarDica": "Click the name of each creature that failed the save to apply the buildup.",
+      "SemAlvos": "No targets selected.",
+      "Disparou": "{tipo} triggered on {nome}!",
+      "MorteFalhou": "{nome} failed against the Death Blight and drops to 0 HP.",
+      "Sangramento": "Hemorrhage",
+      "Veneno": "Poison",
+      "Toxina": "Toxin",
+      "Podridao": "Scarlet Rot",
+      "Congelamento": "Frostbite",
+      "Loucura": "Madness",
+      "Sono": "Sleep",
+      "Morte": "Death Blight",
+      "Maldicao": "Curse",
+      "EfeitoVeneno": "Poisoned (buildup)",
+      "EfeitoVenenoDesc": "1d6 poison damage at the start of each turn.",
+      "EfeitoToxina": "Toxic (buildup)",
+      "EfeitoToxinaDesc": "2d6 poison damage at the start of each turn.",
+      "EfeitoPodridao": "Scarlet Rot",
+      "EfeitoPodridaoDesc": "1d10 poison damage at the start of each turn; a DC 15 Constitution save at the end of each turn ends it.",
+      "EfeitoCongelado": "Frostbitten",
+      "EfeitoCongeladoDesc": "Speed halved; the next hit taken deals double damage.",
+      "EfeitoLoucura": "Maddened",
+      "EfeitoSono": "Asleep (buildup)",
+      "EfeitoSonoDesc": "Ends when the creature takes damage.",
+      "EfeitoMaldicao": "Cursed",
+      "EfeitoMaldicaoDesc": "Petrified until greater restoration or a Purging Stone."
+    },
+    "Aviso": {
+      "SemMestre": "No GM is connected to apply the effect.",
+      "SemPermissao": "You don't have permission to create actors."
+    },
+    "Condicao": {
+      "Exposto": "Exposed",
+      "ExpostoDesc": "The next melee attack against the creature has advantage and is a critical hit if it hits.",
+      "Retomada": "Rally",
+      "RetomadaDesc": "Each melee attack that hits restores 1d6 HP.",
+      "RetomadaCura": "Rally: healing from the hit"
+    },
+    "Config": {
+      "acumuloAutomatico": {
+        "Nome": "Automatic buildup",
+        "Dica": "Attacks that hit apply the buildup points set on the weapon, activity or enchantment. With MidiQOL, failed saves also apply them."
+      },
+      "acumuloLimite": {
+        "Nome": "Buildup threshold",
+        "Dica": "Points needed for a buildup to trigger (default 3)."
+      },
+      "acumuloDecai": {
+        "Nome": "Buildup decays",
+        "Dica": "At the end of the creature's turn, each buildup that gained no new points loses 1."
+      },
+      "acumuloCriticoDobra": {
+        "Nome": "Critical hits double buildup",
+        "Dica": "Critical hits apply twice the buildup points."
+      },
+      "expostoAutomatico": {
+        "Nome": "Automatic Exposed",
+        "Dica": "Melee attacks against an Exposed target gain advantage and roll damage as a critical; Exposed is removed by the hit."
+      },
+      "ganhoRecurso": {
+        "Nome": "Automatic Silk and SOUL gain",
+        "Dica": "Melee weapon hits restore 1 point to the Silk Spool and the SOUL Vessel (1 per turn; 2 SOUL with Soul Catcher)."
+      },
+      "vinculosAutomaticos": {
+        "Nome": "Link consumption between items",
+        "Dica": "When items are added, links activities that spend Silk, SOUL, Rage, Channel Divinity etc. to the right item on the sheet."
+      },
+      "duranteFuria": {
+        "Nome": "Effects while raging",
+        "Dica": "Automatically toggles subclass effects that only apply while the barbarian is raging."
+      }
+    },
+    "Gerador": {
+      "Titulo": "Soulslike NPC Generator",
+      "Botao": "Soulslike Generator",
+      "Pasta": "Souls-Hollow-verse: Generated",
+      "Dica": "Pick a base from the bestiary (or start from scratch), the CR and a themed template. The generator recalculates HP, AC, attacks, damage and DCs from the CR table.",
+      "Nome": "Name",
+      "NomeAleatorio": "Random name",
+      "SemNome": "Nameless Creature",
+      "Universo": "Universe",
+      "Todos": "All",
+      "Base": "Base",
+      "DoZero": "— Start from scratch —",
+      "BaseDica": "Module bestiary and SRD 5.2 monsters. The base is copied and rescaled to the chosen CR.",
+      "ND": "Challenge rating",
+      "Tamanho": "Size",
+      "Tipo": "Creature type",
+      "DaBase": "(from base / default)",
+      "Chefe": "Boss",
+      "ChefeDica": "Adds legendary actions (3), legendary resistances and legendary attacks.",
+      "Previa": "Preview",
+      "PreviaCA": "AC",
+      "PreviaPV": "HP",
+      "PreviaAtaque": "Attack",
+      "PreviaDano": "Damage per round",
+      "PreviaCD": "DC",
+      "PreviaProf": "Proficiency",
+      "Aleatorio": "Random",
+      "Gerar": "Generate creature",
+      "Criado": "{nome} was created in the generator folder.",
+      "Erro": "The generator failed: {erro}",
+      "Multiataque": "Multiattack",
+      "MultiataqueDesc": "Makes {n} {arma} attacks.",
+      "MultiataqueExtra": "Grafted: makes one extra attack at half damage.",
+      "AtaqueMagicoDesc": "Ranged spell attack, range {alcance} feet.",
+      "EspecialDesc": "Each creature in the area makes a DC {cd} {atr} save: full damage on a failure, half on a success.",
+      "Recarga": "Recharge",
+      "ResistenciaLendaria": "Legendary Resistance",
+      "Dia": "day",
+      "ResistenciaLendariaDesc": "If it fails a saving throw, it can choose to succeed instead.",
+      "LendariaCondicao": "fails a saving throw",
+      "LendAtaque": "Attack (legendary)",
+      "LendAtaqueDesc": "Makes one attack.",
+      "LendMover": "Move (legendary)",
+      "LendMoverDesc": "Moves up to half its speed without provoking opportunity attacks.",
+      "LendPesado": "Heavy Blow (costs 2 actions)",
+      "LendPesadoDesc": "Creatures within 10 feet make a DC {cd} Dexterity save: force damage, half on a success.",
+      "NotaBase": "Generated by Souls-Hollow-verse from {base}.",
+      "NotaZero": "Generated from scratch by Souls-Hollow-verse (role: {papel}).",
+      "NotaMolde": "Template: {molde}.",
+      "Papel": {
+        "Rotulo": "Combat role",
+        "Bruto": "Brute",
+        "Soldado": "Soldier",
+        "Agil": "Skirmisher",
+        "Atirador": "Artillery",
+        "Conjurador": "Caster",
+        "Chefe": "Boss"
+      },
+      "Molde": {
+        "Rotulo": "Themed template",
+        "Nenhum": "None"
+      }
+    }
+  }
+}

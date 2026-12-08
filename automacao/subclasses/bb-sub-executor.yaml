@@ -1,0 +1,73 @@
+img: icons/magic/holy/projectiles-blades-salvo-yellow.webp
+caracteristicas:
+  "Canalizar Divindade: Roda dos Mártires":
+    id: roda-dos-martires
+    img: icons/magic/death/skull-trio-badge-purple.webp
+    atividades:
+      - tipo: enchant
+        nome: Roda dos Mártires
+        ativacao: bonus
+        consome: ["@cd-paladino"]
+        alcance: self
+        duracao: {unidade: minuto, valor: 1}
+        encantar: {tipo: weapon}
+        efeitos: [Roda dos Mártires]
+      - tipo: damage
+        nome: Contra sangue-vis e mortos-vivos (+1d6)
+        ativacao: nenhuma
+        alcance: qualquer
+        dano: ["1d6 radiant"]
+    efeitos:
+      - nome: Roda dos Mártires
+        encantamento: true
+        duracao: [minuto, 1]
+        mudancas: [[name, "{} (Mártires)", override], [system.damage.parts, [["1d6", "necrotic"]], add]]
+  Detectar Herege:
+    id: detectar-herege
+    img: icons/magic/perception/eye-ringed-green.webp
+    nota: Você sabe se uma criatura a 30 pés bebeu sangue proibido ou pertence a um culto rival da sua fé.
+  Aura do Julgamento:
+    id: aura-do-julgamento
+    img: icons/magic/holy/barrier-shield-winged-cross.webp
+    nota: Criaturas hostis a 10 pés (30 no 18º) têm desvantagem nos testes contra suas magias de paladino.
+  Fervor Fanático:
+    id: fervor-fanatico
+    img: icons/magic/fire/flame-burning-fist-strike.webp
+    efeitos:
+      - nome: Fervor Fanático
+        passivo: true
+        mudancas: [[system.traits.ci.value, charmed, add], [system.traits.ci.value, frightened, add]]
+      - nome: Fervor (abaixo da metade)
+        duracao: [rodada, 1]
+        mudancas:
+          - [system.rolls.attack.mwak.mode, 1, add]
+          - [system.rolls.attack.rwak.mode, 1, add]
+    atividades:
+      - tipo: utility
+        nome: Fervor
+        ativacao: nenhuma
+        condicao: Quando é reduzido a menos da metade dos PV.
+        alcance: self
+        efeitos: [Fervor (abaixo da metade)]
+  Logarius Renascido:
+    id: logarius-renascido
+    img: icons/magic/death/undead-ghost-scream-teal.webp
+    usos: {max: "1", rec: lr}
+    atividades:
+      - tipo: utility
+        nome: Invocar os Executores
+        ativacao: acao
+        consome: [1]
+        alcance: self
+        duracao: {unidade: minuto, valor: 1}
+        efeitos: [Logarius Renascido]
+      - tipo: save
+        nome: Almas dos Executores (início do turno)
+        ativacao: nenhuma
+        alcance: self
+        area: {emanacao: 30}
+        alvo: {tipo: inimigo}
+        save: {atr: con, cd: spellcasting, sucesso: metade}
+        dano: ["4d8 necrotic"]
+    efeitos:
+      - {nome: Logarius Renascido, duracao: [minuto, 1], img: icons/magic/death/undead-ghost-scream-teal.webp}

@@ -1,0 +1,73 @@
+img: icons/magic/nature/tree-roots-glow-yellow.webp
+caracteristicas:
+  Montaria Dourada:
+    id: montaria-dourada
+    img: icons/environment/creatures/horse-brown.webp
+    usos: {max: "1", rec: lr}
+    atividades:
+      - tipo: cast
+        nome: Encontrar Montaria
+        ativacao: acao
+        consome: [1]
+        magia: encontrar montaria
+    nota: >-
+      Você também conhece a magia e pode conjurá-la com espaço normalmente. Montado, cada Destruição Divina deixa a
+      montaria andar no ar por 1 rodada.
+  "Canalizar Divindade: Cura da Térvore":
+    id: cura-da-tervore
+    img: icons/magic/nature/tree-bare-glow-yellow.webp
+    atividades:
+      - tipo: heal
+        nome: Cura da Térvore
+        ativacao: acao
+        consome: ["@cd-paladino"]
+        alcance: self
+        area: {emanacao: 30}
+        alvo: {tipo: aliado}
+        cura: "2d8 + @classes.paladin.levels"
+        acumulo: {remover: 1}
+    nota: Cada criatura curada também remove um Acúmulo de status.
+  Aura da Árvore:
+    id: aura-da-arvore
+    img: icons/magic/nature/tree-roots-glow-yellow.webp
+    efeitos:
+      - nome: Aura da Árvore
+        passivo: true
+        mudancas: [[system.traits.dr.value, necrotic, add]]
+        desc: Você e aliados a 10 pés (30 no 18º) têm resistência a necrótico e vantagem contra efeitos de deuses exteriores.
+    nota: O efeito vale para você. Para os aliados na aura, use um módulo de auras ou aplique o mesmo efeito neles.
+  Raízes Profundas:
+    id: raizes-profundas
+    img: icons/magic/nature/root-vines-grow-brown.webp
+    efeitos:
+      - nome: Raízes Profundas
+        passivo: true
+        mudancas: [[system.abilities.str.save.roll.mode, 1, add]]
+    nota: Você não pode ser derrubado nem movido contra a vontade enquanto estiver no chão.
+  Avatar da Térvore:
+    id: avatar-da-tervore
+    img: icons/magic/nature/tree-spirit-glow-black-yellow.webp
+    usos: {max: "1", rec: lr}
+    atividades:
+      - tipo: utility
+        nome: Avatar da Térvore
+        ativacao: acao
+        consome: [1]
+        alcance: self
+        duracao: {unidade: minuto, valor: 1}
+        efeitos: [Avatar da Térvore]
+      - tipo: heal
+        nome: Luz Dourada (início do turno)
+        ativacao: nenhuma
+        alcance: self
+        cura: "10"
+      - tipo: damage
+        nome: Destruição Dourada (+2d8)
+        ativacao: nenhuma
+        alcance: self
+        dano: ["2d8 radiant"]
+    efeitos:
+      - nome: Avatar da Térvore
+        duracao: [minuto, 1]
+        img: icons/magic/nature/tree-spirit-glow-black-yellow.webp
+        desc: Luz dourada de 30 pés; hostis na luz têm desvantagem em ataques contra seus aliados.

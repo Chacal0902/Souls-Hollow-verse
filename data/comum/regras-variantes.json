@@ -1,0 +1,131 @@
+{
+  "universo": "comum",
+  "categoria": "regras-variantes",
+  "intro": "Regras opcionais que dão o sabor soulslike. Cada universo usa algumas; o Mestre escolhe quais adotar.",
+  "entradas": [
+    {
+      "id": "cm-regras-fogueira",
+      "nome": "Fogueiras, Graças e Lanternas (pontos de descanso)",
+      "tags": ["descanso", "todos os universos"],
+      "resumo": "Descansos longos só acontecem em pontos sagrados; descansar neles cura tudo mas faz os inimigos comuns voltarem.",
+      "regras": [
+        {"nome": "Ponto de Descanso", "desc": "Fogueira (Dark Souls), Local de Graça (Elden Ring), Lanterna do Sonho (Bloodborne) ou Banco (Hollow Knight). Um descanso longo completo só é possível num ponto de descanso. Fora deles, o descanso longo conta como curto e restaura metade dos Dados de Vida gastos."},
+        {"nome": "Repovoamento", "desc": "Ao terminar um descanso longo num ponto de descanso, criaturas comuns derrotadas na região (não chefes nem PdMs nomeados) voltam a seus postos. O Mestre pode ignorar isso em cidades."},
+        {"nome": "Viagem entre Pontos", "desc": "Quem já descansou em dois pontos pode viajar entre eles em 1 minuto de meditação (ou pelo Sonho/Bancos de Pedra/Besouro de Carga, conforme o universo)."},
+        {"nome": "Frascos Recarregados", "desc": "Frascos de Estus, Frascos Sagrados, Frascos de Sangue com limite de cargas se recarregam no descanso longo."}
+      ],
+      "foundry": {"tipo": "journal"}
+    },
+    {
+      "id": "cm-regras-moeda-xp",
+      "nome": "Almas, Runas, Ecos e Geo (moeda que também é experiência)",
+      "tags": ["moeda", "xp", "morte"],
+      "resumo": "Uma moeda única serve para comprar e para subir de nível, e se perde ao morrer.",
+      "regras": [
+        {"nome": "Ganho", "desc": "Cada criatura derrotada concede a moeda temática igual ao seu XP (Runas, Almas, Ecos de Sangue). Em Hollow Knight, Geo e Rosários são só dinheiro e o XP segue normal."},
+        {"nome": "Subir de Nível", "desc": "Para subir de nível o personagem precisa gastar, num ponto de descanso ou com uma figura específica (Donzela, Boneca, Melina, Guardiã do Fogo), a quantidade de moeda que normalmente seria o XP do próximo nível."},
+        {"nome": "Mancha de Morte", "desc": "Ao cair a 0 PV e falhar nos testes contra morte, o personagem renasce no último ponto de descanso (se o Mestre usar ressurreição soulslike) e toda a moeda carregada fica no local da morte. Se morrer de novo antes de recuperá-la, a moeda se perde."},
+        {"nome": "Itens de Moeda", "desc": "Almas e runas podem ser guardadas como itens consumíveis (Alma de Soldado Perdido, Runa Dourada), que não se perdem ao morrer."}
+      ],
+      "foundry": {"tipo": "journal"}
+    },
+    {
+      "id": "cm-regras-esvaziamento",
+      "nome": "Esvaziamento (Dark Souls)",
+      "nome_original": "Hollowing",
+      "tags": ["dark souls", "morte", "loucura"],
+      "resumo": "Cada morte de um morto-vivo apaga um pouco de quem ele é; Humanidade e propósito seguram o processo.",
+      "regras": [
+        {"nome": "Níveis de Esvaziamento", "desc": "Cada renascimento dá 1 nível (máximo 5). Nível 1: aparência ressecada (desvantagem em Persuasão). Nível 2: -1 em testes de Sabedoria. Nível 3: perde uma lembrança importante (o jogador escolhe). Nível 4: desvantagem em testes de Inteligência. Nível 5: o personagem vira um Esvaziado e passa ao controle do Mestre."},
+        {"nome": "Humanidade", "desc": "Consumir uma Humanidade (item) ou uma Efígie Humana remove todos os níveis. Cumprir um objetivo pessoal importante remove 1 nível."},
+        {"nome": "Propósito", "desc": "Uma vez por sessão, quando o jogador interpreta o objetivo que mantém o personagem de pé, ele pode ignorar o próximo nível ganho."}
+      ],
+      "foundry": {"tipo": "journal"}
+    },
+    {
+      "id": "cm-regras-discernimento",
+      "nome": "Discernimento e Frenesi (Bloodborne)",
+      "nome_original": "Insight & Frenzy",
+      "tags": ["bloodborne", "loucura", "cosmos"],
+      "resumo": "Quanto mais o personagem entende o cosmos, mais vê o que está escondido e mais fácil enlouquece.",
+      "regras": [
+        {"nome": "Discernimento", "desc": "Recurso de 0 a 20. Ganha 1 ao ver um Grande Ser, derrotar um chefe pela primeira vez ou ler um segredo proibido. Pode ser gasto: 1 ponto para rolar novamente um teste de Inteligência ou Sabedoria (1/descanso), ou para comprar itens no Mensageiro do Sonho."},
+        {"nome": "Revelações", "desc": "Com 5+ pontos, o personagem vê criaturas e símbolos invisíveis aos outros (o Mestre descreve). Com 15+, vê Amygdalas nas paredes e ouve o bebê chorando."},
+        {"nome": "Frenesi", "desc": "Criaturas e efeitos de frenesi pedem teste de resistência de Sabedoria (CD indicada). Em falha, acumula 1 ponto de Frenesi. Com 3 pontos, sofre 1d10 de dano psíquico por 10 pontos de Discernimento (mínimo 1d10) + 10% dos PV máximos e os pontos zeram. Sedativo remove 2 pontos."},
+        {"nome": "Bestialidade", "desc": "Discernimento baixo deixa o personagem mais próximo da fera: com 0 de Discernimento, ganha +1 de dano corpo a corpo, mas tem desvantagem contra efeitos de Fera."}
+      ],
+      "foundry": {"tipo": "journal"}
+    },
+    {
+      "id": "cm-regras-frenesi",
+      "nome": "Frenesi e outros acúmulos (Status de acúmulo)",
+      "tags": ["status", "sangramento", "veneno", "congelamento", "loucura", "sono"],
+      "resumo": "Efeitos que se acumulam a cada golpe e disparam quando enchem a barra, como nos jogos.",
+      "regras": [
+        {"nome": "Como funciona", "desc": "Uma arma ou magia com 'Acúmulo X (n)' dá n pontos do status X ao alvo quando acerta. Quando o alvo chega a 3 pontos (ou ao limite do Mestre), o efeito dispara e os pontos zeram. Os pontos diminuem em 1 no fim de cada turno em que o alvo não recebeu novos pontos."},
+        {"nome": "Sangramento", "desc": "Dispara: dano cortante igual a 10% dos PV máximos do alvo + 2d6 (máximo 50). Mortos-vivos, constructos e criaturas sem sangue são imunes."},
+        {"nome": "Veneno / Toxina", "desc": "Dispara: envenenado por 1 minuto, 1d6 de dano de veneno no início de cada turno (2d6 para toxina)."},
+        {"nome": "Podridão Escarlate", "desc": "Dispara: 1d10 de dano de veneno no início de cada turno por 1 minuto; teste de Constituição CD 15 no fim de cada turno encerra. Não pode ser curada por magia de 2º nível ou menor."},
+        {"nome": "Congelamento", "desc": "Dispara: 2d8 de dano de frio, deslocamento reduzido à metade e vulnerabilidade ao próximo golpe até o fim do próximo turno."},
+        {"nome": "Loucura", "desc": "Dispara: 3d6 de dano psíquico e o alvo fica atordoado até o fim do próximo turno. Criaturas sem mente são imunes."},
+        {"nome": "Sono", "desc": "Dispara: incapacitado e caído até sofrer dano ou por 1 rodada."},
+        {"nome": "Morte (Flagelo)", "desc": "Dispara: teste de Constituição CD 18; em falha, cai a 0 PV. Mortos-vivos e constructos são imunes. Use com muito cuidado."},
+        {"nome": "Maldição / Petrificação (Dark Souls)", "desc": "Dispara: petrificado até que um efeito de *restauração maior* ou um item Pedra Purgante seja usado."}
+      ],
+      "foundry": {"tipo": "journal"}
+    },
+    {
+      "id": "cm-regras-postura",
+      "nome": "Postura e Ataque Crítico (Riposte)",
+      "tags": ["combate", "parry", "postura"],
+      "resumo": "Aparar e quebrar a postura abrem o inimigo para um golpe devastador.",
+      "regras": [
+        {"nome": "Aparar (Parry)", "desc": "Quando uma criatura erra você com um ataque corpo a corpo por 5 ou mais, ou quando você usa a reação Aparar (ver talentos), o atacante fica Exposto até o fim do seu próximo turno."},
+        {"nome": "Postura", "desc": "Criaturas Grandes ou maiores têm Postura igual ao seu mod. de Constituição + 3. Cada acerto crítico, ataque carregado ou golpe de arma pesada que acerta remove 1. Em 0, a criatura fica Exposta e a Postura volta ao máximo."},
+        {"nome": "Exposto", "desc": "Uma criatura exposta concede vantagem no próximo ataque corpo a corpo contra ela, e esse ataque, se acertar, é um acerto crítico (o Golpe Visceral de Bloodborne ou o Riposte de Dark Souls)."}
+      ],
+      "foundry": {"tipo": "journal"}
+    },
+    {
+      "id": "cm-regras-alma",
+      "nome": "ALMA (Hollow Knight)",
+      "nome_original": "SOUL",
+      "tags": ["hollow knight", "recurso", "cura"],
+      "resumo": "Energia vital colhida a cada golpe, usada para curar e para feitiços de alma.",
+      "regras": [
+        {"nome": "Reserva", "desc": "Personagens de Hallownest têm uma reserva de ALMA de 3 + bônus de proficiência. Ganham 1 ponto a cada acerto corpo a corpo (máximo 1 por turno, 2 com o amuleto Coletor de Alma). A reserva zera no descanso longo."},
+        {"nome": "Focar", "desc": "Ação bônus, 3 ALMA: recupera 1d8 + metade do nível em PV. Se sofrer dano antes de agir, perde a cura."},
+        {"nome": "Feitiços de Alma", "desc": "Magias marcadas como 'tradição Alma' podem ser conjuradas gastando ALMA igual a 2 × o nível da magia em vez de um espaço de magia, uma vez por turno."}
+      ],
+      "foundry": {"tipo": "journal"}
+    },
+    {
+      "id": "cm-regras-seda",
+      "nome": "Seda (Silksong)",
+      "nome_original": "Silk",
+      "tags": ["silksong", "recurso", "cura", "ferramentas"],
+      "resumo": "Fio vivo acumulado em combate para Atar feridas e usar Habilidades de Seda; também usado em Ferramentas.",
+      "regras": [
+        {"nome": "Carretel", "desc": "Personagens de Pharloom têm um carretel de Seda com 3 + bônus de proficiência pontos (amplie com Fragmentos de Carretel). Ganham 1 ponto a cada acerto corpo a corpo, uma vez por turno."},
+        {"nome": "Atar", "desc": "Ação bônus, 3 Seda: recupera 2d6 + mod. de Des PV de uma vez (sem risco de interrupção). Ao atar, você também remove 1 ponto de acúmulo de status."},
+        {"nome": "Habilidades de Seda", "desc": "Golpes especiais que custam Seda (ver talentos e subclasses). Muitas funcionam como magias de 1º a 3º nível."},
+        {"nome": "Ferramentas", "desc": "Ferramentas (bumerangues, armadilhas, alfinetes) têm cargas que se recarregam em bancos gastando Fragmentos de Concha."},
+        {"nome": "Amaldiçoado pela Seda", "desc": "No Assombro, quem acumula Seda demais (carretel cheio por mais de 1 hora) faz teste de Sabedoria CD 12 ou ouve a Mãe Seda e fica encantado por ela até sair do Assombro (o Mestre controla pequenas ações)."}
+      ],
+      "foundry": {"tipo": "journal"}
+    },
+    {
+      "id": "cm-regras-frascos",
+      "nome": "Frascos de Cura",
+      "tags": ["cura", "frasco", "estus", "sangue"],
+      "resumo": "Cura limitada e recarregável que substitui as poções comuns.",
+      "regras": [
+        {"nome": "Frasco de Estus / Frasco Sagrado das Lágrimas Carmesins", "desc": "Ação bônus: recupera 2d8 + mod. de Constituição PV. Cargas: 3 (5 no 5º nível, 7 no 11º, 9 no 17º). Recarrega no descanso longo num ponto de descanso. Pode ser reforçado com Fragmentos de Estus / Sementes Douradas (+1 carga) e Ossos Undead / Lágrimas Sagradas (+1d8 de cura)."},
+        {"nome": "Frasco de Cinza / Frasco Cerúleo", "desc": "Ação bônus: recupera um espaço de magia de nível até metade do bônus de proficiência (arredondado para cima). Divide as cargas com o frasco de vida: o jogador escolhe a proporção no descanso."},
+        {"nome": "Frasco de Sangue (Bloodborne)", "desc": "Não recarrega: é consumível. Ação bônus, recupera 3d8 PV; um caçador carrega até 20. Se o personagem foi atingido no turno anterior, a cura recebe +1d8 (Regain/Retomada)."},
+        {"nome": "Retomada (Bloodborne)", "desc": "Quando você sofre dano de um ataque, até o fim do seu próximo turno, cada ataque corpo a corpo que acertar recupera 1d6 PV (máximo igual ao dano sofrido)."}
+      ],
+      "foundry": {"tipo": "journal"}
+    }
+  ]
+}

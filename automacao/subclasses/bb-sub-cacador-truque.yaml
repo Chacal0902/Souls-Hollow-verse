@@ -1,0 +1,122 @@
+img: icons/skills/melee/strike-blade-hooked-orange-blue.webp
+caracteristicas:
+  Transformar Arma:
+    id: transformar-arma
+    img: icons/skills/melee/strike-blade-hooked-orange-blue.webp
+    atividades:
+      - tipo: damage
+        nome: Troca no meio do combo (+1d6)
+        ativacao: nenhuma
+        condicao: Ao trocar a forma entre dois ataques da mesma ação Ataque (no segundo ataque).
+        alcance: self
+        dano: ["1d6"]
+    nota: Armas de truque estão no compêndio de Itens. Trocar de forma é gratuito uma vez por turno. O dado usa o tipo de dano da arma.
+  Tiro de Interrupção:
+    id: tiro-de-interrupcao
+    img: icons/weapons/guns/gun-blunderbuss-gold.webp
+    usos: {max: "@prof", rec: [sr, lr]}
+    atividades:
+      - tipo: utility
+        nome: Tiro de Interrupção
+        ativacao: reacao
+        condicao: Quando uma criatura a 30 pés faz um ataque corpo a corpo contra você ou um aliado.
+        consome: [1]
+        alcance: 30
+        alvo: {tipo: criatura, qtd: 1}
+        efeitos: [Interrompido]
+      - tipo: utility
+        nome: Expor (o ataque errou)
+        ativacao: nenhuma
+        alcance: 30
+        alvo: {tipo: criatura, qtd: 1}
+        efeitos: [Exposto pelo Tiro]
+      - tipo: utility
+        nome: Devolver o uso (Caçador Veterano)
+        ativacao: nenhuma
+        consome: [-1]
+        alcance: self
+        visibilidade: 15
+    efeitos:
+      - nome: Interrompido
+        duracao: [turno, 1]
+        mudancas: [[system.rolls.attack.mwak.mode, -1, add]]
+        desc: O ataque que provocou o tiro é feito com desvantagem.
+      - {nome: Exposto pelo Tiro, status: [shvExposto], duracao: [rodada, 1]}
+    nota: Faça o disparo com sua arma de fogo; se acertar, aplique "Interrompido" ao atacante.
+  Golpe Visceral:
+    id: golpe-visceral
+    img: icons/skills/wounds/blood-spurt-spray-red.webp
+    atividades:
+      - tipo: damage
+        nome: Golpe Visceral (dano extra)
+        ativacao: acao
+        condicao: Contra uma criatura Exposta a até 5 pés; acerto automático e crítico.
+        alcance: 5
+        alvo: {tipo: criatura, qtd: 1}
+        dano: ["2 * @classes.fighter.levels"]
+      - tipo: heal
+        nome: Retomada (1d8)
+        ativacao: nenhuma
+        alcance: self
+        cura: "1d8"
+      - tipo: heal
+        nome: Retomada (3d8, Caçador Veterano)
+        ativacao: nenhuma
+        alcance: self
+        cura: "3d8"
+        visibilidade: 15
+    nota: Role o dano da arma como crítico e some o dano extra. Depois, remova a condição Exposto do alvo.
+  Passo Rápido:
+    id: passo-rapido
+    img: icons/skills/movement/feet-winged-boots-brown.webp
+    atividades:
+      - tipo: utility
+        nome: Passo Rápido
+        ativacao: reacao
+        condicao: Uma vez por rodada, ao ser alvo de um ataque.
+        alcance: self
+    nota: Mova 10 pés sem provocar ataques de oportunidade. Se sair do alcance, o ataque erra.
+  Balas de Sangue:
+    id: balas-de-sangue
+    img: icons/skills/wounds/blood-drip-droplet-red.webp
+    atividades:
+      - tipo: damage
+        nome: Sangrar (1d6 PV)
+        ativacao: bonus
+        alcance: self
+        dano: ["1d6"]
+        efeitos: [Balas de Sangue]
+    efeitos:
+      - nome: Balas de Sangue
+        duracao: [turno, 1]
+        mudancas: [[system.rolls.damage.rwak.bonus, "+1d6", add]]
+    nota: Aplique o dano a você mesmo e o efeito "Balas de Sangue" (5 balas, até o fim do turno).
+  Caçador Veterano:
+    id: cacador-veterano
+    img: icons/skills/targeting/crosshair-scope-sniper-green.webp
+    nota: As versões melhoradas estão em Tiro de Interrupção e Golpe Visceral (aparecem a partir do 15º nível).
+  Sangue de Caçador:
+    id: sangue-de-cacador
+    img: icons/magic/unholy/strike-beam-blood-red-purple.webp
+    usos: {max: "1", rec: lr}
+    atividades:
+      - tipo: utility
+        nome: Êxtase da Caçada
+        ativacao: bonus
+        consome: [1]
+        alcance: self
+        duracao: {unidade: minuto, valor: 1}
+        efeitos: [Êxtase da Caçada]
+      - tipo: heal
+        nome: Acerto em Êxtase (5 PV)
+        ativacao: nenhuma
+        alcance: self
+        cura: "5"
+    efeitos:
+      - nome: Êxtase da Caçada
+        duracao: [minuto, 1]
+        img: icons/magic/unholy/strike-beam-blood-red-purple.webp
+        mudancas:
+          - [system.rolls.damage.mwak.bonus, "+2d6", add]
+          - [system.rolls.damage.rwak.bonus, "+2d6", add]
+    nota: "Vantagem nos testes contra Frenesi e Bestialidade: marque na hora do teste."

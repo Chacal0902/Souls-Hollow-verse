@@ -1,0 +1,272 @@
+# Automação das magias do database. Campos do topo valem para a magia inteira
+# (área, alvo); "atividades" seguem o formato de automacao/LEIAME.md.
+# "^" no dano = escala por nível de espaço acima do básico (ou por nível, em truques).
+# "extras" cria magias derivadas que o database só cita (versões sombrias).
+
+bb-mag-chamado-alem:
+  img: icons/magic/light/explosion-star-glow-blue-purple.webp
+  area: {esfera: 20}
+  atividades:
+    - {tipo: save, nome: Chamado do Além, save: {atr: des}, dano: ["10d6 force ^2"]}
+    - {tipo: save, nome: Chamado do Além (1 Discernimento), save: {atr: des}, dano: ["10d6 force"],
+       consome: ["@discernimento"], sem_espaco: true}
+bb-mag-tremor-augurio:
+  img: icons/creatures/tentacles/tentacles-octopus-black-pink.webp
+  area: {cone: 20}
+  atividades:
+    - {tipo: save, nome: Tremor Augúrio, save: {atr: for}, dano: ["6d8 psychic ^"], efeitos: [Preso pelos Tentáculos]}
+  efeitos:
+    - {nome: Preso pelos Tentáculos, status: [restrained], duracao: [rodada, 1]}
+bb-mag-arpejo-mensageiro:
+  img: icons/sundries/lights/lantern-iron-lit-yellow.webp
+  atividades:
+    - {tipo: utility, nome: Sino do Mensageiro}
+  nota: Convoque um Veterano (ND 3) do bestiário SRD; com espaço maior, use uma criatura de ND igual ao nível do espaço.
+bb-mag-mao-mensis:
+  img: icons/magic/perception/hand-eye-pink.webp
+  atividades:
+    - {tipo: save, nome: Contato com o Grande Ser, save: {atr: int, cd: "15", sucesso: nada}, efeitos: [Mão de Mensis]}
+  efeitos:
+    - {nome: Mão de Mensis, desc: "Em falha, ganhe 2 pontos de Frenesi (item Frenesi)."}
+bb-mag-sangue-ardente:
+  img: icons/magic/fire/explosion-embers-orange.webp
+  area: {emanacao: 15}
+  atividades:
+    - {tipo: damage, nome: Custo de Sangue (2d6 em você), dano: ["2d6"]}
+    - {tipo: save, nome: Explosão de Sangue, save: {atr: des}, dano: ["8d8 fire ^"]}
+bb-mag-fantasmas-cova:
+  img: icons/magic/death/undead-ghosts-trio-blue.webp
+  alvo: {tipo: criatura, qtd: 4}
+  atividades:
+    - {tipo: attack, nome: Alma da Cova, ataque: {tipo: ranged, classe: spell}, dano: ["3d6 necrotic"]}
+  nota: Faça um ataque por alma (4, +1 por nível de espaço acima do 5º). As almas ignoram cobertura.
+bb-mag-sangue-curativo:
+  img: icons/magic/life/heart-cross-strong-purple-orange.webp
+  alvo: {tipo: aliado, qtd: 3}
+  atividades:
+    - {tipo: damage, nome: Doar Sangue (até 2d8 em você), dano: ["2d8"]}
+    - {tipo: heal, nome: Comunhão, cura: "2d8 ^"}
+  nota: Some à cura de cada aliado o valor que você perdeu.
+ds-mag-flecha-alma:
+  img: icons/magic/light/projectile-flare-blue.webp
+  atividades:
+    - {tipo: attack, nome: Flecha da Alma, ataque: {tipo: ranged, classe: spell}, dano: ["1d10 force ^"]}
+ds-mag-lanca-cristal:
+  img: icons/magic/light/beam-rays-blue-large.webp
+  area: {linha: 120}
+  atividades:
+    - {tipo: save, nome: Lança de Alma Cristalina, save: {atr: des}, dano: ["8d10 force ^"]}
+  nota: Ignora resistência a força.
+ds-mag-tempestade-caos:
+  img: icons/magic/earth/volcano-explosion-lava-yellow.webp
+  area: {emanacao: 30}
+  atividades:
+    - {tipo: save, nome: Tempestade de Fogo do Caos, save: {atr: des}, dano: ["10d8 fire ^"]}
+    - {tipo: damage, nome: Lava (entrar ou começar o turno), dano: ["2d6 fire"]}
+ds-mag-lanca-raio:
+  img: icons/magic/lightning/strike-arrow-spear-red.webp
+  atividades:
+    - {tipo: attack, nome: Lança de Raio, ataque: {tipo: ranged, classe: spell}, dano: ["4d8 lightning ^"]}
+    - {tipo: damage, nome: Armadura de metal (+1d8), dano: ["1d8 lightning"]}
+ds-mag-lamina-lua-negra:
+  img: icons/magic/fire/dagger-rune-enchant-flame-strong-blue-yellow.webp
+  atividades:
+    - {tipo: enchant, nome: Lâmina da Lua Negra, encantar: {tipo: weapon}, efeitos: [Lua Negra]}
+    - {tipo: damage, nome: Contra traidores dos deuses (+1d6), dano: ["1d6 cold"]}
+  efeitos:
+    - nome: Lua Negra
+      encantamento: true
+      duracao: [minuto, 1]
+      mudancas: [[name, "{} (Lua Negra)", override], [system.damage.parts, [["2d6", "cold"]], add]]
+ds-mag-espadas-coveiro:
+  img: icons/magic/death/bones-crossed-gray.webp
+  area: {emanacao: 15}
+  atividades:
+    - {tipo: save, nome: Espadas do Coveiro, save: {atr: des}, dano: ["6d8 necrotic ^"], efeitos: [Envenenado pelo Coveiro]}
+  efeitos:
+    - {nome: Envenenado pelo Coveiro, status: [poisoned], duracao: [rodada, 1]}
+ds-mag-lanca-profunda:
+  img: icons/magic/unholy/projectile-missile-green.webp
+  atividades:
+    - {tipo: attack, nome: Lança Profunda, ataque: {tipo: ranged, classe: spell}, dano: ["3d6 necrotic ^"],
+       efeitos: [Mente Afogada]}
+  efeitos:
+    - {nome: Mente Afogada, duracao: [rodada, 1], mudancas: [[system.abilities.wis.save.roll.mode, -1, add]],
+       desc: "Desvantagem no próximo teste de Sabedoria."}
+ds-mag-cura-grande:
+  img: icons/magic/life/cross-explosion-burst-green.webp
+  alvo: {tipo: criatura, qtd: 6}
+  atividades:
+    - {tipo: heal, nome: Grande Cura, cura: "3d8 + @mod ^"}
+ds-mag-ferro-corpo:
+  img: icons/magic/defensive/armor-shield-barrier-steel.webp
+  atividades:
+    - {tipo: utility, nome: Corpo de Ferro, efeitos: [Corpo de Ferro]}
+  efeitos:
+    - nome: Corpo de Ferro
+      duracao: [minuto, 1]
+      mudancas:
+        - [system.traits.dr.value, bludgeoning, add]
+        - [system.traits.dr.value, piercing, add]
+        - [system.traits.dr.value, slashing, add]
+        - [system.traits.dv.value, lightning, add]
+        - [system.attributes.movement.bonus, "-15", add]
+ds-mag-corpo-de-cristal:
+  img: icons/magic/fire/explosion-fireball-large-red-orange.webp
+  area: {esfera: 15}
+  atividades:
+    - {tipo: save, nome: Bola de Fogo do Caos, save: {atr: des}, dano: ["6d6 fire ^"]}
+    - {tipo: damage, nome: Lava no centro, dano: ["2d6 fire"]}
+er-mag-pedra-rapida:
+  img: icons/magic/light/projectile-smoke-blue-light.webp
+  atividades:
+    - {tipo: attack, nome: Pedra-Brilhante Rápida, ataque: {tipo: ranged, classe: spell}, dano: ["1d10 force ^"]}
+er-mag-cometa-azur:
+  img: icons/magic/fire/projectile-meteor-salvo-strong-teal.webp
+  area: {linha: 120}
+  atividades:
+    - {tipo: save, nome: Cometa de Azur, save: {atr: des}, dano: ["10d10 force ^"], efeitos: [Canalizando o Cometa]}
+  efeitos:
+    - {nome: Canalizando o Cometa, status: [restrained], duracao: [minuto, 1], desc: "Você fica impedido enquanto canaliza."}
+  nota: Repita a atividade com sua ação a cada turno enquanto mantiver a concentração. O efeito de impedido é seu.
+er-mag-pedra-lunar:
+  img: icons/magic/nature/symbol-moon-stars-white.webp
+  area: {esfera: 20}
+  atividades:
+    - {tipo: save, nome: Lua Cheia, save: {atr: con}, dano: ["8d8 cold ^"], efeitos: [Silenciado pela Lua]}
+  efeitos:
+    - {nome: Silenciado pela Lua, duracao: [rodada, 1], desc: "Não pode conjurar magias até o fim do próximo turno."}
+er-mag-rocha-gravidade:
+  img: icons/magic/earth/projectile-stone-boulder-purple.webp
+  alvo: {tipo: criatura, qtd: 3}
+  atividades:
+    - {tipo: attack, nome: Rocha, ataque: {tipo: ranged, classe: spell}, dano: ["2d6 bludgeoning"]}
+  nota: Um ataque por rocha (3, +1 por nível de espaço acima do 2º).
+er-mag-lancas-ordem:
+  img: icons/magic/holy/projectiles-blades-salvo-yellow.webp
+  atividades:
+    - {tipo: enchant, nome: Lâminas da Ordem, encantar: {tipo: weapon}, efeitos: [Lâmina da Ordem]}
+    - {tipo: damage, nome: Contra deuses exteriores (+1d8), dano: ["1d8 radiant"]}
+  efeitos:
+    - nome: Lâmina da Ordem
+      encantamento: true
+      duracao: [minuto, 1]
+      mudancas: [[name, "{} (Ordem)", override], [system.damage.parts, [["1d8", "radiant"]], add]]
+er-mag-chama-sangue:
+  img: icons/magic/fire/dagger-rune-enchant-flame-strong-red.webp
+  atividades:
+    - {tipo: enchant, nome: Chama de Sangue, encantar: {tipo: weapon}, efeitos: [Chama de Sangue]}
+  efeitos:
+    - nome: Chama de Sangue
+      encantamento: true
+      duracao: [minuto, 1]
+      mudancas:
+        - [name, "{} (Chama de Sangue)", override]
+        - [system.damage.parts, [["1d4", "fire"]], add]
+        - [flags.souls-hollow-verse.acumulo, sangramento:1, override]
+er-mag-sopro-dragao:
+  img: icons/creatures/abilities/dragon-fire-breath-orange.webp
+  area: {cone: 30}
+  atividades:
+    - {tipo: save, nome: Sopro de Dragão, save: {atr: des}, dano: ["8d6 fire ^"]}
+er-mag-chama-frenetica:
+  img: icons/magic/fire/flame-burning-eye.webp
+  area: {linha: 60}
+  atividades:
+    - {tipo: save, nome: Chama Frenética, save: {atr: des}, dano: ["5d8 fire ^"], acumulo: {tipo: loucura, valor: 2}}
+  nota: Só quem falha recebe o Acúmulo de Loucura (2). Você recebe Acúmulo de Loucura (1).
+er-mag-ondas-de-luz:
+  img: icons/magic/light/beam-rays-yellow-blue-large.webp
+  alvo: {tipo: aliado, qtd: 6}
+  atividades:
+    - {tipo: utility, nome: Ondas de Luz, efeitos: [Luz Dourada]}
+  efeitos:
+    - nome: Luz Dourada
+      duracao: [minuto, 1]
+      mudancas:
+        - [system.attributes.ac.bonus, "+1", add]
+        - [system.rolls.attack.mwak.bonus, "+1d4", add]
+        - [system.rolls.attack.rwak.bonus, "+1d4", add]
+        - [system.rolls.attack.msak.bonus, "+1d4", add]
+        - [system.rolls.attack.rsak.bonus, "+1d4", add]
+hk-mag-rajada-alma:
+  img: icons/magic/light/projectile-beams-salvo-white.webp
+  area: {linha: 60}
+  atividades:
+    - {tipo: save, nome: Rajada de Alma, save: {atr: des}, dano: ["3d8 force ^"]}
+    - {tipo: save, nome: Rajada de Alma (2 ALMA), save: {atr: des}, dano: ["3d8 force"], consome: ["@alma=2"], sem_espaco: true}
+hk-mag-grito-uivante:
+  img: icons/magic/sonic/scream-wail-shout-teal.webp
+  area: {cone: 15}
+  atividades:
+    - {tipo: save, nome: Grito Uivante, save: {atr: con}, dano: ["4d8 force ^"], efeitos: [Ensurdecido pelo Grito]}
+    - {tipo: save, nome: Grito Uivante (4 ALMA), save: {atr: con}, dano: ["4d8 force"], efeitos: [Ensurdecido pelo Grito],
+       consome: ["@alma=4"], sem_espaco: true}
+  efeitos:
+    - {nome: Ensurdecido pelo Grito, status: [deafened], duracao: [rodada, 1]}
+hk-mag-mergulho:
+  img: icons/magic/sonic/explosion-impact-shock-wave.webp
+  area: {emanacao: 10}
+  atividades:
+    - {tipo: save, nome: Mergulho Desolado, save: {atr: des}, dano: ["6d6 force ^"], efeitos: [Derrubado pelo Mergulho]}
+    - {tipo: save, nome: Mergulho Desolado (6 ALMA), save: {atr: des}, dano: ["6d6 force"], efeitos: [Derrubado pelo Mergulho],
+       consome: ["@alma=6"], sem_espaco: true}
+  efeitos:
+    - {nome: Derrubado pelo Mergulho, status: [prone]}
+hk-mag-tempestade-fios:
+  img: icons/magic/air/wind-tornado-cyclone-white.webp
+  area: {emanacao: 10}
+  atividades:
+    - {tipo: save, nome: Tempestade de Fios, save: {atr: des}, dano: ["4d6 slashing ^"]}
+    - {tipo: save, nome: Tempestade de Fios (3 Seda), save: {atr: des}, dano: ["4d6 slashing"], consome: ["@seda=3"], sem_espaco: true}
+hk-mag-lanca-seda:
+  img: icons/commodities/cloth/thread-spindle-white-needle.webp
+  area: {linha: 60}
+  atividades:
+    - {tipo: save, nome: Lança de Seda, save: {atr: des}, dano: ["2d8 piercing ^"]}
+    - {tipo: save, nome: Lança de Seda (2 Seda), save: {atr: des}, dano: ["2d8 piercing"], consome: ["@seda=2"], sem_espaco: true}
+hk-mag-dardo-agudo:
+  img: icons/skills/movement/feet-winged-boots-blue.webp
+  area: {linha: 30}
+  atividades:
+    - {tipo: save, nome: Dardo Agudo, save: {atr: des}, dano: ["3d6 piercing ^"]}
+hk-mag-raiva-agulha:
+  img: icons/magic/lightning/bolt-strike-sparks-teal.webp
+  area: {esfera: 10}
+  atividades:
+    - {tipo: save, nome: Raios de Ferrão, save: {atr: des}, dano: ["6d8 force ^"]}
+hk-mag-chama-grimm:
+  img: icons/magic/fire/projectiles-salvo-trio-orange.webp
+  alvo: {tipo: criatura, qtd: 3}
+  atividades:
+    - {tipo: attack, nome: Chama de Grimm, ataque: {tipo: ranged, classe: spell}, dano: ["1d10 fire"], efeitos: [Marca de Grimm]}
+  efeitos:
+    - {nome: Marca de Grimm, duracao: [minuto, 1], desc: "Se as três chamas acertarem o mesmo alvo: o conjurador tem vantagem contra ele."}
+  nota: Um ataque por chama (3, +1 por nível de espaço acima do 2º). Aplique a marca só se as três acertarem o mesmo alvo.
+
+extras:
+  hk-mag-alma-sombria:
+    nome: Alma Sombria
+    base: hk-mag-rajada-alma
+    nivel: 3
+    resumo: Versão sombria da Rajada de Alma, aprendida por quem serve ao Vazio.
+    desc: "Linha de 60 pés: criaturas na linha fazem Destreza; 3d10 de dano necrótico, metade em sucesso. Pode ser conjurada com 6 ALMA."
+    niveis_superiores: +1d10 por nível acima do 3º.
+    img: icons/magic/unholy/beam-ringed-impact-purple.webp
+    area: {linha: 60}
+    atividades:
+      - {tipo: save, nome: Alma Sombria, save: {atr: des}, dano: ["3d10 necrotic ^"]}
+      - {tipo: save, nome: Alma Sombria (6 ALMA), save: {atr: des}, dano: ["3d10 necrotic"], consome: ["@alma=6"], sem_espaco: true}
+  hk-mag-mergulho-sombrio:
+    nome: Mergulho Sombrio
+    base: hk-mag-mergulho
+    nivel: 3
+    resumo: Versão sombria do Mergulho Desolado.
+    desc: "Você cai ou desce até 30 pés; criaturas a 10 pés do ponto fazem Destreza: 6d6 de dano necrótico e ficam caídas; metade e de pé em sucesso. Você fica imune a dano durante o mergulho."
+    niveis_superiores: +1d6 por nível acima do 3º.
+    img: icons/magic/unholy/orb-glowing-purple.webp
+    area: {emanacao: 10}
+    atividades:
+      - {tipo: save, nome: Mergulho Sombrio, save: {atr: des}, dano: ["6d6 necrotic ^"], efeitos: [Derrubado pelo Mergulho Sombrio]}
+    efeitos:
+      - {nome: Derrubado pelo Mergulho Sombrio, status: [prone]}

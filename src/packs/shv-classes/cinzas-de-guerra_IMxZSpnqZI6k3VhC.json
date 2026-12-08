@@ -1,0 +1,1345 @@
+{
+ "_id": "IMxZSpnqZI6k3VhC",
+ "name": "Cinzas de Guerra",
+ "type": "feat",
+ "img": "icons/skills/melee/strike-sword-steel-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p>Você aprende duas Cinzas de Guerra da lista abaixo e ganha um número de Pontos de Foco (PF) igual ao seu bônus de proficiência, que se recuperam num descanso curto ou longo. Em um descanso curto, você pode trocar uma cinza conhecida por outra. Você aprende mais uma cinza nos níveis 7, 10, 15 e 18. CD das cinzas = 8 + proficiência + mod. de For ou Des.</p><p>• Golpe Leão (1 PF): ação; salto de 15 pés e ataque; ao acertar, criaturas a 5 pés do alvo fazem teste de Força ou ficam caídas.</p><p>• Investida Feroz (1 PF): ação bônus; mova até seu deslocamento sem provocar ataques de oportunidade e ataque uma vez.</p><p>• Grito de Guerra (1 PF): ação bônus; você e aliados a 30 pés ganham +2 no dano por 1 minuto.</p><p>• Aparar (0 PF): reação a um ataque corpo a corpo; some seu bônus de proficiência à CA; se o ataque errar, o atacante fica Exposto (regras variantes).</p><p>• Lâmina Gelada (1 PF): ação bônus; a arma causa 1d6 de frio extra por 1 minuto.</p><p>• Lâmina Sanguínea (1 PF): ação bônus; por 1 minuto, acertos dão Acúmulo de Sangramento (1).</p><p>• Onda Gloriosa (2 PF): ação; cone de 30 pés de 4d8 de dano radiante (Destreza para metade).</p><p>• Rajada de Tempestade (2 PF): ação; cilindro de 10 pés de raio: 3d8 de dano cortante e criaturas são empurradas 10 pés (Força nega empurrão).</p><p>• Postura do Quebra-Postura (1 PF): o próximo acerto remove 2 de Postura em vez de 1.</p><section class=\"secret\" id=\"secret-J07rz3NsJQAAIJ3I\"><p><strong>Nota do Foundry</strong></p><p>Rajada de Tempestade: o teste de Força só evita o empurrão de 10 pés (o dano é sempre total). Aparar: se o ataque errar, aplique a condição Exposto ao atacante (o módulo a acrescenta ao menu de condições). Os Pontos de Foco são os usos deste item.</p></section>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [
+    {
+     "period": "sr",
+     "type": "recoverAll"
+    },
+    {
+     "period": "lr",
+     "type": "recoverAll"
+    }
+   ],
+   "max": "@prof"
+  },
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "level": 3,
+   "items": [],
+   "repeatable": false
+  },
+  "properties": [],
+  "requirements": "Mestre das Cinzas de Guerra",
+  "identifier": "cinzas-de-guerra",
+  "activities": {
+   "bkS2b2b48AcQ68uR": {
+    "type": "save",
+    "name": "Golpe Leão (1 PF)",
+    "activation": {
+     "type": "action",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": [
+      {
+       "type": "itemUses",
+       "value": "1",
+       "target": "",
+       "scaling": {}
+      }
+     ]
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [
+     {
+      "_id": "drBUZzmizl13SQOX",
+      "onSave": false
+     }
+    ],
+    "range": {
+     "override": false,
+     "units": "ft",
+     "special": "",
+     "value": "15"
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "radius",
+      "stationary": false,
+      "size": "5",
+      "count": "1",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "creature",
+      "special": "criaturas a 5 pés do alvo atingido"
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 100000,
+    "img": "icons/creatures/abilities/lion-roar-yellow.webp",
+    "save": {
+     "ability": [
+      "str"
+     ],
+     "dc": {
+      "calculation": "",
+      "formula": "8 + @prof + max(@abilities.str.mod, @abilities.dex.mod)"
+     },
+     "bonus": "",
+     "visible": true
+    },
+    "behaviors": [],
+    "flags": {},
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "damage": {
+     "onSave": "none",
+     "parts": []
+    },
+    "_id": "bkS2b2b48AcQ68uR"
+   },
+   "wu4sb2wQOlvsWddW": {
+    "type": "utility",
+    "name": "Investida Feroz (1 PF)",
+    "_id": "wu4sb2wQOlvsWddW",
+    "activation": {
+     "type": "bonus",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": [
+      {
+       "type": "itemUses",
+       "value": "1",
+       "target": "",
+       "scaling": {}
+      }
+     ]
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "self",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 200000,
+    "roll": {
+     "prompt": false,
+     "visible": false,
+     "name": "",
+     "formula": ""
+    },
+    "img": "icons/skills/movement/figure-running-gray.webp",
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {}
+   },
+   "8S416jxk7ak3W4Cl": {
+    "type": "utility",
+    "name": "Grito de Guerra (1 PF)",
+    "_id": "8S416jxk7ak3W4Cl",
+    "activation": {
+     "type": "bonus",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": [
+      {
+       "type": "itemUses",
+       "value": "1",
+       "target": "",
+       "scaling": {}
+      }
+     ]
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "minute",
+     "concentration": false,
+     "override": false,
+     "value": "1",
+     "special": ""
+    },
+    "effects": [
+     {
+      "_id": "czBEqsqqKOSEFNZp"
+     }
+    ],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "radius",
+      "stationary": false,
+      "size": "30",
+      "count": "1",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "ally",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 300000,
+    "roll": {
+     "prompt": false,
+     "visible": false,
+     "name": "",
+     "formula": ""
+    },
+    "img": "icons/skills/social/intimidation-impressing.webp",
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {}
+   },
+   "SyPNot5nd6j10D6P": {
+    "type": "utility",
+    "name": "Aparar (0 PF)",
+    "_id": "SyPNot5nd6j10D6P",
+    "activation": {
+     "type": "reaction",
+     "value": null,
+     "override": false,
+     "condition": "Quando uma criatura faz um ataque corpo a corpo contra você."
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": []
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [
+     {
+      "_id": "291I1XPbKL9mUzkK"
+     }
+    ],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "self",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 400000,
+    "roll": {
+     "prompt": false,
+     "visible": false,
+     "name": "",
+     "formula": ""
+    },
+    "img": "icons/skills/melee/swords-parry-block-yellow.webp",
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {}
+   },
+   "RGkAo9PGD7a2pOyx": {
+    "type": "enchant",
+    "name": "Lâmina Gelada (1 PF)",
+    "_id": "RGkAo9PGD7a2pOyx",
+    "sort": 500000,
+    "activation": {
+     "type": "bonus",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": [
+      {
+       "type": "itemUses",
+       "value": "1",
+       "target": "",
+       "scaling": {}
+      }
+     ]
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "minute",
+     "concentration": false,
+     "override": false,
+     "value": "1",
+     "special": ""
+    },
+    "effects": [
+     {
+      "_id": "mTV3TItbrDIBAeCY",
+      "level": {
+       "min": null,
+       "max": null
+      },
+      "riders": {
+       "activity": [],
+       "effect": [],
+       "item": []
+      }
+     }
+    ],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "self",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "enchant": {
+     "self": false,
+     "identifier": ""
+    },
+    "restrictions": {
+     "allowMagical": true,
+     "categories": [],
+     "properties": [],
+     "type": "weapon"
+    },
+    "img": "icons/skills/melee/strike-weapon-polearm-ice-blue.webp",
+    "appliedEffects": [
+     "4GIkMFeZQHZnfjvq",
+     "70bFeuTndNorjLBe",
+     "o4aDyFCK0ekd9w8j",
+     "AvExH8PizzJN0jSM",
+     "VRMET3XgPTjBG91L",
+     "ku2JX8rDga8GUBul",
+     "ZssaQ07jWS7jFiej",
+     "3JnW3nSByOVKu1LW",
+     "ulADMO3yope7gn5R",
+     "MKSR9zEe2s3qVILa",
+     "cFNisqoGRSTHYDI4",
+     "3mSYXVx987sezjuS",
+     "BsXM9mDyGJ1R754S",
+     "4NXhqKrNtDQjBcc8"
+    ],
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "flags": {},
+    "behaviors": []
+   },
+   "cBqOb7GneD6dI6eL": {
+    "type": "enchant",
+    "name": "Lâmina Sanguínea (1 PF)",
+    "_id": "cBqOb7GneD6dI6eL",
+    "sort": 600000,
+    "activation": {
+     "type": "bonus",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": [
+      {
+       "type": "itemUses",
+       "value": "1",
+       "target": "",
+       "scaling": {}
+      }
+     ]
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "minute",
+     "concentration": false,
+     "override": false,
+     "value": "1",
+     "special": ""
+    },
+    "effects": [
+     {
+      "_id": "agIAjPsKjdz6xD6K",
+      "level": {
+       "min": null,
+       "max": null
+      },
+      "riders": {
+       "activity": [],
+       "effect": [],
+       "item": []
+      }
+     }
+    ],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "self",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "enchant": {
+     "self": false,
+     "identifier": ""
+    },
+    "restrictions": {
+     "allowMagical": true,
+     "categories": [],
+     "properties": [],
+     "type": "weapon"
+    },
+    "img": "icons/skills/melee/strike-sword-blood-red.webp",
+    "appliedEffects": [
+     "4GIkMFeZQHZnfjvq",
+     "70bFeuTndNorjLBe",
+     "o4aDyFCK0ekd9w8j",
+     "AvExH8PizzJN0jSM",
+     "VRMET3XgPTjBG91L",
+     "ku2JX8rDga8GUBul",
+     "ZssaQ07jWS7jFiej",
+     "3JnW3nSByOVKu1LW",
+     "ulADMO3yope7gn5R",
+     "MKSR9zEe2s3qVILa",
+     "cFNisqoGRSTHYDI4",
+     "3mSYXVx987sezjuS",
+     "BsXM9mDyGJ1R754S",
+     "4NXhqKrNtDQjBcc8"
+    ],
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "flags": {},
+    "behaviors": []
+   },
+   "c6r5t20SnTmC0WWU": {
+    "type": "save",
+    "name": "Onda Gloriosa (2 PF)",
+    "activation": {
+     "type": "action",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": [
+      {
+       "type": "itemUses",
+       "value": "2",
+       "target": "",
+       "scaling": {}
+      }
+     ]
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "cone",
+      "stationary": false,
+      "size": "30",
+      "count": "1",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 700000,
+    "img": "icons/magic/light/beam-horizon-strike-yellow.webp",
+    "save": {
+     "ability": [
+      "dex"
+     ],
+     "dc": {
+      "calculation": "",
+      "formula": "8 + @prof + max(@abilities.str.mod, @abilities.dex.mod)"
+     },
+     "bonus": "",
+     "visible": true
+    },
+    "behaviors": [],
+    "flags": {},
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "damage": {
+     "onSave": "half",
+     "parts": [
+      {
+       "number": 4,
+       "denomination": 8,
+       "bonus": "",
+       "custom": {
+        "enabled": false,
+        "formula": ""
+       },
+       "types": [
+        "radiant"
+       ],
+       "modifiers": [],
+       "scaling": {
+        "number": 1,
+        "mode": "",
+        "formula": ""
+       }
+      }
+     ]
+    },
+    "_id": "c6r5t20SnTmC0WWU"
+   },
+   "zFdjGFWAcAXgsGta": {
+    "type": "save",
+    "name": "Rajada de Tempestade (2 PF)",
+    "activation": {
+     "type": "action",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": [
+      {
+       "type": "itemUses",
+       "value": "2",
+       "target": "",
+       "scaling": {}
+      }
+     ]
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "cylinder",
+      "stationary": false,
+      "size": "10",
+      "count": "1",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 800000,
+    "img": "icons/magic/air/wind-tornado-cyclone-white.webp",
+    "save": {
+     "ability": [
+      "str"
+     ],
+     "dc": {
+      "calculation": "",
+      "formula": "8 + @prof + max(@abilities.str.mod, @abilities.dex.mod)"
+     },
+     "bonus": "",
+     "visible": true
+    },
+    "behaviors": [],
+    "flags": {},
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "damage": {
+     "onSave": "full",
+     "parts": [
+      {
+       "number": 3,
+       "denomination": 8,
+       "bonus": "",
+       "custom": {
+        "enabled": false,
+        "formula": ""
+       },
+       "types": [
+        "slashing"
+       ],
+       "modifiers": [],
+       "scaling": {
+        "number": 1,
+        "mode": "",
+        "formula": ""
+       }
+      }
+     ]
+    },
+    "_id": "zFdjGFWAcAXgsGta"
+   },
+   "CerR0zkwVgiWjG13": {
+    "type": "utility",
+    "name": "Postura do Quebra-Postura (1 PF)",
+    "_id": "CerR0zkwVgiWjG13",
+    "activation": {
+     "type": "",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": [
+      {
+       "type": "itemUses",
+       "value": "1",
+       "target": "",
+       "scaling": {}
+      }
+     ]
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "self",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 900000,
+    "roll": {
+     "prompt": false,
+     "visible": false,
+     "name": "",
+     "formula": ""
+    },
+    "img": "icons/skills/melee/shield-damaged-broken-orange.webp",
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {}
+   }
+  },
+  "advancement": {},
+  "enchant": {}
+ },
+ "effects": [
+  {
+   "_id": "drBUZzmizl13SQOX",
+   "name": "Derrubado pelo Golpe Leão",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "system": {
+    "changes": [],
+    "rider": {
+     "statuses": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": false
+   },
+   "disabled": false,
+   "transfer": false,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [
+    "prone"
+   ],
+   "sort": 0,
+   "flags": {},
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!IMxZSpnqZI6k3VhC.drBUZzmizl13SQOX"
+  },
+  {
+   "_id": "czBEqsqqKOSEFNZp",
+   "name": "Grito de Guerra",
+   "img": "icons/skills/social/intimidation-impressing.webp",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.rolls.damage.mwak.bonus",
+      "value": "+2",
+      "type": "add",
+      "phase": "initial",
+      "priority": null,
+      "_id": "C9tJgi0NTE0RYVD3",
+      "conditions": "{}",
+      "replacement": ""
+     },
+     {
+      "key": "system.rolls.damage.rwak.bonus",
+      "value": "+2",
+      "type": "add",
+      "phase": "initial",
+      "priority": null,
+      "_id": "CrUO6r9yI9JrMt0Q",
+      "conditions": "{}",
+      "replacement": ""
+     }
+    ],
+    "rider": {
+     "statuses": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": false
+   },
+   "disabled": false,
+   "transfer": false,
+   "duration": {
+    "value": 60,
+    "units": "seconds",
+    "expiry": "turnStart",
+    "expired": false
+   },
+   "description": "",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!IMxZSpnqZI6k3VhC.czBEqsqqKOSEFNZp"
+  },
+  {
+   "_id": "291I1XPbKL9mUzkK",
+   "name": "Aparar",
+   "img": "icons/skills/melee/swords-parry-block-yellow.webp",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.attributes.ac.bonus",
+      "value": "+@prof",
+      "type": "add",
+      "phase": "initial",
+      "priority": null,
+      "_id": "Co68KjJNGJMssb75",
+      "conditions": "{}",
+      "replacement": ""
+     }
+    ],
+    "rider": {
+     "statuses": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": false
+   },
+   "disabled": false,
+   "transfer": false,
+   "duration": {
+    "value": 1,
+    "units": "turns",
+    "expiry": "turnStart",
+    "expired": false
+   },
+   "description": "",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!IMxZSpnqZI6k3VhC.291I1XPbKL9mUzkK"
+  },
+  {
+   "_id": "mTV3TItbrDIBAeCY",
+   "name": "Lâmina Gelada",
+   "img": "icons/skills/melee/strike-weapon-polearm-ice-blue.webp",
+   "type": "enchantment",
+   "system": {
+    "changes": [
+     {
+      "key": "name",
+      "value": "{} (Gelada)",
+      "type": "override",
+      "phase": "initial",
+      "priority": null,
+      "_id": "hj4O0OikfhghG7vp",
+      "conditions": "{}",
+      "replacement": ""
+     },
+     {
+      "key": "system.damage.parts",
+      "value": [
+       [
+        "1d6",
+        "cold"
+       ]
+      ],
+      "type": "add",
+      "phase": "initial",
+      "priority": null,
+      "_id": "hknd8RR3pBGM8btj",
+      "conditions": "{}",
+      "replacement": ""
+     }
+    ],
+    "rider": {
+     "activities": [],
+     "effects": [],
+     "items": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": true
+   },
+   "disabled": false,
+   "transfer": false,
+   "duration": {
+    "value": 60,
+    "units": "seconds",
+    "expiry": "turnStart",
+    "expired": false
+   },
+   "description": "",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!IMxZSpnqZI6k3VhC.mTV3TItbrDIBAeCY"
+  },
+  {
+   "_id": "agIAjPsKjdz6xD6K",
+   "name": "Lâmina Sanguínea",
+   "img": "icons/skills/melee/strike-sword-blood-red.webp",
+   "type": "enchantment",
+   "system": {
+    "changes": [
+     {
+      "key": "name",
+      "value": "{} (Sanguínea)",
+      "type": "override",
+      "phase": "initial",
+      "priority": null,
+      "_id": "Lrh37iKh7bzMkoBb",
+      "conditions": "{}",
+      "replacement": ""
+     },
+     {
+      "key": "flags.souls-hollow-verse.acumulo",
+      "value": "sangramento:1",
+      "type": "override",
+      "phase": "initial",
+      "priority": null,
+      "_id": "6T71RN7NZF2WucrT",
+      "conditions": "{}",
+      "replacement": ""
+     }
+    ],
+    "rider": {
+     "activities": [],
+     "effects": [],
+     "items": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": true
+   },
+   "disabled": false,
+   "transfer": false,
+   "duration": {
+    "value": 60,
+    "units": "seconds",
+    "expiry": "turnStart",
+    "expired": false
+   },
+   "description": "",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {
+    "souls-hollow-verse": {
+     "acumulo": {
+      "tipo": "sangramento",
+      "valor": 1
+     }
+    }
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!IMxZSpnqZI6k3VhC.agIAjPsKjdz6xD6K"
+  }
+ ],
+ "folder": "1fGQWiryDUPRUJjZ",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "er-sub-cinzas-de-guerra:cinzas-de-guerra"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!IMxZSpnqZI6k3VhC"
+}

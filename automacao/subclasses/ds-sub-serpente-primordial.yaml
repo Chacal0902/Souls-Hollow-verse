@@ -1,0 +1,69 @@
+img: icons/creatures/reptiles/serpent-horned-green.webp
+caracteristicas:
+  Sussurro Serpentino:
+    id: sussurro-serpentino
+    img: icons/creatures/reptiles/snake-fangs-bite-green.webp
+    efeitos:
+      - nome: Telepatia Serpentina
+        passivo: true
+        mudancas: [[system.traits.languages.communication.telepathy.value, 30, upgrade]]
+    nota: >-
+      Amizade (Friends) não está no SRD 5.2: adicione-a do seu Livro do Jogador. A vantagem em Enganação e
+      Persuasão vale só em assuntos de destino, profecia e propósito.
+  Escolha de Lado:
+    id: escolha-de-lado
+    img: icons/magic/holy/yin-yang-balance-symbol.webp
+    usos: {max: "1", rec: [sr, lr]}
+    atividades:
+      - tipo: utility
+        nome: "Luz (Frampt): +1d6 no teste"
+        ativacao: reacao
+        condicao: Quando um aliado a 30 pés faz um teste de resistência.
+        consome: [1]
+        alcance: 30
+        alvo: {tipo: aliado, qtd: 1}
+        rolagem: {nome: Bônus da Luz, formula: "1d6"}
+      - tipo: damage
+        nome: "Escuridão (Kaathe): roubo de vida"
+        ativacao: nenhuma
+        condicao: Ao acertar um ataque.
+        consome: [1]
+        alcance: qualquer
+        dano: ["1d6 + @abilities.cha.mod necrotic"]
+    nota: Escolha um lado e apague a atividade do outro. Na Escuridão, você recupera PV iguais ao dano roubado.
+  Corpo Longo:
+    id: corpo-longo
+    img: icons/creatures/reptiles/serpent-horned-green.webp
+    usos: {max: "1", rec: [sr, lr]}
+    atividades:
+      - tipo: utility
+        nome: Corpo Longo
+        ativacao: bonus
+        consome: [1]
+        alcance: self
+        duracao: {unidade: minuto, valor: 1}
+        efeitos: [Corpo Longo]
+    efeitos:
+      - nome: Corpo Longo
+        duracao: [minuto, 1]
+        desc: Alcance +10 pés; atravessa espaços de 1 pé de largura.
+    nota: Aumente o alcance das suas armas corpo a corpo em 10 pés enquanto durar.
+  Sangue Frio:
+    id: sangue-frio
+    img: icons/creatures/abilities/fang-tooth-venomous.webp
+    efeitos:
+      - nome: Sangue Frio
+        passivo: true
+        mudancas:
+          - [system.traits.di.value, poison, add]
+          - [system.traits.ci.value, charmed, add]
+  Tentação Primordial:
+    id: tentacao-primordial
+    img: icons/magic/control/control-influence-puppet.webp
+    usos: {max: "1", rec: lr}
+    atividades:
+      - tipo: cast
+        nome: Dominar Monstro
+        ativacao: acao
+        consome: [1]
+        magia: dominar monstro

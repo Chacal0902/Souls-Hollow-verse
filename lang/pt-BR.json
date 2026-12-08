@@ -1,0 +1,141 @@
+{
+  "SHV": {
+    "Acumulo": {
+      "Titulo": "Acúmulo de status",
+      "AplicarDica": "Clique no nome de cada criatura que falhou no teste para aplicar o acúmulo.",
+      "SemAlvos": "Nenhum alvo marcado.",
+      "Disparou": "{tipo} disparou em {nome}!",
+      "MorteFalhou": "{nome} falhou contra a Maldição de Morte e cai a 0 PV.",
+      "Sangramento": "Sangramento",
+      "Veneno": "Veneno",
+      "Toxina": "Toxina",
+      "Podridao": "Podridão Escarlate",
+      "Congelamento": "Congelamento",
+      "Loucura": "Loucura",
+      "Sono": "Sono",
+      "Morte": "Maldição de Morte",
+      "Maldicao": "Maldição",
+      "EfeitoVeneno": "Envenenado (acúmulo)",
+      "EfeitoVenenoDesc": "1d6 de dano de veneno no início de cada turno.",
+      "EfeitoToxina": "Intoxicado (acúmulo)",
+      "EfeitoToxinaDesc": "2d6 de dano de veneno no início de cada turno.",
+      "EfeitoPodridao": "Podridão Escarlate",
+      "EfeitoPodridaoDesc": "1d10 de dano de veneno no início de cada turno; Constituição CD 15 no fim de cada turno encerra.",
+      "EfeitoCongelado": "Congelado",
+      "EfeitoCongeladoDesc": "Deslocamento pela metade; o próximo golpe sofrido causa dano dobrado.",
+      "EfeitoLoucura": "Enlouquecido",
+      "EfeitoSono": "Adormecido (acúmulo)",
+      "EfeitoSonoDesc": "Termina ao sofrer dano.",
+      "EfeitoMaldicao": "Amaldiçoado",
+      "EfeitoMaldicaoDesc": "Petrificado até restauração maior ou Pedra Purgante."
+    },
+    "Aviso": {
+      "SemMestre": "Nenhum Mestre conectado para aplicar o efeito.",
+      "SemPermissao": "Você não tem permissão para criar atores."
+    },
+    "Condicao": {
+      "Exposto": "Exposto",
+      "ExpostoDesc": "O próximo ataque corpo a corpo contra a criatura tem vantagem e, se acertar, é crítico.",
+      "Retomada": "Retomada",
+      "RetomadaDesc": "Cada ataque corpo a corpo que acertar recupera 1d6 PV.",
+      "RetomadaCura": "Retomada: cura do acerto"
+    },
+    "Config": {
+      "acumuloAutomatico": {
+        "Nome": "Acúmulos automáticos",
+        "Dica": "Ataques que acertam aplicam os pontos de acúmulo marcados na arma, na atividade ou no encantamento. Com MidiQOL, testes de resistência falhos também aplicam."
+      },
+      "acumuloLimite": {
+        "Nome": "Limite de acúmulo",
+        "Dica": "Pontos necessários para o acúmulo disparar (padrão 3)."
+      },
+      "acumuloDecai": {
+        "Nome": "Acúmulos diminuem",
+        "Dica": "No fim do turno da criatura, cada acúmulo que não recebeu pontos novos cai 1."
+      },
+      "acumuloCriticoDobra": {
+        "Nome": "Crítico dobra o acúmulo",
+        "Dica": "Acertos críticos aplicam o dobro de pontos de acúmulo."
+      },
+      "expostoAutomatico": {
+        "Nome": "Exposto automático",
+        "Dica": "Ataques corpo a corpo contra um alvo Exposto ganham vantagem e o dano é rolado como crítico; o Exposto é removido no golpe."
+      },
+      "ganhoRecurso": {
+        "Nome": "Ganho automático de Seda e ALMA",
+        "Dica": "Acertos corpo a corpo com arma devolvem 1 ponto ao Carretel de Seda e à Reserva de ALMA (1 por turno; 2 de ALMA com Coletor de Alma)."
+      },
+      "vinculosAutomaticos": {
+        "Nome": "Vincular consumo entre itens",
+        "Dica": "Ao adicionar itens, liga as atividades que gastam Seda, ALMA, Fúria, Canalizar Divindade etc. ao item certo da ficha."
+      },
+      "duranteFuria": {
+        "Nome": "Efeitos durante a Fúria",
+        "Dica": "Liga e desliga sozinhos os efeitos das subclasses que só valem enquanto o bárbaro está em Fúria."
+      }
+    },
+    "Gerador": {
+      "Titulo": "Gerador de NPC Soulslike",
+      "Botao": "Gerador Soulslike",
+      "Pasta": "Souls-Hollow-verse: Gerados",
+      "Dica": "Escolha uma base do bestiário (ou crie do zero), o ND e um molde temático. O gerador recalcula PV, CA, ataques, dano e CDs pela tabela de ND.",
+      "Nome": "Nome",
+      "NomeAleatorio": "Nome aleatório",
+      "SemNome": "Criatura Sem Nome",
+      "Universo": "Universo",
+      "Todos": "Todos",
+      "Base": "Base",
+      "DoZero": "— Criar do zero —",
+      "BaseDica": "Bestiário do módulo e monstros do SRD 5.2. A base é copiada e reescalada para o ND escolhido.",
+      "ND": "Nível de desafio",
+      "Tamanho": "Tamanho",
+      "Tipo": "Tipo de criatura",
+      "DaBase": "(da base / padrão)",
+      "Chefe": "Chefe",
+      "ChefeDica": "Acrescenta ações lendárias (3), resistências lendárias e ataques lendários.",
+      "Previa": "Prévia",
+      "PreviaCA": "CA",
+      "PreviaPV": "PV",
+      "PreviaAtaque": "Ataque",
+      "PreviaDano": "Dano por rodada",
+      "PreviaCD": "CD",
+      "PreviaProf": "Proficiência",
+      "Aleatorio": "Aleatório",
+      "Gerar": "Gerar criatura",
+      "Criado": "{nome} foi criado na pasta do gerador.",
+      "Erro": "O gerador falhou: {erro}",
+      "Multiataque": "Ataques Múltiplos",
+      "MultiataqueDesc": "Faz {n} ataques de {arma}.",
+      "MultiataqueExtra": "Enxertado: faz um ataque adicional com metade do dano.",
+      "AtaqueMagicoDesc": "Ataque mágico à distância, alcance {alcance} pés.",
+      "EspecialDesc": "Cada criatura na área faz um teste de {atr} CD {cd}: sofre o dano em falha, metade em sucesso.",
+      "Recarga": "Recarga",
+      "ResistenciaLendaria": "Resistência Lendária",
+      "Dia": "dia",
+      "ResistenciaLendariaDesc": "Se falhar num teste de resistência, pode escolher ser bem-sucedida.",
+      "LendariaCondicao": "falha num teste de resistência",
+      "LendAtaque": "Ataque (lendária)",
+      "LendAtaqueDesc": "Faz um ataque.",
+      "LendMover": "Movimento (lendária)",
+      "LendMoverDesc": "Move até metade do deslocamento sem provocar ataques de oportunidade.",
+      "LendPesado": "Golpe Pesado (custa 2 ações)",
+      "LendPesadoDesc": "Criaturas a 10 pés fazem Destreza CD {cd}: dano de energia, metade em sucesso.",
+      "NotaBase": "Gerado pelo Souls-Hollow-verse a partir de {base}.",
+      "NotaZero": "Gerado do zero pelo Souls-Hollow-verse (papel: {papel}).",
+      "NotaMolde": "Molde: {molde}.",
+      "Papel": {
+        "Rotulo": "Papel de combate",
+        "Bruto": "Bruto",
+        "Soldado": "Soldado",
+        "Agil": "Ágil",
+        "Atirador": "Atirador",
+        "Conjurador": "Conjurador",
+        "Chefe": "Chefe"
+      },
+      "Molde": {
+        "Rotulo": "Molde temático",
+        "Nenhum": "Nenhum"
+      }
+    }
+  }
+}

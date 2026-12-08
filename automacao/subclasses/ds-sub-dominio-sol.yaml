@@ -1,0 +1,59 @@
+img: icons/magic/symbols/symbol-lightning-bolt.webp
+caracteristicas:
+  Treino do Primogênito:
+    id: treino-do-primogenito
+    img: icons/environment/people/infantry-armored.webp
+    efeitos:
+      - nome: Treino do Primogênito
+        passivo: true
+        mudancas:
+          - [system.traits.weaponProf.value, mar, add]
+          - [system.traits.armorProf.value, hvy, add]
+  "Canalizar Divindade: Lança de Raio Solar":
+    id: lanca-de-raio-solar
+    img: icons/magic/lightning/strike-arrow-spear-red.webp
+    usos: {max: "1", rec: lr}
+    atividades:
+      - tipo: save
+        nome: Lança de Raio Solar
+        ativacao: acao
+        consome: ["@cd-clerigo"]
+        alcance: self
+        area: {linha: 60}
+        save: {atr: des, cd: spellcasting, sucesso: metade}
+        dano: ["2d10 + @classes.cleric.levels lightning"]
+      - tipo: save
+        nome: Grande Lança de Raio (17º)
+        ativacao: acao
+        consome: ["@cd-clerigo"]
+        alcance: self
+        area: {linha: 60}
+        save: {atr: des, cd: spellcasting, sucesso: metade}
+        dano: ["4d10 + 2 * @classes.cleric.levels lightning"]
+        visibilidade: 17
+      - tipo: save
+        nome: Grande Lança de Raio (ação bônus)
+        ativacao: bonus
+        consome: [1, "@cd-clerigo"]
+        alcance: self
+        area: {linha: 60}
+        save: {atr: des, cd: spellcasting, sucesso: metade}
+        dano: ["4d10 + 2 * @classes.cleric.levels lightning"]
+    nota: >-
+      Criaturas de metal fazem o teste com desvantagem. As duas versões "Grande" valem a partir do 17º nível
+      (Grande Lança de Raio); a de ação bônus pode ser usada uma vez por descanso longo.
+  Medalha do Sol:
+    id: medalha-do-sol
+    img: icons/commodities/currency/coin-engraved-sun-smile-copper.webp
+    usos: {max: "1", rec: lr}
+    atividades:
+      - tipo: utility
+        nome: Recuperar Canalizar Divindade
+        ativacao: nenhuma
+        condicao: Quando um aliado a 30 pés derrota um inimigo de ND ≥ metade do seu nível.
+        consome: [1, "@cd-clerigo=-1"]
+        alcance: self
+  Grande Lança de Raio:
+    id: grande-lanca-de-raio
+    img: icons/magic/lightning/bolt-strike-beam-yellow.webp
+    nota: As versões "Grande" estão no item Lança de Raio Solar.

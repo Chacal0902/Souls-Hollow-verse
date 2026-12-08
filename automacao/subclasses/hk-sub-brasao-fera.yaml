@@ -1,0 +1,56 @@
+img: icons/creatures/claws/claw-talons-glowing-orange.webp
+concede: {3: [mec-carretel-seda]}
+caracteristicas:
+  Garras de Seda:
+    id: garras-de-seda
+    img: icons/creatures/claws/claw-talons-glowing-orange.webp
+    efeitos:
+      - nome: Garras de Seda (Fúria)
+        durante: furia
+        mudancas: [[system.rolls.damage.mwak.bonus, "+1d6[slashing]", add]]
+    atividades:
+      - {tipo: utility, nome: Ganhar 1 Seda (acerto), ativacao: nenhuma, consome: ["@seda=-1"], alcance: self}
+    nota: Na Fúria, cada acerto corpo a corpo gera 1 Seda.
+  Atar Furioso:
+    id: atar-furioso
+    img: icons/magic/life/heart-glowing-red.webp
+    atividades:
+      - {tipo: utility, nome: Atar Furioso (3 Seda), ativacao: bonus, consome: ["@seda=3"], alcance: self, efeitos: [Frenesi de Seda]}
+      - {tipo: heal, nome: Acerto em Frenesi, ativacao: nenhuma, alcance: self, cura: "1d6 + @abilities.con.mod"}
+    efeitos:
+      - {nome: Frenesi de Seda, duracao: [rodada, 3], desc: "Cada acerto recupera 1d6 + mod. de Con PV."}
+    nota: Na Fúria, use este Atar no lugar do Atar do Carretel (ele não cura na hora).
+  Investida da Fera:
+    id: investida-da-fera
+    img: icons/creatures/abilities/bull-head-horns-glowing.webp
+    nota: Na Fúria, ao usar Disparada, você pode atacar cada criatura pela qual passar (uma vez cada).
+  Uivo:
+    id: uivo-fera
+    img: icons/creatures/abilities/wolf-howl-moon-white.webp
+    usos: {max: "@prof", rec: lr}
+    atividades:
+      - tipo: utility
+        nome: Uivo
+        ativacao: bonus
+        consome: [1]
+        alcance: self
+        area: {emanacao: 30}
+        alvo: {tipo: aliado}
+        efeitos: [Uivo da Fera]
+    efeitos:
+      - nome: Uivo da Fera
+        duracao: [rodada, 1]
+        mudancas:
+          - [system.rolls.attack.mwak.bonus, "+1d4", add]
+          - [system.rolls.attack.rwak.bonus, "+1d4", add]
+          - [system.rolls.attack.msak.bonus, "+1d4", add]
+          - [system.rolls.attack.rsak.bonus, "+1d4", add]
+  Fera de Pharloom:
+    id: fera-de-pharloom
+    img: icons/creatures/mammals/beast-horned-scaled-glowing-orange.webp
+    efeitos:
+      - nome: Fera de Pharloom (Fúria)
+        durante: furia
+        mudancas:
+          - [system.traits.ci.value, frightened, add]
+          - [system.rolls.damage.mwak.bonus, "+2d6[slashing]", add]
