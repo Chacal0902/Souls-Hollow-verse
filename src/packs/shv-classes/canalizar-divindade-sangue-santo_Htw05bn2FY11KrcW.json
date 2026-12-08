@@ -1,0 +1,280 @@
+{
+ "_id": "Htw05bn2FY11KrcW",
+ "name": "Canalizar Divindade: Sangue Santo",
+ "type": "feat",
+ "img": "icons/magic/life/heart-cross-strong-flame-purple-orange.webp",
+ "system": {
+  "description": {
+   "value": "<p>Ação: até seis criaturas a 30 pés recuperam 2d8 + nível de clérigo PV, ou sofrem esse valor como necrótico (Constituição para metade), à sua escolha por criatura.</p><section class=\"secret\" id=\"secret-gkZwkRiZXgljH0Bf\"><p><strong>Nota do Foundry</strong></p><p>Você escolhe por criatura. Use uma das atividades e, para as demais criaturas, repita a outra sem gastar de novo (desmarque o consumo).</p></section>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [],
+   "max": ""
+  },
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "level": 3,
+   "items": [],
+   "repeatable": false
+  },
+  "properties": [],
+  "requirements": "Domínio do Sangue Antigo",
+  "identifier": "sangue-santo",
+  "activities": {
+   "OTMLRoQewobNPEqC": {
+    "type": "heal",
+    "_id": "OTMLRoQewobNPEqC",
+    "activation": {
+     "type": "action",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": [
+      {
+       "type": "itemUses",
+       "value": "@channel-divinity-cleric",
+       "target": "",
+       "scaling": {}
+      }
+     ]
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [],
+    "range": {
+     "override": false,
+     "units": "ft",
+     "special": "",
+     "value": "30"
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "6",
+      "type": "creature",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 100000,
+    "healing": {
+     "number": 2,
+     "denomination": 8,
+     "bonus": "@classes.cleric.levels",
+     "custom": {
+      "enabled": false,
+      "formula": ""
+     },
+     "types": [
+      "healing"
+     ],
+     "modifiers": [],
+     "scaling": {
+      "number": 1,
+      "mode": "",
+      "formula": ""
+     }
+    },
+    "name": "Sangue Santo (curar)",
+    "img": null,
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {}
+   },
+   "AaQt9BfnAbx8hI22": {
+    "type": "save",
+    "name": "Sangue Santo (ferir)",
+    "activation": {
+     "type": "action",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": [
+      {
+       "type": "itemUses",
+       "value": "@channel-divinity-cleric",
+       "target": "",
+       "scaling": {}
+      }
+     ]
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [],
+    "range": {
+     "override": false,
+     "units": "ft",
+     "special": "",
+     "value": "30"
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "6",
+      "type": "creature",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 200000,
+    "img": null,
+    "save": {
+     "ability": [
+      "con"
+     ],
+     "dc": {
+      "calculation": "spellcasting",
+      "formula": ""
+     },
+     "bonus": "",
+     "visible": true
+    },
+    "behaviors": [],
+    "flags": {},
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "damage": {
+     "onSave": "half",
+     "parts": [
+      {
+       "number": 2,
+       "denomination": 8,
+       "bonus": "@classes.cleric.levels",
+       "custom": {
+        "enabled": false,
+        "formula": ""
+       },
+       "types": [
+        "necrotic"
+       ],
+       "modifiers": [],
+       "scaling": {
+        "number": 1,
+        "mode": "",
+        "formula": ""
+       }
+      }
+     ]
+    },
+    "_id": "AaQt9BfnAbx8hI22"
+   }
+  },
+  "advancement": {},
+  "enchant": {}
+ },
+ "effects": [],
+ "folder": "tiwEd7xS1G5kxNfz",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "bb-sub-dominio-sangue:canalizar-divindade-sangue-santo"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!Htw05bn2FY11KrcW"
+}

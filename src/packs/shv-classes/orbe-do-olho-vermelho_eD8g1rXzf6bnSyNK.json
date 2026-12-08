@@ -1,0 +1,223 @@
+{
+ "_id": "eD8g1rXzf6bnSyNK",
+ "name": "Orbe do Olho Vermelho",
+ "type": "feat",
+ "img": "icons/commodities/gems/gem-faceted-radiant-red.webp",
+ "system": {
+  "description": {
+   "value": "<p>Uma vez por descanso longo, você pode passar 1 minuto concentrado para se teletransportar até um ponto que tenha visto nas últimas 24 horas a até 1 km, chegando como uma sombra vermelha (você fica com penumbra e vantagem em Furtividade por 1 minuto).</p><section class=\"secret\" id=\"secret-fZnoBViPgV8ZsRtd\"><p><strong>Nota do Foundry</strong></p><p>Teletransporte até um ponto visto nas últimas 24 horas, a até 1 km. No 17º nível, os usos passam a voltar no descanso curto (Mestre Invasor).</p></section>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [
+    {
+     "period": "lr",
+     "type": "recoverAll"
+    }
+   ],
+   "max": "1"
+  },
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "level": 3,
+   "items": [],
+   "repeatable": false
+  },
+  "properties": [],
+  "requirements": "Espírito Invasor",
+  "identifier": "orbe-do-olho-vermelho",
+  "activities": {
+   "GT7wo7AE254Na7w1": {
+    "type": "utility",
+    "name": "Invadir",
+    "_id": "GT7wo7AE254Na7w1",
+    "activation": {
+     "type": "minute",
+     "value": 1,
+     "override": false,
+     "condition": ""
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": [
+      {
+       "type": "itemUses",
+       "value": "1",
+       "target": "",
+       "scaling": {}
+      }
+     ]
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "minute",
+     "concentration": false,
+     "override": false,
+     "value": "1",
+     "special": ""
+    },
+    "effects": [
+     {
+      "_id": "ATec4KiJK4M5tAJA"
+     }
+    ],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "self",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 100000,
+    "roll": {
+     "prompt": false,
+     "visible": false,
+     "name": "",
+     "formula": ""
+    },
+    "img": null,
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {}
+   }
+  },
+  "advancement": {},
+  "enchant": {}
+ },
+ "effects": [
+  {
+   "_id": "ATec4KiJK4M5tAJA",
+   "name": "Sombra Vermelha",
+   "img": "icons/commodities/gems/gem-faceted-radiant-red.webp",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.skills.ste.roll.mode",
+      "value": 1,
+      "type": "add",
+      "phase": "initial",
+      "priority": null,
+      "_id": "PJSEwtfFqQZoiWgi",
+      "conditions": "{}",
+      "replacement": ""
+     }
+    ],
+    "rider": {
+     "statuses": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": false
+   },
+   "disabled": false,
+   "transfer": false,
+   "duration": {
+    "value": 60,
+    "units": "seconds",
+    "expiry": "turnStart",
+    "expired": false
+   },
+   "description": "Você chega como uma sombra vermelha, em penumbra.",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!eD8g1rXzf6bnSyNK.ATec4KiJK4M5tAJA"
+  }
+ ],
+ "folder": "uNIUvvgApxrSFZs8",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "ds-sub-espirito-invasor:orbe-do-olho-vermelho"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!eD8g1rXzf6bnSyNK"
+}

@@ -1,0 +1,173 @@
+{
+ "_id": "8nQ8jYcgrYhYUOyq",
+ "name": "Atar Amaldiçoado",
+ "type": "feat",
+ "img": "icons/magic/unholy/hand-claw-fog-green.webp",
+ "system": {
+  "description": {
+   "value": "<p>Quando Ata, criaturas a 10 pés sofrem dano necrótico igual à cura que você recebeu (Constituição para metade).</p><section class=\"secret\" id=\"secret-T1pksdY6lUxMspHR\"><p><strong>Nota do Foundry</strong></p><p>O dano é igual à cura que você recebeu; ajuste o valor na janela se for diferente.</p></section>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [],
+   "max": ""
+  },
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "level": 3,
+   "items": [],
+   "repeatable": false
+  },
+  "properties": [],
+  "requirements": "Brasão da Bruxa",
+  "identifier": "atar-amaldicoado",
+  "activities": {
+   "fn0RF6ulUdZbjzOD": {
+    "type": "save",
+    "name": "Atar Amaldiçoado",
+    "activation": {
+     "type": "",
+     "value": null,
+     "override": false,
+     "condition": "Quando Ata; dano igual à cura recebida."
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": []
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "radius",
+      "stationary": false,
+      "size": "10",
+      "count": "1",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 100000,
+    "img": null,
+    "save": {
+     "ability": [
+      "con"
+     ],
+     "dc": {
+      "calculation": "spellcasting",
+      "formula": ""
+     },
+     "bonus": "",
+     "visible": true
+    },
+    "behaviors": [],
+    "flags": {},
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "damage": {
+     "onSave": "half",
+     "parts": [
+      {
+       "number": 2,
+       "denomination": 6,
+       "bonus": "@abilities.dex.mod",
+       "custom": {
+        "enabled": false,
+        "formula": ""
+       },
+       "types": [
+        "necrotic"
+       ],
+       "modifiers": [],
+       "scaling": {
+        "number": 1,
+        "mode": "",
+        "formula": ""
+       }
+      }
+     ]
+    },
+    "_id": "fn0RF6ulUdZbjzOD"
+   }
+  },
+  "advancement": {},
+  "enchant": {}
+ },
+ "effects": [],
+ "folder": "sUViCX42NDlDnvv3",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "hk-sub-brasao-bruxa:atar-amaldicoado"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!8nQ8jYcgrYhYUOyq"
+}

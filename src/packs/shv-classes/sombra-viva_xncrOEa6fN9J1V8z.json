@@ -1,0 +1,302 @@
+{
+ "_id": "xncrOEa6fN9J1V8z",
+ "name": "Sombra Viva",
+ "type": "feat",
+ "img": "icons/magic/perception/silhouette-stealth-shadow.webp",
+ "system": {
+  "description": {
+   "value": "<p>Você aprende <em>Manto de Sombra</em> (como o traço de Recipiente, usos = bônus de proficiência por descanso longo). Se já o tiver, o teletransporte passa a 30 pés.</p><section class=\"secret\" id=\"secret-BvqLMvObgQe4hp8A\"><p><strong>Nota do Foundry</strong></p><p>Funciona como o traço Manto de Sombra do Recipiente. Se já tiver o traço, use a versão de 30 pés.</p></section>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [
+    {
+     "period": "lr",
+     "type": "recoverAll"
+    }
+   ],
+   "max": "@prof"
+  },
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "level": 3,
+   "items": [],
+   "repeatable": false
+  },
+  "properties": [],
+  "requirements": "Patrono: O Vazio",
+  "identifier": "sombra-viva",
+  "activities": {
+   "Amz9TQd3njfSpQAH": {
+    "type": "teleport",
+    "name": "Manto de Sombra",
+    "_id": "Amz9TQd3njfSpQAH",
+    "sort": 100000,
+    "activation": {
+     "type": "bonus",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": [
+      {
+       "type": "itemUses",
+       "value": "1",
+       "target": "",
+       "scaling": {}
+      }
+     ]
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [
+     {
+      "_id": "OHDSMmMYXS2rXc70"
+     }
+    ],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "self",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "img": null,
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {},
+    "teleport": {
+     "value": "15",
+     "units": "ft",
+     "override": false
+    }
+   },
+   "qjyzc7fDppvOOlKd": {
+    "type": "teleport",
+    "name": "Manto de Sombra (já tinha o traço)",
+    "_id": "qjyzc7fDppvOOlKd",
+    "sort": 200000,
+    "activation": {
+     "type": "bonus",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": [
+      {
+       "type": "itemUses",
+       "value": "1",
+       "target": "",
+       "scaling": {}
+      }
+     ]
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [
+     {
+      "_id": "OHDSMmMYXS2rXc70"
+     }
+    ],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "self",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "img": null,
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {},
+    "teleport": {
+     "value": "30",
+     "units": "ft",
+     "override": false
+    }
+   }
+  },
+  "advancement": {},
+  "enchant": {}
+ },
+ "effects": [
+  {
+   "_id": "OHDSMmMYXS2rXc70",
+   "name": "Manto de Sombra",
+   "img": "icons/magic/perception/silhouette-stealth-shadow.webp",
+   "type": "base",
+   "system": {
+    "changes": [],
+    "rider": {
+     "statuses": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": false
+   },
+   "disabled": false,
+   "transfer": false,
+   "duration": {
+    "value": 1,
+    "units": "turns",
+    "expiry": "turnStart",
+    "expired": false
+   },
+   "description": "Você atravessa criaturas e ataques enquanto dispara como sombra.",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!xncrOEa6fN9J1V8z.OHDSMmMYXS2rXc70"
+  }
+ ],
+ "folder": "o2nxtgSVfZ1RVPza",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "hk-sub-patrono-vazio:sombra-viva"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!xncrOEa6fN9J1V8z"
+}

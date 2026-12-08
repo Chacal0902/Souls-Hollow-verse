@@ -1,0 +1,180 @@
+{
+ "_id": "g9uU9qZQMwvf8vNa",
+ "name": "Broca de Engrenagem",
+ "type": "feat",
+ "img": "icons/magic/symbols/cog-shield-white-blue.webp",
+ "system": {
+  "description": {
+   "value": "<p>Você cria uma broca-agulha (arma com Inteligência, 1d8 perfurante); ataques com vantagem contra criaturas com armadura natural ou de metal.</p><section class=\"secret\" id=\"secret-RWvaPitJpDNrG76g\"><p><strong>Nota do Foundry</strong></p><p>Ataques com vantagem contra criaturas com armadura natural ou de metal (marque na rolagem).</p></section>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [],
+   "max": ""
+  },
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "level": 3,
+   "items": [],
+   "repeatable": false
+  },
+  "properties": [],
+  "requirements": "Brasão do Arquiteto",
+  "identifier": "broca-de-engrenagem",
+  "activities": {
+   "bS2YGrzpQ6or2sTY": {
+    "type": "attack",
+    "name": "Broca-Agulha",
+    "_id": "bS2YGrzpQ6or2sTY",
+    "sort": 100000,
+    "activation": {
+     "type": "action",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": []
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [],
+    "range": {
+     "override": false,
+     "units": "ft",
+     "special": "",
+     "value": "5"
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "attack": {
+     "ability": "int",
+     "bonus": "",
+     "critical": {
+      "threshold": null
+     },
+     "flat": false,
+     "type": {
+      "value": "melee",
+      "classification": "weapon"
+     }
+    },
+    "damage": {
+     "critical": {
+      "bonus": ""
+     },
+     "includeBase": false,
+     "parts": [
+      {
+       "number": 1,
+       "denomination": 8,
+       "bonus": "@abilities.int.mod",
+       "custom": {
+        "enabled": false,
+        "formula": ""
+       },
+       "types": [
+        "piercing"
+       ],
+       "modifiers": [],
+       "scaling": {
+        "number": 1,
+        "mode": "",
+        "formula": ""
+       }
+      }
+     ]
+    },
+    "img": null,
+    "appliedEffects": [
+     "4awBYMh85YMXFJDS"
+    ],
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "flags": {},
+    "behaviors": []
+   }
+  },
+  "advancement": {},
+  "enchant": {}
+ },
+ "effects": [],
+ "folder": "zshqroOpPfkWNrEP",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "hk-sub-brasao-arquiteto:broca-de-engrenagem"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!g9uU9qZQMwvf8vNa"
+}

@@ -1,0 +1,309 @@
+{
+ "_id": "OuiB14KiN1J1b6aO",
+ "name": "Chama de Sangue",
+ "type": "spell",
+ "img": "icons/magic/fire/dagger-rune-enchant-flame-strong-red.webp",
+ "system": {
+  "description": {
+   "value": "<p>Unge a arma com chama de sangue.</p><p>Sua arma causa +1d4 de fogo e dá Acúmulo de Sangramento (1) por acerto.</p><p><strong>Tradição:</strong> Encantamento (Sangue). <strong>Listas:</strong> Bruxo, Clérigo, Paladino.</p><p class=\"shv-fonte\"><small>Original: Bloodflame Blade · Jogo: ER</small></p>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "activation": {
+   "type": "bonus",
+   "value": null,
+   "condition": ""
+  },
+  "duration": {
+   "value": "1",
+   "units": "minute",
+   "special": ""
+  },
+  "target": {
+   "affects": {
+    "choice": false,
+    "count": "1",
+    "type": "creature",
+    "special": ""
+   },
+   "template": {
+    "contiguous": false,
+    "units": "ft",
+    "type": "",
+    "stationary": false,
+    "size": "",
+    "count": "",
+    "width": "",
+    "height": ""
+   }
+  },
+  "range": {
+   "value": "",
+   "units": "self",
+   "special": ""
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [],
+   "max": ""
+  },
+  "level": 1,
+  "school": "trs",
+  "properties": [
+   "vocal",
+   "somatic",
+   "concentration"
+  ],
+  "materials": {
+   "value": "",
+   "consumed": false,
+   "cost": 0,
+   "supply": 0
+  },
+  "method": "spell",
+  "prepared": 0,
+  "identifier": "chama-de-sangue",
+  "activities": {
+   "mNLz4qhx9PL8szAl": {
+    "type": "enchant",
+    "name": "Chama de Sangue",
+    "_id": "mNLz4qhx9PL8szAl",
+    "sort": 100000,
+    "activation": {
+     "type": "action",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": []
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [
+     {
+      "_id": "Dyqvbsp67GfJ1zBB",
+      "level": {
+       "min": null,
+       "max": null
+      },
+      "riders": {
+       "activity": [],
+       "effect": [],
+       "item": []
+      }
+     }
+    ],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "self",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "enchant": {
+     "self": false,
+     "identifier": ""
+    },
+    "restrictions": {
+     "allowMagical": true,
+     "categories": [],
+     "properties": [],
+     "type": "weapon"
+    },
+    "img": null,
+    "appliedEffects": [
+     "4GIkMFeZQHZnfjvq",
+     "70bFeuTndNorjLBe",
+     "o4aDyFCK0ekd9w8j",
+     "AvExH8PizzJN0jSM",
+     "VRMET3XgPTjBG91L",
+     "ku2JX8rDga8GUBul",
+     "ZssaQ07jWS7jFiej",
+     "3JnW3nSByOVKu1LW",
+     "ulADMO3yope7gn5R",
+     "MKSR9zEe2s3qVILa",
+     "cFNisqoGRSTHYDI4",
+     "3mSYXVx987sezjuS",
+     "BsXM9mDyGJ1R754S",
+     "4NXhqKrNtDQjBcc8"
+    ],
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "flags": {},
+    "behaviors": []
+   }
+  },
+  "sourceClass": ""
+ },
+ "effects": [
+  {
+   "_id": "Dyqvbsp67GfJ1zBB",
+   "name": "Chama de Sangue",
+   "img": "icons/svg/aura.svg",
+   "type": "enchantment",
+   "system": {
+    "changes": [
+     {
+      "key": "name",
+      "value": "{} (Chama de Sangue)",
+      "type": "override",
+      "phase": "initial",
+      "priority": null,
+      "_id": "LSC6LKNYWiJnoL2l",
+      "conditions": "{}",
+      "replacement": ""
+     },
+     {
+      "key": "system.damage.parts",
+      "value": [
+       [
+        "1d4",
+        "fire"
+       ]
+      ],
+      "type": "add",
+      "phase": "initial",
+      "priority": null,
+      "_id": "p0gCuCELRIGmu3U4",
+      "conditions": "{}",
+      "replacement": ""
+     },
+     {
+      "key": "flags.souls-hollow-verse.acumulo",
+      "value": "sangramento:1",
+      "type": "override",
+      "phase": "initial",
+      "priority": null,
+      "_id": "oGbhrYBd6dSOhJQ7",
+      "conditions": "{}",
+      "replacement": ""
+     }
+    ],
+    "rider": {
+     "activities": [],
+     "effects": [],
+     "items": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": true
+   },
+   "disabled": false,
+   "transfer": false,
+   "duration": {
+    "value": 60,
+    "units": "seconds",
+    "expiry": "turnStart",
+    "expired": false
+   },
+   "description": "",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!OuiB14KiN1J1b6aO.Dyqvbsp67GfJ1zBB"
+  }
+ ],
+ "folder": "ZGudlRMVgD017rTJ",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "er-mag-chama-sangue",
+   "classes": [
+    "warlock",
+    "cleric",
+    "paladin"
+   ],
+   "tradicao": "Encantamento (Sangue)"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!OuiB14KiN1J1b6aO"
+}

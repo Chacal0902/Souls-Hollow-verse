@@ -1,0 +1,163 @@
+{
+ "_id": "QhZbgr5B3hW2mSV4",
+ "name": "Sinapse Cósmica",
+ "type": "feat",
+ "img": "icons/magic/light/explosion-star-small-teal-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p>Uma vez por descanso longo, conjure uma magia de 5º nível ou menos da sua lista sem gastar espaço; ganhe 1 ponto de Frenesi.</p><section class=\"secret\" id=\"secret-lCYUZnu0fjDrQKPN\"><p><strong>Nota do Foundry</strong></p><p>Gaste o uso, conjure a magia sem consumir espaço (desmarque o consumo na janela) e ganhe 1 ponto de Frenesi.</p></section>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [
+    {
+     "period": "lr",
+     "type": "recoverAll"
+    }
+   ],
+   "max": "1"
+  },
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "level": 14,
+   "items": [],
+   "repeatable": false
+  },
+  "properties": [],
+  "requirements": "Tradição dos Instrumentos de Caçador",
+  "identifier": "sinapse-cosmica",
+  "activities": {
+   "ItGbLWbHESGmjewR": {
+    "type": "utility",
+    "name": "Sinapse Cósmica",
+    "_id": "ItGbLWbHESGmjewR",
+    "activation": {
+     "type": "special",
+     "value": null,
+     "override": false,
+     "condition": "Ao conjurar magia de 5º nível ou menos da sua lista, sem gastar espaço."
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": [
+      {
+       "type": "itemUses",
+       "value": "1",
+       "target": "",
+       "scaling": {}
+      },
+      {
+       "type": "itemUses",
+       "value": "@frenesi",
+       "target": "",
+       "scaling": {}
+      }
+     ]
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "self",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 100000,
+    "roll": {
+     "prompt": false,
+     "visible": false,
+     "name": "",
+     "formula": ""
+    },
+    "img": null,
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {}
+   }
+  },
+  "advancement": {},
+  "enchant": {}
+ },
+ "effects": [],
+ "folder": "uo8k6FB1TCeg85zb",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "bb-sub-instrumentos-cacador:sinapse-cosmica"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!QhZbgr5B3hW2mSV4"
+}

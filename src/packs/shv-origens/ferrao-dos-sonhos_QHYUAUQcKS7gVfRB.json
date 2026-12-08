@@ -1,0 +1,170 @@
+{
+ "_id": "QHYUAUQcKS7gVfRB",
+ "name": "Ferrão dos Sonhos",
+ "type": "feat",
+ "img": "icons/magic/symbols/rune-sigil-white-pink.webp",
+ "system": {
+  "description": {
+   "value": "<p>Uma vez por descanso curto, tocando uma criatura (viva, morta há até 1 dia, ou adormecida), você ouve um pensamento superficial dela; com mortos, ouve a última coisa importante que pensaram. Criaturas vivas e conscientes fazem teste de Sabedoria (CD 8 + proficiência + mod. de Sab) para evitar.</p>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [
+    {
+     "period": "sr",
+     "type": "recoverAll"
+    },
+    {
+     "period": "lr",
+     "type": "recoverAll"
+    }
+   ],
+   "max": "1"
+  },
+  "type": {
+   "value": "race",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "level": null,
+   "items": [],
+   "repeatable": false
+  },
+  "properties": [],
+  "requirements": "Mariposa",
+  "identifier": "ferrao-dos-sonhos",
+  "activities": {
+   "NzQBmbxJq5kGwGK4": {
+    "type": "save",
+    "name": "Ouvir o Sonho",
+    "activation": {
+     "type": "action",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": [
+      {
+       "type": "itemUses",
+       "value": "1",
+       "target": "",
+       "scaling": {}
+      }
+     ]
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [],
+    "range": {
+     "override": false,
+     "units": "touch",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "1",
+      "type": "creature",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 100000,
+    "img": null,
+    "save": {
+     "ability": [
+      "wis"
+     ],
+     "dc": {
+      "calculation": "",
+      "formula": "8 + @prof + @abilities.wis.mod"
+     },
+     "bonus": "",
+     "visible": true
+    },
+    "behaviors": [],
+    "flags": {},
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "damage": {
+     "onSave": "none",
+     "parts": []
+    },
+    "_id": "NzQBmbxJq5kGwGK4"
+   }
+  },
+  "advancement": {},
+  "enchant": {}
+ },
+ "effects": [],
+ "folder": "LlV6M0YPsEA08Cvj",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "hk-raca-mariposa:ferrao-dos-sonhos"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!QHYUAUQcKS7gVfRB"
+}

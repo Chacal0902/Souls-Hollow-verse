@@ -1,0 +1,211 @@
+{
+ "_id": "78XMX9OCRwg9reCB",
+ "name": "Mão Sombria",
+ "type": "feat",
+ "img": "icons/magic/unholy/hand-claw-fog-green.webp",
+ "system": {
+  "description": {
+   "value": "<p>Quando é atingido por uma magia que exige um teste de resistência, você pode usar sua reação para ganhar vantagem nele; se passar, sofre metade do dano que sofreria em sucesso.</p>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [],
+   "max": ""
+  },
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "level": 7,
+   "items": [],
+   "repeatable": false
+  },
+  "properties": [],
+  "requirements": "Andarilho do Abismo",
+  "identifier": "mao-sombria",
+  "activities": {
+   "ttxfRNoAg6w46maX": {
+    "type": "utility",
+    "name": "Mão Sombria",
+    "_id": "ttxfRNoAg6w46maX",
+    "activation": {
+     "type": "reaction",
+     "value": null,
+     "override": false,
+     "condition": "Quando é alvo de uma magia que exige teste de resistência."
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": []
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "turn",
+     "concentration": false,
+     "override": false,
+     "value": "1",
+     "special": ""
+    },
+    "effects": [
+     {
+      "_id": "HL3abJtWIrWBMZR8"
+     }
+    ],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "self",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 100000,
+    "roll": {
+     "prompt": false,
+     "visible": false,
+     "name": "",
+     "formula": ""
+    },
+    "img": null,
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {}
+   }
+  },
+  "advancement": {},
+  "enchant": {}
+ },
+ "effects": [
+  {
+   "_id": "HL3abJtWIrWBMZR8",
+   "name": "Mão Sombria",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.rolls.ability.save.mode",
+      "value": 1,
+      "type": "add",
+      "phase": "initial",
+      "priority": null,
+      "_id": "BTZjmr1t11LPZ3uf",
+      "conditions": "{}",
+      "replacement": ""
+     }
+    ],
+    "rider": {
+     "statuses": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": false
+   },
+   "disabled": false,
+   "transfer": false,
+   "duration": {
+    "value": 1,
+    "units": "turns",
+    "expiry": "turnStart",
+    "expired": false
+   },
+   "description": "Vantagem no teste; em sucesso, sofre só metade do dano que sofreria em sucesso.",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!78XMX9OCRwg9reCB.HL3abJtWIrWBMZR8"
+  }
+ ],
+ "folder": "EdVSY6W8u0fQ26d5",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "ds-sub-cavaleiro-abismo:mao-sombria"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!78XMX9OCRwg9reCB"
+}

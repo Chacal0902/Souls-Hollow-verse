@@ -1,0 +1,211 @@
+{
+ "_id": "nP1yQMeMR7V1Y01Y",
+ "name": "Lâmina do Destino",
+ "type": "feat",
+ "img": "icons/skills/melee/strike-dagger-arcane-pink.webp",
+ "system": {
+  "description": {
+   "value": "<p>Quando causa dano de Ataque Furtivo, você pode transformar todo o dano extra em necrótico. Até o início do seu próximo turno, o alvo não pode recuperar PV, e qualquer dano necrótico que ele sofrer de você ignora resistência.</p><section class=\"secret\" id=\"secret-qkc1V41w34bAZE8z\"><p><strong>Nota do Foundry</strong></p><p>O efeito impede cura (imunidade a cura). Ao converter o Ataque Furtivo, troque o tipo de dano para necrótico na janela.</p></section>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [],
+   "max": ""
+  },
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "level": 3,
+   "items": [],
+   "repeatable": false
+  },
+  "properties": [],
+  "requirements": "Faca Negra",
+  "identifier": "lamina-do-destino",
+  "activities": {
+   "IMIZ1SaYJXq8lP2W": {
+    "type": "utility",
+    "name": "Marca do Destino",
+    "_id": "IMIZ1SaYJXq8lP2W",
+    "activation": {
+     "type": "",
+     "value": null,
+     "override": false,
+     "condition": "Ao causar dano de Ataque Furtivo (converta o dano extra em necrótico)."
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": []
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "round",
+     "concentration": false,
+     "override": false,
+     "value": "1",
+     "special": ""
+    },
+    "effects": [
+     {
+      "_id": "UhmZQesqRj6LWFtU"
+     }
+    ],
+    "range": {
+     "override": false,
+     "units": "any",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "1",
+      "type": "creature",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 100000,
+    "roll": {
+     "prompt": false,
+     "visible": false,
+     "name": "",
+     "formula": ""
+    },
+    "img": null,
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {}
+   }
+  },
+  "advancement": {},
+  "enchant": {}
+ },
+ "effects": [
+  {
+   "_id": "UhmZQesqRj6LWFtU",
+   "name": "Destino Selado",
+   "img": "icons/skills/melee/strike-dagger-arcane-pink.webp",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.traits.di.value",
+      "value": "healing",
+      "type": "add",
+      "phase": "initial",
+      "priority": null,
+      "_id": "w6cjqC88PXhkPJvv",
+      "conditions": "{}",
+      "replacement": ""
+     }
+    ],
+    "rider": {
+     "statuses": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": false
+   },
+   "disabled": false,
+   "transfer": false,
+   "duration": {
+    "value": 1,
+    "units": "rounds",
+    "expiry": "turnStart",
+    "expired": false
+   },
+   "description": "Não recupera PV até o início do próximo turno do ladino; dano necrótico dele ignora resistência.",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!nP1yQMeMR7V1Y01Y.UhmZQesqRj6LWFtU"
+  }
+ ],
+ "folder": "TkDG6Tgz973246oc",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "er-sub-faca-negra:lamina-do-destino"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!nP1yQMeMR7V1Y01Y"
+}

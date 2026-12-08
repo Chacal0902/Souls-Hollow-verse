@@ -1,0 +1,278 @@
+{
+ "_id": "9LHVG23brqyju8yJ",
+ "name": "Brasa",
+ "type": "consumable",
+ "img": "icons/magic/fire/flame-burning-embers-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Consumível, incomum</em></p><blockquote class=\"shv-epigrafe\"><p><em>Um fragmento de chama que reacende o corpo cinzento.</em></p></blockquote><p>Ação bônus: ganha PV temporários iguais ao seu nível até o próximo descanso longo (Sem-Chama ganham o dobro).</p><p class=\"shv-fonte\"><small>Original: Ember · Jogo: DS3</small></p>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "quantity": 1,
+  "weight": {
+   "value": 0.5,
+   "units": "lb"
+  },
+  "price": {
+   "value": 200,
+   "denomination": "gp"
+  },
+  "rarity": "uncommon",
+  "identified": true,
+  "unidentified": {
+   "description": ""
+  },
+  "type": {
+   "value": "food",
+   "subtype": ""
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [],
+   "max": "1",
+   "autoDestroy": true
+  },
+  "properties": [
+   "mgc"
+  ],
+  "activities": {
+   "jLqflhTaqtEWkTDa": {
+    "type": "heal",
+    "_id": "jLqflhTaqtEWkTDa",
+    "activation": {
+     "type": "bonus",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": [
+      {
+       "type": "itemUses",
+       "value": "1",
+       "target": "",
+       "scaling": {}
+      }
+     ]
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "self",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 100000,
+    "healing": {
+     "number": null,
+     "denomination": null,
+     "bonus": "",
+     "custom": {
+      "enabled": true,
+      "formula": "@details.level"
+     },
+     "types": [
+      "temphp"
+     ],
+     "modifiers": [],
+     "scaling": {
+      "number": 1,
+      "mode": "",
+      "formula": ""
+     }
+    },
+    "name": "Consumir Brasa",
+    "img": null,
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {}
+   },
+   "3abKOCVQmSnib9iv": {
+    "type": "heal",
+    "_id": "3abKOCVQmSnib9iv",
+    "activation": {
+     "type": "bonus",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": [
+      {
+       "type": "itemUses",
+       "value": "1",
+       "target": "",
+       "scaling": {}
+      }
+     ]
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "self",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 200000,
+    "healing": {
+     "number": null,
+     "denomination": null,
+     "bonus": "",
+     "custom": {
+      "enabled": true,
+      "formula": "2*@details.level"
+     },
+     "types": [
+      "temphp"
+     ],
+     "modifiers": [],
+     "scaling": {
+      "number": 1,
+      "mode": "",
+      "formula": ""
+     }
+    },
+    "name": "Consumir Brasa (Sem-Chama)",
+    "img": null,
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {}
+   }
+  },
+  "identifier": "brasa",
+  "attunement": "",
+  "attuned": false,
+  "equipped": false,
+  "container": null,
+  "magicalBonus": null
+ },
+ "effects": [],
+ "folder": "u72V3OXBFFHVQtHJ",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "ds-item-brasa"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!9LHVG23brqyju8yJ"
+}

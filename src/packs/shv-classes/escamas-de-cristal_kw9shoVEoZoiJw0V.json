@@ -1,0 +1,157 @@
+{
+ "_id": "kw9shoVEoZoiJw0V",
+ "name": "Escamas de Cristal",
+ "type": "feat",
+ "img": "icons/magic/defensive/shield-barrier-glowing-triangle-blue.webp",
+ "system": {
+  "description": {
+   "value": "<p>Quando conjura uma magia de abjuração, você ganha PV temporários iguais a 2 × nível da magia + mod. de Int.</p><section class=\"secret\" id=\"secret-5UAWoLOlr9rxXDD0\"><p><strong>Nota do Foundry</strong></p><p>A cura em PV temporários vale 2 × nível da magia + mod. de Int. Ajuste o nível na janela (a fórmula começa no 1º).</p></section>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [],
+   "max": ""
+  },
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "level": 3,
+   "items": [],
+   "repeatable": false
+  },
+  "properties": [],
+  "requirements": "Tradição Cristalina",
+  "identifier": "escamas-de-cristal",
+  "activities": {
+   "AON8T68xdynpyOdo": {
+    "type": "heal",
+    "_id": "AON8T68xdynpyOdo",
+    "activation": {
+     "type": "",
+     "value": null,
+     "override": false,
+     "condition": "Ao conjurar uma magia de abjuração (escolha o nível do espaço na janela)."
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": true,
+      "max": "9"
+     },
+     "spellSlot": true,
+     "targets": []
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "self",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 100000,
+    "healing": {
+     "number": null,
+     "denomination": null,
+     "bonus": "",
+     "custom": {
+      "enabled": true,
+      "formula": "2+@abilities.int.mod"
+     },
+     "types": [
+      "temphp"
+     ],
+     "modifiers": [],
+     "scaling": {
+      "number": 2,
+      "mode": "whole",
+      "formula": ""
+     }
+    },
+    "name": "Escamas de Cristal",
+    "img": null,
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {}
+   }
+  },
+  "advancement": {},
+  "enchant": {}
+ },
+ "effects": [],
+ "folder": "gAIJct9vJRlWL8pv",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "ds-sub-feiticaria-cristal:escamas-de-cristal"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!kw9shoVEoZoiJw0V"
+}

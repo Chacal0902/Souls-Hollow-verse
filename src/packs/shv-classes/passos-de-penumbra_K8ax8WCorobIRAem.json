@@ -1,0 +1,229 @@
+{
+ "_id": "K8ax8WCorobIRAem",
+ "name": "Passos de Penumbra",
+ "type": "feat",
+ "img": "icons/magic/perception/shadow-stealth-eyes-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p>Você tem proficiência em Furtividade (ou dobra a proficiência, se já tiver) em penumbra e escuridão, e pode usar <em>passos sem pegadas</em> uma vez por descanso longo sem componentes.</p><section class=\"secret\" id=\"secret-WiW08hjA9q9EMa2n\"><p><strong>Nota do Foundry</strong></p><p>Ligue \"Penumbra\" quando estiver em penumbra ou escuridão (dá especialização em Furtividade).</p></section>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [
+    {
+     "period": "lr",
+     "type": "recoverAll"
+    }
+   ],
+   "max": "1"
+  },
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "level": 3,
+   "items": [],
+   "repeatable": false
+  },
+  "properties": [],
+  "requirements": "Faca Negra",
+  "identifier": "passos-de-penumbra",
+  "activities": {
+   "QnNh28jeAWGgkWKL": {
+    "type": "cast",
+    "spell": {
+     "uuid": "Compendium.dnd5e.spells24.Item.phbsplPasswithou",
+     "challenge": {
+      "override": false,
+      "attack": null,
+      "save": null
+     },
+     "properties": [
+      "vocal",
+      "somatic",
+      "material"
+     ],
+     "spellbook": true,
+     "ability": "",
+     "level": null
+    },
+    "_id": "QnNh28jeAWGgkWKL",
+    "img": null,
+    "sort": 100000,
+    "activation": {
+     "type": "action",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "behaviors": [],
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": false,
+     "targets": [
+      {
+       "type": "itemUses",
+       "value": "1",
+       "target": "",
+       "scaling": {}
+      }
+     ]
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "flags": {},
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "self",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "name": "Passos sem Pegadas",
+    "effects": []
+   }
+  },
+  "advancement": {},
+  "enchant": {}
+ },
+ "effects": [
+  {
+   "_id": "uibUXBafK2gk3jtt",
+   "name": "Penumbra",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.skills.ste.value",
+      "value": 2,
+      "type": "upgrade",
+      "phase": "initial",
+      "priority": null,
+      "_id": "cRbadRnpVHNOHDQM",
+      "conditions": "{}",
+      "replacement": ""
+     }
+    ],
+    "rider": {
+     "statuses": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": false
+   },
+   "disabled": true,
+   "transfer": true,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!K8ax8WCorobIRAem.uibUXBafK2gk3jtt"
+  }
+ ],
+ "folder": "TkDG6Tgz973246oc",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "er-sub-faca-negra:passos-de-penumbra"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!K8ax8WCorobIRAem"
+}

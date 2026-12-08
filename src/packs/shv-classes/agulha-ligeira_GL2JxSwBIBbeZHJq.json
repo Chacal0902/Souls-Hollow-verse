@@ -1,0 +1,180 @@
+{
+ "_id": "GL2JxSwBIBbeZHJq",
+ "name": "Agulha Ligeira",
+ "type": "feat",
+ "img": "icons/commodities/cloth/thread-spindle-white-needle.webp",
+ "system": {
+  "description": {
+   "value": "<p>Sua agulha (espada curta) é arma de monge. Ao usar Rajada de Golpes com ela, você faz três ataques em vez de dois, mas cada ataque extra causa só o dado de Artes Marciais (sem modificador).</p><section class=\"secret\" id=\"secret-HjGe8cepSA4U06V3\"><p><strong>Nota do Foundry</strong></p><p>A espada curta conta como arma de monge. Na Rajada de Golpes, faça três ataques; o extra causa só o dado de Artes Marciais.</p></section>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [],
+   "max": ""
+  },
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "level": 3,
+   "items": [],
+   "repeatable": false
+  },
+  "properties": [],
+  "requirements": "Brasão do Andarilho",
+  "identifier": "agulha-ligeira",
+  "activities": {
+   "Scwdbp4ytmr1SY64": {
+    "type": "attack",
+    "name": "Rajada da Agulha (ataque extra)",
+    "_id": "Scwdbp4ytmr1SY64",
+    "sort": 100000,
+    "activation": {
+     "type": "",
+     "value": null,
+     "override": false,
+     "condition": "Terceiro golpe da Rajada de Golpes com a agulha."
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": []
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [],
+    "range": {
+     "override": false,
+     "units": "ft",
+     "special": "",
+     "value": "5"
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "attack": {
+     "ability": "dex",
+     "bonus": "",
+     "critical": {
+      "threshold": null
+     },
+     "flat": false,
+     "type": {
+      "value": "melee",
+      "classification": "weapon"
+     }
+    },
+    "damage": {
+     "critical": {
+      "bonus": ""
+     },
+     "includeBase": false,
+     "parts": [
+      {
+       "number": null,
+       "denomination": null,
+       "bonus": "",
+       "custom": {
+        "enabled": true,
+        "formula": "@scale.monk.die"
+       },
+       "types": [
+        "piercing"
+       ],
+       "modifiers": [],
+       "scaling": {
+        "number": 1,
+        "mode": "",
+        "formula": ""
+       }
+      }
+     ]
+    },
+    "img": null,
+    "appliedEffects": [
+     "4awBYMh85YMXFJDS"
+    ],
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "flags": {},
+    "behaviors": []
+   }
+  },
+  "advancement": {},
+  "enchant": {}
+ },
+ "effects": [],
+ "folder": "m96wIOyQRX7UxCgW",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "hk-sub-brasao-andarilho:agulha-ligeira"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!GL2JxSwBIBbeZHJq"
+}

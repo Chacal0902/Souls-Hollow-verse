@@ -1,0 +1,135 @@
+{
+ "_id": "ZoWWOGs1BTdUEK4u",
+ "name": "Carapaça",
+ "type": "feat",
+ "img": "icons/magic/symbols/rune-sigil-white-pink.webp",
+ "system": {
+  "description": {
+   "value": "<p>Sem armadura, sua CA é 11 + mod. de Destreza + 1.</p>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [],
+   "max": ""
+  },
+  "type": {
+   "value": "race",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "level": null,
+   "items": [],
+   "repeatable": false
+  },
+  "properties": [],
+  "requirements": "Inseto de Hallownest",
+  "identifier": "carapaca",
+  "activities": {},
+  "advancement": {},
+  "enchant": {}
+ },
+ "effects": [
+  {
+   "_id": "00GXKG4WVMLGe47z",
+   "name": "Carapaça",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.attributes.ac.calc",
+      "value": "custom",
+      "type": "override",
+      "phase": "initial",
+      "priority": null,
+      "_id": "lves5hNx2XY0FEV1",
+      "conditions": "{}",
+      "replacement": ""
+     },
+     {
+      "key": "system.attributes.ac.formula",
+      "value": "11 + @abilities.dex.mod + 1",
+      "type": "override",
+      "phase": "initial",
+      "priority": null,
+      "_id": "I9QK3xpK2XnOExNN",
+      "conditions": "{}",
+      "replacement": ""
+     }
+    ],
+    "rider": {
+     "statuses": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": false
+   },
+   "disabled": false,
+   "transfer": true,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!ZoWWOGs1BTdUEK4u.00GXKG4WVMLGe47z"
+  }
+ ],
+ "folder": "QGgncpG6ObG8q8YR",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "hk-raca-inseto-hallownest:carapaca"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!ZoWWOGs1BTdUEK4u"
+}

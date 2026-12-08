@@ -1,0 +1,167 @@
+{
+ "_id": "3Rwk9BIpc8PAdS1h",
+ "name": "Tentação Primordial",
+ "type": "feat",
+ "img": "icons/magic/control/control-influence-puppet.webp",
+ "system": {
+  "description": {
+   "value": "<p>Uma vez por descanso longo, conjure <em>dominar monstro</em> sem espaço de magia. O alvo acredita que a ordem é o próprio destino dele.</p>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [
+    {
+     "period": "lr",
+     "type": "recoverAll"
+    }
+   ],
+   "max": "1"
+  },
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "level": 14,
+   "items": [],
+   "repeatable": false
+  },
+  "properties": [],
+  "requirements": "Patrono: Serpente Primordial",
+  "identifier": "tentacao-primordial",
+  "activities": {
+   "W03YepDhB8WHjaso": {
+    "type": "cast",
+    "spell": {
+     "uuid": "Compendium.dnd5e.spells24.Item.phbsplDominateMo",
+     "challenge": {
+      "override": false,
+      "attack": null,
+      "save": null
+     },
+     "properties": [
+      "vocal",
+      "somatic",
+      "material"
+     ],
+     "spellbook": true,
+     "ability": "",
+     "level": null
+    },
+    "_id": "W03YepDhB8WHjaso",
+    "img": null,
+    "sort": 100000,
+    "activation": {
+     "type": "action",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "behaviors": [],
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": false,
+     "targets": [
+      {
+       "type": "itemUses",
+       "value": "1",
+       "target": "",
+       "scaling": {}
+      }
+     ]
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "flags": {},
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "self",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "name": "Dominar Monstro",
+    "effects": []
+   }
+  },
+  "advancement": {},
+  "enchant": {}
+ },
+ "effects": [],
+ "folder": "BBpBmk1J1Mhes8Fi",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "ds-sub-serpente-primordial:tentacao-primordial"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!3Rwk9BIpc8PAdS1h"
+}

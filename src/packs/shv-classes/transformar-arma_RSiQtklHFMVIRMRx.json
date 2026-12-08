@@ -1,0 +1,163 @@
+{
+ "_id": "RSiQtklHFMVIRMRx",
+ "name": "Transformar Arma",
+ "type": "feat",
+ "img": "icons/skills/melee/strike-blade-hooked-orange-blue.webp",
+ "system": {
+  "description": {
+   "value": "<p>Você pode usar armas de truque (ver itens), que têm duas formas. Trocar de forma é gratuito uma vez por turno; se trocar entre dois ataques da mesma ação Ataque, o segundo ataque ganha +1d6 de dano.</p><section class=\"secret\" id=\"secret-WruJkNb8K7vesoae\"><p><strong>Nota do Foundry</strong></p><p>Armas de truque estão no compêndio de Itens. Trocar de forma é gratuito uma vez por turno. O dado usa o tipo de dano da arma.</p></section>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [],
+   "max": ""
+  },
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "level": 3,
+   "items": [],
+   "repeatable": false
+  },
+  "properties": [],
+  "requirements": "Caçador de Armas de Truque",
+  "identifier": "transformar-arma",
+  "activities": {
+   "lpHOuOeLwAaIczYi": {
+    "type": "damage",
+    "name": "Troca no meio do combo (+1d6)",
+    "_id": "lpHOuOeLwAaIczYi",
+    "sort": 100000,
+    "activation": {
+     "type": "",
+     "value": null,
+     "override": false,
+     "condition": "Ao trocar a forma entre dois ataques da mesma ação Ataque (no segundo ataque)."
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": []
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "self",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "damage": {
+     "critical": {
+      "allow": false,
+      "bonus": ""
+     },
+     "parts": [
+      {
+       "number": 1,
+       "denomination": 6,
+       "bonus": "",
+       "custom": {
+        "enabled": false,
+        "formula": ""
+       },
+       "types": [],
+       "modifiers": [],
+       "scaling": {
+        "number": 1,
+        "mode": "",
+        "formula": ""
+       }
+      }
+     ]
+    },
+    "img": null,
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {}
+   }
+  },
+  "advancement": {},
+  "enchant": {}
+ },
+ "effects": [],
+ "folder": "Ny8o6kvGNpKn4jHe",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "bb-sub-cacador-truque:transformar-arma"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!RSiQtklHFMVIRMRx"
+}

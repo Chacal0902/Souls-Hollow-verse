@@ -1,0 +1,135 @@
+{
+ "_id": "2F3FZNAGbabggJm7",
+ "name": "Couro Grosso",
+ "type": "feat",
+ "img": "icons/magic/symbols/rune-sigil-white-pink.webp",
+ "system": {
+  "description": {
+   "value": "<p>Sem armadura, sua CA é 12 + modificador de Destreza + metade do modificador de Constituição (arredondado para baixo).</p>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [],
+   "max": ""
+  },
+  "type": {
+   "value": "race",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "level": null,
+   "items": [],
+   "repeatable": false
+  },
+  "properties": [],
+  "requirements": "Malnascido",
+  "identifier": "couro-grosso",
+  "activities": {},
+  "advancement": {},
+  "enchant": {}
+ },
+ "effects": [
+  {
+   "_id": "VQCd2Y86cjOWICRz",
+   "name": "Couro Grosso",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.attributes.ac.calc",
+      "value": "custom",
+      "type": "override",
+      "phase": "initial",
+      "priority": null,
+      "_id": "MqBbuxXBl4zv4hy5",
+      "conditions": "{}",
+      "replacement": ""
+     },
+     {
+      "key": "system.attributes.ac.formula",
+      "value": "12 + @abilities.dex.mod + floor(@abilities.con.mod / 2)",
+      "type": "override",
+      "phase": "initial",
+      "priority": null,
+      "_id": "23axWODD8UXvQf1l",
+      "conditions": "{}",
+      "replacement": ""
+     }
+    ],
+    "rider": {
+     "statuses": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": false
+   },
+   "disabled": false,
+   "transfer": true,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!2F3FZNAGbabggJm7.VQCd2Y86cjOWICRz"
+  }
+ ],
+ "folder": "mEMRCOaRhTZW7sYr",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "er-raca-malnascido:couro-grosso"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!2F3FZNAGbabggJm7"
+}

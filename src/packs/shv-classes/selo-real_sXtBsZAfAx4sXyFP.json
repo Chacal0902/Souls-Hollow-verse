@@ -1,0 +1,167 @@
+{
+ "_id": "sXtBsZAfAx4sXyFP",
+ "name": "Selo Real",
+ "type": "feat",
+ "img": "icons/magic/symbols/rune-sigil-rough-white-teal.webp",
+ "system": {
+  "description": {
+   "value": "<p>Uma vez por descanso longo, conjure <em>aprisionamento</em> com duração de 1 hora, sem componentes materiais.</p><section class=\"secret\" id=\"secret-rQPfaivSmG0DBaIS\"><p><strong>Nota do Foundry</strong></p><p>Duração de 1 hora e sem componentes materiais. Aprisionamento não está no SRD 5.2; use a sua cópia da magia.</p></section>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [
+    {
+     "period": "lr",
+     "type": "recoverAll"
+    }
+   ],
+   "max": "1"
+  },
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "level": 15,
+   "items": [],
+   "repeatable": false
+  },
+  "properties": [],
+  "requirements": "Juramento Pálido",
+  "identifier": "selo-real",
+  "activities": {
+   "xsE4tfv5tkuYhoWB": {
+    "type": "cast",
+    "spell": {
+     "uuid": "Compendium.dnd5e.spells24.Item.phbsplImprisonme",
+     "challenge": {
+      "override": false,
+      "attack": null,
+      "save": null
+     },
+     "properties": [
+      "vocal",
+      "somatic",
+      "material"
+     ],
+     "spellbook": true,
+     "ability": "",
+     "level": null
+    },
+    "_id": "xsE4tfv5tkuYhoWB",
+    "img": null,
+    "sort": 100000,
+    "activation": {
+     "type": "action",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "behaviors": [],
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": false,
+     "targets": [
+      {
+       "type": "itemUses",
+       "value": "1",
+       "target": "",
+       "scaling": {}
+      }
+     ]
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "flags": {},
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "self",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "name": "Aprisionamento (1 hora)",
+    "effects": []
+   }
+  },
+  "advancement": {},
+  "enchant": {}
+ },
+ "effects": [],
+ "folder": "0x3Uz9sN9mbuWD7R",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "hk-sub-juramento-palido:selo-real"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!sXtBsZAfAx4sXyFP"
+}

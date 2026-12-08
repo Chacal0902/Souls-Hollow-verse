@@ -1,0 +1,292 @@
+{
+ "_id": "ZxFBNy0vXU2YgJLH",
+ "name": "Fervor Fanático",
+ "type": "feat",
+ "img": "icons/magic/fire/flame-burning-fist-strike.webp",
+ "system": {
+  "description": {
+   "value": "<p>Você é imune a ser encantado e amedrontado, e quando é reduzido a menos de metade dos PV ganha vantagem em ataques até o fim do seu próximo turno.</p>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [],
+   "max": ""
+  },
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "level": 15,
+   "items": [],
+   "repeatable": false
+  },
+  "properties": [],
+  "requirements": "Juramento do Executor",
+  "identifier": "fervor-fanatico",
+  "activities": {
+   "R44kI7LwOBBDXjWy": {
+    "type": "utility",
+    "name": "Fervor",
+    "_id": "R44kI7LwOBBDXjWy",
+    "activation": {
+     "type": "",
+     "value": null,
+     "override": false,
+     "condition": "Quando é reduzido a menos da metade dos PV."
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": []
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [
+     {
+      "_id": "joBaaUjo1UorYHnT"
+     }
+    ],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "self",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 100000,
+    "roll": {
+     "prompt": false,
+     "visible": false,
+     "name": "",
+     "formula": ""
+    },
+    "img": null,
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {}
+   }
+  },
+  "advancement": {},
+  "enchant": {}
+ },
+ "effects": [
+  {
+   "_id": "WpkmcyEdHSgFTC7F",
+   "name": "Fervor Fanático",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.traits.ci.value",
+      "value": "charmed",
+      "type": "add",
+      "phase": "initial",
+      "priority": null,
+      "_id": "E9UVEwguFr5GpUGA",
+      "conditions": "{}",
+      "replacement": ""
+     },
+     {
+      "key": "system.traits.ci.value",
+      "value": "frightened",
+      "type": "add",
+      "phase": "initial",
+      "priority": null,
+      "_id": "b13B7IKtBzo3ZXuO",
+      "conditions": "{}",
+      "replacement": ""
+     }
+    ],
+    "rider": {
+     "statuses": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": false
+   },
+   "disabled": false,
+   "transfer": true,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!ZxFBNy0vXU2YgJLH.WpkmcyEdHSgFTC7F"
+  },
+  {
+   "_id": "joBaaUjo1UorYHnT",
+   "name": "Fervor (abaixo da metade)",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.rolls.attack.mwak.mode",
+      "value": 1,
+      "type": "add",
+      "phase": "initial",
+      "priority": null,
+      "_id": "4IqSIYWo84E0XZl6",
+      "conditions": "{}",
+      "replacement": ""
+     },
+     {
+      "key": "system.rolls.attack.rwak.mode",
+      "value": 1,
+      "type": "add",
+      "phase": "initial",
+      "priority": null,
+      "_id": "lEM6rPka8ao2Iy54",
+      "conditions": "{}",
+      "replacement": ""
+     }
+    ],
+    "rider": {
+     "statuses": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": false
+   },
+   "disabled": false,
+   "transfer": false,
+   "duration": {
+    "value": 1,
+    "units": "rounds",
+    "expiry": "turnStart",
+    "expired": false
+   },
+   "description": "",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!ZxFBNy0vXU2YgJLH.joBaaUjo1UorYHnT"
+  }
+ ],
+ "folder": "qWC28YYG7yGTEDoL",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "bb-sub-executor:fervor-fanatico"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!ZxFBNy0vXU2YgJLH"
+}

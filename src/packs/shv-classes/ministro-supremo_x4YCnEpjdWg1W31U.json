@@ -1,0 +1,167 @@
+{
+ "_id": "x4YCnEpjdWg1W31U",
+ "name": "Ministro Supremo",
+ "type": "feat",
+ "img": "icons/magic/holy/chalice-glowing-gold.webp",
+ "system": {
+  "description": {
+   "value": "<p>Uma vez por descanso longo, conjure <em>cura completa</em> sem espaço; o alvo ganha 1 Discernimento.</p><section class=\"secret\" id=\"secret-BaF4qLAPduedS6MH\"><p><strong>Nota do Foundry</strong></p><p>O alvo ganha 1 Discernimento.</p></section>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [
+    {
+     "period": "lr",
+     "type": "recoverAll"
+    }
+   ],
+   "max": "1"
+  },
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "level": 17,
+   "items": [],
+   "repeatable": false
+  },
+  "properties": [],
+  "requirements": "Domínio do Sangue Antigo",
+  "identifier": "ministro-supremo",
+  "activities": {
+   "x4lnOuZEPMIBgjK7": {
+    "type": "cast",
+    "spell": {
+     "uuid": "Compendium.dnd5e.spells24.Item.phbsplHeal000000",
+     "challenge": {
+      "override": false,
+      "attack": null,
+      "save": null
+     },
+     "properties": [
+      "vocal",
+      "somatic",
+      "material"
+     ],
+     "spellbook": true,
+     "ability": "",
+     "level": null
+    },
+    "_id": "x4lnOuZEPMIBgjK7",
+    "img": null,
+    "sort": 100000,
+    "activation": {
+     "type": "action",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "behaviors": [],
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": false,
+     "targets": [
+      {
+       "type": "itemUses",
+       "value": "1",
+       "target": "",
+       "scaling": {}
+      }
+     ]
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "flags": {},
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "self",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "name": "Cura Completa",
+    "effects": []
+   }
+  },
+  "advancement": {},
+  "enchant": {}
+ },
+ "effects": [],
+ "folder": "tiwEd7xS1G5kxNfz",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "bb-sub-dominio-sangue:ministro-supremo"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!x4YCnEpjdWg1W31U"
+}

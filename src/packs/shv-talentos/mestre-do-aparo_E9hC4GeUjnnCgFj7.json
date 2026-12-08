@@ -1,0 +1,161 @@
+{
+ "_id": "E9hC4GeUjnnCgFj7",
+ "name": "Mestre do Aparo",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-bound-gold-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>Você desvia golpes no último instante com escudo ou adaga de aparo.</p><ul><li><p>Você ganha a reação Aparar: quando uma criatura faz ataque corpo a corpo contra você, role 1d20 + seu bônus de Destreza + proficiência contra o resultado do ataque; se igualar ou superar, o ataque erra e o atacante fica Exposto (regras variantes).</p></li><li><p>Usos iguais ao bônus de proficiência por descanso curto.</p></li></ul><p><strong>Veja também:</strong> @UUID[Compendium.souls-hollow-verse.shv-lore.JournalEntry.1w8ys1Jol6gcp74F.JournalEntryPage.6I0eGwAMGFw4vWfG]{Postura e Ataque Crítico (Riposte)}</p><p class=\"shv-fonte\"><small>Original: Parry Master · Jogo: DS</small></p>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [
+    {
+     "period": "sr",
+     "type": "recoverAll"
+    },
+    {
+     "period": "lr",
+     "type": "recoverAll"
+    }
+   ],
+   "max": "@prof"
+  },
+  "type": {
+   "value": "feat",
+   "subtype": "general"
+  },
+  "prerequisites": {
+   "level": null,
+   "items": [],
+   "repeatable": false
+  },
+  "properties": [],
+  "requirements": "",
+  "identifier": "mestre-do-aparo",
+  "activities": {
+   "2SCGgTz3g2s4zS2I": {
+    "type": "utility",
+    "name": "Mestre do Aparo",
+    "_id": "2SCGgTz3g2s4zS2I",
+    "activation": {
+     "type": "reaction",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": [
+      {
+       "type": "itemUses",
+       "value": "1",
+       "target": "",
+       "scaling": {}
+      }
+     ]
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "self",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 100000,
+    "roll": {
+     "prompt": false,
+     "visible": false,
+     "name": "",
+     "formula": ""
+    },
+    "img": null,
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {}
+   }
+  },
+  "advancement": {},
+  "enchant": {}
+ },
+ "effects": [],
+ "folder": "SojE0wn13UWVuugE",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "ds-tal-aparar"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!E9hC4GeUjnnCgFj7"
+}

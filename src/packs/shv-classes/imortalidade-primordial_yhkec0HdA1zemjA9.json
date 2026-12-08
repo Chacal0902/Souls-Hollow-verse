@@ -1,0 +1,436 @@
+{
+ "_id": "yhkec0HdA1zemjA9",
+ "name": "Imortalidade Primordial",
+ "type": "feat",
+ "img": "icons/commodities/gems/gem-faceted-radiant-teal.webp",
+ "system": {
+  "description": {
+   "value": "<p>Uma vez por descanso longo, quando cairia a 0 PV, você vira cristal: fica com 1 PV, imune a dano até o fim do seu próximo turno e então recupera 4d10 PV. Se o Mestre usar a regra de Esvaziamento, ganha 1 nível.</p><section class=\"secret\" id=\"secret-cYlYrbE2OSVAIFNm\"><p><strong>Nota do Foundry</strong></p><p>Com a regra de Esvaziamento, ganhe 1 nível ao usar.</p></section>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [
+    {
+     "period": "lr",
+     "type": "recoverAll"
+    }
+   ],
+   "max": "1"
+  },
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "level": 14,
+   "items": [],
+   "repeatable": false
+  },
+  "properties": [],
+  "requirements": "Tradição Cristalina",
+  "identifier": "imortalidade-primordial",
+  "activities": {
+   "1kaXaQp5iC1zQPa8": {
+    "type": "utility",
+    "name": "Virar Cristal",
+    "_id": "1kaXaQp5iC1zQPa8",
+    "activation": {
+     "type": "special",
+     "value": null,
+     "override": false,
+     "condition": "Quando cairia a 0 PV."
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": [
+      {
+       "type": "itemUses",
+       "value": "1",
+       "target": "",
+       "scaling": {}
+      }
+     ]
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [
+     {
+      "_id": "dz9f08UNPOqvsaAx"
+     }
+    ],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "self",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 100000,
+    "roll": {
+     "prompt": false,
+     "visible": false,
+     "name": "",
+     "formula": ""
+    },
+    "img": null,
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {}
+   },
+   "9E7aCBIDTQNwUbNM": {
+    "type": "heal",
+    "_id": "9E7aCBIDTQNwUbNM",
+    "activation": {
+     "type": "",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": []
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "self",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 200000,
+    "healing": {
+     "number": 4,
+     "denomination": 10,
+     "bonus": "",
+     "custom": {
+      "enabled": false,
+      "formula": ""
+     },
+     "types": [
+      "healing"
+     ],
+     "modifiers": [],
+     "scaling": {
+      "number": 1,
+      "mode": "",
+      "formula": ""
+     }
+    },
+    "name": "Despertar do Cristal",
+    "img": null,
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {}
+   }
+  },
+  "advancement": {},
+  "enchant": {}
+ },
+ "effects": [
+  {
+   "_id": "dz9f08UNPOqvsaAx",
+   "name": "Forma de Cristal",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.traits.di.value",
+      "value": "acid",
+      "type": "add",
+      "phase": "initial",
+      "priority": null,
+      "_id": "rObPlismqkP5GK4h",
+      "conditions": "{}",
+      "replacement": ""
+     },
+     {
+      "key": "system.traits.di.value",
+      "value": "bludgeoning",
+      "type": "add",
+      "phase": "initial",
+      "priority": null,
+      "_id": "bdp9trHJzdv6KZC4",
+      "conditions": "{}",
+      "replacement": ""
+     },
+     {
+      "key": "system.traits.di.value",
+      "value": "cold",
+      "type": "add",
+      "phase": "initial",
+      "priority": null,
+      "_id": "f7hnmsUisl2SvYFF",
+      "conditions": "{}",
+      "replacement": ""
+     },
+     {
+      "key": "system.traits.di.value",
+      "value": "fire",
+      "type": "add",
+      "phase": "initial",
+      "priority": null,
+      "_id": "fOKN1btzxdT9Oqdf",
+      "conditions": "{}",
+      "replacement": ""
+     },
+     {
+      "key": "system.traits.di.value",
+      "value": "force",
+      "type": "add",
+      "phase": "initial",
+      "priority": null,
+      "_id": "txgVqGra5AikbgQz",
+      "conditions": "{}",
+      "replacement": ""
+     },
+     {
+      "key": "system.traits.di.value",
+      "value": "lightning",
+      "type": "add",
+      "phase": "initial",
+      "priority": null,
+      "_id": "QlNEVKLy5dA4SIA9",
+      "conditions": "{}",
+      "replacement": ""
+     },
+     {
+      "key": "system.traits.di.value",
+      "value": "necrotic",
+      "type": "add",
+      "phase": "initial",
+      "priority": null,
+      "_id": "e54xf2cspeBgzZ2s",
+      "conditions": "{}",
+      "replacement": ""
+     },
+     {
+      "key": "system.traits.di.value",
+      "value": "piercing",
+      "type": "add",
+      "phase": "initial",
+      "priority": null,
+      "_id": "stLZRIQSYkQjAbw4",
+      "conditions": "{}",
+      "replacement": ""
+     },
+     {
+      "key": "system.traits.di.value",
+      "value": "poison",
+      "type": "add",
+      "phase": "initial",
+      "priority": null,
+      "_id": "NaT5JuaEbzG1hHKz",
+      "conditions": "{}",
+      "replacement": ""
+     },
+     {
+      "key": "system.traits.di.value",
+      "value": "psychic",
+      "type": "add",
+      "phase": "initial",
+      "priority": null,
+      "_id": "OyYdODjAoEkfhJ8Z",
+      "conditions": "{}",
+      "replacement": ""
+     },
+     {
+      "key": "system.traits.di.value",
+      "value": "radiant",
+      "type": "add",
+      "phase": "initial",
+      "priority": null,
+      "_id": "ABkQCUsuy4HplXEq",
+      "conditions": "{}",
+      "replacement": ""
+     },
+     {
+      "key": "system.traits.di.value",
+      "value": "slashing",
+      "type": "add",
+      "phase": "initial",
+      "priority": null,
+      "_id": "i1S9N3wa3cuzeFfv",
+      "conditions": "{}",
+      "replacement": ""
+     },
+     {
+      "key": "system.traits.di.value",
+      "value": "thunder",
+      "type": "add",
+      "phase": "initial",
+      "priority": null,
+      "_id": "E6hd8YqcAXvBoh6Q",
+      "conditions": "{}",
+      "replacement": ""
+     }
+    ],
+    "rider": {
+     "statuses": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": false
+   },
+   "disabled": false,
+   "transfer": false,
+   "duration": {
+    "value": 1,
+    "units": "rounds",
+    "expiry": "turnStart",
+    "expired": false
+   },
+   "description": "Fica com 1 PV e imune a dano até o fim do próximo turno; depois recupera 4d10 PV.",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!yhkec0HdA1zemjA9.dz9f08UNPOqvsaAx"
+  }
+ ],
+ "folder": "gAIJct9vJRlWL8pv",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "ds-sub-feiticaria-cristal:imortalidade-primordial"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!yhkec0HdA1zemjA9"
+}

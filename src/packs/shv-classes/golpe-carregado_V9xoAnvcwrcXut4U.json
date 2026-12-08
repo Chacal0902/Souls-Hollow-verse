@@ -1,0 +1,163 @@
+{
+ "_id": "V9xoAnvcwrcXut4U",
+ "name": "Golpe Carregado",
+ "type": "feat",
+ "img": "icons/skills/melee/strike-flail-destructive-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p>Uma vez por turno, ao atacar, você pode abrir mão do movimento restante para carregar: se acertar, o ataque causa dano extra igual ao seu nível de guerreiro e remove 1 de Postura.</p><section class=\"secret\" id=\"secret-rolbESCvETJR9f3O\"><p><strong>Nota do Foundry</strong></p><p>O tipo do dano extra é o mesmo da arma. O acerto também remove 1 de Postura do alvo.</p></section>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [],
+   "max": ""
+  },
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "level": 10,
+   "items": [],
+   "repeatable": false
+  },
+  "properties": [],
+  "requirements": "Mestre das Cinzas de Guerra",
+  "identifier": "golpe-carregado",
+  "activities": {
+   "94I2DZT594chmVsa": {
+    "type": "damage",
+    "name": "Dano do Golpe Carregado",
+    "_id": "94I2DZT594chmVsa",
+    "sort": 100000,
+    "activation": {
+     "type": "special",
+     "value": null,
+     "override": false,
+     "condition": "Uma vez por turno, abrindo mão do movimento restante, ao acertar."
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": []
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "self",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "damage": {
+     "critical": {
+      "allow": false,
+      "bonus": ""
+     },
+     "parts": [
+      {
+       "number": null,
+       "denomination": null,
+       "bonus": "",
+       "custom": {
+        "enabled": true,
+        "formula": "@classes.fighter.levels"
+       },
+       "types": [],
+       "modifiers": [],
+       "scaling": {
+        "number": 1,
+        "mode": "",
+        "formula": ""
+       }
+      }
+     ]
+    },
+    "img": null,
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {}
+   }
+  },
+  "advancement": {},
+  "enchant": {}
+ },
+ "effects": [],
+ "folder": "1fGQWiryDUPRUJjZ",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "er-sub-cinzas-de-guerra:golpe-carregado"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!V9xoAnvcwrcXut4U"
+}

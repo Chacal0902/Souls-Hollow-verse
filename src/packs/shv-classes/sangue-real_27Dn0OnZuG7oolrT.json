@@ -1,0 +1,152 @@
+{
+ "_id": "27Dn0OnZuG7oolrT",
+ "name": "Sangue Real",
+ "type": "feat",
+ "img": "icons/magic/unholy/strike-beam-blood-large-red-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p>Uma vez por turno, quando uma criatura a 30 pés sangra (o efeito dispara), você recupera um espaço de magia de 1º nível ou 2 pontos de feitiçaria.</p><section class=\"secret\" id=\"secret-ylGbzimCvHDMKTPp\"><p><strong>Nota do Foundry</strong></p><p>Em vez dos pontos, você pode recuperar um espaço de magia de 1º nível (na aba Magias).</p></section>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [],
+   "max": ""
+  },
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "level": 6,
+   "items": [],
+   "repeatable": false
+  },
+  "properties": [],
+  "requirements": "Origem: Sangue-Vil",
+  "identifier": "sangue-real",
+  "activities": {
+   "jszu6aukdUbuZS2G": {
+    "type": "utility",
+    "name": "Recuperar 2 pontos",
+    "_id": "jszu6aukdUbuZS2G",
+    "activation": {
+     "type": "",
+     "value": null,
+     "override": false,
+     "condition": "Uma vez por turno, quando uma criatura a 30 pés sangra."
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": [
+      {
+       "type": "itemUses",
+       "value": "@feiticaria=-2",
+       "target": "",
+       "scaling": {}
+      }
+     ]
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "self",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 100000,
+    "roll": {
+     "prompt": false,
+     "visible": false,
+     "name": "",
+     "formula": ""
+    },
+    "img": null,
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {}
+   }
+  },
+  "advancement": {},
+  "enchant": {}
+ },
+ "effects": [],
+ "folder": "zYqM5ywIZc0flNC3",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "bb-sub-hemomante:sangue-real"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!27Dn0OnZuG7oolrT"
+}

@@ -1,0 +1,152 @@
+{
+ "_id": "WFJA0nNq5rOZ1AP7",
+ "name": "Lâminas do Corvo",
+ "type": "feat",
+ "img": "icons/skills/melee/weapons-crossed-daggers-orange.webp",
+ "system": {
+  "description": {
+   "value": "<p>Quando ataca com duas armas leves, você adiciona o mod. de atributo ao dano do ataque da mão secundária. Ao acertar ambos os ataques no mesmo alvo, ganha Acúmulo de Sangramento (1).</p><section class=\"secret\" id=\"secret-QvHObvrxKDzYbOJs\"><p><strong>Nota do Foundry</strong></p><p>Você soma o modificador de atributo ao dano da mão secundária (ajuste a arma ou use o estilo de combate).</p></section>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [],
+   "max": ""
+  },
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "level": 3,
+   "items": [],
+   "repeatable": false
+  },
+  "properties": [],
+  "requirements": "Corvo (Caçador de Caçadores)",
+  "identifier": "laminas-do-corvo",
+  "activities": {
+   "Q02YzHOBjknv9Ani": {
+    "type": "utility",
+    "name": "Acertou as duas",
+    "_id": "Q02YzHOBjknv9Ani",
+    "activation": {
+     "type": "",
+     "value": null,
+     "override": false,
+     "condition": "Ao acertar os dois ataques de duas armas leves no mesmo alvo."
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": []
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [],
+    "range": {
+     "override": false,
+     "units": "any",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "1",
+      "type": "creature",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 100000,
+    "roll": {
+     "prompt": false,
+     "visible": false,
+     "name": "",
+     "formula": ""
+    },
+    "img": null,
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {
+     "souls-hollow-verse": {
+      "acumulo": {
+       "tipo": "sangramento",
+       "valor": 1
+      }
+     }
+    }
+   }
+  },
+  "advancement": {},
+  "enchant": {}
+ },
+ "effects": [],
+ "folder": "eb7tEaNkTvzCTzpY",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "bb-sub-corvo:laminas-do-corvo"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!WFJA0nNq5rOZ1AP7"
+}
