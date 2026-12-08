@@ -984,6 +984,40 @@ def build_itens():
     flush_folders(pack, folders, used)
 
 
+
+# ---------------------------------------------------------------------------
+# Bestiário
+# ---------------------------------------------------------------------------
+
+IMG_TIPO = {
+    "humanoid": "icons/environment/people/spearfighter.webp",
+    "monstrosity": "icons/creatures/abilities/bear-roar-bite-brown.webp",
+    "aberration": "icons/creatures/tentacles/tentacles-octopus-black-pink.webp",
+    "fiend": "icons/creatures/unholy/demon-fire-horned-winged-roar.webp",
+    "construct": "icons/creatures/magical/construct-iron-stomping-yellow.webp",
+    "beast": "icons/creatures/abilities/wolf-howl-moon-white.webp",
+    "dragon": "icons/creatures/reptiles/dragon-horned-blue.webp",
+    "undead": "icons/magic/death/undead-skeleton-deformed-red.webp",
+    "plant": "icons/creatures/tentacles/tentacle-earth-green.webp",
+    "celestial": "icons/creatures/magical/humanoid-silhouette-glowing-pink.webp",
+    "giant": "icons/creatures/magical/humanoid-giant-forest-blue.webp",
+    "fey": "icons/creatures/magical/fae-fairy-winged-glowing-green.webp",
+}
+
+
+def build_bestiario():
+    import bestiario
+    pack = "shv-bestiario"
+    folders = uni_folders(pack, "Actor")
+    used = set()
+    for u in UNIVERSOS:
+        for e in load(u, "bestiario"):
+            used.add(u)
+            doc = bestiario.npc_doc(e, folders[u]["_id"], IMG_TIPO)
+            add(pack, doc, e["id"], kind="Actor")
+    flush_folders(pack, folders, used)
+
+
 def write_packs():
     if os.path.isdir(OUT):
         shutil.rmtree(OUT)
@@ -1011,6 +1045,7 @@ def main():
         fn()
     build_origens()
     build_itens()
+    build_bestiario()
     build_subclasses()
     write_packs()
     total = sum(len(v) for v in PACKS.values())
