@@ -823,6 +823,167 @@ def build_talentos():
 
 # ---------------------------------------------------------------------------
 
+# ---------------------------------------------------------------------------
+# Itens
+# ---------------------------------------------------------------------------
+
+RARIDADE = {"comum": "common", "incomum": "uncommon", "raro": "rare", "muito raro": "veryRare",
+            "lendário": "legendary", "artefato": "artifact"}
+PRECO = {"common": 100, "uncommon": 400, "rare": 4000, "veryRare": 40000, "legendary": 200000, "artifact": 0}
+LOOT_TIPO = {"loot": "treasure"}
+
+
+def raridade(txt):
+    t = (txt or "").lower().split(" a ")[0].strip()
+    return RARIDADE.get(t, "common")
+
+
+def sintonia(v):
+    if not v:
+        return "", ""
+    s = str(v).strip()
+    if s.lower().startswith("não"):
+        return "", s
+    extra = ""
+    m = re.search(r"\((.+)\)", s)
+    if m:
+        extra = m.group(1)
+    elif not s.lower().startswith("sim"):
+        extra = s
+    return "required", extra
+
+
+def build_itens():
+    import copy
+    over_all = load_yaml(os.path.join(AUTO, "itens.yaml")) or {}
+    base_db = json.load(open(os.path.join(ROOT, "tools", "lib", "equip_base.json"), encoding="utf-8"))
+    pack = "shv-itens"
+    folders = uni_folders(pack)
+    used = set()
+    for u in UNIVERSOS:
+        for e in load(u, "itens"):
+            key = e["id"]
+            sp = dict(over_all.get(key) or {})
+            if not over_all.get(key):
+                WARN.append(f"{key}: item sem automação em itens.yaml")
+            used.add(u)
+            owner = f"item:{key}"
+            effs, eff_ids = build_effects(owner, sp.get("efeitos"))
+            links = []
+            acts = build_activities(owner, sp.get("atividades"), eff_ids, links)
+            rar = raridade(e.get("raridade"))
+            att, att_req = sintonia(e.get("sintonia"))
+            # descrição
+            linhas = [f"<p><em>{md(e.get('categoria_item', '').capitalize())}, {md(e.get('raridade', ''))}"
+                      + (" (requer sintonia" + (f" {md(att_req)}" if att_req else "") + ")" if att else "")
+                      + "</em></p>"]
+            if e.get("resumo"):
+                linhas.append(f"<blockquote class=\"shv-epigrafe\"><p><em>{md(e['resumo'])}</em></p></blockquote>")
+            linhas.append(p(e.get("desc", "")))
+            if e.get("cargas"):
+                linhas.append(f"<p><strong>Cargas:</strong> {md(e['cargas'])}</p>")
+            if e.get("dano"):
+                linhas.append(f"<p><strong>Dano:</strong> {md(e['dano'])}</p>")
+            html = "".join(linhas) + rodape(e) + nota_html(sp.get("nota"))
+            usos_sp = sp.get("usos")
+            if usos_sp is not None:
+                usos_sp = dict(usos_sp)
+                usos_sp.setdefault("rec", [])
+            magic = rar != "common" or bool(sp.get("bonus")) or bool(att)
+            flags = {"links": links} if links else {}
+            if sp.get("acumulo"):
+                flags["acumulo"] = sp["acumulo"]
+
+            if sp.get("base"):
+                b = copy.deepcopy(base_db[sp["base"]])
+                kind = b["type"]
+                s = b["system"]
+                img = sp.get("img") or b["img"]
+                s["description"] = {"value": html, "chat": ""}
+                s["source"] = core.source()
+                s["rarity"] = "" if (rar == "common" and not magic) else rar
+                s["attunement"] = att
+                s["identifier"] = slug(e["nome"])
+                if magic:
+                    s["price"] = {"value": PRECO[rar] or s["price"]["value"], "denomination": "gp"}
+                props = list(s.get("properties", []))
+                for pr in sp.get("propriedades_extra", []):
+                    if pr not in props:
+                        props.append(pr)
+                if magic and "mgc" not in props:
+                    props.append("mgc")
+                s["properties"] = props
+                if kind == "weapon":
+                    s["magicalBonus"] = sp.get("bonus")
+                    if sp.get("alcance_arremesso"):
+                        a, l = sp["alcance_arremesso"]
+                        s["range"].update({"value": a, "long": l})
+                    base_acts = {}
+                    for old in s.get("activities", {}).values():
+                        old = copy.deepcopy(old)
+                        old["_id"] = make_id("activity", owner, "base", old["type"])
+                        if old["type"] == "attack":
+                            if sp.get("dano_extra"):
+                                old["damage"]["parts"] = [core.damage_part(f"{f} {t}") for f, t in sp["dano_extra"]]
+                            if sp.get("ataque_atr"):
+                                old["attack"]["ability"] = core.ABIL[sp["ataque_atr"]]
+                        base_acts[old["_id"]] = old
+                    for a in acts:
+                        if a["range"]["units"] in ("ft",):
+                            a["range"]["override"] = True
+                    s["activities"] = base_acts | {a["_id"]: a for a in acts}
+                else:  # escudo
+                    s["armor"]["magicalBonus"] = sp.get("bonus")
+                    s["activities"] = {a["_id"]: a for a in acts}
+                if usos_sp is not None:
+                    s["uses"] = core.uses(usos_sp)
+            else:
+                tipo = sp.get("tipo", "wondrous")
+                img = sp.get("img")
+                if tipo == "consumable":
+                    kind = "consumable"
+                    sub = sp.get("subtipo", "potion")
+                    s = {
+                        "description": {"value": html, "chat": ""}, "source": core.source(),
+                        "quantity": sp.get("quantidade", 1), "weight": {"value": 0.5, "units": "lb"},
+                        "price": {"value": PRECO[rar] // 2, "denomination": "gp"}, "rarity": rar,
+                        "identified": True, "unidentified": {"description": ""},
+                        "type": {"value": sub, "subtype": "firearmBullet" if sub == "ammo" else ""},
+                        "uses": core.uses(usos_sp) | {"autoDestroy": bool(sp.get("destroi"))},
+                        "properties": ["mgc"] if magic else [], "activities": {a["_id"]: a for a in acts},
+                        "identifier": slug(e["nome"]), "attunement": att, "attuned": False, "equipped": False,
+                        "container": None, "magicalBonus": None,
+                    }
+                elif tipo == "loot":
+                    kind = "loot"
+                    s = {
+                        "description": {"value": html, "chat": ""}, "source": core.source(),
+                        "quantity": sp.get("quantidade", 1), "weight": {"value": 0, "units": "lb"},
+                        "price": {"value": 1, "denomination": "gp"}, "rarity": "", "identified": True,
+                        "unidentified": {"description": ""}, "type": {"value": "treasure", "subtype": ""},
+                        "properties": [], "identifier": slug(e["nome"]), "container": None,
+                    }
+                else:
+                    b = copy.deepcopy(base_db["_wondrous"])
+                    kind = "equipment"
+                    s = b["system"]
+                    s["description"] = {"value": html, "chat": ""}
+                    s["source"] = core.source()
+                    s["type"] = {"value": tipo, "baseItem": ""}
+                    s["rarity"] = rar
+                    s["attunement"] = att
+                    s["attuned"] = False
+                    s["identifier"] = slug(e["nome"])
+                    s["price"] = {"value": PRECO[rar], "denomination": "gp"}
+                    s["properties"] = ["mgc"] if magic else []
+                    s["quantity"] = sp.get("quantidade", 1)
+                    s["uses"] = core.uses(usos_sp)
+                    s["activities"] = {a["_id"]: a for a in acts}
+            doc = item(key, e["nome"], kind, s, img=img, effects=effs, folder=folders[u]["_id"], flags=flags)
+            add(pack, doc, key)
+    flush_folders(pack, folders, used)
+
+
 def write_packs():
     if os.path.isdir(OUT):
         shutil.rmtree(OUT)
@@ -849,6 +1010,7 @@ def main():
     for fn in STEPS:
         fn()
     build_origens()
+    build_itens()
     build_subclasses()
     write_packs()
     total = sum(len(v) for v in PACKS.values())
