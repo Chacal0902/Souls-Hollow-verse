@@ -550,3 +550,51 @@ ds-mag-abismo-sombrio:
     nome: Bolha Escura
     ataque: {tipo: ranged, classe: spell}
     dano: [4d6 necrotic ^]
+
+# --- conteúdo 0.2.0 ---
+hk-mag-alma-sombra:
+  img: icons/magic/unholy/projectile-missile-green.webp
+  area: {linha: 60}
+  atividades:
+  - tipo: save
+    nome: Alma da Sombra
+    save: {atr: des}
+    dano: [6d8 necrotic ^]
+hk-mag-grito-abismo:
+  img: icons/magic/unholy/silhouette-robe-evil-power.webp
+  area: {cilindro: 15}
+  atividades:
+  - tipo: save
+    nome: Grito do Abismo
+    save: {atr: sab}
+    dano: [8d8 necrotic ^]
+hk-mag-escuridao-descendente:
+  img: icons/magic/unholy/strike-body-explode-disintegrate.webp
+  area: {emanacao: 15}
+  atividades:
+  - tipo: save
+    nome: Escuridão Descendente
+    save: {atr: des}
+    dano: [8d8 necrotic ^]
+hk-mag-portal-sonhos:
+  img: icons/magic/symbols/runes-star-pentagon-orange.webp
+  atividades:
+  - {tipo: utility, nome: Marcar Portal, alcance: self}
+  - {tipo: utility, nome: Voltar ao Portal, alcance: self}
+hk-mag-ponto-cruzado:
+  img: icons/skills/melee/blade-tips-triple-steel.webp
+  atividades:
+  - tipo: save
+    nome: Ponto Cruzado
+    ativacao: reacao
+    alcance: 5
+    save: {atr: des}
+    dano: [4d8 slashing ^]
+hk-mag-unhas-palidas:
+  img: icons/magic/light/projectile-bolts-salvo-white.webp
+  alvo: {tipo: criatura, qtd: 4}
+  atividades:
+  - tipo: attack
+    nome: Unha Pálida
+    ataque: {tipo: ranged, classe: spell}
+    dano: [2d6 force]

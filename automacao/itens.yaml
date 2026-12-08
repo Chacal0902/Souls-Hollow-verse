@@ -689,7 +689,7 @@ bb-item-conhecimento-louco:
 bb-item-cordao-umbilical:
   tipo: consumable
   subtipo: trinket
-  img: icons/commodities/biological/organ-brain-red.webp
+  img: icons/consumables/meat/heart-organ-red.webp
   usos: {max: '1'}
   destroi: true
   atividades:
@@ -1242,3 +1242,197 @@ ds-item-osso-volta:
     nome: Voltar
     consome: [1]
     alcance: self
+
+# --- conteúdo 0.2.0 ---
+hk-item-amuleto-fortaleza:
+  tipo: trinket
+  img: icons/consumables/meat/heart-organ-red.webp
+  efeitos:
+  - nome: Coração
+    passivo: true
+    mudancas:
+    - [system.attributes.hp.bonuses.level, '+2', add]
+hk-item-amuleto-forca:
+  tipo: trinket
+  img: icons/magic/control/buff-strength-muscle-damage-orange.webp
+  efeitos:
+  - nome: Força
+    passivo: true
+    mudancas:
+    - [system.bonuses.mwak.damage, '+2', add]
+hk-item-amuleto-ganancia:
+  tipo: trinket
+  img: icons/commodities/currency/coin-engraved-sun-smile-copper.webp
+  efeitos:
+  - {nome: Ganância, passivo: true, desc: +50% de geo.}
+hk-item-amuleto-golpe-rapido:
+  tipo: trinket
+  img: icons/skills/melee/blade-tip-orange.webp
+  efeitos:
+  - {nome: Golpe Rápido, passivo: true, desc: Ataque extra com ação bônus.}
+  atividades:
+  - tipo: attack
+    nome: Golpe Rápido
+    ativacao: bonus
+    ataque: {tipo: melee, classe: weapon}
+    alcance: 5
+    dano: [1d6 + @mod slashing]
+hk-item-amuleto-longo:
+  tipo: trinket
+  img: icons/weapons/swords/sword-guard-red.webp
+  efeitos:
+  - {nome: Ferrão Longo, passivo: true, desc: +5 pés de alcance.}
+hk-item-amuleto-pegador-alma:
+  tipo: trinket
+  img: icons/magic/light/orbs-hand-gray.webp
+  efeitos:
+  - {nome: Pegador de Almas, passivo: true, desc: +1 Alma por acerto.}
+hk-item-amuleto-cristal-moldado:
+  tipo: trinket
+  img: icons/commodities/gems/gem-rough-drop-blue.webp
+  efeitos:
+  - nome: Pedra Xamã
+    passivo: true
+    mudancas:
+    - [system.bonuses.msak.damage, '+2', add]
+    - [system.bonuses.rsak.damage, '+2', add]
+    - [system.bonuses.spell.dc, '+1', add]
+hk-item-amuleto-foco-rapido:
+  tipo: trinket
+  img: icons/magic/life/heart-glowing-red.webp
+  efeitos:
+  - {nome: Foco Rápido, passivo: true, desc: Foco como ação bônus.}
+hk-item-amuleto-sombra-afiada:
+  tipo: trinket
+  img: icons/magic/unholy/silhouette-robe-evil-power.webp
+  efeitos:
+  - {nome: Sombra Afiada, passivo: true, desc: Passar pela criatura causa dano.}
+hk-item-amuleto-espinhos:
+  tipo: trinket
+  img: icons/magic/nature/thorns-hand-glow-green.webp
+  efeitos:
+  - {nome: Espinhos, passivo: true, desc: Reação de espinhos.}
+  atividades:
+  - tipo: save
+    nome: Espinhos da Agonia
+    ativacao: reacao
+    alcance: self
+    area: {emanacao: 5}
+    save: {atr: des, cd: spellcasting, sucesso: nada}
+    dano: [1d8 piercing]
+hk-item-amuleto-tecelaria:
+  tipo: trinket
+  img: icons/creatures/invertebrates/spider-pink-purple.webp
+  efeitos:
+  - {nome: Tecelãs, passivo: true, desc: 3 ajudantes.}
+hk-item-amuleto-filho-grimm:
+  tipo: trinket
+  img: icons/magic/fire/flame-burning-earth-orange.webp
+  efeitos:
+  - {nome: Filho de Grimm, passivo: true, desc: Atirador de fogo.}
+  atividades:
+  - tipo: attack
+    nome: Fogo de Grimm
+    ativacao: bonus
+    ataque: {tipo: ranged, classe: spell}
+    alcance: 30
+    dano: [2d6 fire]
+hk-item-amuleto-alma-real:
+  tipo: trinket
+  img: icons/magic/light/orb-lightbulb-gray.webp
+  efeitos:
+  - nome: Alma do Rei
+    passivo: true
+    mudancas:
+    - [system.traits.ci.value, charmed, add]
+hk-item-cristal-coracao:
+  tipo: wondrous
+  img: icons/commodities/gems/gem-faceted-octagon-yellow.webp
+  usos:
+    max: '1'
+    rec: [sr, lr]
+  atividades:
+  - tipo: save
+    nome: Super Investida
+    consome: [1]
+    alcance: self
+    area: {linha: 60}
+    save: {atr: des, cd: '15', sucesso: metade}
+    dano: [3d8 bludgeoning]
+hk-item-lagrima-isma:
+  tipo: wondrous
+  img: icons/consumables/fruit/apple-red-tree-green.webp
+  efeitos:
+  - nome: Lágrima de Isma
+    passivo: true
+    mudancas:
+    - [system.traits.dr.value, acid, add]
+hk-item-lanterna-lumafly: {tipo: wondrous, img: icons/sundries/lights/lantern-iron-lit-yellow.webp}
+hk-item-ovo-rancido:
+  tipo: consumable
+  subtipo: trinket
+  img: icons/consumables/fruit/apple-core-red-white.webp
+  usos: {max: '1'}
+  destroi: true
+  atividades:
+  - tipo: utility
+    nome: Quebrar
+    consome: [1]
+    alcance: self
+hk-item-ferramenta-serra:
+  tipo: wondrous
+  img: icons/weapons/thrown/bomb-spiked-purple.webp
+  usos:
+    max: '3'
+    rec: [sr, lr]
+  atividades:
+  - tipo: save
+    nome: Serra
+    ativacao: bonus
+    consome: [1]
+    alcance: self
+    area: {emanacao: 5}
+    save: {atr: des, cd: '14', sucesso: metade}
+    dano: [2d6 slashing]
+hk-item-ferramenta-frasco-fogo:
+  tipo: wondrous
+  img: icons/consumables/drinks/clay-jar-glowing-orange-blue.webp
+  usos:
+    max: '3'
+    rec: [sr, lr]
+  atividades:
+  - tipo: save
+    nome: Arremessar
+    consome: [1]
+    alcance: 30
+    area: {esfera: 5}
+    save: {atr: des, cd: '14', sucesso: metade}
+    dano: [2d8 fire]
+hk-item-ferramenta-garra-voo:
+  tipo: wondrous
+  img: icons/sundries/lights/lantern-iron-lit-yellow.webp
+  usos:
+    max: '3'
+    rec: [sr, lr]
+  atividades:
+  - tipo: attack
+    nome: Fogo-fátuo
+    ativacao: bonus
+    consome: [1]
+    ataque: {tipo: ranged, classe: spell}
+    alcance: 30
+    dano: [1d8 fire]
+hk-item-ferramenta-pino:
+  tipo: wondrous
+  img: icons/weapons/thrown/dart-feathered.webp
+  usos:
+    max: '3'
+    rec: [sr, lr]
+  atividades:
+  - tipo: attack
+    nome: Pino
+    consome: [1]
+    ataque: {tipo: ranged, classe: weapon, atr: dex}
+    alcance: 60
+    dano: [1d6 + @mod piercing]
+hk-item-rosario-colar: {tipo: loot, img: icons/equipment/neck/necklace-simple-mushroom-red.webp}
