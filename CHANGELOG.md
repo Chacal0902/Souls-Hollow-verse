@@ -1,5 +1,29 @@
 # Changelog
 
+## 0.4.0
+
+Segunda fase de chefes, compêndios reorganizados, fichas refeitas e Elden Ring completo.
+
+- **Segunda fase automatizada.** Chefes e inimigos com mais de uma fase guardam as fases na própria ficha. Quando o
+  gatilho é atingido (porcentagem de PV, chegar a 0 PV ou manual), a criatura muda de ficha: altera atributos, CA,
+  PV, resistências, ações e efeitos, ou troca pela ficha inteira de outro ator (ex.: Radagon vira a Fera Prístina).
+  Quatro modos nas configurações: automático, com confirmação do mestre (cartão no chat com Iniciar/Ignorar),
+  manual (botão no HUD do token, Shift+clique inicia) e desligado. Editor de fases no cabeçalho da ficha, desfazer e
+  reiniciar fases, anúncio no chat. 174 criaturas já vêm com fases prontas (60 escritas à mão).
+- **Compêndios reorganizados.** Novo compêndio *Armas, Escudos e Catalisadores*, com pastas por tipo de arma; itens
+  em pastas por categoria (talismãs, armaduras, consumíveis, cinzas...). Magias de Elden Ring separadas em Feitiços e
+  Encantamentos por escola; Dark Souls em Feitiçarias, Milagres, Piromancias e Maleficências por jogo. Bestiário em
+  Chefes, Espíritos invocáveis, Personagens e Inimigos.
+- **Fichas refeitas.** Criaturas vindas das wikis ganharam golpes reais da página (com nomes em português),
+  ações bônus, reações, traços, magias embutidas para conjuradores, imunidade a acúmulos e lore própria.
+- **Elden Ring completo.** Bestiário +311 (chefes, inimigos e PdMs, incluindo Shadow of the Erdtree) e +82 espíritos
+  invocáveis. Itens +902: armas com dano elemental, acúmulo e habilidade automatizada, escudos, cajados e selos,
+  talismãs, Cinzas de Guerra, 168 conjuntos de armadura (CA real no dnd5e), munições, potes, graxas, perfumes e
+  outros consumíveis, 79 cinzas espirituais com atividade de invocação, grandes runas, lembranças e lágrimas de
+  cristal. Magias +64 feitiços e encantamentos.
+- **Atenção:** armas, escudos, catalisadores e munições mudaram para o compêndio novo; itens arrastados de versões
+  anteriores continuam funcionando, mas links antigos para essas armas apontam para o compêndio de itens.
+
 ## 0.3.0
 
 Extração completa das fontes enviadas pelo Renan e novo visual do gerador.

@@ -13,7 +13,7 @@
    "image": {},
    "text": {
     "format": 1,
-    "content": "<p>O <strong>Souls-Hollow-verse</strong> traz para o D&amp;D 5.5e (sistema dnd5e no Foundry) conteúdo inspirado em <em>Elden Ring</em>, <em>Dark Souls</em>, <em>Bloodborne</em> e <em>Hollow Knight / Silksong</em>: 38 subclasses automatizadas, espécies e linhagens, antecedentes, talentos, magias, itens, um bestiário de 76 criaturas, regras variantes e um gerador de NPC.</p> <p>Todo o texto foi escrito para o módulo: os nomes vêm dos jogos, mas as regras e descrições são próprias. Nada é cópia de livro oficial; as regras de base usadas são as do SRD 5.2 (CC-BY-4.0).</p> <h2>Compêndios</h2> <ul> <li><strong>Classes e Subclasses</strong>: as subclasses e suas características, com atividades, efeitos, usos e escalas. Arraste a subclasse para a ficha no nível em que ela é escolhida.</li> <li><strong>Espécies e Antecedentes</strong>: espécies com linhagens, traços e idiomas; antecedentes no formato 2024 (atributos, perícias e talento de origem).</li> <li><strong>Talentos</strong> e <strong>Magias</strong>: talentos novos e magias das tradições dos jogos.</li> <li><strong>Itens</strong>: armas de truque, armas lendárias, anéis, talismãs, frascos e consumíveis.</li> <li><strong>Mecânicas</strong>: os recursos das regras variantes (Carretel de Seda, Reserva de ALMA, Discernimento, Frenesi, Esvaziamento, frascos e Acúmulos de Status).</li> <li><strong>Bestiário</strong>: criaturas e chefes prontos, com ações, recargas e ações lendárias.</li> <li><strong>Lore e Regras</strong>: este guia, as regras variantes e o lore de regiões, facções e divindades de cada universo.</li> </ul>",
+    "content": "<p>O <strong>Souls-Hollow-verse</strong> traz para o D&amp;D 5.5e (sistema dnd5e no Foundry) conteúdo inspirado em <em>Elden Ring</em>, <em>Dark Souls</em>, <em>Bloodborne</em> e <em>Hollow Knight / Silksong</em>: 38 subclasses automatizadas, espécies e linhagens, antecedentes, talentos, magias, armas e itens, um bestiário com chefes de várias fases, regras variantes e um gerador de NPC.</p> <p>Todo o texto foi escrito para o módulo: os nomes vêm dos jogos, mas as regras e descrições são próprias. Nada é cópia de livro oficial; as regras de base usadas são as do SRD 5.2 (CC-BY-4.0).</p> <h2>Compêndios</h2> <ul> <li><strong>Classes e Subclasses</strong>: as subclasses e suas características, com atividades, efeitos, usos e escalas. Arraste a subclasse para a ficha no nível em que ela é escolhida.</li> <li><strong>Espécies e Antecedentes</strong>: espécies com linhagens, traços e idiomas; antecedentes no formato 2024 (atributos, perícias e talento de origem).</li> <li><strong>Talentos</strong> e <strong>Magias</strong>: talentos novos e magias das tradições dos jogos.</li> <li><strong>Armas, Escudos e Catalisadores</strong>: armas em pastas por tipo, com dano elemental, acúmulos e habilidades prontas para usar; escudos, cajados, selos e munições.</li> <li><strong>Itens</strong>: talismãs, anéis, armaduras, Cinzas de Guerra, cinzas espirituais (com invocação), grandes runas, lembranças, frascos e consumíveis.</li> <li><strong>Mecânicas</strong>: os recursos das regras variantes (Carretel de Seda, Reserva de ALMA, Discernimento, Frenesi, Esvaziamento, frascos e Acúmulos de Status).</li> <li><strong>Bestiário</strong>: criaturas e chefes prontos, com ações, recargas e ações lendárias.</li> <li><strong>Lore e Regras</strong>: este guia, as regras variantes e o lore de regiões, facções e divindades de cada universo.</li> </ul>",
     "markdown": ""
    },
    "video": {
@@ -199,7 +199,7 @@
   },
   {
    "_id": "OryNrEAyC9PKrOo4",
-   "name": "Configurações",
+   "name": "Fases de chefe",
    "type": "text",
    "title": {
     "show": true,
@@ -208,7 +208,7 @@
    "image": {},
    "text": {
     "format": 1,
-    "content": "<p>Em <em>Configurar Módulos</em>, o módulo tem opções para ligar ou desligar: acúmulos automáticos, limite de acúmulo, decaimento, crítico dobrando acúmulo, Exposto automático, ganho de Seda/ALMA, vínculos entre itens e efeitos durante a Fúria.</p> <h2>Para desenvolvedores</h2> <p><code>game.modules.get(\"souls-hollow-verse\").api</code> expõe: <code>acumular(actor, tipo, valor)</code>, <code>removerAcumulo(actor, pontos)</code>, <code>alternarStatus(actor, status, ativo)</code>, <code>resolverVinculos(actor)</code>, <code>sincronizarDurante(actor)</code>, <code>emFuria(actor)</code>, <code>gerador()</code> e <code>gerar(opcoes)</code>.</p>",
+    "content": "<p>Muitos chefes e alguns inimigos têm mais de uma fase. A fase fica guardada na própria ficha e é aplicada pelo módulo quando o <strong>gatilho</strong> é atingido: uma porcentagem dos PV (o mais comum), chegar a 0 PV ou só quando o mestre mandar.</p> <h2>O que uma fase pode fazer</h2> <ul> <li><strong>Alterar</strong>: muda atributos, CA, PV máximos, tamanho, deslocamento, resistências e imunidades; acrescenta ou remove ações, reações, traços e ações lendárias; reforça ataques com dano extra; aplica efeitos.</li> <li><strong>Substituir</strong>: troca a ficha inteira por uma cópia guardada (use \"Capturar ficha atual\" no editor depois de montar a segunda forma).</li> <li><strong>Outro ator</strong>: troca pela ficha de outro ator do mundo ou do compêndio (arraste o ator para o editor). Ex.: Radagon da Ordem Dourada vira a Fera Prístina.</li> </ul> <p>Em todas, o mestre escolhe a cura na troca (nenhuma, total ou uma porcentagem), o texto do anúncio no chat e se as ações e resistências lendárias são renovadas. Condições de morte e inconsciência são limpas.</p> <h2>Modos</h2> <ul> <li><strong>Automático</strong>: a fase começa sozinha assim que o gatilho é atingido.</li> <li><strong>Com confirmação</strong> (padrão): o mestre recebe um cartão sussurrado no chat com os botões Iniciar e Ignorar.</li> <li><strong>Manual</strong>: nada acontece sozinho; use o botão de fases no HUD do token (Shift+clique inicia a próxima fase).</li> <li><strong>Desligado</strong>: as fases ficam só como texto.</li> </ul> <p>O modo geral fica nas configurações do módulo; cada criatura pode ter o seu próprio modo no editor de fases (botão <em>Fases</em> no cabeçalho da ficha). O editor também permite iniciar, desfazer e reiniciar fases e criar fases novas para qualquer criatura.</p>",
     "markdown": ""
    },
    "video": {
@@ -235,6 +235,45 @@
     "compendiumSource": null
    },
    "_key": "!journal.pages!z6a2hgoVC2JFZToM.OryNrEAyC9PKrOo4"
+  },
+  {
+   "_id": "2Ex3zlROb8MGvtBB",
+   "name": "Configurações",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "image": {},
+   "text": {
+    "format": 1,
+    "content": "<p>Em <em>Configurar Módulos</em>, o módulo tem opções para ligar ou desligar: acúmulos automáticos, limite de acúmulo, decaimento, crítico dobrando acúmulo, Exposto automático, ganho de Seda/ALMA, vínculos entre itens, efeitos durante a Fúria, modo das fases de chefe e anúncio de fase no chat.</p> <h2>Para desenvolvedores</h2> <p><code>game.modules.get(\"souls-hollow-verse\").api</code> expõe: <code>acumular(actor, tipo, valor)</code>, <code>removerAcumulo(actor, pontos)</code>, <code>alternarStatus(actor, status, ativo)</code>, <code>resolverVinculos(actor)</code>, <code>sincronizarDurante(actor)</code>, <code>emFuria(actor)</code>, <code>gerador()</code>, <code>gerar(opcoes)</code> e <code>fases</code> (iniciar, desfazer, reiniciar e abrir o editor de fases de um ator).</p>",
+    "markdown": ""
+   },
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "sort": 700000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "category": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!journal.pages!z6a2hgoVC2JFZToM.2Ex3zlROb8MGvtBB"
   }
  ],
  "folder": "hgEpnKzgWC5pcicz",

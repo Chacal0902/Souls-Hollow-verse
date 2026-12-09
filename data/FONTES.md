@@ -55,3 +55,11 @@ Usados só como modelo de estrutura e balanceamento: Compêndio de Raças, Homeb
 - Dark Souls: https://darksouls.wiki.fextralife.com, https://darksouls2.wiki.fextralife.com e https://darksouls3.wiki.fextralife.com.
 - Hollow Knight e Silksong: https://hollowsilk.gg.
 - Das wikis vieram só dados (nomes, locais, PV relativo, recompensas, tipos de dano e fraquezas). As fichas 5e e os textos são próprios; descrições de item dos jogos não foram copiadas.
+
+## Atualização 0.4.0
+
+- Elden Ring e Shadow of the Erdtree: páginas de chefes, inimigos, PdMs, armas, escudos, cajados, selos, talismãs,
+  Cinzas de Guerra, cinzas espirituais, feitiços, encantamentos, conjuntos de armadura, munições, consumíveis, grandes
+  runas, lembranças e lágrimas de cristal da https://eldenring.wiki.fextralife.com. Da wiki vieram nomes, classe,
+  dano elemental, acúmulos, habilidade da arma, custo em PF, requisitos, locais e tabelas de golpes; regras, números de
+  5e e textos são próprios. Entradas marcadas com a tag `wiki`.
