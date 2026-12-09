@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls II em Shaded Woods.</em></p></blockquote><p>Great Basilisk costuma aparecer em Shaded Woods. Pontos fracos conhecidos: força.</p><p class=\"shv-fonte\"><small>Original: Great Basilisk · Jogo: DS2</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls II em Shaded Woods.</em></p></blockquote><p>Great Basilisk é uma monstruosidade de Dark Souls II, encontrada em Shaded Woods. Em combate, ataca de perto, em sequências curtas e rápidas e guarda um ataque de área para quando o grupo se junta. O ponto fraco é força. Gancho: um estudioso quer um pedaço de Great Basilisk para pesquisa, vivo ou morto.</p><p class=\"shv-fonte\"><small>Original: Great Basilisk · Jogo: DS2</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -632,7 +632,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Três ataques com Pancada.</p>",
+     "value": "<p>Três ataques, usando Mordida ou Disparo em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -767,13 +767,13 @@
    "folder": null
   },
   {
-   "_id": "pGLEsYnRhkrYlmmy",
-   "name": "Pancada",
+   "_id": "metR1RjjAeENjiAQ",
+   "name": "Mordida",
    "type": "weapon",
-   "img": "icons/skills/melee/unarmed-punch-fist-white.webp",
+   "img": "icons/creatures/abilities/fangs-teeth-bite.webp",
    "system": {
     "description": {
-     "value": "<p>+10, 15 pés. Acerto: 19 (2d12+6) concussão + 7 (2d6) necrótico.</p>",
+     "value": "<p>+10, 15 pés. Acerto: 25 (3d12+6) concussão.</p>",
      "chat": ""
     },
     "source": {
@@ -861,10 +861,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "tJpisVUVzIsfmUtJ": {
+     "gfxQOTm1Q6oTYIu4": {
       "type": "attack",
       "name": "",
-      "_id": "tJpisVUVzIsfmUtJ",
+      "_id": "gfxQOTm1Q6oTYIu4",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -941,7 +941,7 @@
        "includeBase": false,
        "parts": [
         {
-         "number": 2,
+         "number": 3,
          "denomination": 12,
          "bonus": "6",
          "custom": {
@@ -950,24 +950,6 @@
          },
          "types": [
           "bludgeoning"
-         ],
-         "modifiers": [],
-         "scaling": {
-          "number": 1,
-          "mode": "",
-          "formula": ""
-         }
-        },
-        {
-         "number": 2,
-         "denomination": 6,
-         "bonus": "",
-         "custom": {
-          "enabled": false,
-          "formula": ""
-         },
-         "types": [
-          "necrotic"
          ],
          "modifiers": [],
          "scaling": {
@@ -996,7 +978,7 @@
       "behaviors": []
      }
     },
-    "identifier": "pancada",
+    "identifier": "mordida",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -1019,17 +1001,255 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!nzPHNsw7Dqr2bJ7l.pGLEsYnRhkrYlmmy",
+   "_key": "!actors.items!nzPHNsw7Dqr2bJ7l.metR1RjjAeENjiAQ",
    "folder": null
   },
   {
-   "_id": "scIxuy7TEnW8sNUl",
-   "name": "Onda Sombria",
-   "type": "feat",
-   "img": "icons/magic/death/skull-energy-light-purple.webp",
+   "_id": "ze4XAL4ennKrkrn2",
+   "name": "Disparo",
+   "type": "weapon",
+   "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 15 pés faz teste de Destreza CD 17. Falha: 36 (8d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>+10, alcance 80/160 pés. Acerto: 25 (3d12+6) perfurante.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "identified": true,
+    "unidentified": {
+     "description": ""
+    },
+    "container": null,
+    "quantity": 1,
+    "weight": {
+     "value": 0,
+     "units": "lb"
+    },
+    "price": {
+     "value": 0,
+     "denomination": "gp"
+    },
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "equipped": true,
+    "cover": null,
+    "crewed": false,
+    "range": {
+     "value": 80,
+     "long": null,
+     "units": "ft",
+     "reach": null
+    },
+    "uses": {
+     "max": "",
+     "spent": 0,
+     "recovery": []
+    },
+    "damage": {
+     "base": {
+      "number": null,
+      "denomination": 0,
+      "types": [],
+      "custom": {
+       "enabled": false
+      },
+      "scaling": {
+       "number": 1
+      },
+      "bonus": ""
+     },
+     "versatile": {
+      "number": null,
+      "denomination": null,
+      "bonus": "",
+      "types": [],
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "scaling": {
+       "mode": "",
+       "number": null,
+       "formula": ""
+      }
+     }
+    },
+    "armor": {
+     "value": null
+    },
+    "hp": {
+     "value": null,
+     "max": null,
+     "dt": null,
+     "conditions": ""
+    },
+    "type": {
+     "value": "natural",
+     "baseItem": ""
+    },
+    "magicalBonus": null,
+    "properties": [],
+    "proficient": null,
+    "activities": {
+     "DjK6Nuep3PTnKUki": {
+      "type": "attack",
+      "name": "",
+      "_id": "DjK6Nuep3PTnKUki",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "10",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "ranged",
+        "classification": "weapon"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 3,
+         "denomination": 12,
+         "bonus": "6",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "piercing"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "identifier": "disparo",
+    "mastery": "",
+    "ammunition": {
+     "type": ""
+    }
+   },
+   "effects": [],
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!nzPHNsw7Dqr2bJ7l.ze4XAL4ennKrkrn2",
+   "folder": null
+  },
+  {
+   "_id": "gkUUVWRWwF9992Kk",
+   "name": "Onda Arcana",
+   "type": "feat",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": {
+     "value": "<p>Cada criatura a até 15 pés faz teste de Destreza CD 17. Falha: 45 (10d8) concussão; sucesso: metade. (Recarga 5-6)</p>",
      "chat": ""
     },
     "source": {
@@ -1062,9 +1282,9 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "onda-sombria",
+    "identifier": "onda-arcana",
     "activities": {
-     "dwMHlQkPFAl7PEyQ": {
+     "WpLrRLH1wz5VECAE": {
       "type": "save",
       "name": "",
       "activation": {
@@ -1159,7 +1379,7 @@
        "onSave": "half",
        "parts": [
         {
-         "number": 8,
+         "number": 10,
          "denomination": 8,
          "bonus": "",
          "custom": {
@@ -1167,7 +1387,7 @@
           "formula": ""
          },
          "types": [
-          "necrotic"
+          "bludgeoning"
          ],
          "modifiers": [],
          "scaling": {
@@ -1178,14 +1398,14 @@
         }
        ]
       },
-      "_id": "dwMHlQkPFAl7PEyQ"
+      "_id": "WpLrRLH1wz5VECAE"
      }
     },
     "advancement": {},
     "enchant": {}
    },
    "effects": [],
-   "sort": 300000,
+   "sort": 400000,
    "ownership": {
     "default": 0
    },
@@ -1201,12 +1421,12 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!nzPHNsw7Dqr2bJ7l.scIxuy7TEnW8sNUl",
+   "_key": "!actors.items!nzPHNsw7Dqr2bJ7l.gkUUVWRWwF9992Kk",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "brmkGHIs6xSgGJNT",
  "sort": 0,
  "ownership": {
   "default": 0

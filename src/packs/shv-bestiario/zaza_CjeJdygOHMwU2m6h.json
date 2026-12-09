@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Personagem de Silksong em With Garmond across Pharloom; the Blasted Steps (Hero's Call).</em></p></blockquote><p>Zaza é um dos insetos que cruzam o caminho do protagonista em With Garmond across Pharloom; the Blasted Steps (Hero's Call).  A ficha serve se a conversa virar briga.</p><p class=\"shv-fonte\"><small>Original: Zaza · Jogo: HKS</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Personagem de Hollow Knight: Silksong em With Garmond across Pharloom; the Blasted Steps (Hero's Call).</em></p></blockquote><p>Zaza é um personagem de Hollow Knight: Silksong, encontrado em With Garmond across Pharloom; the Blasted Steps (Hero's Call). Em combate, avança com golpes pesados que derrubam quem estiver no caminho, guarda um ataque de área para quando o grupo se junta, esquiva com passos rápidos e usa dano força em boa parte dos golpes. Gancho: Zaza desaparece e deixa para trás um objeto estranho.</p><p class=\"shv-fonte\"><small>Original: Zaza · Jogo: HKS</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -632,7 +632,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Estocada.</p>",
+     "value": "<p>Dois ataques, usando Chifrada ou Investida em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -767,8 +767,8 @@
    "folder": null
   },
   {
-   "_id": "SE9kGN2ZMm5mCOvW",
-   "name": "Estocada",
+   "_id": "Kt1s289jraZHSKnD",
+   "name": "Chifrada",
    "type": "weapon",
    "img": "icons/svg/book.svg",
    "system": {
@@ -861,10 +861,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "kc8JtSWrUbXAoyyj": {
+     "K8s857fFZGAXRGEF": {
       "type": "attack",
       "name": "",
-      "_id": "kc8JtSWrUbXAoyyj",
+      "_id": "K8s857fFZGAXRGEF",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -978,7 +978,7 @@
       "behaviors": []
      }
     },
-    "identifier": "estocada",
+    "identifier": "chifrada",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -1001,17 +1001,403 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!CjeJdygOHMwU2m6h.SE9kGN2ZMm5mCOvW",
+   "_key": "!actors.items!CjeJdygOHMwU2m6h.Kt1s289jraZHSKnD",
    "folder": null
   },
   {
-   "_id": "w92wEtnrqtwTWP2R",
-   "name": "Golpe Amplo",
+   "_id": "6BZZV7UJuWdb9KpP",
+   "name": "Investida",
+   "type": "weapon",
+   "img": "icons/magic/movement/trail-streak-zigzag-yellow.webp",
+   "system": {
+    "description": {
+     "value": "<p>+7, 5 pés. Acerto: 18 (4d6+4) perfurante, e o alvo faz teste de Força CD 15 ou fica caído.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "identified": true,
+    "unidentified": {
+     "description": ""
+    },
+    "container": null,
+    "quantity": 1,
+    "weight": {
+     "value": 0,
+     "units": "lb"
+    },
+    "price": {
+     "value": 0,
+     "denomination": "gp"
+    },
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "equipped": true,
+    "cover": null,
+    "crewed": false,
+    "range": {
+     "value": null,
+     "long": null,
+     "units": "ft",
+     "reach": null
+    },
+    "uses": {
+     "max": "",
+     "spent": 0,
+     "recovery": []
+    },
+    "damage": {
+     "base": {
+      "number": null,
+      "denomination": 0,
+      "types": [],
+      "custom": {
+       "enabled": false
+      },
+      "scaling": {
+       "number": 1
+      },
+      "bonus": ""
+     },
+     "versatile": {
+      "number": null,
+      "denomination": null,
+      "bonus": "",
+      "types": [],
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "scaling": {
+       "mode": "",
+       "number": null,
+       "formula": ""
+      }
+     }
+    },
+    "armor": {
+     "value": null
+    },
+    "hp": {
+     "value": null,
+     "max": null,
+     "dt": null,
+     "conditions": ""
+    },
+    "type": {
+     "value": "natural",
+     "baseItem": ""
+    },
+    "magicalBonus": null,
+    "properties": [],
+    "proficient": null,
+    "activities": {
+     "Ho0n0KaidgTGVv0m": {
+      "type": "attack",
+      "name": "",
+      "_id": "Ho0n0KaidgTGVv0m",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "7",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "",
+        "classification": ""
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 4,
+         "denomination": 6,
+         "bonus": "4",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "piercing"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     },
+     "d05Fx1Ab2uAqIdTD": {
+      "type": "save",
+      "name": "Efeito do acerto",
+      "activation": {
+       "type": "",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [
+       {
+        "_id": "n7V5QAahQBxUbwuc",
+        "onSave": false
+       }
+      ],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "sort": 200000,
+      "img": null,
+      "save": {
+       "ability": [
+        "str"
+       ],
+       "dc": {
+        "calculation": "",
+        "formula": "15"
+       },
+       "bonus": "",
+       "visible": true
+      },
+      "behaviors": [],
+      "flags": {},
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "damage": {
+       "onSave": "none",
+       "parts": []
+      },
+      "_id": "d05Fx1Ab2uAqIdTD"
+     }
+    },
+    "identifier": "investida",
+    "mastery": "",
+    "ammunition": {
+     "type": ""
+    }
+   },
+   "effects": [
+    {
+     "_id": "n7V5QAahQBxUbwuc",
+     "name": "Caído",
+     "img": "systems/dnd5e/icons/svg/statuses/prone.svg",
+     "type": "base",
+     "system": {
+      "changes": [],
+      "rider": {
+       "statuses": []
+      },
+      "origin": {
+       "actor": null,
+       "behavior": null,
+       "effect": null,
+       "item": null,
+       "message": null
+      },
+      "conditions": "{}",
+      "magical": false
+     },
+     "disabled": false,
+     "transfer": false,
+     "duration": {
+      "value": null,
+      "units": "seconds",
+      "expiry": null,
+      "expired": false
+     },
+     "description": "",
+     "origin": null,
+     "tint": "#ffffff",
+     "statuses": [
+      "prone"
+     ],
+     "sort": 0,
+     "flags": {},
+     "start": null,
+     "showIcon": 1,
+     "folder": null,
+     "_stats": {
+      "duplicateSource": null,
+      "coreVersion": "14.369",
+      "systemId": "dnd5e",
+      "systemVersion": "6.1.2",
+      "createdTime": 1796083200000,
+      "modifiedTime": 1796083200000,
+      "lastModifiedBy": "shvbuilder000000",
+      "exportSource": null,
+      "compendiumSource": null
+     },
+     "_key": "!actors.items.effects!CjeJdygOHMwU2m6h.6BZZV7UJuWdb9KpP.n7V5QAahQBxUbwuc"
+    }
+   ],
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!CjeJdygOHMwU2m6h.6BZZV7UJuWdb9KpP",
+   "folder": null
+  },
+  {
+   "_id": "tg7l5nYpOIl1YcWI",
+   "name": "Ataque Giratório",
    "type": "feat",
    "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 15 pés faz teste de Destreza CD 15. Falha: 18 (4d8) perfurante; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>Cada criatura a até 10 pés faz teste de Destreza CD 15. Falha: 22 (5d8) perfurante; sucesso: metade. (Recarga 5-6)</p>",
      "chat": ""
     },
     "source": {
@@ -1044,9 +1430,9 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "golpe-amplo",
+    "identifier": "ataque-giratorio",
     "activities": {
-     "1MMYwZUOFjeRdDLc": {
+     "qijrZSGD7iNZtXdv": {
       "type": "save",
       "name": "",
       "activation": {
@@ -1093,7 +1479,7 @@
         "units": "ft",
         "type": "radius",
         "stationary": false,
-        "size": "15",
+        "size": "10",
         "count": "1",
         "width": "",
         "height": ""
@@ -1141,7 +1527,7 @@
        "onSave": "half",
        "parts": [
         {
-         "number": 4,
+         "number": 5,
          "denomination": 8,
          "bonus": "",
          "custom": {
@@ -1160,14 +1546,14 @@
         }
        ]
       },
-      "_id": "1MMYwZUOFjeRdDLc"
+      "_id": "qijrZSGD7iNZtXdv"
      }
     },
     "advancement": {},
     "enchant": {}
    },
    "effects": [],
-   "sort": 300000,
+   "sort": 400000,
    "ownership": {
     "default": 0
    },
@@ -1183,12 +1569,153 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!CjeJdygOHMwU2m6h.w92wEtnrqtwTWP2R",
+   "_key": "!actors.items!CjeJdygOHMwU2m6h.tg7l5nYpOIl1YcWI",
+   "folder": null
+  },
+  {
+   "_id": "uDzifwxzWNPYdGnG",
+   "name": "Passo Rápido",
+   "type": "feat",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": {
+     "value": "<p>Move até 15 pés sem provocar ataques de oportunidade.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [],
+    "requirements": "",
+    "identifier": "passo-rapido",
+    "activities": {
+     "FCWyw7zij6PRcSvg": {
+      "type": "utility",
+      "name": "",
+      "_id": "FCWyw7zij6PRcSvg",
+      "activation": {
+       "type": "bonus",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "sort": 100000,
+      "roll": {
+       "prompt": false,
+       "visible": false,
+       "name": "",
+       "formula": ""
+      },
+      "img": null,
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "behaviors": [],
+      "flags": {}
+     }
+    },
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 500000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!CjeJdygOHMwU2m6h.uDzifwxzWNPYdGnG",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "FZNBIBa6SqmiJT5P",
+ "folder": "GePzUR0h0T7neT3v",
  "sort": 0,
  "ownership": {
   "default": 0

@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Personagem de Dark Souls II encontrado em Shaded Woods.</em></p></blockquote><p>Manscorpion Tark é uma das figuras que o jogador encontra em Shaded Woods. Pode ser aliado, mercador ou inimigo, conforme as escolhas do grupo. A ficha serve para quando a conversa acaba em luta.</p><p><strong>Recompensa:</strong> Second Dragon Ring</p><p class=\"shv-fonte\"><small>Original: Manscorpion Tark · Jogo: DS2</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Personagem de Dark Souls II em Shaded Woods.</em></p></blockquote><p>Manscorpion Tark é um personagem de Dark Souls II, encontrado em Shaded Woods. Em combate, luta de perto, com golpes largos e pesados, guarda um ataque de área para quando o grupo se junta, usa dano necrótico e força em boa parte dos golpes e acumula maldição nas vítimas. Pode ser chamado como aliado contra um chefe próximo. Recompensa: Second Dragon Ring. Gancho: Manscorpion Tark sabe de um atalho e cobra caro pela informação.</p><p><strong>Recompensa:</strong> Second Dragon Ring</p><p class=\"shv-fonte\"><small>Original: Manscorpion Tark · Jogo: DS2</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -632,7 +632,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Investida.</p>",
+     "value": "<p>Dois ataques, usando Ferrão ou Projétil Mágico em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -767,13 +767,13 @@
    "folder": null
   },
   {
-   "_id": "K3657pqPISyj7nai",
-   "name": "Investida",
+   "_id": "D7j3KpAoAEd03o3p",
+   "name": "Ferrão",
    "type": "weapon",
-   "img": "icons/magic/movement/trail-streak-zigzag-yellow.webp",
+   "img": "icons/creatures/abilities/stinger-poison-green.webp",
    "system": {
     "description": {
-     "value": "<p>+6, 5 pés. Acerto: 12 (2d8+3) concussão + 3 (1d6) necrótico. Acúmulo de Maldição (1).</p>",
+     "value": "<p>+6, 5 pés. Acerto: 16 (3d8+3) perfurante.</p>",
      "chat": ""
     },
     "source": {
@@ -861,10 +861,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "ahMaNO1Kl0igjSY9": {
+     "KqXl6KNWanz2TVXG": {
       "type": "attack",
       "name": "",
-      "_id": "ahMaNO1Kl0igjSY9",
+      "_id": "KqXl6KNWanz2TVXG",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -941,7 +941,7 @@
        "includeBase": false,
        "parts": [
         {
-         "number": 2,
+         "number": 3,
          "denomination": 8,
          "bonus": "3",
          "custom": {
@@ -949,25 +949,7 @@
           "formula": ""
          },
          "types": [
-          "bludgeoning"
-         ],
-         "modifiers": [],
-         "scaling": {
-          "number": 1,
-          "mode": "",
-          "formula": ""
-         }
-        },
-        {
-         "number": 1,
-         "denomination": 6,
-         "bonus": "",
-         "custom": {
-          "enabled": false,
-          "formula": ""
-         },
-         "types": [
-          "necrotic"
+          "piercing"
          ],
          "modifiers": [],
          "scaling": {
@@ -992,18 +974,11 @@
        "requireIdentification": false,
        "requireMagic": false
       },
-      "flags": {
-       "souls-hollow-verse": {
-        "acumulo": {
-         "tipo": "maldicao",
-         "valor": 1
-        }
-       }
-      },
+      "flags": {},
       "behaviors": []
      }
     },
-    "identifier": "investida",
+    "identifier": "ferrao",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -1026,17 +1001,193 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!10zZ9LRe0VPVkqxm.K3657pqPISyj7nai",
+   "_key": "!actors.items!10zZ9LRe0VPVkqxm.D7j3KpAoAEd03o3p",
    "folder": null
   },
   {
-   "_id": "zu2M45ixQn4EoLn5",
-   "name": "Onda Sombria",
+   "_id": "QGjeSd3kmYaiUIyA",
+   "name": "Projétil Mágico",
    "type": "feat",
-   "img": "icons/magic/death/skull-energy-light-purple.webp",
+   "img": "icons/magic/light/projectile-bolts-salvo-white.webp",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 15. Falha: 18 (4d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>Ataque mágico à distância: +6, alcance 120 pés. Acerto: 16 (3d10) força.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [],
+    "requirements": "",
+    "identifier": "projetil-magico",
+    "activities": {
+     "QMR2TILCiIlTqxzd": {
+      "type": "attack",
+      "name": "",
+      "_id": "QMR2TILCiIlTqxzd",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "ft",
+       "special": "",
+       "value": "120"
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "6",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "ranged",
+        "classification": "spell"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 3,
+         "denomination": 10,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "force"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!10zZ9LRe0VPVkqxm.QGjeSd3kmYaiUIyA",
+   "folder": null
+  },
+  {
+   "_id": "DiwgvSp8gPccgONk",
+   "name": "Sopro",
+   "type": "feat",
+   "img": "icons/creatures/abilities/dragon-fire-breath-orange.webp",
+   "system": {
+    "description": {
+     "value": "<p>Cone de 30 pés. Cada criatura na área faz teste de Destreza CD 15. Falha: 22 (5d8) necrótico; sucesso: metade. Acúmulo de Maldição (1). (Recarga 5-6)</p>",
      "chat": ""
     },
     "source": {
@@ -1069,9 +1220,9 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "onda-sombria",
+    "identifier": "sopro",
     "activities": {
-     "zKv4frszCz8tlJIR": {
+     "NtjBkPhl37YCtrhh": {
       "type": "save",
       "name": "",
       "activation": {
@@ -1116,9 +1267,9 @@
        "template": {
         "contiguous": false,
         "units": "ft",
-        "type": "radius",
+        "type": "cone",
         "stationary": false,
-        "size": "10",
+        "size": "30",
         "count": "1",
         "width": "",
         "height": ""
@@ -1151,7 +1302,14 @@
        "visible": true
       },
       "behaviors": [],
-      "flags": {},
+      "flags": {
+       "souls-hollow-verse": {
+        "acumulo": {
+         "tipo": "maldicao",
+         "valor": 1
+        }
+       }
+      },
       "visibility": {
        "identifier": "",
        "level": {
@@ -1166,7 +1324,7 @@
        "onSave": "half",
        "parts": [
         {
-         "number": 4,
+         "number": 5,
          "denomination": 8,
          "bonus": "",
          "custom": {
@@ -1185,14 +1343,14 @@
         }
        ]
       },
-      "_id": "zKv4frszCz8tlJIR"
+      "_id": "NtjBkPhl37YCtrhh"
      }
     },
     "advancement": {},
     "enchant": {}
    },
    "effects": [],
-   "sort": 300000,
+   "sort": 400000,
    "ownership": {
     "default": 0
    },
@@ -1208,12 +1366,12 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!10zZ9LRe0VPVkqxm.zu2M45ixQn4EoLn5",
+   "_key": "!actors.items!10zZ9LRe0VPVkqxm.DiwgvSp8gPccgONk",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "9xF0MQyXBnHo7gTt",
  "sort": 0,
  "ownership": {
   "default": 0

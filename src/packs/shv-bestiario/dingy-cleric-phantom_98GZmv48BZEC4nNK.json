@@ -485,7 +485,7 @@
     "special": "",
     "ranges": {}
    },
-   "spellcasting": "str",
+   "spellcasting": "wis",
    "exhaustion": 0,
    "concentration": {
     "ability": "",
@@ -526,7 +526,7 @@
     }
    },
    "spell": {
-    "level": 0
+    "level": 1
    },
    "loyalty": {
     "value": null
@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls II em Grave of Saints.</em></p></blockquote><p>Dingy Cleric Phantom costuma aparecer em Grave of Saints.</p><p><strong>Recompensa:</strong> Dingy Set +5 Ring of Soul Protection Souls: NG: 30 NG+: 60 NG+7: 120</p><p class=\"shv-fonte\"><small>Original: Dingy Cleric Phantom · Jogo: DS2</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls II em Grave of Saints.</em></p></blockquote><p>Dingy Cleric Phantom é uma monstruosidade de Dark Souls II, encontrada em Grave of Saints. Em combate, luta como conjurador, mantendo distância e trocando de feitiço conforme o alvo e usa dano força em boa parte dos golpes. Recompensa: Dingy Set +5 Ring of Soul Protection Souls: NG: 30 NG+: 60 NG+7: 120. Gancho: um estudioso quer um pedaço de Dingy Cleric Phantom para pesquisa, vivo ou morto.</p><p><strong>Recompensa:</strong> Dingy Set +5 Ring of Soul Protection Souls: NG: 30 NG+: 60 NG+7: 120</p><p class=\"shv-fonte\"><small>Original: Dingy Cleric Phantom · Jogo: DS2</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -624,13 +624,13 @@
  },
  "items": [
   {
-   "_id": "bPu5bFq6SgiZDgW3",
-   "name": "Esmagar",
+   "_id": "CUpSrFo5wqKry959",
+   "name": "Lança",
    "type": "weapon",
-   "img": "icons/magic/death/skull-energy-light-purple.webp",
+   "img": "icons/skills/melee/spear-tips-quintuple-orange.webp",
    "system": {
     "description": {
-     "value": "<p>+3, 5 pés. Acerto: 5 (1d8+1) concussão + 3 (1d6) necrótico.</p>",
+     "value": "<p>+3, 5 pés. Acerto: 5 (1d8+1) perfurante.</p>",
      "chat": ""
     },
     "source": {
@@ -718,10 +718,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "IegE5otKz1w8D3AX": {
+     "2rXT8PNaATUvVova": {
       "type": "attack",
       "name": "",
-      "_id": "IegE5otKz1w8D3AX",
+      "_id": "2rXT8PNaATUvVova",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -806,25 +806,7 @@
           "formula": ""
          },
          "types": [
-          "bludgeoning"
-         ],
-         "modifiers": [],
-         "scaling": {
-          "number": 1,
-          "mode": "",
-          "formula": ""
-         }
-        },
-        {
-         "number": 1,
-         "denomination": 6,
-         "bonus": "",
-         "custom": {
-          "enabled": false,
-          "formula": ""
-         },
-         "types": [
-          "necrotic"
+          "piercing"
          ],
          "modifiers": [],
          "scaling": {
@@ -853,7 +835,7 @@
       "behaviors": []
      }
     },
-    "identifier": "esmagar",
+    "identifier": "lanca",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -876,12 +858,630 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!98GZmv48BZEC4nNK.bPu5bFq6SgiZDgW3",
+   "_key": "!actors.items!98GZmv48BZEC4nNK.CUpSrFo5wqKry959",
+   "folder": null
+  },
+  {
+   "_id": "cGlTZGgqTTcKJm1T",
+   "name": "Projétil Mágico",
+   "type": "feat",
+   "img": "icons/magic/light/projectile-bolts-salvo-white.webp",
+   "system": {
+    "description": {
+     "value": "<p>Ataque mágico à distância: +3, alcance 120 pés. Acerto: 5 (1d10) força.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [],
+    "requirements": "",
+    "identifier": "projetil-magico",
+    "activities": {
+     "Sna3ofzQaLesTELF": {
+      "type": "attack",
+      "name": "",
+      "_id": "Sna3ofzQaLesTELF",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "ft",
+       "special": "",
+       "value": "120"
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "3",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "ranged",
+        "classification": "spell"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 1,
+         "denomination": 10,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "force"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!98GZmv48BZEC4nNK.cGlTZGgqTTcKJm1T",
+   "folder": null
+  },
+  {
+   "_id": "HhnGlIbyXz6f9aYv",
+   "name": "Seek Guidance",
+   "type": "spell",
+   "img": "icons/magic/light/beam-rays-yellow.webp",
+   "system": {
+    "description": {
+     "value": "<p>Milagre de Dark Souls.</p><p>Um projétil mágico: ataque mágico à distância, 2d10 de dano radiante.</p><p><strong><em>Usando um Espaço de Magia de Nível Superior.</em></strong> +1 dado por nível acima do 1º.</p><p><strong>Tradição:</strong> Milagre (Dark Souls). <strong>Listas:</strong> Clérigo, Paladino.</p><p class=\"shv-fonte\"><small>Original: Seek Guidance · Jogo: DS1</small></p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "activation": {
+     "type": "action",
+     "value": null,
+     "condition": ""
+    },
+    "duration": {
+     "value": "",
+     "units": "inst",
+     "special": ""
+    },
+    "target": {
+     "affects": {
+      "choice": false,
+      "count": "1",
+      "type": "creature",
+      "special": ""
+     },
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     }
+    },
+    "range": {
+     "value": "120",
+     "units": "ft",
+     "special": ""
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "level": 1,
+    "school": "evo",
+    "properties": [
+     "vocal",
+     "somatic",
+     "material"
+    ],
+    "materials": {
+     "value": "catalisador",
+     "consumed": false,
+     "cost": 0,
+     "supply": 0
+    },
+    "method": "atwill",
+    "prepared": 1,
+    "identifier": "seek-guidance",
+    "activities": {
+     "unQJrtma3toHbZ98": {
+      "type": "attack",
+      "name": "Seek Guidance",
+      "_id": "unQJrtma3toHbZ98",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "",
+       "critical": {
+        "threshold": null
+       },
+       "flat": false,
+       "type": {
+        "value": "ranged",
+        "classification": "spell"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 2,
+         "denomination": 10,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "radiant"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "whole",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "sourceClass": ""
+   },
+   "effects": [],
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "souls-hollow-verse": {
+     "dbId": "ds-mag-seek-guidance",
+     "classes": [
+      "cleric",
+      "paladin"
+     ],
+     "tradicao": "Milagre (Dark Souls)"
+    }
+   },
+   "_key": "!actors.items!98GZmv48BZEC4nNK.HhnGlIbyXz6f9aYv",
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "folder": null
+  },
+  {
+   "_id": "nmLjwrVT8VEAHZSA",
+   "name": "Unveil",
+   "type": "spell",
+   "img": "icons/magic/unholy/projectile-missile-green.webp",
+   "system": {
+    "description": {
+     "value": "<p>Milagre de Dark Souls II.</p><p>Um projétil mágico: ataque mágico à distância, 2d10 de dano necrótico.</p><p><strong><em>Usando um Espaço de Magia de Nível Superior.</em></strong> +1 dado por nível acima do 1º.</p><p><strong>Tradição:</strong> Milagre (Dark Souls II). <strong>Listas:</strong> Clérigo, Paladino.</p><p class=\"shv-fonte\"><small>Original: Unveil · Jogo: DS2</small></p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "activation": {
+     "type": "action",
+     "value": null,
+     "condition": ""
+    },
+    "duration": {
+     "value": "",
+     "units": "inst",
+     "special": ""
+    },
+    "target": {
+     "affects": {
+      "choice": false,
+      "count": "1",
+      "type": "creature",
+      "special": ""
+     },
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     }
+    },
+    "range": {
+     "value": "120",
+     "units": "ft",
+     "special": ""
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "level": 1,
+    "school": "evo",
+    "properties": [
+     "vocal",
+     "somatic",
+     "material"
+    ],
+    "materials": {
+     "value": "catalisador",
+     "consumed": false,
+     "cost": 0,
+     "supply": 0
+    },
+    "method": "atwill",
+    "prepared": 1,
+    "identifier": "unveil",
+    "activities": {
+     "i6eK7Ru9hNPXZs2Q": {
+      "type": "attack",
+      "name": "Unveil",
+      "_id": "i6eK7Ru9hNPXZs2Q",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "",
+       "critical": {
+        "threshold": null
+       },
+       "flat": false,
+       "type": {
+        "value": "ranged",
+        "classification": "spell"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 2,
+         "denomination": 10,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "necrotic"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "whole",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "sourceClass": ""
+   },
+   "effects": [],
+   "sort": 400000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "souls-hollow-verse": {
+     "dbId": "ds-mag-unveil",
+     "classes": [
+      "cleric",
+      "paladin"
+     ],
+     "tradicao": "Milagre (Dark Souls II)"
+    }
+   },
+   "_key": "!actors.items!98GZmv48BZEC4nNK.nmLjwrVT8VEAHZSA",
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
    "folder": null
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "brmkGHIs6xSgGJNT",
  "sort": 0,
  "ownership": {
   "default": 0

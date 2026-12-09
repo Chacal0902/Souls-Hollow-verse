@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls III.</em></p></blockquote><p>Sage's Prentice costuma aparecer pelo mundo.</p><p><strong>Recompensa:</strong> ??</p><p class=\"shv-fonte\"><small>Original: Sage's Prentice · Jogo: DS3</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls III.</em></p></blockquote><p>Sage's Prentice é uma monstruosidade de Dark Souls III. Em combate, luta de perto, com golpes largos e pesados, guarda um ataque de área para quando o grupo se junta e usa dano força em boa parte dos golpes. Recompensa: ??. Gancho: um sobrevivente jura ter visto Sage's Prentice carregando algo que não lhe pertence.</p><p><strong>Recompensa:</strong> ??</p><p class=\"shv-fonte\"><small>Original: Sage's Prentice · Jogo: DS3</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -630,7 +630,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Pancada.</p>",
+     "value": "<p>Dois ataques, usando Lança ou Projétil Mágico em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -765,13 +765,13 @@
    "folder": null
   },
   {
-   "_id": "SuSOvwerKu8eggtL",
-   "name": "Pancada",
+   "_id": "Wbiy71LhwqZUU1z1",
+   "name": "Lança",
    "type": "weapon",
-   "img": "icons/skills/melee/unarmed-punch-fist-white.webp",
+   "img": "icons/skills/melee/spear-tips-quintuple-orange.webp",
    "system": {
     "description": {
-     "value": "<p>+4, 5 pés. Acerto: 11 (2d8+2) concussão + 3 (1d6) necrótico.</p>",
+     "value": "<p>+4, 5 pés. Acerto: 11 (2d8+2) perfurante + 3 (1d6) força.</p>",
      "chat": ""
     },
     "source": {
@@ -859,10 +859,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "lgGTsN1HgOeCNhS2": {
+     "Lj3r8XZoMk4uEK8x": {
       "type": "attack",
       "name": "",
-      "_id": "lgGTsN1HgOeCNhS2",
+      "_id": "Lj3r8XZoMk4uEK8x",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -947,7 +947,7 @@
           "formula": ""
          },
          "types": [
-          "bludgeoning"
+          "piercing"
          ],
          "modifiers": [],
          "scaling": {
@@ -965,7 +965,7 @@
           "formula": ""
          },
          "types": [
-          "necrotic"
+          "force"
          ],
          "modifiers": [],
          "scaling": {
@@ -994,7 +994,7 @@
       "behaviors": []
      }
     },
-    "identifier": "pancada",
+    "identifier": "lanca",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -1017,17 +1017,193 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!uXfVhDddvueOOD0O.SuSOvwerKu8eggtL",
+   "_key": "!actors.items!uXfVhDddvueOOD0O.Wbiy71LhwqZUU1z1",
    "folder": null
   },
   {
-   "_id": "f7HaiU8q6CywSCDL",
-   "name": "Onda Sombria",
+   "_id": "3VMLiZjQaDmznvyq",
+   "name": "Projétil Mágico",
    "type": "feat",
-   "img": "icons/magic/death/skull-energy-light-purple.webp",
+   "img": "icons/magic/light/projectile-bolts-salvo-white.webp",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 13. Falha: 9 (2d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>Ataque mágico à distância: +4, alcance 120 pés. Acerto: 11 (2d10) força.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [],
+    "requirements": "",
+    "identifier": "projetil-magico",
+    "activities": {
+     "eKxKgtJV4OWD5nOs": {
+      "type": "attack",
+      "name": "",
+      "_id": "eKxKgtJV4OWD5nOs",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "ft",
+       "special": "",
+       "value": "120"
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "4",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "ranged",
+        "classification": "spell"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 2,
+         "denomination": 10,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "force"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!uXfVhDddvueOOD0O.3VMLiZjQaDmznvyq",
+   "folder": null
+  },
+  {
+   "_id": "lKviDdtQTG58MBVH",
+   "name": "Onda Arcana",
+   "type": "feat",
+   "img": "icons/magic/light/projectile-bolts-salvo-white.webp",
+   "system": {
+    "description": {
+     "value": "<p>Cada criatura a até 10 pés faz teste de Destreza CD 13. Falha: 13 (3d8) força; sucesso: metade. (Recarga 5-6)</p>",
      "chat": ""
     },
     "source": {
@@ -1060,9 +1236,9 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "onda-sombria",
+    "identifier": "onda-arcana",
     "activities": {
-     "yvxaE1Pa1sak2tQi": {
+     "5mMfHhL1dC8COxgh": {
       "type": "save",
       "name": "",
       "activation": {
@@ -1157,7 +1333,7 @@
        "onSave": "half",
        "parts": [
         {
-         "number": 2,
+         "number": 3,
          "denomination": 8,
          "bonus": "",
          "custom": {
@@ -1165,7 +1341,7 @@
           "formula": ""
          },
          "types": [
-          "necrotic"
+          "force"
          ],
          "modifiers": [],
          "scaling": {
@@ -1176,14 +1352,14 @@
         }
        ]
       },
-      "_id": "yvxaE1Pa1sak2tQi"
+      "_id": "5mMfHhL1dC8COxgh"
      }
     },
     "advancement": {},
     "enchant": {}
    },
    "effects": [],
-   "sort": 300000,
+   "sort": 400000,
    "ownership": {
     "default": 0
    },
@@ -1199,12 +1375,12 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!uXfVhDddvueOOD0O.f7HaiU8q6CywSCDL",
+   "_key": "!actors.items!uXfVhDddvueOOD0O.lKviDdtQTG58MBVH",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "brmkGHIs6xSgGJNT",
  "sort": 0,
  "ownership": {
   "default": 0

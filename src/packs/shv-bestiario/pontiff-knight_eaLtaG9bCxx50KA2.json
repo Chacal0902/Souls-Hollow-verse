@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls III em Irithyll of the Boreal Valley.</em></p></blockquote><p>Pontiff Knight costuma aparecer em Irithyll of the Boreal Valley. Pontos fracos conhecidos: concussão, fogo, necrótico.</p><p><strong>Recompensa:</strong> Souls: NG (900), NG+ (2700), NG++ (2971), NG+3 (??), NG+6 (??), NG+9 (??)</p><p class=\"shv-fonte\"><small>Original: Pontiff Knight · Jogo: DS3</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls III em Irithyll of the Boreal Valley.</em></p></blockquote><p>Pontiff Knight é uma monstruosidade de Dark Souls III, encontrada em Irithyll of the Boreal Valley. Em combate, pressiona sem pausa, sem dar tempo para curas, guarda um ataque de área para quando o grupo se junta, esquiva com passos rápidos e usa dano força em boa parte dos golpes. É vulnerável a concussão, fogo, necrótico e resiste a frio. Recompensa: Souls: NG (900), NG+ (2700), NG++ (2971), NG+3 (??), NG+6 (??), NG+9 (??). Gancho: um sobrevivente jura ter visto Pontiff Knight carregando algo que não lhe pertence.</p><p><strong>Recompensa:</strong> Souls: NG (900), NG+ (2700), NG++ (2971), NG+3 (??), NG+6 (??), NG+9 (??)</p><p class=\"shv-fonte\"><small>Original: Pontiff Knight · Jogo: DS3</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -630,13 +630,74 @@
  },
  "items": [
   {
+   "_id": "B1oxIc63YEbVu6ym",
+   "name": "Guarda Aberta",
+   "type": "feat",
+   "img": "icons/svg/aura.svg",
+   "system": {
+    "description": {
+     "value": "<p>Um ataque aparado ou um acerto crítico deixa a criatura Exposta até o início do próximo turno dela.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [
+     "trait"
+    ],
+    "requirements": "",
+    "identifier": "guarda-aberta",
+    "activities": {},
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!eaLtaG9bCxx50KA2.B1oxIc63YEbVu6ym",
+   "folder": null
+  },
+  {
    "_id": "dZIKK308Ymuw2hD5",
    "name": "Ataques Múltiplos",
    "type": "feat",
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Pancada.</p>",
+     "value": "<p>Dois ataques, usando Foice ou Projétil Mágico em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -751,7 +812,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 100000,
+   "sort": 200000,
    "ownership": {
     "default": 0
    },
@@ -771,13 +832,13 @@
    "folder": null
   },
   {
-   "_id": "Ktyypmkkkhx5PWHq",
-   "name": "Pancada",
+   "_id": "dT3CbBzbhpueu4rn",
+   "name": "Foice",
    "type": "weapon",
-   "img": "icons/skills/melee/unarmed-punch-fist-white.webp",
+   "img": "icons/skills/melee/weapons-crossed-swords-white-blue.webp",
    "system": {
     "description": {
-     "value": "<p>+7, 10 pés. Acerto: 15 (2d10+4) concussão + 3 (1d6) necrótico.</p>",
+     "value": "<p>+7, 10 pés. Acerto: 20 (3d10+4) cortante.</p>",
      "chat": ""
     },
     "source": {
@@ -865,10 +926,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "bjAlIBEkfAvHLL7C": {
+     "uDjMcbkHhYPsoxB7": {
       "type": "attack",
       "name": "",
-      "_id": "bjAlIBEkfAvHLL7C",
+      "_id": "uDjMcbkHhYPsoxB7",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -945,7 +1006,7 @@
        "includeBase": false,
        "parts": [
         {
-         "number": 2,
+         "number": 3,
          "denomination": 10,
          "bonus": "4",
          "custom": {
@@ -953,25 +1014,7 @@
           "formula": ""
          },
          "types": [
-          "bludgeoning"
-         ],
-         "modifiers": [],
-         "scaling": {
-          "number": 1,
-          "mode": "",
-          "formula": ""
-         }
-        },
-        {
-         "number": 1,
-         "denomination": 6,
-         "bonus": "",
-         "custom": {
-          "enabled": false,
-          "formula": ""
-         },
-         "types": [
-          "necrotic"
+          "slashing"
          ],
          "modifiers": [],
          "scaling": {
@@ -1000,14 +1043,14 @@
       "behaviors": []
      }
     },
-    "identifier": "pancada",
+    "identifier": "foice",
     "mastery": "",
     "ammunition": {
      "type": ""
     }
    },
    "effects": [],
-   "sort": 200000,
+   "sort": 300000,
    "ownership": {
     "default": 0
    },
@@ -1023,17 +1066,193 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!eaLtaG9bCxx50KA2.Ktyypmkkkhx5PWHq",
+   "_key": "!actors.items!eaLtaG9bCxx50KA2.dT3CbBzbhpueu4rn",
    "folder": null
   },
   {
-   "_id": "aCQYGLPgoH6klLL3",
-   "name": "Onda Sombria",
+   "_id": "JmKHqcS0qm2C4DKh",
+   "name": "Projétil Mágico",
    "type": "feat",
-   "img": "icons/magic/death/skull-energy-light-purple.webp",
+   "img": "icons/magic/light/projectile-bolts-salvo-white.webp",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 15. Falha: 18 (4d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>Ataque mágico à distância: +7, alcance 120 pés. Acerto: 16 (3d10) força.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [],
+    "requirements": "",
+    "identifier": "projetil-magico",
+    "activities": {
+     "JnjcxN1EiBCuaDzf": {
+      "type": "attack",
+      "name": "",
+      "_id": "JnjcxN1EiBCuaDzf",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "ft",
+       "special": "",
+       "value": "120"
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "7",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "ranged",
+        "classification": "spell"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 3,
+         "denomination": 10,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "force"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 400000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!eaLtaG9bCxx50KA2.JmKHqcS0qm2C4DKh",
+   "folder": null
+  },
+  {
+   "_id": "yKYs7EMlHqQdtkkq",
+   "name": "Erupção",
+   "type": "feat",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": {
+     "value": "<p>Cada criatura a até 15 pés faz teste de Destreza CD 15. Falha: 22 (5d8) cortante; sucesso: metade. (Recarga 5-6)</p>",
      "chat": ""
     },
     "source": {
@@ -1066,9 +1285,9 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "onda-sombria",
+    "identifier": "erupcao",
     "activities": {
-     "YMnhRP7gW7HkDsLL": {
+     "ghM9xxtYo0SRYGv0": {
       "type": "save",
       "name": "",
       "activation": {
@@ -1115,7 +1334,7 @@
         "units": "ft",
         "type": "radius",
         "stationary": false,
-        "size": "10",
+        "size": "15",
         "count": "1",
         "width": "",
         "height": ""
@@ -1163,7 +1382,7 @@
        "onSave": "half",
        "parts": [
         {
-         "number": 4,
+         "number": 5,
          "denomination": 8,
          "bonus": "",
          "custom": {
@@ -1171,7 +1390,7 @@
           "formula": ""
          },
          "types": [
-          "necrotic"
+          "slashing"
          ],
          "modifiers": [],
          "scaling": {
@@ -1182,14 +1401,14 @@
         }
        ]
       },
-      "_id": "YMnhRP7gW7HkDsLL"
+      "_id": "ghM9xxtYo0SRYGv0"
      }
     },
     "advancement": {},
     "enchant": {}
    },
    "effects": [],
-   "sort": 300000,
+   "sort": 500000,
    "ownership": {
     "default": 0
    },
@@ -1205,12 +1424,153 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!eaLtaG9bCxx50KA2.aCQYGLPgoH6klLL3",
+   "_key": "!actors.items!eaLtaG9bCxx50KA2.yKYs7EMlHqQdtkkq",
+   "folder": null
+  },
+  {
+   "_id": "ZM4zHoGLr3Fv1dfj",
+   "name": "Passo Rápido",
+   "type": "feat",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": {
+     "value": "<p>Move até 15 pés sem provocar ataques de oportunidade.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [],
+    "requirements": "",
+    "identifier": "passo-rapido",
+    "activities": {
+     "0fTz7ey04Atw2Y00": {
+      "type": "utility",
+      "name": "",
+      "_id": "0fTz7ey04Atw2Y00",
+      "activation": {
+       "type": "bonus",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "sort": 100000,
+      "roll": {
+       "prompt": false,
+       "visible": false,
+       "name": "",
+       "formula": ""
+      },
+      "img": null,
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "behaviors": [],
+      "flags": {}
+     }
+    },
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 600000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!eaLtaG9bCxx50KA2.ZM4zHoGLr3Fv1dfj",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "brmkGHIs6xSgGJNT",
  "sort": 0,
  "ownership": {
   "default": 0

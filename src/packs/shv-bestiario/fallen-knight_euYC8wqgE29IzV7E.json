@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls III em Cathedral of the Deep.</em></p></blockquote><p>Fallen Knight costuma aparecer em Cathedral of the Deep.</p><p><strong>Recompensa:</strong> None</p><p class=\"shv-fonte\"><small>Original: Fallen Knight · Jogo: DS3</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls III em Cathedral of the Deep.</em></p></blockquote><p>Fallen Knight é uma monstruosidade de Dark Souls III, encontrada em Cathedral of the Deep. Em combate, luta de perto, com golpes largos e pesados, guarda um ataque de área para quando o grupo se junta e usa dano fogo em boa parte dos golpes. Patrulha a área em rotas fixas. Recompensa: None. Gancho: um sobrevivente jura ter visto Fallen Knight carregando algo que não lhe pertence.</p><p><strong>Recompensa:</strong> None</p><p class=\"shv-fonte\"><small>Original: Fallen Knight · Jogo: DS3</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -630,7 +630,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Investida.</p>",
+     "value": "<p>Dois ataques, usando Faca ou Arremesso em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -765,13 +765,13 @@
    "folder": null
   },
   {
-   "_id": "2kYjwV3HXmOLxFzY",
-   "name": "Investida",
+   "_id": "PceVqBvCGmfW5WIV",
+   "name": "Faca",
    "type": "weapon",
-   "img": "icons/magic/movement/trail-streak-zigzag-yellow.webp",
+   "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>+6, 10 pés. Acerto: 9 (1d10+4) concussão + 3 (1d6) necrótico.</p>",
+     "value": "<p>+6, 10 pés. Acerto: 9 (1d10+4) cortante.</p>",
      "chat": ""
     },
     "source": {
@@ -859,10 +859,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "08YrVqG4O1fgWHz8": {
+     "OQqmiggT96D3IcS5": {
       "type": "attack",
       "name": "",
-      "_id": "08YrVqG4O1fgWHz8",
+      "_id": "OQqmiggT96D3IcS5",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -947,25 +947,7 @@
           "formula": ""
          },
          "types": [
-          "bludgeoning"
-         ],
-         "modifiers": [],
-         "scaling": {
-          "number": 1,
-          "mode": "",
-          "formula": ""
-         }
-        },
-        {
-         "number": 1,
-         "denomination": 6,
-         "bonus": "",
-         "custom": {
-          "enabled": false,
-          "formula": ""
-         },
-         "types": [
-          "necrotic"
+          "slashing"
          ],
          "modifiers": [],
          "scaling": {
@@ -994,7 +976,7 @@
       "behaviors": []
      }
     },
-    "identifier": "investida",
+    "identifier": "faca",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -1017,17 +999,193 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!euYC8wqgE29IzV7E.2kYjwV3HXmOLxFzY",
+   "_key": "!actors.items!euYC8wqgE29IzV7E.PceVqBvCGmfW5WIV",
    "folder": null
   },
   {
-   "_id": "AsrzYczNYmUECqBN",
-   "name": "Onda Sombria",
+   "_id": "zJVctHcjDRx1TJD4",
+   "name": "Arremesso",
    "type": "feat",
-   "img": "icons/magic/death/skull-energy-light-purple.webp",
+   "img": "icons/magic/fire/explosion-fireball-large-red-orange.webp",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 13. Falha: 9 (2d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>Ataque mágico à distância: +6, alcance 30 pés. Acerto: 11 (2d10) fogo.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [],
+    "requirements": "",
+    "identifier": "arremesso",
+    "activities": {
+     "XK1rQ2KbEeDP9cKg": {
+      "type": "attack",
+      "name": "",
+      "_id": "XK1rQ2KbEeDP9cKg",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "ft",
+       "special": "",
+       "value": "30"
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "6",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "ranged",
+        "classification": "spell"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 2,
+         "denomination": 10,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "fire"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!euYC8wqgE29IzV7E.zJVctHcjDRx1TJD4",
+   "folder": null
+  },
+  {
+   "_id": "3c2NBPaQbPffJwc6",
+   "name": "Pancada no Chão",
+   "type": "feat",
+   "img": "icons/skills/melee/unarmed-punch-fist-white.webp",
+   "system": {
+    "description": {
+     "value": "<p>Cada criatura a até 15 pés faz teste de Destreza CD 13. Falha: 13 (3d8) cortante; sucesso: metade. (Recarga 5-6)</p>",
      "chat": ""
     },
     "source": {
@@ -1060,9 +1218,9 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "onda-sombria",
+    "identifier": "pancada-no-chao",
     "activities": {
-     "ueLQjqSrSZZAY5Rc": {
+     "3V1buBhn7vNd9Kbw": {
       "type": "save",
       "name": "",
       "activation": {
@@ -1109,7 +1267,7 @@
         "units": "ft",
         "type": "radius",
         "stationary": false,
-        "size": "10",
+        "size": "15",
         "count": "1",
         "width": "",
         "height": ""
@@ -1157,7 +1315,7 @@
        "onSave": "half",
        "parts": [
         {
-         "number": 2,
+         "number": 3,
          "denomination": 8,
          "bonus": "",
          "custom": {
@@ -1165,7 +1323,7 @@
           "formula": ""
          },
          "types": [
-          "necrotic"
+          "slashing"
          ],
          "modifiers": [],
          "scaling": {
@@ -1176,14 +1334,14 @@
         }
        ]
       },
-      "_id": "ueLQjqSrSZZAY5Rc"
+      "_id": "3V1buBhn7vNd9Kbw"
      }
     },
     "advancement": {},
     "enchant": {}
    },
    "effects": [],
-   "sort": 300000,
+   "sort": 400000,
    "ownership": {
     "default": 0
    },
@@ -1199,12 +1357,12 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!euYC8wqgE29IzV7E.AsrzYczNYmUECqBN",
+   "_key": "!actors.items!euYC8wqgE29IzV7E.3c2NBPaQbPffJwc6",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "brmkGHIs6xSgGJNT",
  "sort": 0,
  "ownership": {
   "default": 0

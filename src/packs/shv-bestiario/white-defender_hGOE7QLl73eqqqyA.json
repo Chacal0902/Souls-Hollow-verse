@@ -540,7 +540,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Chefe de Hollow Knight em Royal Waterways.</em></p></blockquote><p>White Defender é um dos chefes de Hollow Knight em Royal Waterways. Recompensa ao vencer: 300 Essence (first defeat); Lifeblood dung statue (fifth defeat).</p><h3>Fases</h3><p><strong>Segunda fase — Fúria.</strong> Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.</p><p><strong>Recompensa:</strong> 300 Essence (first defeat); Lifeblood dung statue (fifth defeat)</p><p class=\"shv-fonte\"><small>Original: White Defender · Jogo: HK</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Chefe de Hollow Knight em Royal Waterways.</em></p></blockquote><p>White Defender é um chefe de Hollow Knight, encontrado em Royal Waterways. Em combate, pressiona sem pausa, sem dar tempo para curas. Abaixo de 50% dos PV, muda de postura e entra numa segunda fase mais agressiva. Recompensa: 300 Essence (first defeat); Lifeblood dung statue (fifth defeat). Gancho: o grupo encontra marcas de quem tentou vencer White Defender antes e falhou.</p><h3>Fases</h3><p><strong>Segunda fase — Fúria.</strong> Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.</p><p><strong>Recompensa:</strong> 300 Essence (first defeat); Lifeblood dung statue (fifth defeat)</p><p class=\"shv-fonte\"><small>Original: White Defender · Jogo: HK</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -782,7 +782,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Três ataques com Investida.</p>",
+     "value": "<p>Três ataques com Ataques.</p>",
      "chat": ""
     },
     "source": {
@@ -917,10 +917,10 @@
    "folder": null
   },
   {
-   "_id": "y4R57r313q0ZAlxt",
-   "name": "Investida",
+   "_id": "XtkUWy58lTyU6Rby",
+   "name": "Ataques",
    "type": "weapon",
-   "img": "icons/magic/movement/trail-streak-zigzag-yellow.webp",
+   "img": "icons/svg/book.svg",
    "system": {
     "description": {
      "value": "<p>+15, 10 pés. Acerto: 42 (6d10+9) concussão.</p>",
@@ -1011,10 +1011,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "IITGr1jQFGvfulXR": {
+     "ayxxT0Yuz9umgovP": {
       "type": "attack",
       "name": "",
-      "_id": "IITGr1jQFGvfulXR",
+      "_id": "ayxxT0Yuz9umgovP",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -1128,7 +1128,7 @@
       "behaviors": []
      }
     },
-    "identifier": "investida",
+    "identifier": "ataques",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -1151,189 +1151,7 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!hGOE7QLl73eqqqyA.y4R57r313q0ZAlxt",
-   "folder": null
-  },
-  {
-   "_id": "RwPoSmbaJyACiYnu",
-   "name": "Onda de Choque",
-   "type": "feat",
-   "img": "icons/svg/book.svg",
-   "system": {
-    "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 19. Falha: 63 (14d8) concussão; sucesso: metade. (Recarga 5-6)</p>",
-     "chat": ""
-    },
-    "source": {
-     "custom": "",
-     "rules": "2024",
-     "book": "Souls Hollow Verse",
-     "page": "",
-     "license": "",
-     "revision": 1
-    },
-    "uses": {
-     "max": "1",
-     "recovery": [
-      {
-       "period": "recharge",
-       "formula": "5",
-       "type": "recoverAll"
-      }
-     ],
-     "spent": 0
-    },
-    "type": {
-     "value": "monster",
-     "subtype": ""
-    },
-    "prerequisites": {
-     "level": null,
-     "items": [],
-     "repeatable": false
-    },
-    "properties": [],
-    "requirements": "",
-    "identifier": "onda-de-choque",
-    "activities": {
-     "vXwlJc6uAdRl3oG6": {
-      "type": "save",
-      "name": "",
-      "activation": {
-       "type": "action",
-       "value": null,
-       "override": false,
-       "condition": ""
-      },
-      "consumption": {
-       "scaling": {
-        "allowed": false,
-        "max": ""
-       },
-       "spellSlot": true,
-       "targets": [
-        {
-         "type": "itemUses",
-         "value": "1",
-         "target": "",
-         "scaling": {}
-        }
-       ]
-      },
-      "description": {
-       "chatFlavor": ""
-      },
-      "duration": {
-       "units": "inst",
-       "concentration": false,
-       "override": false,
-       "value": "",
-       "special": ""
-      },
-      "effects": [],
-      "range": {
-       "override": false,
-       "units": "self",
-       "special": "",
-       "value": ""
-      },
-      "target": {
-       "template": {
-        "contiguous": false,
-        "units": "ft",
-        "type": "radius",
-        "stationary": false,
-        "size": "10",
-        "count": "1",
-        "width": "",
-        "height": ""
-       },
-       "affects": {
-        "choice": false,
-        "count": "",
-        "type": "",
-        "special": ""
-       },
-       "override": false,
-       "prompt": true
-      },
-      "uses": {
-       "spent": 0,
-       "recovery": [],
-       "max": ""
-      },
-      "sort": 100000,
-      "img": null,
-      "save": {
-       "ability": [
-        "dex"
-       ],
-       "dc": {
-        "calculation": "",
-        "formula": "19"
-       },
-       "bonus": "",
-       "visible": true
-      },
-      "behaviors": [],
-      "flags": {},
-      "visibility": {
-       "identifier": "",
-       "level": {
-        "min": null,
-        "max": null
-       },
-       "requireAttunement": false,
-       "requireIdentification": false,
-       "requireMagic": false
-      },
-      "damage": {
-       "onSave": "half",
-       "parts": [
-        {
-         "number": 14,
-         "denomination": 8,
-         "bonus": "",
-         "custom": {
-          "enabled": false,
-          "formula": ""
-         },
-         "types": [
-          "bludgeoning"
-         ],
-         "modifiers": [],
-         "scaling": {
-          "number": 1,
-          "mode": "",
-          "formula": ""
-         }
-        }
-       ]
-      },
-      "_id": "vXwlJc6uAdRl3oG6"
-     }
-    },
-    "advancement": {},
-    "enchant": {}
-   },
-   "effects": [],
-   "sort": 400000,
-   "ownership": {
-    "default": 0
-   },
-   "flags": {},
-   "_stats": {
-    "duplicateSource": null,
-    "coreVersion": "14.369",
-    "systemId": "dnd5e",
-    "systemVersion": "6.1.2",
-    "createdTime": 1796083200000,
-    "modifiedTime": 1796083200000,
-    "lastModifiedBy": "shvbuilder000000",
-    "exportSource": null,
-    "compendiumSource": null
-   },
-   "_key": "!actors.items!hGOE7QLl73eqqqyA.RwPoSmbaJyACiYnu",
+   "_key": "!actors.items!hGOE7QLl73eqqqyA.XtkUWy58lTyU6Rby",
    "folder": null
   },
   {
@@ -1343,7 +1161,7 @@
    "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>Um ataque com Investida.</p>",
+     "value": "<p>Faz um ataque com Ataques.</p>",
      "chat": ""
     },
     "source": {
@@ -1465,7 +1283,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 500000,
+   "sort": 400000,
    "ownership": {
     "default": 0
    },
@@ -1491,7 +1309,7 @@
    "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>Move metade do deslocamento sem provocar ataques.</p>",
+     "value": "<p>Move até metade do deslocamento sem provocar ataques de oportunidade.</p>",
      "chat": ""
     },
     "source": {
@@ -1613,7 +1431,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 600000,
+   "sort": 500000,
    "ownership": {
     "default": 0
    },
@@ -1634,7 +1452,7 @@
   }
  ],
  "effects": [],
- "folder": "FZNBIBa6SqmiJT5P",
+ "folder": "rsvvPZhZLOtH7977",
  "sort": 0,
  "ownership": {
   "default": 0
@@ -1761,7 +1579,7 @@
         "img": "icons/svg/book.svg",
         "system": {
          "description": {
-          "value": "<p>Cada criatura a até 15 pés faz teste de Destreza CD 19. Falha: 54 (12d8) concussão; sucesso: metade. (Recarga 5-6)</p>",
+          "value": "<p>Cada criatura a até 15 pés faz teste de Destreza CD 20. Falha: 54 (12d8) concussão; sucesso: metade. (Recarga 5-6)</p>",
           "chat": ""
          },
          "source": {
@@ -1870,7 +1688,7 @@
             ],
             "dc": {
              "calculation": "",
-             "formula": "19"
+             "formula": "20"
             },
             "bonus": "",
             "visible": true

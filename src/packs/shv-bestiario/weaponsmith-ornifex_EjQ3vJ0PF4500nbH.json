@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Personagem de Dark Souls II encontrado em Shaded Woods.</em></p></blockquote><p>Weaponsmith Ornifex é uma das figuras que o jogador encontra em Shaded Woods. Pode ser aliado, mercador ou inimigo, conforme as escolhas do grupo. A ficha serve para quando a conversa acaba em luta.</p><p><strong>Recompensa:</strong> -</p><p class=\"shv-fonte\"><small>Original: Weaponsmith Ornifex · Jogo: DS2</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Personagem de Dark Souls II em Shaded Woods.</em></p></blockquote><p>Weaponsmith Ornifex é um personagem de Dark Souls II, encontrado em Shaded Woods. Em combate, ataca de perto, em sequências curtas e rápidas, esquiva com passos rápidos e usa dano radiante em boa parte dos golpes. Também vende itens a quem chega em paz. Recompensa: -. Gancho: Weaponsmith Ornifex pede ajuda com um problema que pode virar armadilha.</p><p><strong>Recompensa:</strong> -</p><p class=\"shv-fonte\"><small>Original: Weaponsmith Ornifex · Jogo: DS2</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -632,7 +632,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Pancada.</p>",
+     "value": "<p>Dois ataques, usando Golpe de Espadão ou Golpe de Dragão e Espadão em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -767,13 +767,13 @@
    "folder": null
   },
   {
-   "_id": "CcLvaIOaFViy7yXr",
-   "name": "Pancada",
+   "_id": "LKAXyLRglklKrqs7",
+   "name": "Golpe de Espadão",
    "type": "weapon",
-   "img": "icons/skills/melee/unarmed-punch-fist-white.webp",
+   "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>+5, 5 pés. Acerto: 7 (1d8+3) concussão + 3 (1d6) necrótico.</p>",
+     "value": "<p>+5, 5 pés. Acerto: 12 (2d8+3) cortante.</p>",
      "chat": ""
     },
     "source": {
@@ -861,10 +861,1200 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "KOkONoAI3ufneFG0": {
+     "qY5ygQIMiejz1Qtw": {
       "type": "attack",
       "name": "",
-      "_id": "KOkONoAI3ufneFG0",
+      "_id": "qY5ygQIMiejz1Qtw",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "5",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "",
+        "classification": ""
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 2,
+         "denomination": 8,
+         "bonus": "3",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "slashing"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "identifier": "golpe-de-espadao",
+    "mastery": "",
+    "ammunition": {
+     "type": ""
+    }
+   },
+   "effects": [],
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!EjQ3vJ0PF4500nbH.LKAXyLRglklKrqs7",
+   "folder": null
+  },
+  {
+   "_id": "fPMLMHm1xL9UXSFq",
+   "name": "Golpe de Dragão e Espadão",
+   "type": "weapon",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": {
+     "value": "<p>+5, 5 pés. Acerto: 12 (2d8+3) cortante.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "identified": true,
+    "unidentified": {
+     "description": ""
+    },
+    "container": null,
+    "quantity": 1,
+    "weight": {
+     "value": 0,
+     "units": "lb"
+    },
+    "price": {
+     "value": 0,
+     "denomination": "gp"
+    },
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "equipped": true,
+    "cover": null,
+    "crewed": false,
+    "range": {
+     "value": null,
+     "long": null,
+     "units": "ft",
+     "reach": null
+    },
+    "uses": {
+     "max": "",
+     "spent": 0,
+     "recovery": []
+    },
+    "damage": {
+     "base": {
+      "number": null,
+      "denomination": 0,
+      "types": [],
+      "custom": {
+       "enabled": false
+      },
+      "scaling": {
+       "number": 1
+      },
+      "bonus": ""
+     },
+     "versatile": {
+      "number": null,
+      "denomination": null,
+      "bonus": "",
+      "types": [],
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "scaling": {
+       "mode": "",
+       "number": null,
+       "formula": ""
+      }
+     }
+    },
+    "armor": {
+     "value": null
+    },
+    "hp": {
+     "value": null,
+     "max": null,
+     "dt": null,
+     "conditions": ""
+    },
+    "type": {
+     "value": "natural",
+     "baseItem": ""
+    },
+    "magicalBonus": null,
+    "properties": [],
+    "proficient": null,
+    "activities": {
+     "PvcRjj2Sozcrs8yE": {
+      "type": "attack",
+      "name": "",
+      "_id": "PvcRjj2Sozcrs8yE",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "5",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "",
+        "classification": ""
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 2,
+         "denomination": 8,
+         "bonus": "3",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "slashing"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "identifier": "golpe-de-dragao-e-espadao",
+    "mastery": "",
+    "ammunition": {
+     "type": ""
+    }
+   },
+   "effects": [],
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!EjQ3vJ0PF4500nbH.fPMLMHm1xL9UXSFq",
+   "folder": null
+  },
+  {
+   "_id": "MxCuWbE9ji0vZx7F",
+   "name": "Golpe de Aranha",
+   "type": "weapon",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": {
+     "value": "<p>+5, 5 pés. Acerto: 12 (2d8+3) perfurante.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "identified": true,
+    "unidentified": {
+     "description": ""
+    },
+    "container": null,
+    "quantity": 1,
+    "weight": {
+     "value": 0,
+     "units": "lb"
+    },
+    "price": {
+     "value": 0,
+     "denomination": "gp"
+    },
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "equipped": true,
+    "cover": null,
+    "crewed": false,
+    "range": {
+     "value": null,
+     "long": null,
+     "units": "ft",
+     "reach": null
+    },
+    "uses": {
+     "max": "",
+     "spent": 0,
+     "recovery": []
+    },
+    "damage": {
+     "base": {
+      "number": null,
+      "denomination": 0,
+      "types": [],
+      "custom": {
+       "enabled": false
+      },
+      "scaling": {
+       "number": 1
+      },
+      "bonus": ""
+     },
+     "versatile": {
+      "number": null,
+      "denomination": null,
+      "bonus": "",
+      "types": [],
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "scaling": {
+       "mode": "",
+       "number": null,
+       "formula": ""
+      }
+     }
+    },
+    "armor": {
+     "value": null
+    },
+    "hp": {
+     "value": null,
+     "max": null,
+     "dt": null,
+     "conditions": ""
+    },
+    "type": {
+     "value": "natural",
+     "baseItem": ""
+    },
+    "magicalBonus": null,
+    "properties": [],
+    "proficient": null,
+    "activities": {
+     "EX3zC0kfwzgTJHxR": {
+      "type": "attack",
+      "name": "",
+      "_id": "EX3zC0kfwzgTJHxR",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "5",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "",
+        "classification": ""
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 2,
+         "denomination": 8,
+         "bonus": "3",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "piercing"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "identifier": "golpe-de-aranha",
+    "mastery": "",
+    "ammunition": {
+     "type": ""
+    }
+   },
+   "effects": [],
+   "sort": 400000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!EjQ3vJ0PF4500nbH.MxCuWbE9ji0vZx7F",
+   "folder": null
+  },
+  {
+   "_id": "YmvY3qS5tSqfCT6x",
+   "name": "Golpe de Aranha e Seda",
+   "type": "weapon",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": {
+     "value": "<p>+5, 5 pés. Acerto: 12 (2d8+3) concussão.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "identified": true,
+    "unidentified": {
+     "description": ""
+    },
+    "container": null,
+    "quantity": 1,
+    "weight": {
+     "value": 0,
+     "units": "lb"
+    },
+    "price": {
+     "value": 0,
+     "denomination": "gp"
+    },
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "equipped": true,
+    "cover": null,
+    "crewed": false,
+    "range": {
+     "value": null,
+     "long": null,
+     "units": "ft",
+     "reach": null
+    },
+    "uses": {
+     "max": "",
+     "spent": 0,
+     "recovery": []
+    },
+    "damage": {
+     "base": {
+      "number": null,
+      "denomination": 0,
+      "types": [],
+      "custom": {
+       "enabled": false
+      },
+      "scaling": {
+       "number": 1
+      },
+      "bonus": ""
+     },
+     "versatile": {
+      "number": null,
+      "denomination": null,
+      "bonus": "",
+      "types": [],
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "scaling": {
+       "mode": "",
+       "number": null,
+       "formula": ""
+      }
+     }
+    },
+    "armor": {
+     "value": null
+    },
+    "hp": {
+     "value": null,
+     "max": null,
+     "dt": null,
+     "conditions": ""
+    },
+    "type": {
+     "value": "natural",
+     "baseItem": ""
+    },
+    "magicalBonus": null,
+    "properties": [],
+    "proficient": null,
+    "activities": {
+     "cAgGVCgGY2XRZ0Ti": {
+      "type": "attack",
+      "name": "",
+      "_id": "cAgGVCgGY2XRZ0Ti",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "5",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "",
+        "classification": ""
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 2,
+         "denomination": 8,
+         "bonus": "3",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "bludgeoning"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "identifier": "golpe-de-aranha-e-seda",
+    "mastery": "",
+    "ammunition": {
+     "type": ""
+    }
+   },
+   "effects": [],
+   "sort": 500000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!EjQ3vJ0PF4500nbH.YmvY3qS5tSqfCT6x",
+   "folder": null
+  },
+  {
+   "_id": "52JFbnd5ddRwrvqx",
+   "name": "Golpe de Faca",
+   "type": "weapon",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": {
+     "value": "<p>+5, 5 pés. Acerto: 12 (2d8+3) concussão.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "identified": true,
+    "unidentified": {
+     "description": ""
+    },
+    "container": null,
+    "quantity": 1,
+    "weight": {
+     "value": 0,
+     "units": "lb"
+    },
+    "price": {
+     "value": 0,
+     "denomination": "gp"
+    },
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "equipped": true,
+    "cover": null,
+    "crewed": false,
+    "range": {
+     "value": null,
+     "long": null,
+     "units": "ft",
+     "reach": null
+    },
+    "uses": {
+     "max": "",
+     "spent": 0,
+     "recovery": []
+    },
+    "damage": {
+     "base": {
+      "number": null,
+      "denomination": 0,
+      "types": [],
+      "custom": {
+       "enabled": false
+      },
+      "scaling": {
+       "number": 1
+      },
+      "bonus": ""
+     },
+     "versatile": {
+      "number": null,
+      "denomination": null,
+      "bonus": "",
+      "types": [],
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "scaling": {
+       "mode": "",
+       "number": null,
+       "formula": ""
+      }
+     }
+    },
+    "armor": {
+     "value": null
+    },
+    "hp": {
+     "value": null,
+     "max": null,
+     "dt": null,
+     "conditions": ""
+    },
+    "type": {
+     "value": "natural",
+     "baseItem": ""
+    },
+    "magicalBonus": null,
+    "properties": [],
+    "proficient": null,
+    "activities": {
+     "m15HqYHKh7lfM7dU": {
+      "type": "attack",
+      "name": "",
+      "_id": "m15HqYHKh7lfM7dU",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "5",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "",
+        "classification": ""
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 2,
+         "denomination": 8,
+         "bonus": "3",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "bludgeoning"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "identifier": "golpe-de-faca",
+    "mastery": "",
+    "ammunition": {
+     "type": ""
+    }
+   },
+   "effects": [],
+   "sort": 600000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!EjQ3vJ0PF4500nbH.52JFbnd5ddRwrvqx",
+   "folder": null
+  },
+  {
+   "_id": "7azyr8uQwHbg4CQz",
+   "name": "Martelada Sagrada",
+   "type": "weapon",
+   "img": "icons/magic/light/explosion-star-glow-yellow.webp",
+   "system": {
+    "description": {
+     "value": "<p>+5, 5 pés. Acerto: 7 (1d8+3) concussão + 3 (1d6) radiante.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "identified": true,
+    "unidentified": {
+     "description": ""
+    },
+    "container": null,
+    "quantity": 1,
+    "weight": {
+     "value": 0,
+     "units": "lb"
+    },
+    "price": {
+     "value": 0,
+     "denomination": "gp"
+    },
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "equipped": true,
+    "cover": null,
+    "crewed": false,
+    "range": {
+     "value": null,
+     "long": null,
+     "units": "ft",
+     "reach": null
+    },
+    "uses": {
+     "max": "",
+     "spent": 0,
+     "recovery": []
+    },
+    "damage": {
+     "base": {
+      "number": null,
+      "denomination": 0,
+      "types": [],
+      "custom": {
+       "enabled": false
+      },
+      "scaling": {
+       "number": 1
+      },
+      "bonus": ""
+     },
+     "versatile": {
+      "number": null,
+      "denomination": null,
+      "bonus": "",
+      "types": [],
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "scaling": {
+       "mode": "",
+       "number": null,
+       "formula": ""
+      }
+     }
+    },
+    "armor": {
+     "value": null
+    },
+    "hp": {
+     "value": null,
+     "max": null,
+     "dt": null,
+     "conditions": ""
+    },
+    "type": {
+     "value": "natural",
+     "baseItem": ""
+    },
+    "magicalBonus": null,
+    "properties": [],
+    "proficient": null,
+    "activities": {
+     "836L0ukD0TVAJXON": {
+      "type": "attack",
+      "name": "",
+      "_id": "836L0ukD0TVAJXON",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -967,7 +2157,7 @@
           "formula": ""
          },
          "types": [
-          "necrotic"
+          "radiant"
          ],
          "modifiers": [],
          "scaling": {
@@ -996,14 +2186,14 @@
       "behaviors": []
      }
     },
-    "identifier": "pancada",
+    "identifier": "martelada-sagrada",
     "mastery": "",
     "ammunition": {
      "type": ""
     }
    },
    "effects": [],
-   "sort": 200000,
+   "sort": 700000,
    "ownership": {
     "default": 0
    },
@@ -1019,17 +2209,17 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!EjQ3vJ0PF4500nbH.CcLvaIOaFViy7yXr",
+   "_key": "!actors.items!EjQ3vJ0PF4500nbH.7azyr8uQwHbg4CQz",
    "folder": null
   },
   {
-   "_id": "HSRKw41kHcgwd8Z4",
-   "name": "Onda Sombria",
-   "type": "feat",
-   "img": "icons/magic/death/skull-energy-light-purple.webp",
+   "_id": "l5e64Yodf6zaeguN",
+   "name": "Martelada",
+   "type": "weapon",
+   "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 13. Falha: 9 (2d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>+5, 5 pés. Acerto: 12 (2d8+3) concussão.</p>",
      "chat": ""
     },
     "source": {
@@ -1040,33 +2230,88 @@
      "license": "",
      "revision": 1
     },
+    "identified": true,
+    "unidentified": {
+     "description": ""
+    },
+    "container": null,
+    "quantity": 1,
+    "weight": {
+     "value": 0,
+     "units": "lb"
+    },
+    "price": {
+     "value": 0,
+     "denomination": "gp"
+    },
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "equipped": true,
+    "cover": null,
+    "crewed": false,
+    "range": {
+     "value": null,
+     "long": null,
+     "units": "ft",
+     "reach": null
+    },
     "uses": {
-     "max": "1",
-     "recovery": [
-      {
-       "period": "recharge",
-       "formula": "5",
-       "type": "recoverAll"
+     "max": "",
+     "spent": 0,
+     "recovery": []
+    },
+    "damage": {
+     "base": {
+      "number": null,
+      "denomination": 0,
+      "types": [],
+      "custom": {
+       "enabled": false
+      },
+      "scaling": {
+       "number": 1
+      },
+      "bonus": ""
+     },
+     "versatile": {
+      "number": null,
+      "denomination": null,
+      "bonus": "",
+      "types": [],
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "scaling": {
+       "mode": "",
+       "number": null,
+       "formula": ""
       }
-     ],
-     "spent": 0
+     }
+    },
+    "armor": {
+     "value": null
+    },
+    "hp": {
+     "value": null,
+     "max": null,
+     "dt": null,
+     "conditions": ""
     },
     "type": {
-     "value": "monster",
-     "subtype": ""
+     "value": "natural",
+     "baseItem": ""
     },
-    "prerequisites": {
-     "level": null,
-     "items": [],
-     "repeatable": false
-    },
+    "magicalBonus": null,
     "properties": [],
-    "requirements": "",
-    "identifier": "onda-sombria",
+    "proficient": null,
     "activities": {
-     "ftcIDzFe4BvJuQTK": {
-      "type": "save",
+     "MeoHvKetxNCsF4Ge": {
+      "type": "attack",
       "name": "",
+      "_id": "MeoHvKetxNCsF4Ge",
+      "sort": 100000,
       "activation": {
        "type": "action",
        "value": null,
@@ -1079,14 +2324,7 @@
         "max": ""
        },
        "spellSlot": true,
-       "targets": [
-        {
-         "type": "itemUses",
-         "value": "1",
-         "target": "",
-         "scaling": {}
-        }
-       ]
+       "targets": []
       },
       "description": {
        "chatFlavor": ""
@@ -1109,10 +2347,248 @@
        "template": {
         "contiguous": false,
         "units": "ft",
-        "type": "radius",
+        "type": "",
         "stationary": false,
-        "size": "10",
-        "count": "1",
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "5",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "",
+        "classification": ""
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 2,
+         "denomination": 8,
+         "bonus": "3",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "bludgeoning"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "identifier": "martelada",
+    "mastery": "",
+    "ammunition": {
+     "type": ""
+    }
+   },
+   "effects": [],
+   "sort": 800000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!EjQ3vJ0PF4500nbH.l5e64Yodf6zaeguN",
+   "folder": null
+  },
+  {
+   "_id": "GVedADmlYiGgaQvG",
+   "name": "Lança",
+   "type": "weapon",
+   "img": "icons/skills/melee/spear-tips-quintuple-orange.webp",
+   "system": {
+    "description": {
+     "value": "<p>+5, alcance 60/120 pés. Acerto: 12 (2d8+3) perfurante.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "identified": true,
+    "unidentified": {
+     "description": ""
+    },
+    "container": null,
+    "quantity": 1,
+    "weight": {
+     "value": 0,
+     "units": "lb"
+    },
+    "price": {
+     "value": 0,
+     "denomination": "gp"
+    },
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "equipped": true,
+    "cover": null,
+    "crewed": false,
+    "range": {
+     "value": 60,
+     "long": null,
+     "units": "ft",
+     "reach": null
+    },
+    "uses": {
+     "max": "",
+     "spent": 0,
+     "recovery": []
+    },
+    "damage": {
+     "base": {
+      "number": null,
+      "denomination": 0,
+      "types": [],
+      "custom": {
+       "enabled": false
+      },
+      "scaling": {
+       "number": 1
+      },
+      "bonus": ""
+     },
+     "versatile": {
+      "number": null,
+      "denomination": null,
+      "bonus": "",
+      "types": [],
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "scaling": {
+       "mode": "",
+       "number": null,
+       "formula": ""
+      }
+     }
+    },
+    "armor": {
+     "value": null
+    },
+    "hp": {
+     "value": null,
+     "max": null,
+     "dt": null,
+     "conditions": ""
+    },
+    "type": {
+     "value": "natural",
+     "baseItem": ""
+    },
+    "magicalBonus": null,
+    "properties": [],
+    "proficient": null,
+    "activities": {
+     "daI8VS24h3ozw2ri": {
+      "type": "attack",
+      "name": "",
+      "_id": "daI8VS24h3ozw2ri",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
         "width": "",
         "height": ""
        },
@@ -1130,44 +2606,34 @@
        "recovery": [],
        "max": ""
       },
-      "sort": 100000,
-      "img": null,
-      "save": {
-       "ability": [
-        "dex"
-       ],
-       "dc": {
-        "calculation": "",
-        "formula": "13"
+      "attack": {
+       "ability": "",
+       "bonus": "5",
+       "critical": {
+        "threshold": null
        },
-       "bonus": "",
-       "visible": true
-      },
-      "behaviors": [],
-      "flags": {},
-      "visibility": {
-       "identifier": "",
-       "level": {
-        "min": null,
-        "max": null
-       },
-       "requireAttunement": false,
-       "requireIdentification": false,
-       "requireMagic": false
+       "flat": true,
+       "type": {
+        "value": "ranged",
+        "classification": "weapon"
+       }
       },
       "damage": {
-       "onSave": "half",
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
        "parts": [
         {
          "number": 2,
          "denomination": 8,
-         "bonus": "",
+         "bonus": "3",
          "custom": {
           "enabled": false,
           "formula": ""
          },
          "types": [
-          "necrotic"
+          "piercing"
          ],
          "modifiers": [],
          "scaling": {
@@ -1178,14 +2644,32 @@
         }
        ]
       },
-      "_id": "ftcIDzFe4BvJuQTK"
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
      }
     },
-    "advancement": {},
-    "enchant": {}
+    "identifier": "lanca",
+    "mastery": "",
+    "ammunition": {
+     "type": ""
+    }
    },
    "effects": [],
-   "sort": 300000,
+   "sort": 900000,
    "ownership": {
     "default": 0
    },
@@ -1201,12 +2685,391 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!EjQ3vJ0PF4500nbH.HSRKw41kHcgwd8Z4",
+   "_key": "!actors.items!EjQ3vJ0PF4500nbH.GVedADmlYiGgaQvG",
+   "folder": null
+  },
+  {
+   "_id": "cb8y1nEW6R6vcpiB",
+   "name": "Lança II",
+   "type": "weapon",
+   "img": "icons/skills/melee/spear-tips-quintuple-orange.webp",
+   "system": {
+    "description": {
+     "value": "<p>+5, 5 pés. Acerto: 12 (2d8+3) perfurante.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "identified": true,
+    "unidentified": {
+     "description": ""
+    },
+    "container": null,
+    "quantity": 1,
+    "weight": {
+     "value": 0,
+     "units": "lb"
+    },
+    "price": {
+     "value": 0,
+     "denomination": "gp"
+    },
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "equipped": true,
+    "cover": null,
+    "crewed": false,
+    "range": {
+     "value": null,
+     "long": null,
+     "units": "ft",
+     "reach": null
+    },
+    "uses": {
+     "max": "",
+     "spent": 0,
+     "recovery": []
+    },
+    "damage": {
+     "base": {
+      "number": null,
+      "denomination": 0,
+      "types": [],
+      "custom": {
+       "enabled": false
+      },
+      "scaling": {
+       "number": 1
+      },
+      "bonus": ""
+     },
+     "versatile": {
+      "number": null,
+      "denomination": null,
+      "bonus": "",
+      "types": [],
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "scaling": {
+       "mode": "",
+       "number": null,
+       "formula": ""
+      }
+     }
+    },
+    "armor": {
+     "value": null
+    },
+    "hp": {
+     "value": null,
+     "max": null,
+     "dt": null,
+     "conditions": ""
+    },
+    "type": {
+     "value": "natural",
+     "baseItem": ""
+    },
+    "magicalBonus": null,
+    "properties": [],
+    "proficient": null,
+    "activities": {
+     "HG7BPzARLGl6NhXW": {
+      "type": "attack",
+      "name": "",
+      "_id": "HG7BPzARLGl6NhXW",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "5",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "",
+        "classification": ""
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 2,
+         "denomination": 8,
+         "bonus": "3",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "piercing"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "identifier": "lanca-ii",
+    "mastery": "",
+    "ammunition": {
+     "type": ""
+    }
+   },
+   "effects": [],
+   "sort": 1000000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!EjQ3vJ0PF4500nbH.cb8y1nEW6R6vcpiB",
+   "folder": null
+  },
+  {
+   "_id": "SNbSEcpMPiW4YUQV",
+   "name": "Passo Rápido",
+   "type": "feat",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": {
+     "value": "<p>Move até 15 pés sem provocar ataques de oportunidade.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [],
+    "requirements": "",
+    "identifier": "passo-rapido",
+    "activities": {
+     "2h8g1J1fTgXU3Hd1": {
+      "type": "utility",
+      "name": "",
+      "_id": "2h8g1J1fTgXU3Hd1",
+      "activation": {
+       "type": "bonus",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "sort": 100000,
+      "roll": {
+       "prompt": false,
+       "visible": false,
+       "name": "",
+       "formula": ""
+      },
+      "img": null,
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "behaviors": [],
+      "flags": {}
+     }
+    },
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 1100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!EjQ3vJ0PF4500nbH.SNbSEcpMPiW4YUQV",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "9xF0MQyXBnHo7gTt",
  "sort": 0,
  "ownership": {
   "default": 0

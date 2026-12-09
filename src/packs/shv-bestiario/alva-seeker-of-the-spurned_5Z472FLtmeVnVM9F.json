@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Personagem de Dark Souls III encontrado em Irithyll of the Boreal Valley.</em></p></blockquote><p>Alva, Seeker of the Spurned é uma das figuras que o jogador encontra em Irithyll of the Boreal Valley. Pode ser aliado, mercador ou inimigo, conforme as escolhas do grupo. A ficha serve para quando a conversa acaba em luta.</p><p><strong>Recompensa:</strong> Murakumo</p><p class=\"shv-fonte\"><small>Original: Alva, Seeker of the Spurned · Jogo: DS3</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Personagem de Dark Souls III em Irithyll of the Boreal Valley.</em></p></blockquote><p>Alva, Seeker of the Spurned é um personagem de Dark Souls III, encontrado em Irithyll of the Boreal Valley. Em combate, ataca de perto, em sequências curtas e rápidas e esquiva com passos rápidos. Às vezes aparece como invasor, caçando quem passa pela região. Recompensa: Murakumo. Gancho: Alva, Seeker of the Spurned pede ajuda com um problema que pode virar armadilha.</p><p><strong>Recompensa:</strong> Murakumo</p><p class=\"shv-fonte\"><small>Original: Alva, Seeker of the Spurned · Jogo: DS3</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -632,7 +632,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Investida.</p>",
+     "value": "<p>Dois ataques com Disparo.</p>",
      "chat": ""
     },
     "source": {
@@ -767,13 +767,13 @@
    "folder": null
   },
   {
-   "_id": "pQR6TR7S6pwiJfGO",
-   "name": "Investida",
+   "_id": "WGkZOkKbCJf2Mtmg",
+   "name": "Disparo",
    "type": "weapon",
-   "img": "icons/magic/movement/trail-streak-zigzag-yellow.webp",
+   "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>+7, 5 pés. Acerto: 13 (2d8+4) concussão + 3 (1d6) necrótico.</p>",
+     "value": "<p>+7, alcance 60/120 pés. Acerto: 13 (2d8+4) cortante.</p>",
      "chat": ""
     },
     "source": {
@@ -805,7 +805,7 @@
     "cover": null,
     "crewed": false,
     "range": {
-     "value": null,
+     "value": 60,
      "long": null,
      "units": "ft",
      "reach": null
@@ -861,13 +861,191 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "9hnm6N8jdGDaplZn": {
+     "6oGfbS9QI4cSULBd": {
       "type": "attack",
       "name": "",
-      "_id": "9hnm6N8jdGDaplZn",
+      "_id": "6oGfbS9QI4cSULBd",
       "sort": 100000,
       "activation": {
        "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "7",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "ranged",
+        "classification": "weapon"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 2,
+         "denomination": 8,
+         "bonus": "4",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "slashing"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "identifier": "disparo",
+    "mastery": "",
+    "ammunition": {
+     "type": ""
+    }
+   },
+   "effects": [],
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!5Z472FLtmeVnVM9F.WGkZOkKbCJf2Mtmg",
+   "folder": null
+  },
+  {
+   "_id": "4oYDnSC5SYmSsfOJ",
+   "name": "Passo Rápido",
+   "type": "feat",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": {
+     "value": "<p>Move até 15 pés sem provocar ataques de oportunidade.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [],
+    "requirements": "",
+    "identifier": "passo-rapido",
+    "activities": {
+     "j5GCI8V8EK5H87sL": {
+      "type": "utility",
+      "name": "",
+      "_id": "j5GCI8V8EK5H87sL",
+      "activation": {
+       "type": "bonus",
        "value": null,
        "override": false,
        "condition": ""
@@ -922,66 +1100,14 @@
        "recovery": [],
        "max": ""
       },
-      "attack": {
-       "ability": "",
-       "bonus": "7",
-       "critical": {
-        "threshold": null
-       },
-       "flat": true,
-       "type": {
-        "value": "",
-        "classification": ""
-       }
-      },
-      "damage": {
-       "critical": {
-        "bonus": ""
-       },
-       "includeBase": false,
-       "parts": [
-        {
-         "number": 2,
-         "denomination": 8,
-         "bonus": "4",
-         "custom": {
-          "enabled": false,
-          "formula": ""
-         },
-         "types": [
-          "bludgeoning"
-         ],
-         "modifiers": [],
-         "scaling": {
-          "number": 1,
-          "mode": "",
-          "formula": ""
-         }
-        },
-        {
-         "number": 1,
-         "denomination": 6,
-         "bonus": "",
-         "custom": {
-          "enabled": false,
-          "formula": ""
-         },
-         "types": [
-          "necrotic"
-         ],
-         "modifiers": [],
-         "scaling": {
-          "number": 1,
-          "mode": "",
-          "formula": ""
-         }
-        }
-       ]
+      "sort": 100000,
+      "roll": {
+       "prompt": false,
+       "visible": false,
+       "name": "",
+       "formula": ""
       },
       "img": null,
-      "appliedEffects": [
-       "4awBYMh85YMXFJDS"
-      ],
       "visibility": {
        "identifier": "",
        "level": {
@@ -991,194 +1117,9 @@
        "requireAttunement": false,
        "requireIdentification": false,
        "requireMagic": false
-      },
-      "flags": {},
-      "behaviors": []
-     }
-    },
-    "identifier": "investida",
-    "mastery": "",
-    "ammunition": {
-     "type": ""
-    }
-   },
-   "effects": [],
-   "sort": 200000,
-   "ownership": {
-    "default": 0
-   },
-   "flags": {},
-   "_stats": {
-    "duplicateSource": null,
-    "coreVersion": "14.369",
-    "systemId": "dnd5e",
-    "systemVersion": "6.1.2",
-    "createdTime": 1796083200000,
-    "modifiedTime": 1796083200000,
-    "lastModifiedBy": "shvbuilder000000",
-    "exportSource": null,
-    "compendiumSource": null
-   },
-   "_key": "!actors.items!5Z472FLtmeVnVM9F.pQR6TR7S6pwiJfGO",
-   "folder": null
-  },
-  {
-   "_id": "0nnJJi2G4ntcqIpq",
-   "name": "Onda Sombria",
-   "type": "feat",
-   "img": "icons/magic/death/skull-energy-light-purple.webp",
-   "system": {
-    "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 15. Falha: 18 (4d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
-     "chat": ""
-    },
-    "source": {
-     "custom": "",
-     "rules": "2024",
-     "book": "Souls Hollow Verse",
-     "page": "",
-     "license": "",
-     "revision": 1
-    },
-    "uses": {
-     "max": "1",
-     "recovery": [
-      {
-       "period": "recharge",
-       "formula": "5",
-       "type": "recoverAll"
-      }
-     ],
-     "spent": 0
-    },
-    "type": {
-     "value": "monster",
-     "subtype": ""
-    },
-    "prerequisites": {
-     "level": null,
-     "items": [],
-     "repeatable": false
-    },
-    "properties": [],
-    "requirements": "",
-    "identifier": "onda-sombria",
-    "activities": {
-     "ZtFHyL6fmUegVx51": {
-      "type": "save",
-      "name": "",
-      "activation": {
-       "type": "action",
-       "value": null,
-       "override": false,
-       "condition": ""
-      },
-      "consumption": {
-       "scaling": {
-        "allowed": false,
-        "max": ""
-       },
-       "spellSlot": true,
-       "targets": [
-        {
-         "type": "itemUses",
-         "value": "1",
-         "target": "",
-         "scaling": {}
-        }
-       ]
-      },
-      "description": {
-       "chatFlavor": ""
-      },
-      "duration": {
-       "units": "inst",
-       "concentration": false,
-       "override": false,
-       "value": "",
-       "special": ""
-      },
-      "effects": [],
-      "range": {
-       "override": false,
-       "units": "self",
-       "special": "",
-       "value": ""
-      },
-      "target": {
-       "template": {
-        "contiguous": false,
-        "units": "ft",
-        "type": "radius",
-        "stationary": false,
-        "size": "10",
-        "count": "1",
-        "width": "",
-        "height": ""
-       },
-       "affects": {
-        "choice": false,
-        "count": "",
-        "type": "",
-        "special": ""
-       },
-       "override": false,
-       "prompt": true
-      },
-      "uses": {
-       "spent": 0,
-       "recovery": [],
-       "max": ""
-      },
-      "sort": 100000,
-      "img": null,
-      "save": {
-       "ability": [
-        "dex"
-       ],
-       "dc": {
-        "calculation": "",
-        "formula": "15"
-       },
-       "bonus": "",
-       "visible": true
       },
       "behaviors": [],
-      "flags": {},
-      "visibility": {
-       "identifier": "",
-       "level": {
-        "min": null,
-        "max": null
-       },
-       "requireAttunement": false,
-       "requireIdentification": false,
-       "requireMagic": false
-      },
-      "damage": {
-       "onSave": "half",
-       "parts": [
-        {
-         "number": 4,
-         "denomination": 8,
-         "bonus": "",
-         "custom": {
-          "enabled": false,
-          "formula": ""
-         },
-         "types": [
-          "necrotic"
-         ],
-         "modifiers": [],
-         "scaling": {
-          "number": 1,
-          "mode": "",
-          "formula": ""
-         }
-        }
-       ]
-      },
-      "_id": "ZtFHyL6fmUegVx51"
+      "flags": {}
      }
     },
     "advancement": {},
@@ -1201,12 +1142,12 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!5Z472FLtmeVnVM9F.0nnJJi2G4ntcqIpq",
+   "_key": "!actors.items!5Z472FLtmeVnVM9F.4oYDnSC5SYmSsfOJ",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "9xF0MQyXBnHo7gTt",
  "sort": 0,
  "ownership": {
   "default": 0

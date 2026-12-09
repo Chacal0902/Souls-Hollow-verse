@@ -485,7 +485,7 @@
     "special": "",
     "ranges": {}
    },
-   "spellcasting": "str",
+   "spellcasting": "int",
    "exhaustion": 0,
    "concentration": {
     "ability": "",
@@ -526,7 +526,7 @@
     }
    },
    "spell": {
-    "level": 0
+    "level": 6
    },
    "loyalty": {
     "value": null
@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Personagem de Dark Souls encontrado em Undead Parish Anor Londo Lost Izalith.</em></p></blockquote><p>Solaire of Astora é uma das figuras que o jogador encontra em Undead Parish Anor Londo Lost Izalith. Pode ser aliado, mercador ou inimigo, conforme as escolhas do grupo. A ficha serve para quando a conversa acaba em luta.</p><p><strong>Recompensa:</strong> 1,500 Souls 2 Humanity Sunlight Straight Sword Sunlight Talisman Sunlight Shield Iron and Sun Set</p><p class=\"shv-fonte\"><small>Original: Solaire of Astora · Jogo: DS1</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Personagem de Dark Souls em Undead Parish Anor Londo Lost Izalith.</em></p></blockquote><p>Solaire of Astora é um personagem de Dark Souls, encontrado em Undead Parish Anor Londo Lost Izalith. Em combate, luta como conjurador, mantendo distância e trocando de feitiço conforme o alvo. Tem uma história própria que avança conforme as escolhas do grupo. Pode ser chamado como aliado contra um chefe próximo. Está ligado a um pacto e recebe quem quiser jurar lealdade. Recompensa: 1,500 Souls 2 Humanity Sunlight Straight Sword Sunlight Talisman Sunlight Shield Iron and Sun Set. Gancho: Solaire of Astora sabe de um atalho e cobra caro pela informação.</p><p><strong>Recompensa:</strong> 1,500 Souls 2 Humanity Sunlight Straight Sword Sunlight Talisman Sunlight Shield Iron and Sun Set</p><p class=\"shv-fonte\"><small>Original: Solaire of Astora · Jogo: DS1</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -632,7 +632,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Pancada.</p>",
+     "value": "<p>Dois ataques, usando Pancada ou Disparo em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -773,7 +773,7 @@
    "img": "icons/skills/melee/unarmed-punch-fist-white.webp",
    "system": {
     "description": {
-     "value": "<p>+6, 5 pés. Acerto: 16 (3d8+3) concussão + 3 (1d6) necrótico. Acúmulo de Loucura (1).</p>",
+     "value": "<p>+6, 5 pés. Acerto: 21 (4d8+3) concussão.</p>",
      "chat": ""
     },
     "source": {
@@ -941,7 +941,7 @@
        "includeBase": false,
        "parts": [
         {
-         "number": 3,
+         "number": 4,
          "denomination": 8,
          "bonus": "3",
          "custom": {
@@ -950,24 +950,6 @@
          },
          "types": [
           "bludgeoning"
-         ],
-         "modifiers": [],
-         "scaling": {
-          "number": 1,
-          "mode": "",
-          "formula": ""
-         }
-        },
-        {
-         "number": 1,
-         "denomination": 6,
-         "bonus": "",
-         "custom": {
-          "enabled": false,
-          "formula": ""
-         },
-         "types": [
-          "necrotic"
          ],
          "modifiers": [],
          "scaling": {
@@ -992,14 +974,7 @@
        "requireIdentification": false,
        "requireMagic": false
       },
-      "flags": {
-       "souls-hollow-verse": {
-        "acumulo": {
-         "tipo": "loucura",
-         "valor": 1
-        }
-       }
-      },
+      "flags": {},
       "behaviors": []
      }
     },
@@ -1030,13 +1005,13 @@
    "folder": null
   },
   {
-   "_id": "aa6zQW6yqDLP1sCV",
-   "name": "Onda Sombria",
-   "type": "feat",
-   "img": "icons/magic/death/skull-energy-light-purple.webp",
+   "_id": "LT0GJsD501uu9EJi",
+   "name": "Disparo",
+   "type": "weapon",
+   "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 15. Falha: 18 (4d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>+6, alcance 80/160 pés. Acerto: 16 (3d8+3) perfurante.</p>",
      "chat": ""
     },
     "source": {
@@ -1047,33 +1022,88 @@
      "license": "",
      "revision": 1
     },
+    "identified": true,
+    "unidentified": {
+     "description": ""
+    },
+    "container": null,
+    "quantity": 1,
+    "weight": {
+     "value": 0,
+     "units": "lb"
+    },
+    "price": {
+     "value": 0,
+     "denomination": "gp"
+    },
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "equipped": true,
+    "cover": null,
+    "crewed": false,
+    "range": {
+     "value": 80,
+     "long": null,
+     "units": "ft",
+     "reach": null
+    },
     "uses": {
-     "max": "1",
-     "recovery": [
-      {
-       "period": "recharge",
-       "formula": "5",
-       "type": "recoverAll"
+     "max": "",
+     "spent": 0,
+     "recovery": []
+    },
+    "damage": {
+     "base": {
+      "number": null,
+      "denomination": 0,
+      "types": [],
+      "custom": {
+       "enabled": false
+      },
+      "scaling": {
+       "number": 1
+      },
+      "bonus": ""
+     },
+     "versatile": {
+      "number": null,
+      "denomination": null,
+      "bonus": "",
+      "types": [],
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "scaling": {
+       "mode": "",
+       "number": null,
+       "formula": ""
       }
-     ],
-     "spent": 0
+     }
+    },
+    "armor": {
+     "value": null
+    },
+    "hp": {
+     "value": null,
+     "max": null,
+     "dt": null,
+     "conditions": ""
     },
     "type": {
-     "value": "monster",
-     "subtype": ""
+     "value": "natural",
+     "baseItem": ""
     },
-    "prerequisites": {
-     "level": null,
-     "items": [],
-     "repeatable": false
-    },
+    "magicalBonus": null,
     "properties": [],
-    "requirements": "",
-    "identifier": "onda-sombria",
+    "proficient": null,
     "activities": {
-     "T8lXKFkQzSWq1gJI": {
-      "type": "save",
+     "uyfDOD5HilnjxqhR": {
+      "type": "attack",
       "name": "",
+      "_id": "uyfDOD5HilnjxqhR",
+      "sort": 100000,
       "activation": {
        "type": "action",
        "value": null,
@@ -1086,14 +1116,7 @@
         "max": ""
        },
        "spellSlot": true,
-       "targets": [
-        {
-         "type": "itemUses",
-         "value": "1",
-         "target": "",
-         "scaling": {}
-        }
-       ]
+       "targets": []
       },
       "description": {
        "chatFlavor": ""
@@ -1116,10 +1139,10 @@
        "template": {
         "contiguous": false,
         "units": "ft",
-        "type": "radius",
+        "type": "",
         "stationary": false,
-        "size": "10",
-        "count": "1",
+        "size": "",
+        "count": "",
         "width": "",
         "height": ""
        },
@@ -1137,44 +1160,34 @@
        "recovery": [],
        "max": ""
       },
-      "sort": 100000,
-      "img": null,
-      "save": {
-       "ability": [
-        "dex"
-       ],
-       "dc": {
-        "calculation": "",
-        "formula": "15"
+      "attack": {
+       "ability": "",
+       "bonus": "6",
+       "critical": {
+        "threshold": null
        },
-       "bonus": "",
-       "visible": true
-      },
-      "behaviors": [],
-      "flags": {},
-      "visibility": {
-       "identifier": "",
-       "level": {
-        "min": null,
-        "max": null
-       },
-       "requireAttunement": false,
-       "requireIdentification": false,
-       "requireMagic": false
+       "flat": true,
+       "type": {
+        "value": "ranged",
+        "classification": "weapon"
+       }
       },
       "damage": {
-       "onSave": "half",
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
        "parts": [
         {
-         "number": 4,
+         "number": 3,
          "denomination": 8,
-         "bonus": "",
+         "bonus": "3",
          "custom": {
           "enabled": false,
           "formula": ""
          },
          "types": [
-          "necrotic"
+          "piercing"
          ],
          "modifiers": [],
          "scaling": {
@@ -1185,11 +1198,29 @@
         }
        ]
       },
-      "_id": "T8lXKFkQzSWq1gJI"
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
      }
     },
-    "advancement": {},
-    "enchant": {}
+    "identifier": "disparo",
+    "mastery": "",
+    "ammunition": {
+     "type": ""
+    }
    },
    "effects": [],
    "sort": 300000,
@@ -1208,12 +1239,991 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!keE3TCam73YFgNvh.aa6zQW6yqDLP1sCV",
+   "_key": "!actors.items!keE3TCam73YFgNvh.LT0GJsD501uu9EJi",
+   "folder": null
+  },
+  {
+   "_id": "9o9NaRuBmTsEUMIV",
+   "name": "Lança de Raio",
+   "type": "spell",
+   "img": "icons/magic/lightning/strike-arrow-spear-red.webp",
+   "system": {
+    "description": {
+     "value": "<p>Uma lança de raio da luz solar.</p><p>Ataque mágico à distância: 4d8 de relâmpago; criaturas com armadura de metal: +1d8.</p><p><strong><em>Usando um Espaço de Magia de Nível Superior.</em></strong> +1d8 por nível acima do 2º.</p><p><strong>Tradição:</strong> Milagre (Sol). <strong>Listas:</strong> Clérigo, Paladino.</p><p class=\"shv-fonte\"><small>Original: Lightning Spear · Jogo: DS</small></p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "activation": {
+     "type": "action",
+     "value": null,
+     "condition": ""
+    },
+    "duration": {
+     "value": "",
+     "units": "inst",
+     "special": ""
+    },
+    "target": {
+     "affects": {
+      "choice": false,
+      "count": "1",
+      "type": "creature",
+      "special": ""
+     },
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     }
+    },
+    "range": {
+     "value": "120",
+     "units": "ft",
+     "special": ""
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "level": 2,
+    "school": "evo",
+    "properties": [
+     "vocal",
+     "somatic",
+     "material"
+    ],
+    "materials": {
+     "value": "talismã",
+     "consumed": false,
+     "cost": 0,
+     "supply": 0
+    },
+    "method": "atwill",
+    "prepared": 1,
+    "identifier": "lanca-de-raio",
+    "activities": {
+     "Tcc30O4FffWqr9XA": {
+      "type": "attack",
+      "name": "Lança de Raio",
+      "_id": "Tcc30O4FffWqr9XA",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "",
+       "critical": {
+        "threshold": null
+       },
+       "flat": false,
+       "type": {
+        "value": "ranged",
+        "classification": "spell"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 4,
+         "denomination": 8,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "lightning"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "whole",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     },
+     "nhEynxdZY1sShaKO": {
+      "type": "damage",
+      "name": "Armadura de metal (+1d8)",
+      "_id": "nhEynxdZY1sShaKO",
+      "sort": 200000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "damage": {
+       "critical": {
+        "allow": false,
+        "bonus": ""
+       },
+       "parts": [
+        {
+         "number": 1,
+         "denomination": 8,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "lightning"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "behaviors": [],
+      "flags": {}
+     }
+    },
+    "sourceClass": ""
+   },
+   "effects": [],
+   "sort": 400000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "souls-hollow-verse": {
+     "dbId": "ds-mag-lanca-raio",
+     "classes": [
+      "cleric",
+      "paladin"
+     ],
+     "tradicao": "Milagre (Sol)"
+    }
+   },
+   "_key": "!actors.items!keE3TCam73YFgNvh.9o9NaRuBmTsEUMIV",
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "folder": null
+  },
+  {
+   "_id": "ygyULqDjaTW6SuUs",
+   "name": "Poison Mist",
+   "type": "spell",
+   "img": "icons/magic/fire/projectile-fireball-smoke-orange.webp",
+   "system": {
+    "description": {
+     "value": "<p>Piromancia de Dark Souls.</p><p>Um projétil mágico: ataque mágico à distância, 3d10 de dano fogo.</p><p><strong><em>Usando um Espaço de Magia de Nível Superior.</em></strong> +1 dado por nível acima do 2º.</p><p><strong>Tradição:</strong> Piromancia (Dark Souls). <strong>Listas:</strong> Feiticeiro, Druida, Bruxo.</p><p class=\"shv-fonte\"><small>Original: Poison Mist · Jogo: DS1</small></p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "activation": {
+     "type": "action",
+     "value": null,
+     "condition": ""
+    },
+    "duration": {
+     "value": "",
+     "units": "inst",
+     "special": ""
+    },
+    "target": {
+     "affects": {
+      "choice": false,
+      "count": "1",
+      "type": "creature",
+      "special": ""
+     },
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     }
+    },
+    "range": {
+     "value": "120",
+     "units": "ft",
+     "special": ""
+    },
+    "uses": {
+     "max": "2",
+     "spent": 0,
+     "recovery": [
+      {
+       "period": "day",
+       "type": "recoverAll"
+      }
+     ]
+    },
+    "level": 2,
+    "school": "evo",
+    "properties": [
+     "vocal",
+     "somatic",
+     "material"
+    ],
+    "materials": {
+     "value": "catalisador",
+     "consumed": false,
+     "cost": 0,
+     "supply": 0
+    },
+    "method": "innate",
+    "prepared": 1,
+    "identifier": "poison-mist",
+    "activities": {
+     "3fia3rvmbXWh6WUW": {
+      "type": "attack",
+      "name": "Poison Mist",
+      "_id": "3fia3rvmbXWh6WUW",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "",
+       "critical": {
+        "threshold": null
+       },
+       "flat": false,
+       "type": {
+        "value": "ranged",
+        "classification": "spell"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 3,
+         "denomination": 10,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "fire"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "whole",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "sourceClass": ""
+   },
+   "effects": [],
+   "sort": 500000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "souls-hollow-verse": {
+     "dbId": "ds-mag-poison-mist",
+     "classes": [
+      "sorcerer",
+      "druid",
+      "warlock"
+     ],
+     "tradicao": "Piromancia (Dark Souls)"
+    }
+   },
+   "_key": "!actors.items!keE3TCam73YFgNvh.ygyULqDjaTW6SuUs",
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "folder": null
+  },
+  {
+   "_id": "k4r9O9ZtMV7qgHgk",
+   "name": "White Dragon Breath",
+   "type": "spell",
+   "img": "icons/magic/light/projectiles-salvo-blue.webp",
+   "system": {
+    "description": {
+     "value": "<p>Feitiçaria de Dark Souls.</p><p>Um projétil mágico: ataque mágico à distância, 3d10 de dano força.</p><p><strong><em>Usando um Espaço de Magia de Nível Superior.</em></strong> +1 dado por nível acima do 2º.</p><p><strong>Tradição:</strong> Feitiçaria (Dark Souls). <strong>Listas:</strong> Mago, Feiticeiro.</p><p class=\"shv-fonte\"><small>Original: White Dragon Breath · Jogo: DS1</small></p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "activation": {
+     "type": "action",
+     "value": null,
+     "condition": ""
+    },
+    "duration": {
+     "value": "",
+     "units": "inst",
+     "special": ""
+    },
+    "target": {
+     "affects": {
+      "choice": false,
+      "count": "1",
+      "type": "creature",
+      "special": ""
+     },
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     }
+    },
+    "range": {
+     "value": "120",
+     "units": "ft",
+     "special": ""
+    },
+    "uses": {
+     "max": "2",
+     "spent": 0,
+     "recovery": [
+      {
+       "period": "day",
+       "type": "recoverAll"
+      }
+     ]
+    },
+    "level": 2,
+    "school": "evo",
+    "properties": [
+     "vocal",
+     "somatic",
+     "material"
+    ],
+    "materials": {
+     "value": "catalisador",
+     "consumed": false,
+     "cost": 0,
+     "supply": 0
+    },
+    "method": "innate",
+    "prepared": 1,
+    "identifier": "white-dragon-breath",
+    "activities": {
+     "dfH3inW7oo70csJP": {
+      "type": "attack",
+      "name": "White Dragon Breath",
+      "_id": "dfH3inW7oo70csJP",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "",
+       "critical": {
+        "threshold": null
+       },
+       "flat": false,
+       "type": {
+        "value": "ranged",
+        "classification": "spell"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 3,
+         "denomination": 10,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "force"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "whole",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "sourceClass": ""
+   },
+   "effects": [],
+   "sort": 600000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "souls-hollow-verse": {
+     "dbId": "ds-mag-white-dragon-breath",
+     "classes": [
+      "wizard",
+      "sorcerer"
+     ],
+     "tradicao": "Feitiçaria (Dark Souls)"
+    }
+   },
+   "_key": "!actors.items!keE3TCam73YFgNvh.k4r9O9ZtMV7qgHgk",
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "folder": null
+  },
+  {
+   "_id": "qt7rVMLdMwXNGzo7",
+   "name": "Grande Cura",
+   "type": "spell",
+   "img": "icons/magic/life/cross-explosion-burst-green.webp",
+   "system": {
+    "description": {
+     "value": "<p>Uma luz dourada que cura grupos.</p><p>Até seis criaturas recuperam 3d8 + mod. PV.</p><p><strong><em>Usando um Espaço de Magia de Nível Superior.</em></strong> +1d8 por nível acima do 5º.</p><p><strong>Tradição:</strong> Milagre. <strong>Listas:</strong> Clérigo, Paladino, Druida.</p><p class=\"shv-fonte\"><small>Original: Great Heal · Jogo: DS</small></p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "activation": {
+     "type": "action",
+     "value": null,
+     "condition": ""
+    },
+    "duration": {
+     "value": "",
+     "units": "inst",
+     "special": ""
+    },
+    "target": {
+     "affects": {
+      "choice": false,
+      "count": "6",
+      "type": "creature",
+      "special": ""
+     },
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     }
+    },
+    "range": {
+     "value": "30",
+     "units": "ft",
+     "special": ""
+    },
+    "uses": {
+     "max": "1",
+     "spent": 0,
+     "recovery": [
+      {
+       "period": "day",
+       "type": "recoverAll"
+      }
+     ]
+    },
+    "level": 5,
+    "school": "evo",
+    "properties": [
+     "vocal",
+     "somatic",
+     "material"
+    ],
+    "materials": {
+     "value": "talismã",
+     "consumed": false,
+     "cost": 0,
+     "supply": 0
+    },
+    "method": "innate",
+    "prepared": 1,
+    "identifier": "grande-cura",
+    "activities": {
+     "QHYXlDEqgZJjmvHK": {
+      "type": "heal",
+      "_id": "QHYXlDEqgZJjmvHK",
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "sort": 100000,
+      "healing": {
+       "number": 3,
+       "denomination": 8,
+       "bonus": "@mod",
+       "custom": {
+        "enabled": false,
+        "formula": ""
+       },
+       "types": [
+        "healing"
+       ],
+       "modifiers": [],
+       "scaling": {
+        "number": 1,
+        "mode": "whole",
+        "formula": ""
+       }
+      },
+      "name": "Grande Cura",
+      "img": null,
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "behaviors": [],
+      "flags": {}
+     }
+    },
+    "sourceClass": ""
+   },
+   "effects": [],
+   "sort": 700000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "souls-hollow-verse": {
+     "dbId": "ds-mag-cura-grande",
+     "classes": [
+      "cleric",
+      "paladin",
+      "druid"
+     ],
+     "tradicao": "Milagre"
+    }
+   },
+   "_key": "!actors.items!keE3TCam73YFgNvh.qt7rVMLdMwXNGzo7",
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
    "folder": null
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "9xF0MQyXBnHo7gTt",
  "sort": 0,
  "ownership": {
   "default": 0

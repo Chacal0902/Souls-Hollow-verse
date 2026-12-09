@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls II em Earthen Peak Drangleic Castle.</em></p></blockquote><p>Masked Manikin costuma aparecer em Earthen Peak Drangleic Castle. Pontos fracos conhecidos: força.</p><p><strong>Recompensa:</strong> Manikin Set (No Manikin Mask ) Manikin Claws Manikin Knife Manikin Shield Poison Throwing Knife (x3) NG: 160 Souls,NG+ 320 Souls, NG+7: 640 Souls</p><p class=\"shv-fonte\"><small>Original: Masked Manikin · Jogo: DS2</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls II em Earthen Peak Drangleic Castle.</em></p></blockquote><p>Masked Manikin é uma monstruosidade de Dark Souls II, encontrada em Earthen Peak Drangleic Castle. Em combate, pressiona sem pausa, sem dar tempo para curas, esquiva com passos rápidos, usa dano veneno em boa parte dos golpes e acumula veneno nas vítimas. É vulnerável a força e resiste a veneno. Gosta de emboscar quem passa distraído. Recompensa: Manikin Set (No Manikin Mask ) Manikin Claws Manikin Knife Manikin Shield Poison Throwing Knife (x3) NG: 160 Souls,NG+ 3. Gancho: alguém da região paga para saber o que Masked Manikin protege em Earthen Peak Drangleic Castle.</p><p><strong>Recompensa:</strong> Manikin Set (No Manikin Mask ) Manikin Claws Manikin Knife Manikin Shield Poison Throwing Knife (x3) NG: 160 Souls,NG+ 320 Souls, NG+7: 640 Souls</p><p class=\"shv-fonte\"><small>Original: Masked Manikin · Jogo: DS2</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -628,13 +628,74 @@
  },
  "items": [
   {
-   "_id": "3Q2pV6l9uVe3rcVu",
-   "name": "Corte",
-   "type": "weapon",
-   "img": "icons/skills/melee/weapons-crossed-swords-white-blue.webp",
+   "_id": "BqwIjICRhpMHK3zc",
+   "name": "Emboscador",
+   "type": "feat",
+   "img": "icons/svg/aura.svg",
    "system": {
     "description": {
-     "value": "<p>+6, 5 pés. Acerto: 8 (1d8+4) cortante + 3 (1d6) necrótico. Acúmulo de Veneno (1).</p>",
+     "value": "<p>Tem vantagem em testes de Destreza (Furtividade). Na primeira rodada de combate, tem vantagem nas jogadas de ataque contra criaturas que ainda não agiram.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [
+     "trait"
+    ],
+    "requirements": "",
+    "identifier": "emboscador",
+    "activities": {},
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!MkjCidNLIW1cqenN.BqwIjICRhpMHK3zc",
+   "folder": null
+  },
+  {
+   "_id": "dbRKQG4LzsQycuxH",
+   "name": "Faca",
+   "type": "weapon",
+   "img": "icons/creatures/abilities/stinger-poison-green.webp",
+   "system": {
+    "description": {
+     "value": "<p>+6, 5 pés. Acerto: 8 (1d8+4) cortante + 3 (1d6) veneno. Acúmulo de Veneno (1).</p>",
      "chat": ""
     },
     "source": {
@@ -722,10 +783,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "gD1INRs74eWj77f3": {
+     "30jBUu20GCxBoVIJ": {
       "type": "attack",
       "name": "",
-      "_id": "gD1INRs74eWj77f3",
+      "_id": "30jBUu20GCxBoVIJ",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -828,7 +889,7 @@
           "formula": ""
          },
          "types": [
-          "necrotic"
+          "poison"
          ],
          "modifiers": [],
          "scaling": {
@@ -864,14 +925,14 @@
       "behaviors": []
      }
     },
-    "identifier": "corte",
+    "identifier": "faca",
     "mastery": "",
     "ammunition": {
      "type": ""
     }
    },
    "effects": [],
-   "sort": 100000,
+   "sort": 200000,
    "ownership": {
     "default": 0
    },
@@ -887,12 +948,416 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!MkjCidNLIW1cqenN.3Q2pV6l9uVe3rcVu",
+   "_key": "!actors.items!MkjCidNLIW1cqenN.dbRKQG4LzsQycuxH",
+   "folder": null
+  },
+  {
+   "_id": "PIB2CyqkMIiyMLHf",
+   "name": "Disparo",
+   "type": "weapon",
+   "img": "icons/creatures/abilities/stinger-poison-green.webp",
+   "system": {
+    "description": {
+     "value": "<p>+6, alcance 80/160 pés. Acerto: 8 (1d8+4) perfurante + 3 (1d6) veneno. Acúmulo de Veneno (1).</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "identified": true,
+    "unidentified": {
+     "description": ""
+    },
+    "container": null,
+    "quantity": 1,
+    "weight": {
+     "value": 0,
+     "units": "lb"
+    },
+    "price": {
+     "value": 0,
+     "denomination": "gp"
+    },
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "equipped": true,
+    "cover": null,
+    "crewed": false,
+    "range": {
+     "value": 80,
+     "long": null,
+     "units": "ft",
+     "reach": null
+    },
+    "uses": {
+     "max": "",
+     "spent": 0,
+     "recovery": []
+    },
+    "damage": {
+     "base": {
+      "number": null,
+      "denomination": 0,
+      "types": [],
+      "custom": {
+       "enabled": false
+      },
+      "scaling": {
+       "number": 1
+      },
+      "bonus": ""
+     },
+     "versatile": {
+      "number": null,
+      "denomination": null,
+      "bonus": "",
+      "types": [],
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "scaling": {
+       "mode": "",
+       "number": null,
+       "formula": ""
+      }
+     }
+    },
+    "armor": {
+     "value": null
+    },
+    "hp": {
+     "value": null,
+     "max": null,
+     "dt": null,
+     "conditions": ""
+    },
+    "type": {
+     "value": "natural",
+     "baseItem": ""
+    },
+    "magicalBonus": null,
+    "properties": [],
+    "proficient": null,
+    "activities": {
+     "DOGaL8b4taSIlQy6": {
+      "type": "attack",
+      "name": "",
+      "_id": "DOGaL8b4taSIlQy6",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "6",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "ranged",
+        "classification": "weapon"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 1,
+         "denomination": 8,
+         "bonus": "4",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "piercing"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        },
+        {
+         "number": 1,
+         "denomination": 6,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "poison"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {
+       "souls-hollow-verse": {
+        "acumulo": {
+         "tipo": "veneno",
+         "valor": 1
+        }
+       }
+      },
+      "behaviors": []
+     }
+    },
+    "identifier": "disparo",
+    "mastery": "",
+    "ammunition": {
+     "type": ""
+    }
+   },
+   "effects": [],
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!MkjCidNLIW1cqenN.PIB2CyqkMIiyMLHf",
+   "folder": null
+  },
+  {
+   "_id": "i0YZ7gYH1r5FuD5D",
+   "name": "Passo Rápido",
+   "type": "feat",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": {
+     "value": "<p>Move até 15 pés sem provocar ataques de oportunidade.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [],
+    "requirements": "",
+    "identifier": "passo-rapido",
+    "activities": {
+     "ddDbHl4OwllNfSEw": {
+      "type": "utility",
+      "name": "",
+      "_id": "ddDbHl4OwllNfSEw",
+      "activation": {
+       "type": "bonus",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "sort": 100000,
+      "roll": {
+       "prompt": false,
+       "visible": false,
+       "name": "",
+       "formula": ""
+      },
+      "img": null,
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "behaviors": [],
+      "flags": {}
+     }
+    },
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 400000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!MkjCidNLIW1cqenN.i0YZ7gYH1r5FuD5D",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "brmkGHIs6xSgGJNT",
  "sort": 0,
  "ownership": {
   "default": 0

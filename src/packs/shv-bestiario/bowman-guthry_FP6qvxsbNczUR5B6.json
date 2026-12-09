@@ -540,7 +540,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls II em Doors of Pharros , Brightstone Cove Tseldora.</em></p></blockquote><p>Bowman Guthry costuma aparecer em Doors of Pharros , Brightstone Cove Tseldora.</p><p><strong>Recompensa:</strong> Royal Swordsman Set Avelyn Awestone Souls: NG: 450 NG+: 900 NG+7: 1,800</p><p class=\"shv-fonte\"><small>Original: Bowman Guthry · Jogo: DS2</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls II em Doors of Pharros , Brightstone Cove Tseldora.</em></p></blockquote><p>Bowman Guthry é um morto-vivo de Dark Souls II, encontrado em Doors of Pharros , Brightstone Cove Tseldora. Em combate, ataca de perto, em sequências curtas e rápidas e usa dano fogo em boa parte dos golpes. Recompensa: Royal Swordsman Set Avelyn Awestone Souls: NG: 450 NG+: 900 NG+7: 1,800. Gancho: um estudioso quer um pedaço de Bowman Guthry para pesquisa, vivo ou morto.</p><p><strong>Recompensa:</strong> Royal Swordsman Set Avelyn Awestone Souls: NG: 450 NG+: 900 NG+7: 1,800</p><p class=\"shv-fonte\"><small>Original: Bowman Guthry · Jogo: DS2</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -626,13 +626,74 @@
  },
  "items": [
   {
+   "_id": "JNlUAhAEY0nLUmuG",
+   "name": "Guarda Aberta",
+   "type": "feat",
+   "img": "icons/svg/aura.svg",
+   "system": {
+    "description": {
+     "value": "<p>Um ataque aparado ou um acerto crítico deixa a criatura Exposta até o início do próximo turno dela.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [
+     "trait"
+    ],
+    "requirements": "",
+    "identifier": "guarda-aberta",
+    "activities": {},
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!FP6qvxsbNczUR5B6.JNlUAhAEY0nLUmuG",
+   "folder": null
+  },
+  {
    "_id": "75tyT9VjNvRfu812",
    "name": "Ataques Múltiplos",
    "type": "feat",
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Pancada.</p>",
+     "value": "<p>Dois ataques com Rajada.</p>",
      "chat": ""
     },
     "source": {
@@ -747,7 +808,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 100000,
+   "sort": 200000,
    "ownership": {
     "default": 0
    },
@@ -767,13 +828,13 @@
    "folder": null
   },
   {
-   "_id": "DCAX8GEIlPTDjLap",
-   "name": "Pancada",
+   "_id": "MIfbCnYQ6vexJSHQ",
+   "name": "Rajada",
    "type": "weapon",
-   "img": "icons/skills/melee/unarmed-punch-fist-white.webp",
+   "img": "icons/magic/fire/explosion-fireball-large-red-orange.webp",
    "system": {
     "description": {
-     "value": "<p>+7, 5 pés. Acerto: 21 (4d8+3) concussão + 7 (2d6) necrótico.</p>",
+     "value": "<p>+7, alcance 60/120 pés. Acerto: 16 (3d8+3) perfurante + 3 (1d6) fogo.</p>",
      "chat": ""
     },
     "source": {
@@ -805,7 +866,7 @@
     "cover": null,
     "crewed": false,
     "range": {
-     "value": null,
+     "value": 60,
      "long": null,
      "units": "ft",
      "reach": null
@@ -861,10 +922,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "ro2bt5L8YFWw552A": {
+     "YSVWag84AryNIg46": {
       "type": "attack",
       "name": "",
-      "_id": "ro2bt5L8YFWw552A",
+      "_id": "YSVWag84AryNIg46",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -911,7 +972,7 @@
        "affects": {
         "choice": false,
         "count": "",
-        "type": "self",
+        "type": "",
         "special": ""
        },
        "override": false,
@@ -930,8 +991,8 @@
        },
        "flat": true,
        "type": {
-        "value": "",
-        "classification": ""
+        "value": "ranged",
+        "classification": "weapon"
        }
       },
       "damage": {
@@ -941,7 +1002,7 @@
        "includeBase": false,
        "parts": [
         {
-         "number": 4,
+         "number": 3,
          "denomination": 8,
          "bonus": "3",
          "custom": {
@@ -949,7 +1010,7 @@
           "formula": ""
          },
          "types": [
-          "bludgeoning"
+          "piercing"
          ],
          "modifiers": [],
          "scaling": {
@@ -959,7 +1020,7 @@
          }
         },
         {
-         "number": 2,
+         "number": 1,
          "denomination": 6,
          "bonus": "",
          "custom": {
@@ -967,7 +1028,7 @@
           "formula": ""
          },
          "types": [
-          "necrotic"
+          "fire"
          ],
          "modifiers": [],
          "scaling": {
@@ -996,193 +1057,11 @@
       "behaviors": []
      }
     },
-    "identifier": "pancada",
+    "identifier": "rajada",
     "mastery": "",
     "ammunition": {
      "type": ""
     }
-   },
-   "effects": [],
-   "sort": 200000,
-   "ownership": {
-    "default": 0
-   },
-   "flags": {},
-   "_stats": {
-    "duplicateSource": null,
-    "coreVersion": "14.369",
-    "systemId": "dnd5e",
-    "systemVersion": "6.1.2",
-    "createdTime": 1796083200000,
-    "modifiedTime": 1796083200000,
-    "lastModifiedBy": "shvbuilder000000",
-    "exportSource": null,
-    "compendiumSource": null
-   },
-   "_key": "!actors.items!FP6qvxsbNczUR5B6.DCAX8GEIlPTDjLap",
-   "folder": null
-  },
-  {
-   "_id": "JbCvtd2k0TVCQO4R",
-   "name": "Onda Sombria",
-   "type": "feat",
-   "img": "icons/magic/death/skull-energy-light-purple.webp",
-   "system": {
-    "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 16. Falha: 27 (6d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
-     "chat": ""
-    },
-    "source": {
-     "custom": "",
-     "rules": "2024",
-     "book": "Souls Hollow Verse",
-     "page": "",
-     "license": "",
-     "revision": 1
-    },
-    "uses": {
-     "max": "1",
-     "recovery": [
-      {
-       "period": "recharge",
-       "formula": "5",
-       "type": "recoverAll"
-      }
-     ],
-     "spent": 0
-    },
-    "type": {
-     "value": "monster",
-     "subtype": ""
-    },
-    "prerequisites": {
-     "level": null,
-     "items": [],
-     "repeatable": false
-    },
-    "properties": [],
-    "requirements": "",
-    "identifier": "onda-sombria",
-    "activities": {
-     "9LkyHSGlWS6XqO2w": {
-      "type": "save",
-      "name": "",
-      "activation": {
-       "type": "action",
-       "value": null,
-       "override": false,
-       "condition": ""
-      },
-      "consumption": {
-       "scaling": {
-        "allowed": false,
-        "max": ""
-       },
-       "spellSlot": true,
-       "targets": [
-        {
-         "type": "itemUses",
-         "value": "1",
-         "target": "",
-         "scaling": {}
-        }
-       ]
-      },
-      "description": {
-       "chatFlavor": ""
-      },
-      "duration": {
-       "units": "inst",
-       "concentration": false,
-       "override": false,
-       "value": "",
-       "special": ""
-      },
-      "effects": [],
-      "range": {
-       "override": false,
-       "units": "self",
-       "special": "",
-       "value": ""
-      },
-      "target": {
-       "template": {
-        "contiguous": false,
-        "units": "ft",
-        "type": "radius",
-        "stationary": false,
-        "size": "10",
-        "count": "1",
-        "width": "",
-        "height": ""
-       },
-       "affects": {
-        "choice": false,
-        "count": "",
-        "type": "",
-        "special": ""
-       },
-       "override": false,
-       "prompt": true
-      },
-      "uses": {
-       "spent": 0,
-       "recovery": [],
-       "max": ""
-      },
-      "sort": 100000,
-      "img": null,
-      "save": {
-       "ability": [
-        "dex"
-       ],
-       "dc": {
-        "calculation": "",
-        "formula": "16"
-       },
-       "bonus": "",
-       "visible": true
-      },
-      "behaviors": [],
-      "flags": {},
-      "visibility": {
-       "identifier": "",
-       "level": {
-        "min": null,
-        "max": null
-       },
-       "requireAttunement": false,
-       "requireIdentification": false,
-       "requireMagic": false
-      },
-      "damage": {
-       "onSave": "half",
-       "parts": [
-        {
-         "number": 6,
-         "denomination": 8,
-         "bonus": "",
-         "custom": {
-          "enabled": false,
-          "formula": ""
-         },
-         "types": [
-          "necrotic"
-         ],
-         "modifiers": [],
-         "scaling": {
-          "number": 1,
-          "mode": "",
-          "formula": ""
-         }
-        }
-       ]
-      },
-      "_id": "9LkyHSGlWS6XqO2w"
-     }
-    },
-    "advancement": {},
-    "enchant": {}
    },
    "effects": [],
    "sort": 300000,
@@ -1201,12 +1080,12 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!FP6qvxsbNczUR5B6.JbCvtd2k0TVCQO4R",
+   "_key": "!actors.items!FP6qvxsbNczUR5B6.MIfbCnYQ6vexJSHQ",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "brmkGHIs6xSgGJNT",
  "sort": 0,
  "ownership": {
   "default": 0

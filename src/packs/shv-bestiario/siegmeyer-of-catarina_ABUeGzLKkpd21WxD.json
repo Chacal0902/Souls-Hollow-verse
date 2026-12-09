@@ -474,7 +474,8 @@
     "special": "",
     "bonus": "",
     "speeds": {
-     "walk": "30"
+     "walk": "30",
+     "fly": "40"
     }
    },
    "attunement": {
@@ -485,7 +486,7 @@
     "special": "",
     "ranges": {}
    },
-   "spellcasting": "str",
+   "spellcasting": "int",
    "exhaustion": 0,
    "concentration": {
     "ability": "",
@@ -526,7 +527,7 @@
     }
    },
    "spell": {
-    "level": 0
+    "level": 6
    },
    "loyalty": {
     "value": null
@@ -538,7 +539,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Personagem de Dark Souls encontrado em Firelink Shrine, Sen's Fortress, Lost Izalith.</em></p></blockquote><p>Siegmeyer of Catarina é uma das figuras que o jogador encontra em Firelink Shrine, Sen's Fortress, Lost Izalith. Pode ser aliado, mercador ou inimigo, conforme as escolhas do grupo. A ficha serve para quando a conversa acaba em luta.</p><p><strong>Recompensa:</strong> 1,000 souls Speckled Stoneplate Ring (Boosts magic, fire, and lightning defense) 3 Humanity</p><p class=\"shv-fonte\"><small>Original: Siegmeyer of Catarina · Jogo: DS1</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Personagem de Dark Souls em Firelink Shrine, Sen's Fortress, Lost Izalith.</em></p></blockquote><p>Siegmeyer of Catarina é um personagem de Dark Souls, encontrado em Firelink Shrine, Sen's Fortress, Lost Izalith. Em combate, luta como conjurador, mantendo distância e trocando de feitiço conforme o alvo. Também vende itens a quem chega em paz. Tem uma história própria que avança conforme as escolhas do grupo. Recompensa: 1,000 souls Speckled Stoneplate Ring (Boosts magic, fire, and lightning defense) 3 Humanity. Gancho: Siegmeyer of Catarina pede ajuda com um problema que pode virar armadilha.</p><p><strong>Recompensa:</strong> 1,000 souls Speckled Stoneplate Ring (Boosts magic, fire, and lightning defense) 3 Humanity</p><p class=\"shv-fonte\"><small>Original: Siegmeyer of Catarina · Jogo: DS1</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -632,7 +633,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Pancada.</p>",
+     "value": "<p>Dois ataques, usando Golpe ou Disparo em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -767,13 +768,13 @@
    "folder": null
   },
   {
-   "_id": "hgNxptxmMQItbR9g",
-   "name": "Pancada",
+   "_id": "QdVEmRmqwXvEDH2S",
+   "name": "Golpe",
    "type": "weapon",
-   "img": "icons/skills/melee/unarmed-punch-fist-white.webp",
+   "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>+6, 5 pés. Acerto: 16 (3d8+3) concussão + 3 (1d6) necrótico.</p>",
+     "value": "<p>+6, 5 pés. Acerto: 21 (4d8+3) concussão.</p>",
      "chat": ""
     },
     "source": {
@@ -861,10 +862,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "QOUABAJKmxlBGoW4": {
+     "c3mIJktSDzClqiNq": {
       "type": "attack",
       "name": "",
-      "_id": "QOUABAJKmxlBGoW4",
+      "_id": "c3mIJktSDzClqiNq",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -941,7 +942,7 @@
        "includeBase": false,
        "parts": [
         {
-         "number": 3,
+         "number": 4,
          "denomination": 8,
          "bonus": "3",
          "custom": {
@@ -950,24 +951,6 @@
          },
          "types": [
           "bludgeoning"
-         ],
-         "modifiers": [],
-         "scaling": {
-          "number": 1,
-          "mode": "",
-          "formula": ""
-         }
-        },
-        {
-         "number": 1,
-         "denomination": 6,
-         "bonus": "",
-         "custom": {
-          "enabled": false,
-          "formula": ""
-         },
-         "types": [
-          "necrotic"
          ],
          "modifiers": [],
          "scaling": {
@@ -996,7 +979,7 @@
       "behaviors": []
      }
     },
-    "identifier": "pancada",
+    "identifier": "golpe",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -1019,17 +1002,17 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!ABUeGzLKkpd21WxD.hgNxptxmMQItbR9g",
+   "_key": "!actors.items!ABUeGzLKkpd21WxD.QdVEmRmqwXvEDH2S",
    "folder": null
   },
   {
-   "_id": "VywHVhc9byOcsnKF",
-   "name": "Onda Sombria",
-   "type": "feat",
-   "img": "icons/magic/death/skull-energy-light-purple.webp",
+   "_id": "hMvVpIIQzrQx7EUc",
+   "name": "Disparo",
+   "type": "weapon",
+   "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 15. Falha: 18 (4d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>+6, alcance 80/160 pés. Acerto: 16 (3d8+3) perfurante.</p>",
      "chat": ""
     },
     "source": {
@@ -1040,33 +1023,88 @@
      "license": "",
      "revision": 1
     },
+    "identified": true,
+    "unidentified": {
+     "description": ""
+    },
+    "container": null,
+    "quantity": 1,
+    "weight": {
+     "value": 0,
+     "units": "lb"
+    },
+    "price": {
+     "value": 0,
+     "denomination": "gp"
+    },
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "equipped": true,
+    "cover": null,
+    "crewed": false,
+    "range": {
+     "value": 80,
+     "long": null,
+     "units": "ft",
+     "reach": null
+    },
     "uses": {
-     "max": "1",
-     "recovery": [
-      {
-       "period": "recharge",
-       "formula": "5",
-       "type": "recoverAll"
+     "max": "",
+     "spent": 0,
+     "recovery": []
+    },
+    "damage": {
+     "base": {
+      "number": null,
+      "denomination": 0,
+      "types": [],
+      "custom": {
+       "enabled": false
+      },
+      "scaling": {
+       "number": 1
+      },
+      "bonus": ""
+     },
+     "versatile": {
+      "number": null,
+      "denomination": null,
+      "bonus": "",
+      "types": [],
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "scaling": {
+       "mode": "",
+       "number": null,
+       "formula": ""
       }
-     ],
-     "spent": 0
+     }
+    },
+    "armor": {
+     "value": null
+    },
+    "hp": {
+     "value": null,
+     "max": null,
+     "dt": null,
+     "conditions": ""
     },
     "type": {
-     "value": "monster",
-     "subtype": ""
+     "value": "natural",
+     "baseItem": ""
     },
-    "prerequisites": {
-     "level": null,
-     "items": [],
-     "repeatable": false
-    },
+    "magicalBonus": null,
     "properties": [],
-    "requirements": "",
-    "identifier": "onda-sombria",
+    "proficient": null,
     "activities": {
-     "6IHzfDtB3iYYsKqG": {
-      "type": "save",
+     "2uFkHzjOhObu9oje": {
+      "type": "attack",
       "name": "",
+      "_id": "2uFkHzjOhObu9oje",
+      "sort": 100000,
       "activation": {
        "type": "action",
        "value": null,
@@ -1079,14 +1117,7 @@
         "max": ""
        },
        "spellSlot": true,
-       "targets": [
-        {
-         "type": "itemUses",
-         "value": "1",
-         "target": "",
-         "scaling": {}
-        }
-       ]
+       "targets": []
       },
       "description": {
        "chatFlavor": ""
@@ -1109,10 +1140,10 @@
        "template": {
         "contiguous": false,
         "units": "ft",
-        "type": "radius",
+        "type": "",
         "stationary": false,
-        "size": "10",
-        "count": "1",
+        "size": "",
+        "count": "",
         "width": "",
         "height": ""
        },
@@ -1130,6 +1161,220 @@
        "recovery": [],
        "max": ""
       },
+      "attack": {
+       "ability": "",
+       "bonus": "6",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "ranged",
+        "classification": "weapon"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 3,
+         "denomination": 8,
+         "bonus": "3",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "piercing"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "identifier": "disparo",
+    "mastery": "",
+    "ammunition": {
+     "type": ""
+    }
+   },
+   "effects": [],
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!ABUeGzLKkpd21WxD.hMvVpIIQzrQx7EUc",
+   "folder": null
+  },
+  {
+   "_id": "hC6fhA2lMlpKKlN2",
+   "name": "Emit Force",
+   "type": "spell",
+   "img": "icons/magic/light/beam-rays-yellow.webp",
+   "system": {
+    "description": {
+     "value": "<p>Milagre de Dark Souls.</p><p>Cada criatura num raio de 15 pés faz teste de Destreza: 4d6 de dano radiante se falhar, metade se passar.</p><p><strong><em>Usando um Espaço de Magia de Nível Superior.</em></strong> +1 dado por nível acima do 2º.</p><p><strong>Tradição:</strong> Milagre (Dark Souls). <strong>Listas:</strong> Clérigo, Paladino.</p><p class=\"shv-fonte\"><small>Original: Emit Force · Jogo: DS1</small></p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "activation": {
+     "type": "action",
+     "value": null,
+     "condition": ""
+    },
+    "duration": {
+     "value": "",
+     "units": "inst",
+     "special": ""
+    },
+    "target": {
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "",
+      "special": ""
+     },
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "sphere",
+      "stationary": false,
+      "size": "15",
+      "count": "1",
+      "width": "",
+      "height": ""
+     }
+    },
+    "range": {
+     "value": "",
+     "units": "self",
+     "special": ""
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "level": 2,
+    "school": "evo",
+    "properties": [
+     "vocal",
+     "somatic",
+     "material"
+    ],
+    "materials": {
+     "value": "catalisador",
+     "consumed": false,
+     "cost": 0,
+     "supply": 0
+    },
+    "method": "atwill",
+    "prepared": 1,
+    "identifier": "emit-force",
+    "activities": {
+     "GelwJhE2yqSWmdcE": {
+      "type": "save",
+      "name": "Emit Force",
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
       "sort": 100000,
       "img": null,
       "save": {
@@ -1137,8 +1382,8 @@
         "dex"
        ],
        "dc": {
-        "calculation": "",
-        "formula": "15"
+        "calculation": "spellcasting",
+        "formula": ""
        },
        "bonus": "",
        "visible": true
@@ -1160,36 +1405,45 @@
        "parts": [
         {
          "number": 4,
-         "denomination": 8,
+         "denomination": 6,
          "bonus": "",
          "custom": {
           "enabled": false,
           "formula": ""
          },
          "types": [
-          "necrotic"
+          "radiant"
          ],
          "modifiers": [],
          "scaling": {
           "number": 1,
-          "mode": "",
+          "mode": "whole",
           "formula": ""
          }
         }
        ]
       },
-      "_id": "6IHzfDtB3iYYsKqG"
+      "_id": "GelwJhE2yqSWmdcE"
      }
     },
-    "advancement": {},
-    "enchant": {}
+    "sourceClass": ""
    },
    "effects": [],
-   "sort": 300000,
+   "sort": 400000,
    "ownership": {
     "default": 0
    },
-   "flags": {},
+   "flags": {
+    "souls-hollow-verse": {
+     "dbId": "ds-mag-emit-force",
+     "classes": [
+      "cleric",
+      "paladin"
+     ],
+     "tradicao": "Milagre (Dark Souls)"
+    }
+   },
+   "_key": "!actors.items!ABUeGzLKkpd21WxD.hC6fhA2lMlpKKlN2",
    "_stats": {
     "duplicateSource": null,
     "coreVersion": "14.369",
@@ -1201,12 +1455,683 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!ABUeGzLKkpd21WxD.VywHVhc9byOcsnKF",
+   "folder": null
+  },
+  {
+   "_id": "TQznvG0gosqcVDWC",
+   "name": "Dark Fog",
+   "type": "spell",
+   "img": "icons/magic/unholy/projectile-missile-green.webp",
+   "system": {
+    "description": {
+     "value": "<p>Feitiçaria de Dark Souls.</p><p>Cada criatura num raio de 15 pés faz teste de Destreza: 4d6 de dano necrótico se falhar, metade se passar.</p><p><strong><em>Usando um Espaço de Magia de Nível Superior.</em></strong> +1 dado por nível acima do 2º.</p><p><strong>Tradição:</strong> Feitiçaria (Dark Souls). <strong>Listas:</strong> Mago, Feiticeiro.</p><p class=\"shv-fonte\"><small>Original: Dark Fog · Jogo: DS1</small></p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "activation": {
+     "type": "action",
+     "value": null,
+     "condition": ""
+    },
+    "duration": {
+     "value": "",
+     "units": "inst",
+     "special": ""
+    },
+    "target": {
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "",
+      "special": ""
+     },
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "sphere",
+      "stationary": false,
+      "size": "15",
+      "count": "1",
+      "width": "",
+      "height": ""
+     }
+    },
+    "range": {
+     "value": "",
+     "units": "self",
+     "special": ""
+    },
+    "uses": {
+     "max": "2",
+     "spent": 0,
+     "recovery": [
+      {
+       "period": "day",
+       "type": "recoverAll"
+      }
+     ]
+    },
+    "level": 2,
+    "school": "evo",
+    "properties": [
+     "vocal",
+     "somatic",
+     "material"
+    ],
+    "materials": {
+     "value": "catalisador",
+     "consumed": false,
+     "cost": 0,
+     "supply": 0
+    },
+    "method": "innate",
+    "prepared": 1,
+    "identifier": "dark-fog",
+    "activities": {
+     "1oxpWQ99KC8gMHjI": {
+      "type": "save",
+      "name": "Dark Fog",
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "sort": 100000,
+      "img": null,
+      "save": {
+       "ability": [
+        "dex"
+       ],
+       "dc": {
+        "calculation": "spellcasting",
+        "formula": ""
+       },
+       "bonus": "",
+       "visible": true
+      },
+      "behaviors": [],
+      "flags": {},
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "damage": {
+       "onSave": "half",
+       "parts": [
+        {
+         "number": 4,
+         "denomination": 6,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "necrotic"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "whole",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "_id": "1oxpWQ99KC8gMHjI"
+     }
+    },
+    "sourceClass": ""
+   },
+   "effects": [],
+   "sort": 500000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "souls-hollow-verse": {
+     "dbId": "ds-mag-dark-fog",
+     "classes": [
+      "wizard",
+      "sorcerer"
+     ],
+     "tradicao": "Feitiçaria (Dark Souls)"
+    }
+   },
+   "_key": "!actors.items!ABUeGzLKkpd21WxD.TQznvG0gosqcVDWC",
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "folder": null
+  },
+  {
+   "_id": "Zry8oM1c9elkKhVp",
+   "name": "Fall Control",
+   "type": "spell",
+   "img": "icons/magic/light/projectiles-salvo-blue.webp",
+   "system": {
+    "description": {
+     "value": "<p>Feitiçaria de Dark Souls.</p><p>Um projétil mágico: ataque mágico à distância, 3d10 de dano força.</p><p><strong><em>Usando um Espaço de Magia de Nível Superior.</em></strong> +1 dado por nível acima do 2º.</p><p><strong>Tradição:</strong> Feitiçaria (Dark Souls). <strong>Listas:</strong> Mago, Feiticeiro.</p><p class=\"shv-fonte\"><small>Original: Fall Control · Jogo: DS1</small></p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "activation": {
+     "type": "action",
+     "value": null,
+     "condition": ""
+    },
+    "duration": {
+     "value": "",
+     "units": "inst",
+     "special": ""
+    },
+    "target": {
+     "affects": {
+      "choice": false,
+      "count": "1",
+      "type": "creature",
+      "special": ""
+     },
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     }
+    },
+    "range": {
+     "value": "120",
+     "units": "ft",
+     "special": ""
+    },
+    "uses": {
+     "max": "2",
+     "spent": 0,
+     "recovery": [
+      {
+       "period": "day",
+       "type": "recoverAll"
+      }
+     ]
+    },
+    "level": 2,
+    "school": "evo",
+    "properties": [
+     "vocal",
+     "somatic",
+     "material"
+    ],
+    "materials": {
+     "value": "catalisador",
+     "consumed": false,
+     "cost": 0,
+     "supply": 0
+    },
+    "method": "innate",
+    "prepared": 1,
+    "identifier": "fall-control",
+    "activities": {
+     "P7wxGbfhLqow3ajA": {
+      "type": "attack",
+      "name": "Fall Control",
+      "_id": "P7wxGbfhLqow3ajA",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "",
+       "critical": {
+        "threshold": null
+       },
+       "flat": false,
+       "type": {
+        "value": "ranged",
+        "classification": "spell"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 3,
+         "denomination": 10,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "force"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "whole",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "sourceClass": ""
+   },
+   "effects": [],
+   "sort": 600000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "souls-hollow-verse": {
+     "dbId": "ds-mag-fall-control",
+     "classes": [
+      "wizard",
+      "sorcerer"
+     ],
+     "tradicao": "Feitiçaria (Dark Souls)"
+    }
+   },
+   "_key": "!actors.items!ABUeGzLKkpd21WxD.Zry8oM1c9elkKhVp",
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "folder": null
+  },
+  {
+   "_id": "dxLCXKudc62nRKkg",
+   "name": "Orbes Perseguidores",
+   "type": "spell",
+   "img": "icons/magic/light/orbs-hand-gray.webp",
+   "system": {
+    "description": {
+     "value": "<p>Orbes de alma flutuam ao seu redor e voam até os inimigos.</p><p>Cria 4 orbes. Uma vez por turno, ao atacar ou como ação bônus, dispare até 2 orbes: cada um é um ataque mágico (120 pés) de 1d10 de força.</p><p><strong>Tradição:</strong> Feitiçaria de Vinheim. <strong>Listas:</strong> Mago, Feiticeiro.</p><section class=\"secret\" id=\"secret-DieoY1vrLOE48kcS\"><p><strong>Nota do Foundry</strong></p><p>Conte 4 orbes por conjuração.</p></section><p class=\"shv-fonte\"><small>Original: Homing Soulmass · Jogo: DS</small></p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "activation": {
+     "type": "bonus",
+     "value": null,
+     "condition": ""
+    },
+    "duration": {
+     "value": "1",
+     "units": "minute",
+     "special": ""
+    },
+    "target": {
+     "affects": {
+      "choice": false,
+      "count": "1",
+      "type": "creature",
+      "special": ""
+     },
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     }
+    },
+    "range": {
+     "value": "",
+     "units": "self",
+     "special": ""
+    },
+    "uses": {
+     "max": "2",
+     "spent": 0,
+     "recovery": [
+      {
+       "period": "day",
+       "type": "recoverAll"
+      }
+     ]
+    },
+    "level": 2,
+    "school": "evo",
+    "properties": [
+     "vocal",
+     "somatic",
+     "material",
+     "concentration"
+    ],
+    "materials": {
+     "value": "cajado",
+     "consumed": false,
+     "cost": 0,
+     "supply": 0
+    },
+    "method": "innate",
+    "prepared": 1,
+    "identifier": "orbes-perseguidores",
+    "activities": {
+     "Iew0HuJVLjQPxhag": {
+      "type": "attack",
+      "name": "Orbe",
+      "_id": "Iew0HuJVLjQPxhag",
+      "sort": 100000,
+      "activation": {
+       "type": "bonus",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "ft",
+       "special": "",
+       "value": "120"
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "",
+       "critical": {
+        "threshold": null
+       },
+       "flat": false,
+       "type": {
+        "value": "ranged",
+        "classification": "spell"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 1,
+         "denomination": 10,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "force"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "sourceClass": ""
+   },
+   "effects": [],
+   "sort": 700000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "souls-hollow-verse": {
+     "dbId": "ds-mag-orbe-perseguidor",
+     "classes": [
+      "wizard",
+      "sorcerer"
+     ],
+     "tradicao": "Feitiçaria de Vinheim"
+    }
+   },
+   "_key": "!actors.items!ABUeGzLKkpd21WxD.dxLCXKudc62nRKkg",
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
    "folder": null
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "9xF0MQyXBnHo7gTt",
  "sort": 0,
  "ownership": {
   "default": 0

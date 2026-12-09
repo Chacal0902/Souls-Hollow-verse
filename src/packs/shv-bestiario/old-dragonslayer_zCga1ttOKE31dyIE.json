@@ -540,7 +540,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Chefe de Dark Souls II.</em></p></blockquote><p>Old Dragonslayer guarda sua arena e só cai depois de uma luta longa.</p><h3>Fases</h3><p><strong>Segunda fase — Fúria.</strong> Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.</p><p><strong>Recompensa:</strong> Old Dragonslayer Soul Old Leo Ring Souls: 20,000(Standard Game) 40,000 (NG+) 50,000(NG++) 55,000(NG+++)</p><p class=\"shv-fonte\"><small>Original: Old Dragonslayer · Jogo: DS2</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Chefe de Dark Souls II.</em></p></blockquote><p>Old Dragonslayer é um chefe de Dark Souls II. Em combate, ataca de perto, em sequências curtas e rápidas, guarda um ataque de área para quando o grupo se junta e usa dano necrótico em boa parte dos golpes. Abaixo de 50% dos PV, muda de postura e entra numa segunda fase mais agressiva. Resiste a necrótico. Recompensa: Old Dragonslayer Soul Old Leo Ring Souls: 20,000(Standard Game) 40,000. Gancho: a passagem adiante só abre com Old Dragonslayer derrotado.</p><h3>Fases</h3><p><strong>Segunda fase — Fúria.</strong> Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.</p><p><strong>Recompensa:</strong> Old Dragonslayer Soul Old Leo Ring Souls: 20,000(Standard Game) 40,000 (NG+) 50,000(NG++) 55,000(NG+++)</p><p class=\"shv-fonte\"><small>Original: Old Dragonslayer · Jogo: DS2</small></p>",
     "public": ""
    },
    "alignment": "Neutro e Mau",
@@ -628,13 +628,74 @@
  },
  "items": [
   {
+   "_id": "YK2Y0PrnllbtKBhp",
+   "name": "Guarda Aberta",
+   "type": "feat",
+   "img": "icons/svg/aura.svg",
+   "system": {
+    "description": {
+     "value": "<p>Um ataque aparado ou um acerto crítico deixa a criatura Exposta até o início do próximo turno dela.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [
+     "trait"
+    ],
+    "requirements": "",
+    "identifier": "guarda-aberta",
+    "activities": {},
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!zCga1ttOKE31dyIE.YK2Y0PrnllbtKBhp",
+   "folder": null
+  },
+  {
    "_id": "LDk28eNIONlj5y5t",
    "name": "Ataques Múltiplos",
    "type": "feat",
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Mordida.</p>",
+     "value": "<p>Dois ataques, usando Lança ou Disparo em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -749,7 +810,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 100000,
+   "sort": 200000,
    "ownership": {
     "default": 0
    },
@@ -769,10 +830,10 @@
    "folder": null
   },
   {
-   "_id": "WlI5vFnoo6p9P6mK",
-   "name": "Mordida",
+   "_id": "TEdEOp9uVLVb3i3C",
+   "name": "Lança",
    "type": "weapon",
-   "img": "icons/creatures/abilities/fangs-teeth-bite.webp",
+   "img": "icons/skills/melee/spear-tips-quintuple-orange.webp",
    "system": {
     "description": {
      "value": "<p>+6, 5 pés. Acerto: 16 (3d8+3) perfurante + 3 (1d6) necrótico.</p>",
@@ -863,10 +924,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "qW26RPgZvK7lp4i5": {
+     "v69nqhmVxtN0sici": {
       "type": "attack",
       "name": "",
-      "_id": "qW26RPgZvK7lp4i5",
+      "_id": "v69nqhmVxtN0sici",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -998,14 +1059,14 @@
       "behaviors": []
      }
     },
-    "identifier": "mordida",
+    "identifier": "lanca",
     "mastery": "",
     "ammunition": {
      "type": ""
     }
    },
    "effects": [],
-   "sort": 200000,
+   "sort": 300000,
    "ownership": {
     "default": 0
    },
@@ -1021,17 +1082,255 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!zCga1ttOKE31dyIE.WlI5vFnoo6p9P6mK",
+   "_key": "!actors.items!zCga1ttOKE31dyIE.TEdEOp9uVLVb3i3C",
    "folder": null
   },
   {
-   "_id": "L92xg3972nDS3dp6",
-   "name": "Onda Sombria",
-   "type": "feat",
-   "img": "icons/magic/death/skull-energy-light-purple.webp",
+   "_id": "sgiqShojHKyZaeOh",
+   "name": "Disparo",
+   "type": "weapon",
+   "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 15. Falha: 18 (4d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>+6, alcance 80/160 pés. Acerto: 16 (3d8+3) perfurante.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "identified": true,
+    "unidentified": {
+     "description": ""
+    },
+    "container": null,
+    "quantity": 1,
+    "weight": {
+     "value": 0,
+     "units": "lb"
+    },
+    "price": {
+     "value": 0,
+     "denomination": "gp"
+    },
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "equipped": true,
+    "cover": null,
+    "crewed": false,
+    "range": {
+     "value": 80,
+     "long": null,
+     "units": "ft",
+     "reach": null
+    },
+    "uses": {
+     "max": "",
+     "spent": 0,
+     "recovery": []
+    },
+    "damage": {
+     "base": {
+      "number": null,
+      "denomination": 0,
+      "types": [],
+      "custom": {
+       "enabled": false
+      },
+      "scaling": {
+       "number": 1
+      },
+      "bonus": ""
+     },
+     "versatile": {
+      "number": null,
+      "denomination": null,
+      "bonus": "",
+      "types": [],
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "scaling": {
+       "mode": "",
+       "number": null,
+       "formula": ""
+      }
+     }
+    },
+    "armor": {
+     "value": null
+    },
+    "hp": {
+     "value": null,
+     "max": null,
+     "dt": null,
+     "conditions": ""
+    },
+    "type": {
+     "value": "natural",
+     "baseItem": ""
+    },
+    "magicalBonus": null,
+    "properties": [],
+    "proficient": null,
+    "activities": {
+     "1nqLULcT3AABMEyK": {
+      "type": "attack",
+      "name": "",
+      "_id": "1nqLULcT3AABMEyK",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "6",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "ranged",
+        "classification": "weapon"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 3,
+         "denomination": 8,
+         "bonus": "3",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "piercing"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "identifier": "disparo",
+    "mastery": "",
+    "ammunition": {
+     "type": ""
+    }
+   },
+   "effects": [],
+   "sort": 400000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!zCga1ttOKE31dyIE.sgiqShojHKyZaeOh",
+   "folder": null
+  },
+  {
+   "_id": "5p6UrMV6iJS1Q5DJ",
+   "name": "Sopro",
+   "type": "feat",
+   "img": "icons/creatures/abilities/dragon-fire-breath-orange.webp",
+   "system": {
+    "description": {
+     "value": "<p>Cone de 30 pés. Cada criatura na área faz teste de Destreza CD 15. Falha: 27 (6d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
      "chat": ""
     },
     "source": {
@@ -1064,9 +1363,9 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "onda-sombria",
+    "identifier": "sopro",
     "activities": {
-     "xJDKZ5k6PWrwVyq3": {
+     "Hr3F55CMDfRye2yr": {
       "type": "save",
       "name": "",
       "activation": {
@@ -1111,9 +1410,9 @@
        "template": {
         "contiguous": false,
         "units": "ft",
-        "type": "radius",
+        "type": "cone",
         "stationary": false,
-        "size": "10",
+        "size": "30",
         "count": "1",
         "width": "",
         "height": ""
@@ -1161,7 +1460,7 @@
        "onSave": "half",
        "parts": [
         {
-         "number": 4,
+         "number": 6,
          "denomination": 8,
          "bonus": "",
          "custom": {
@@ -1180,14 +1479,14 @@
         }
        ]
       },
-      "_id": "xJDKZ5k6PWrwVyq3"
+      "_id": "Hr3F55CMDfRye2yr"
      }
     },
     "advancement": {},
     "enchant": {}
    },
    "effects": [],
-   "sort": 300000,
+   "sort": 500000,
    "ownership": {
     "default": 0
    },
@@ -1203,12 +1502,12 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!zCga1ttOKE31dyIE.L92xg3972nDS3dp6",
+   "_key": "!actors.items!zCga1ttOKE31dyIE.5p6UrMV6iJS1Q5DJ",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "KAZo2qKUa9RZJA02",
  "sort": 0,
  "ownership": {
   "default": 0

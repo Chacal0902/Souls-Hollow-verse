@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls II em Brume Tower.</em></p></blockquote><p>Ashen Idol costuma aparecer em Brume Tower.</p><p><strong>Recompensa:</strong> Soul of Nadalia, Bride of Ash (fragment)</p><p class=\"shv-fonte\"><small>Original: Ashen Idol · Jogo: DS2</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls II em Brume Tower.</em></p></blockquote><p>Ashen Idol é uma monstruosidade de Dark Souls II, encontrada em Brume Tower. Em combate, luta de perto, com golpes largos e pesados, guarda um ataque de área para quando o grupo se junta e usa dano fogo e necrótico em boa parte dos golpes. Recompensa: Soul of Nadalia, Bride of Ash (fragment). Gancho: um sobrevivente jura ter visto Ashen Idol carregando algo que não lhe pertence.</p><p><strong>Recompensa:</strong> Soul of Nadalia, Bride of Ash (fragment)</p><p class=\"shv-fonte\"><small>Original: Ashen Idol · Jogo: DS2</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -630,7 +630,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Pancada.</p>",
+     "value": "<p>Dois ataques, usando Garras ou Arremesso em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -765,13 +765,13 @@
    "folder": null
   },
   {
-   "_id": "jtIgR2cqd7HJ305c",
-   "name": "Pancada",
+   "_id": "6MRuXsLrC7GwcUPj",
+   "name": "Garras",
    "type": "weapon",
-   "img": "icons/skills/melee/unarmed-punch-fist-white.webp",
+   "img": "icons/commodities/claws/claw-bear-brown-grey.webp",
    "system": {
     "description": {
-     "value": "<p>+4, 5 pés. Acerto: 11 (2d8+2) concussão + 3 (1d6) necrótico.</p>",
+     "value": "<p>+4, 5 pés. Acerto: 11 (2d8+2) concussão.</p>",
      "chat": ""
     },
     "source": {
@@ -859,10 +859,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "7xesUIvt5BUZttc8": {
+     "rMqpoL1Vk2cXy4hU": {
       "type": "attack",
       "name": "",
-      "_id": "7xesUIvt5BUZttc8",
+      "_id": "rMqpoL1Vk2cXy4hU",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -955,17 +955,178 @@
           "mode": "",
           "formula": ""
          }
-        },
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "identifier": "garras",
+    "mastery": "",
+    "ammunition": {
+     "type": ""
+    }
+   },
+   "effects": [],
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!PAjFqT3vGOyrxX0Z.6MRuXsLrC7GwcUPj",
+   "folder": null
+  },
+  {
+   "_id": "XtWsmlzDrY9W8dXr",
+   "name": "Arremesso",
+   "type": "feat",
+   "img": "icons/magic/fire/explosion-fireball-large-red-orange.webp",
+   "system": {
+    "description": {
+     "value": "<p>Ataque mágico à distância: +4, alcance 30 pés. Acerto: 11 (2d10) fogo.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [],
+    "requirements": "",
+    "identifier": "arremesso",
+    "activities": {
+     "xAA03jfiyP3r72Ol": {
+      "type": "attack",
+      "name": "",
+      "_id": "xAA03jfiyP3r72Ol",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "ft",
+       "special": "",
+       "value": "30"
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "4",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "ranged",
+        "classification": "spell"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
         {
-         "number": 1,
-         "denomination": 6,
+         "number": 2,
+         "denomination": 10,
          "bonus": "",
          "custom": {
           "enabled": false,
           "formula": ""
          },
          "types": [
-          "necrotic"
+          "fire"
          ],
          "modifiers": [],
          "scaling": {
@@ -994,14 +1155,11 @@
       "behaviors": []
      }
     },
-    "identifier": "pancada",
-    "mastery": "",
-    "ammunition": {
-     "type": ""
-    }
+    "advancement": {},
+    "enchant": {}
    },
    "effects": [],
-   "sort": 200000,
+   "sort": 300000,
    "ownership": {
     "default": 0
    },
@@ -1017,17 +1175,17 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!PAjFqT3vGOyrxX0Z.jtIgR2cqd7HJ305c",
+   "_key": "!actors.items!PAjFqT3vGOyrxX0Z.XtWsmlzDrY9W8dXr",
    "folder": null
   },
   {
-   "_id": "54rLlwtDDNnepdZM",
-   "name": "Onda Sombria",
+   "_id": "LVZJWNf1ohoOzWF3",
+   "name": "Erupção",
    "type": "feat",
    "img": "icons/magic/death/skull-energy-light-purple.webp",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 13. Falha: 9 (2d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>Cada criatura a até 10 pés faz teste de Destreza CD 13. Falha: 13 (3d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
      "chat": ""
     },
     "source": {
@@ -1060,9 +1218,9 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "onda-sombria",
+    "identifier": "erupcao",
     "activities": {
-     "QS3Cr57gtOQ3ONsS": {
+     "poNZ6ve0XiF236gl": {
       "type": "save",
       "name": "",
       "activation": {
@@ -1157,7 +1315,7 @@
        "onSave": "half",
        "parts": [
         {
-         "number": 2,
+         "number": 3,
          "denomination": 8,
          "bonus": "",
          "custom": {
@@ -1176,14 +1334,14 @@
         }
        ]
       },
-      "_id": "QS3Cr57gtOQ3ONsS"
+      "_id": "poNZ6ve0XiF236gl"
      }
     },
     "advancement": {},
     "enchant": {}
    },
    "effects": [],
-   "sort": 300000,
+   "sort": 400000,
    "ownership": {
     "default": 0
    },
@@ -1199,12 +1357,12 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!PAjFqT3vGOyrxX0Z.54rLlwtDDNnepdZM",
+   "_key": "!actors.items!PAjFqT3vGOyrxX0Z.LVZJWNf1ohoOzWF3",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "brmkGHIs6xSgGJNT",
  "sort": 0,
  "ownership": {
   "default": 0

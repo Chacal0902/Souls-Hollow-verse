@@ -474,7 +474,8 @@
     "special": "",
     "bonus": "",
     "speeds": {
-     "walk": "40"
+     "walk": "40",
+     "fly": "40"
     }
    },
    "attunement": {
@@ -540,7 +541,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Chefe de Hollow Knight em Kingdom's Edge.</em></p></blockquote><p>Hornet Sentinel é um dos chefes de Hollow Knight em Kingdom's Edge. Recompensa ao vencer: King's Brand.</p><h3>Fases</h3><p><strong>Segunda fase — Fúria.</strong> Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.</p><p><strong>Recompensa:</strong> King's Brand</p><p class=\"shv-fonte\"><small>Original: Hornet Sentinel · Jogo: HK</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Chefe de Hollow Knight em Kingdom's Edge.</em></p></blockquote><p>Hornet Sentinel é um chefe de Hollow Knight, encontrado em Kingdom's Edge. Em combate, luta de perto, com golpes largos e pesados. Abaixo de 50% dos PV, muda de postura e entra numa segunda fase mais agressiva. Recompensa: King's Brand. Gancho: rumores dizem que Hornet Sentinel guarda uma lembrança que interessa a alguém poderoso.</p><h3>Fases</h3><p><strong>Segunda fase — Fúria.</strong> Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.</p><p><strong>Recompensa:</strong> King's Brand</p><p class=\"shv-fonte\"><small>Original: Hornet Sentinel · Jogo: HK</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -782,7 +783,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Três ataques com Estocada.</p>",
+     "value": "<p>Três ataques com Contato.</p>",
      "chat": ""
     },
     "source": {
@@ -917,13 +918,13 @@
    "folder": null
   },
   {
-   "_id": "u8CIouOObuohUp7F",
-   "name": "Estocada",
+   "_id": "z822u8Th3aSiblt0",
+   "name": "Contato",
    "type": "weapon",
    "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>+10, 10 pés. Acerto: 22 (3d10+6) perfurante.</p>",
+     "value": "<p>+10, 10 pés. Acerto: 22 (3d10+6) concussão.</p>",
      "chat": ""
     },
     "source": {
@@ -1011,10 +1012,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "PDdoNpoZgIOISOp7": {
+     "6RJTWcjt4oouqDYK": {
       "type": "attack",
       "name": "",
-      "_id": "PDdoNpoZgIOISOp7",
+      "_id": "6RJTWcjt4oouqDYK",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -1099,7 +1100,7 @@
           "formula": ""
          },
          "types": [
-          "piercing"
+          "bludgeoning"
          ],
          "modifiers": [],
          "scaling": {
@@ -1128,7 +1129,7 @@
       "behaviors": []
      }
     },
-    "identifier": "estocada",
+    "identifier": "contato",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -1151,189 +1152,7 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!622vuzLTT8TMhAmQ.u8CIouOObuohUp7F",
-   "folder": null
-  },
-  {
-   "_id": "eTaPcYZ36qUrA8pP",
-   "name": "Ataque Giratório",
-   "type": "feat",
-   "img": "icons/svg/book.svg",
-   "system": {
-    "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 17. Falha: 36 (8d8) perfurante; sucesso: metade. (Recarga 5-6)</p>",
-     "chat": ""
-    },
-    "source": {
-     "custom": "",
-     "rules": "2024",
-     "book": "Souls Hollow Verse",
-     "page": "",
-     "license": "",
-     "revision": 1
-    },
-    "uses": {
-     "max": "1",
-     "recovery": [
-      {
-       "period": "recharge",
-       "formula": "5",
-       "type": "recoverAll"
-      }
-     ],
-     "spent": 0
-    },
-    "type": {
-     "value": "monster",
-     "subtype": ""
-    },
-    "prerequisites": {
-     "level": null,
-     "items": [],
-     "repeatable": false
-    },
-    "properties": [],
-    "requirements": "",
-    "identifier": "ataque-giratorio",
-    "activities": {
-     "DbBsZ0p8fi9XrLJ8": {
-      "type": "save",
-      "name": "",
-      "activation": {
-       "type": "action",
-       "value": null,
-       "override": false,
-       "condition": ""
-      },
-      "consumption": {
-       "scaling": {
-        "allowed": false,
-        "max": ""
-       },
-       "spellSlot": true,
-       "targets": [
-        {
-         "type": "itemUses",
-         "value": "1",
-         "target": "",
-         "scaling": {}
-        }
-       ]
-      },
-      "description": {
-       "chatFlavor": ""
-      },
-      "duration": {
-       "units": "inst",
-       "concentration": false,
-       "override": false,
-       "value": "",
-       "special": ""
-      },
-      "effects": [],
-      "range": {
-       "override": false,
-       "units": "self",
-       "special": "",
-       "value": ""
-      },
-      "target": {
-       "template": {
-        "contiguous": false,
-        "units": "ft",
-        "type": "radius",
-        "stationary": false,
-        "size": "10",
-        "count": "1",
-        "width": "",
-        "height": ""
-       },
-       "affects": {
-        "choice": false,
-        "count": "",
-        "type": "",
-        "special": ""
-       },
-       "override": false,
-       "prompt": true
-      },
-      "uses": {
-       "spent": 0,
-       "recovery": [],
-       "max": ""
-      },
-      "sort": 100000,
-      "img": null,
-      "save": {
-       "ability": [
-        "dex"
-       ],
-       "dc": {
-        "calculation": "",
-        "formula": "17"
-       },
-       "bonus": "",
-       "visible": true
-      },
-      "behaviors": [],
-      "flags": {},
-      "visibility": {
-       "identifier": "",
-       "level": {
-        "min": null,
-        "max": null
-       },
-       "requireAttunement": false,
-       "requireIdentification": false,
-       "requireMagic": false
-      },
-      "damage": {
-       "onSave": "half",
-       "parts": [
-        {
-         "number": 8,
-         "denomination": 8,
-         "bonus": "",
-         "custom": {
-          "enabled": false,
-          "formula": ""
-         },
-         "types": [
-          "piercing"
-         ],
-         "modifiers": [],
-         "scaling": {
-          "number": 1,
-          "mode": "",
-          "formula": ""
-         }
-        }
-       ]
-      },
-      "_id": "DbBsZ0p8fi9XrLJ8"
-     }
-    },
-    "advancement": {},
-    "enchant": {}
-   },
-   "effects": [],
-   "sort": 400000,
-   "ownership": {
-    "default": 0
-   },
-   "flags": {},
-   "_stats": {
-    "duplicateSource": null,
-    "coreVersion": "14.369",
-    "systemId": "dnd5e",
-    "systemVersion": "6.1.2",
-    "createdTime": 1796083200000,
-    "modifiedTime": 1796083200000,
-    "lastModifiedBy": "shvbuilder000000",
-    "exportSource": null,
-    "compendiumSource": null
-   },
-   "_key": "!actors.items!622vuzLTT8TMhAmQ.eTaPcYZ36qUrA8pP",
+   "_key": "!actors.items!622vuzLTT8TMhAmQ.z822u8Th3aSiblt0",
    "folder": null
   },
   {
@@ -1343,7 +1162,7 @@
    "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>Um ataque com Estocada.</p>",
+     "value": "<p>Faz um ataque com Contato.</p>",
      "chat": ""
     },
     "source": {
@@ -1465,7 +1284,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 500000,
+   "sort": 400000,
    "ownership": {
     "default": 0
    },
@@ -1491,7 +1310,7 @@
    "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>Move metade do deslocamento sem provocar ataques.</p>",
+     "value": "<p>Move até metade do deslocamento sem provocar ataques de oportunidade.</p>",
      "chat": ""
     },
     "source": {
@@ -1613,7 +1432,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 600000,
+   "sort": 500000,
    "ownership": {
     "default": 0
    },
@@ -1634,7 +1453,7 @@
   }
  ],
  "effects": [],
- "folder": "FZNBIBa6SqmiJT5P",
+ "folder": "rsvvPZhZLOtH7977",
  "sort": 0,
  "ownership": {
   "default": 0
@@ -1761,7 +1580,7 @@
         "img": "icons/svg/book.svg",
         "system": {
          "description": {
-          "value": "<p>Cada criatura a até 15 pés faz teste de Destreza CD 17. Falha: 36 (8d8) concussão; sucesso: metade. (Recarga 5-6)</p>",
+          "value": "<p>Cada criatura a até 15 pés faz teste de Destreza CD 16. Falha: 36 (8d8) concussão; sucesso: metade. (Recarga 5-6)</p>",
           "chat": ""
          },
          "source": {
@@ -1870,7 +1689,7 @@
             ],
             "dc": {
              "calculation": "",
-             "formula": "17"
+             "formula": "16"
             },
             "bonus": "",
             "visible": true

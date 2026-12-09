@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls III em Corvian Settlement.</em></p></blockquote><p>Corvian Settler (Enemy) costuma aparecer em Corvian Settlement. Pontos fracos conhecidos: fogo, necrótico.</p><p class=\"shv-fonte\"><small>Original: Corvian Settler (Enemy) · Jogo: DS3</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls III em Corvian Settlement.</em></p></blockquote><p>Corvian Settler (Enemy) é uma monstruosidade de Dark Souls III, encontrada em Corvian Settlement. Em combate, luta de perto, com golpes largos e pesados, guarda um ataque de área para quando o grupo se junta, usa dano veneno em boa parte dos golpes e acumula toxina nas vítimas. É vulnerável a fogo, necrótico e resiste a elétrico, frio, veneno. Gancho: um sobrevivente jura ter visto Corvian Settler (Enemy) carregando algo que não lhe pertence.</p><p class=\"shv-fonte\"><small>Original: Corvian Settler (Enemy) · Jogo: DS3</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -631,13 +631,74 @@
  },
  "items": [
   {
+   "_id": "Z2vmO2xA36UAdWQz",
+   "name": "Emboscador",
+   "type": "feat",
+   "img": "icons/svg/aura.svg",
+   "system": {
+    "description": {
+     "value": "<p>Tem vantagem em testes de Destreza (Furtividade). Na primeira rodada de combate, tem vantagem nas jogadas de ataque contra criaturas que ainda não agiram.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [
+     "trait"
+    ],
+    "requirements": "",
+    "identifier": "emboscador",
+    "activities": {},
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!sKGwu1uBcFv0Dj66.Z2vmO2xA36UAdWQz",
+   "folder": null
+  },
+  {
    "_id": "Qq1jIbDjJbmPQox8",
    "name": "Ataques Múltiplos",
    "type": "feat",
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Investida.</p>",
+     "value": "<p>Dois ataques, usando Garras ou Disparo em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -752,7 +813,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 100000,
+   "sort": 200000,
    "ownership": {
     "default": 0
    },
@@ -772,13 +833,13 @@
    "folder": null
   },
   {
-   "_id": "fLP95N7OoZQGmmf4",
-   "name": "Investida",
+   "_id": "M6J97vz98lnm54Mk",
+   "name": "Garras",
    "type": "weapon",
-   "img": "icons/magic/movement/trail-streak-zigzag-yellow.webp",
+   "img": "icons/commodities/claws/claw-bear-brown-grey.webp",
    "system": {
     "description": {
-     "value": "<p>+5, 5 pés. Acerto: 7 (1d8+3) concussão + 3 (1d6) necrótico.</p>",
+     "value": "<p>+5, 5 pés. Acerto: 12 (2d8+3) cortante.</p>",
      "chat": ""
     },
     "source": {
@@ -866,10 +927,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "AfAGJOZhw5rJ7Kgq": {
+     "XsAkuVrMaLJAz6t0": {
       "type": "attack",
       "name": "",
-      "_id": "AfAGJOZhw5rJ7Kgq",
+      "_id": "XsAkuVrMaLJAz6t0",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -946,7 +1007,7 @@
        "includeBase": false,
        "parts": [
         {
-         "number": 1,
+         "number": 2,
          "denomination": 8,
          "bonus": "3",
          "custom": {
@@ -954,25 +1015,7 @@
           "formula": ""
          },
          "types": [
-          "bludgeoning"
-         ],
-         "modifiers": [],
-         "scaling": {
-          "number": 1,
-          "mode": "",
-          "formula": ""
-         }
-        },
-        {
-         "number": 1,
-         "denomination": 6,
-         "bonus": "",
-         "custom": {
-          "enabled": false,
-          "formula": ""
-         },
-         "types": [
-          "necrotic"
+          "slashing"
          ],
          "modifiers": [],
          "scaling": {
@@ -1001,14 +1044,14 @@
       "behaviors": []
      }
     },
-    "identifier": "investida",
+    "identifier": "garras",
     "mastery": "",
     "ammunition": {
      "type": ""
     }
    },
    "effects": [],
-   "sort": 200000,
+   "sort": 300000,
    "ownership": {
     "default": 0
    },
@@ -1024,17 +1067,255 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!sKGwu1uBcFv0Dj66.fLP95N7OoZQGmmf4",
+   "_key": "!actors.items!sKGwu1uBcFv0Dj66.M6J97vz98lnm54Mk",
    "folder": null
   },
   {
-   "_id": "dWLBGMlUBF3D0V4P",
-   "name": "Onda Sombria",
-   "type": "feat",
-   "img": "icons/magic/death/skull-energy-light-purple.webp",
+   "_id": "2LoaXUxrAcbwJy1X",
+   "name": "Disparo",
+   "type": "weapon",
+   "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 13. Falha: 9 (2d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>+5, alcance 80/160 pés. Acerto: 12 (2d8+3) perfurante.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "identified": true,
+    "unidentified": {
+     "description": ""
+    },
+    "container": null,
+    "quantity": 1,
+    "weight": {
+     "value": 0,
+     "units": "lb"
+    },
+    "price": {
+     "value": 0,
+     "denomination": "gp"
+    },
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "equipped": true,
+    "cover": null,
+    "crewed": false,
+    "range": {
+     "value": 80,
+     "long": null,
+     "units": "ft",
+     "reach": null
+    },
+    "uses": {
+     "max": "",
+     "spent": 0,
+     "recovery": []
+    },
+    "damage": {
+     "base": {
+      "number": null,
+      "denomination": 0,
+      "types": [],
+      "custom": {
+       "enabled": false
+      },
+      "scaling": {
+       "number": 1
+      },
+      "bonus": ""
+     },
+     "versatile": {
+      "number": null,
+      "denomination": null,
+      "bonus": "",
+      "types": [],
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "scaling": {
+       "mode": "",
+       "number": null,
+       "formula": ""
+      }
+     }
+    },
+    "armor": {
+     "value": null
+    },
+    "hp": {
+     "value": null,
+     "max": null,
+     "dt": null,
+     "conditions": ""
+    },
+    "type": {
+     "value": "natural",
+     "baseItem": ""
+    },
+    "magicalBonus": null,
+    "properties": [],
+    "proficient": null,
+    "activities": {
+     "UZa2D22Dx3t9rwuD": {
+      "type": "attack",
+      "name": "",
+      "_id": "UZa2D22Dx3t9rwuD",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "5",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "ranged",
+        "classification": "weapon"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 2,
+         "denomination": 8,
+         "bonus": "3",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "piercing"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "identifier": "disparo",
+    "mastery": "",
+    "ammunition": {
+     "type": ""
+    }
+   },
+   "effects": [],
+   "sort": 400000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!sKGwu1uBcFv0Dj66.2LoaXUxrAcbwJy1X",
+   "folder": null
+  },
+  {
+   "_id": "CklS7AvsdUafkXah",
+   "name": "Nuvem Tóxica",
+   "type": "feat",
+   "img": "icons/creatures/abilities/stinger-poison-green.webp",
+   "system": {
+    "description": {
+     "value": "<p>Cada criatura a até 15 pés faz teste de Constituição CD 13. Falha: 13 (3d8) veneno e fica envenenada até o fim do próximo turno; sucesso: metade. Acúmulo de Toxina (1). (Recarga 5-6)</p>",
      "chat": ""
     },
     "source": {
@@ -1067,9 +1348,9 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "onda-sombria",
+    "identifier": "nuvem-toxica",
     "activities": {
-     "inM11cEPT6KvRRXp": {
+     "kx0G5OJwbssdS95v": {
       "type": "save",
       "name": "",
       "activation": {
@@ -1103,7 +1384,12 @@
        "value": "",
        "special": ""
       },
-      "effects": [],
+      "effects": [
+       {
+        "_id": "on1XuZtuvmSoFgtu",
+        "onSave": false
+       }
+      ],
       "range": {
        "override": false,
        "units": "self",
@@ -1116,7 +1402,7 @@
         "units": "ft",
         "type": "radius",
         "stationary": false,
-        "size": "10",
+        "size": "15",
         "count": "1",
         "width": "",
         "height": ""
@@ -1139,7 +1425,7 @@
       "img": null,
       "save": {
        "ability": [
-        "dex"
+        "con"
        ],
        "dc": {
         "calculation": "",
@@ -1149,7 +1435,14 @@
        "visible": true
       },
       "behaviors": [],
-      "flags": {},
+      "flags": {
+       "souls-hollow-verse": {
+        "acumulo": {
+         "tipo": "toxina",
+         "valor": 1
+        }
+       }
+      },
       "visibility": {
        "identifier": "",
        "level": {
@@ -1164,7 +1457,7 @@
        "onSave": "half",
        "parts": [
         {
-         "number": 2,
+         "number": 3,
          "denomination": 8,
          "bonus": "",
          "custom": {
@@ -1172,7 +1465,7 @@
           "formula": ""
          },
          "types": [
-          "necrotic"
+          "poison"
          ],
          "modifiers": [],
          "scaling": {
@@ -1183,14 +1476,67 @@
         }
        ]
       },
-      "_id": "inM11cEPT6KvRRXp"
+      "_id": "kx0G5OJwbssdS95v"
      }
     },
     "advancement": {},
     "enchant": {}
    },
-   "effects": [],
-   "sort": 300000,
+   "effects": [
+    {
+     "_id": "on1XuZtuvmSoFgtu",
+     "name": "Envenenado",
+     "img": "systems/dnd5e/icons/svg/statuses/poisoned.svg",
+     "type": "base",
+     "system": {
+      "changes": [],
+      "rider": {
+       "statuses": []
+      },
+      "origin": {
+       "actor": null,
+       "behavior": null,
+       "effect": null,
+       "item": null,
+       "message": null
+      },
+      "conditions": "{}",
+      "magical": false
+     },
+     "disabled": false,
+     "transfer": false,
+     "duration": {
+      "value": null,
+      "units": "seconds",
+      "expiry": null,
+      "expired": false
+     },
+     "description": "",
+     "origin": null,
+     "tint": "#ffffff",
+     "statuses": [
+      "poisoned"
+     ],
+     "sort": 0,
+     "flags": {},
+     "start": null,
+     "showIcon": 1,
+     "folder": null,
+     "_stats": {
+      "duplicateSource": null,
+      "coreVersion": "14.369",
+      "systemId": "dnd5e",
+      "systemVersion": "6.1.2",
+      "createdTime": 1796083200000,
+      "modifiedTime": 1796083200000,
+      "lastModifiedBy": "shvbuilder000000",
+      "exportSource": null,
+      "compendiumSource": null
+     },
+     "_key": "!actors.items.effects!sKGwu1uBcFv0Dj66.CklS7AvsdUafkXah.on1XuZtuvmSoFgtu"
+    }
+   ],
+   "sort": 500000,
    "ownership": {
     "default": 0
    },
@@ -1206,12 +1552,12 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!sKGwu1uBcFv0Dj66.dWLBGMlUBF3D0V4P",
+   "_key": "!actors.items!sKGwu1uBcFv0Dj66.CklS7AvsdUafkXah",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "brmkGHIs6xSgGJNT",
  "sort": 0,
  "ownership": {
   "default": 0

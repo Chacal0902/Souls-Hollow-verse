@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls III em Painted World of Ariandel.</em></p></blockquote><p>Tree Woman costuma aparecer em Painted World of Ariandel. Pontos fracos conhecidos: fogo.</p><p><strong>Recompensa:</strong> Alluring Skull (Very rare)</p><p class=\"shv-fonte\"><small>Original: Tree Woman · Jogo: DS3</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls III em Painted World of Ariandel.</em></p></blockquote><p>Tree Woman é uma planta de Dark Souls III, encontrada em Painted World of Ariandel. Em combate, avança com golpes pesados que derrubam quem estiver no caminho, guarda um ataque de área para quando o grupo se junta, usa dano fogo e frio em boa parte dos golpes e acumula congelamento nas vítimas. É vulnerável a fogo e resiste a elétrico. Recompensa: Alluring Skull (Very rare). Gancho: um sobrevivente jura ter visto Tree Woman carregando algo que não lhe pertence.</p><p><strong>Recompensa:</strong> Alluring Skull (Very rare)</p><p class=\"shv-fonte\"><small>Original: Tree Woman · Jogo: DS3</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -636,7 +636,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Esmagar.</p>",
+     "value": "<p>Dois ataques, usando Golpe Selvagem ou Investida em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -771,8 +771,8 @@
    "folder": null
   },
   {
-   "_id": "yVNRZDmkTGKZtfVm",
-   "name": "Esmagar",
+   "_id": "9NgRwbc66hdOnDvH",
+   "name": "Golpe Selvagem",
    "type": "weapon",
    "img": "icons/magic/fire/explosion-fireball-large-red-orange.webp",
    "system": {
@@ -865,10 +865,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "zojRWfmikvFJmG7s": {
+     "ds4YT8diouaqhDTo": {
       "type": "attack",
       "name": "",
-      "_id": "zojRWfmikvFJmG7s",
+      "_id": "ds4YT8diouaqhDTo",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -1000,7 +1000,7 @@
       "behaviors": []
      }
     },
-    "identifier": "esmagar",
+    "identifier": "golpe-selvagem",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -1023,17 +1023,421 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!HdQVUgkrs4kzaBX7.yVNRZDmkTGKZtfVm",
+   "_key": "!actors.items!HdQVUgkrs4kzaBX7.9NgRwbc66hdOnDvH",
    "folder": null
   },
   {
-   "_id": "QsToKFG7ovli8Ql0",
-   "name": "Explosão de Chamas",
-   "type": "feat",
-   "img": "icons/magic/fire/explosion-fireball-large-red-orange.webp",
+   "_id": "xoUaUXL7e0zN7aZw",
+   "name": "Investida",
+   "type": "weapon",
+   "img": "icons/magic/movement/trail-streak-zigzag-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 15 pés faz teste de Destreza CD 13. Falha: 9 (2d8) fogo; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>+5, 15 pés. Acerto: 9 (1d12+3) concussão + 3 (1d6) frio, e o alvo faz teste de Força CD 13 ou fica caído.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "identified": true,
+    "unidentified": {
+     "description": ""
+    },
+    "container": null,
+    "quantity": 1,
+    "weight": {
+     "value": 0,
+     "units": "lb"
+    },
+    "price": {
+     "value": 0,
+     "denomination": "gp"
+    },
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "equipped": true,
+    "cover": null,
+    "crewed": false,
+    "range": {
+     "value": null,
+     "long": null,
+     "units": "ft",
+     "reach": 15
+    },
+    "uses": {
+     "max": "",
+     "spent": 0,
+     "recovery": []
+    },
+    "damage": {
+     "base": {
+      "number": null,
+      "denomination": 0,
+      "types": [],
+      "custom": {
+       "enabled": false
+      },
+      "scaling": {
+       "number": 1
+      },
+      "bonus": ""
+     },
+     "versatile": {
+      "number": null,
+      "denomination": null,
+      "bonus": "",
+      "types": [],
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "scaling": {
+       "mode": "",
+       "number": null,
+       "formula": ""
+      }
+     }
+    },
+    "armor": {
+     "value": null
+    },
+    "hp": {
+     "value": null,
+     "max": null,
+     "dt": null,
+     "conditions": ""
+    },
+    "type": {
+     "value": "natural",
+     "baseItem": ""
+    },
+    "magicalBonus": null,
+    "properties": [],
+    "proficient": null,
+    "activities": {
+     "aUuit7eQCguI1Zi8": {
+      "type": "attack",
+      "name": "",
+      "_id": "aUuit7eQCguI1Zi8",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "5",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "",
+        "classification": ""
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 1,
+         "denomination": 12,
+         "bonus": "3",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "bludgeoning"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        },
+        {
+         "number": 1,
+         "denomination": 6,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "cold"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     },
+     "majHhJ0VQGwPOi0P": {
+      "type": "save",
+      "name": "Efeito do acerto",
+      "activation": {
+       "type": "",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [
+       {
+        "_id": "O8oTYugJymh9EZsc",
+        "onSave": false
+       }
+      ],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "sort": 200000,
+      "img": null,
+      "save": {
+       "ability": [
+        "str"
+       ],
+       "dc": {
+        "calculation": "",
+        "formula": "13"
+       },
+       "bonus": "",
+       "visible": true
+      },
+      "behaviors": [],
+      "flags": {},
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "damage": {
+       "onSave": "none",
+       "parts": []
+      },
+      "_id": "majHhJ0VQGwPOi0P"
+     }
+    },
+    "identifier": "investida",
+    "mastery": "",
+    "ammunition": {
+     "type": ""
+    }
+   },
+   "effects": [
+    {
+     "_id": "O8oTYugJymh9EZsc",
+     "name": "Caído",
+     "img": "systems/dnd5e/icons/svg/statuses/prone.svg",
+     "type": "base",
+     "system": {
+      "changes": [],
+      "rider": {
+       "statuses": []
+      },
+      "origin": {
+       "actor": null,
+       "behavior": null,
+       "effect": null,
+       "item": null,
+       "message": null
+      },
+      "conditions": "{}",
+      "magical": false
+     },
+     "disabled": false,
+     "transfer": false,
+     "duration": {
+      "value": null,
+      "units": "seconds",
+      "expiry": null,
+      "expired": false
+     },
+     "description": "",
+     "origin": null,
+     "tint": "#ffffff",
+     "statuses": [
+      "prone"
+     ],
+     "sort": 0,
+     "flags": {},
+     "start": null,
+     "showIcon": 1,
+     "folder": null,
+     "_stats": {
+      "duplicateSource": null,
+      "coreVersion": "14.369",
+      "systemId": "dnd5e",
+      "systemVersion": "6.1.2",
+      "createdTime": 1796083200000,
+      "modifiedTime": 1796083200000,
+      "lastModifiedBy": "shvbuilder000000",
+      "exportSource": null,
+      "compendiumSource": null
+     },
+     "_key": "!actors.items.effects!HdQVUgkrs4kzaBX7.xoUaUXL7e0zN7aZw.O8oTYugJymh9EZsc"
+    }
+   ],
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!HdQVUgkrs4kzaBX7.xoUaUXL7e0zN7aZw",
+   "folder": null
+  },
+  {
+   "_id": "Sj7QGtmU6cVQcYg8",
+   "name": "Sopro",
+   "type": "feat",
+   "img": "icons/creatures/abilities/dragon-fire-breath-orange.webp",
+   "system": {
+    "description": {
+     "value": "<p>Cone de 30 pés. Cada criatura na área faz teste de Destreza CD 13. Falha: 14 (4d6) fogo; sucesso: metade. Acúmulo de Congelamento (1). (Recarga 5-6)</p>",
      "chat": ""
     },
     "source": {
@@ -1066,9 +1470,9 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "explosao-de-chamas",
+    "identifier": "sopro",
     "activities": {
-     "wqEYdwCfWGMGCKnk": {
+     "OrMZqJqkfhJlpCWp": {
       "type": "save",
       "name": "",
       "activation": {
@@ -1113,9 +1517,9 @@
        "template": {
         "contiguous": false,
         "units": "ft",
-        "type": "radius",
+        "type": "cone",
         "stationary": false,
-        "size": "15",
+        "size": "30",
         "count": "1",
         "width": "",
         "height": ""
@@ -1148,7 +1552,14 @@
        "visible": true
       },
       "behaviors": [],
-      "flags": {},
+      "flags": {
+       "souls-hollow-verse": {
+        "acumulo": {
+         "tipo": "congelamento",
+         "valor": 1
+        }
+       }
+      },
       "visibility": {
        "identifier": "",
        "level": {
@@ -1163,8 +1574,8 @@
        "onSave": "half",
        "parts": [
         {
-         "number": 2,
-         "denomination": 8,
+         "number": 4,
+         "denomination": 6,
          "bonus": "",
          "custom": {
           "enabled": false,
@@ -1182,14 +1593,14 @@
         }
        ]
       },
-      "_id": "wqEYdwCfWGMGCKnk"
+      "_id": "OrMZqJqkfhJlpCWp"
      }
     },
     "advancement": {},
     "enchant": {}
    },
    "effects": [],
-   "sort": 300000,
+   "sort": 400000,
    "ownership": {
     "default": 0
    },
@@ -1205,12 +1616,12 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!HdQVUgkrs4kzaBX7.QsToKFG7ovli8Ql0",
+   "_key": "!actors.items!HdQVUgkrs4kzaBX7.Sj7QGtmU6cVQcYg8",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "brmkGHIs6xSgGJNT",
  "sort": 0,
  "ownership": {
   "default": 0

@@ -540,7 +540,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Chefe de Dark Souls em Darkroot Garden, Sen's Fortress, The Catacombs.</em></p></blockquote><p>Titanite Demon guarda em Darkroot Garden, Sen's Fortress, The Catacombs e só cai depois de uma luta longa.</p><h3>Fases</h3><p><strong>Segunda fase — Fúria.</strong> Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.</p><p><strong>Recompensa:</strong> Demon Titanite (2x from respawning Demon in Lost Izalith , and non-respawning one in Anor Londo ; 1x from all the rest) Titanite Catch Pole (10% drop chance) Souls awarded: Varies (see table)</p><p class=\"shv-fonte\"><small>Original: Titanite Demon · Jogo: DS1</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Chefe de Dark Souls em Darkroot Garden, Sen's Fortress, The Catacombs.</em></p></blockquote><p>Titanite Demon é um chefe de Dark Souls, encontrado em Darkroot Garden, Sen's Fortress, The Catacombs. Em combate, avança com golpes pesados que derrubam quem estiver no caminho, guarda um ataque de área para quando o grupo se junta e usa dano força em boa parte dos golpes. Abaixo de 50% dos PV, muda de postura e entra numa segunda fase mais agressiva. Recompensa: Demon Titanite (2x from respawning Demon in Lost Izalith , and non-respawning one in Anor Londo ; 1x from all the rest) . Gancho: o grupo encontra marcas de quem tentou vencer Titanite Demon antes e falhou.</p><h3>Fases</h3><p><strong>Segunda fase — Fúria.</strong> Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.</p><p><strong>Recompensa:</strong> Demon Titanite (2x from respawning Demon in Lost Izalith , and non-respawning one in Anor Londo ; 1x from all the rest) Titanite Catch Pole (10% drop chance) Souls awarded: Varies (see table)</p><p class=\"shv-fonte\"><small>Original: Titanite Demon · Jogo: DS1</small></p>",
     "public": ""
    },
    "alignment": "Neutro e Mau",
@@ -782,7 +782,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Investida.</p>",
+     "value": "<p>Dois ataques, usando Cauda ou Investida em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -917,13 +917,251 @@
    "folder": null
   },
   {
+   "_id": "jvhtUh5f6KBeAg72",
+   "name": "Cauda",
+   "type": "weapon",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": {
+     "value": "<p>+10, 15 pés. Acerto: 32 (4d12+6) concussão.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "identified": true,
+    "unidentified": {
+     "description": ""
+    },
+    "container": null,
+    "quantity": 1,
+    "weight": {
+     "value": 0,
+     "units": "lb"
+    },
+    "price": {
+     "value": 0,
+     "denomination": "gp"
+    },
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "equipped": true,
+    "cover": null,
+    "crewed": false,
+    "range": {
+     "value": null,
+     "long": null,
+     "units": "ft",
+     "reach": 15
+    },
+    "uses": {
+     "max": "",
+     "spent": 0,
+     "recovery": []
+    },
+    "damage": {
+     "base": {
+      "number": null,
+      "denomination": 0,
+      "types": [],
+      "custom": {
+       "enabled": false
+      },
+      "scaling": {
+       "number": 1
+      },
+      "bonus": ""
+     },
+     "versatile": {
+      "number": null,
+      "denomination": null,
+      "bonus": "",
+      "types": [],
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "scaling": {
+       "mode": "",
+       "number": null,
+       "formula": ""
+      }
+     }
+    },
+    "armor": {
+     "value": null
+    },
+    "hp": {
+     "value": null,
+     "max": null,
+     "dt": null,
+     "conditions": ""
+    },
+    "type": {
+     "value": "natural",
+     "baseItem": ""
+    },
+    "magicalBonus": null,
+    "properties": [],
+    "proficient": null,
+    "activities": {
+     "KMGtJ3H0uGhmHGa0": {
+      "type": "attack",
+      "name": "",
+      "_id": "KMGtJ3H0uGhmHGa0",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "10",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "",
+        "classification": ""
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 4,
+         "denomination": 12,
+         "bonus": "6",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "bludgeoning"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "identifier": "cauda",
+    "mastery": "",
+    "ammunition": {
+     "type": ""
+    }
+   },
+   "effects": [],
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!NltHmyJmxMa3QSEw.jvhtUh5f6KBeAg72",
+   "folder": null
+  },
+  {
    "_id": "CVTASZk4ZzOHrgfu",
    "name": "Investida",
    "type": "weapon",
    "img": "icons/magic/movement/trail-streak-zigzag-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>+10, 15 pés. Acerto: 19 (2d12+6) concussão + 7 (2d6) necrótico.</p>",
+     "value": "<p>+10, 15 pés. Acerto: 32 (4d12+6) concussão, e o alvo faz teste de Força CD 16 ou fica caído.</p>",
      "chat": ""
     },
     "source": {
@@ -1091,7 +1329,7 @@
        "includeBase": false,
        "parts": [
         {
-         "number": 2,
+         "number": 4,
          "denomination": 12,
          "bonus": "6",
          "custom": {
@@ -1100,24 +1338,6 @@
          },
          "types": [
           "bludgeoning"
-         ],
-         "modifiers": [],
-         "scaling": {
-          "number": 1,
-          "mode": "",
-          "formula": ""
-         }
-        },
-        {
-         "number": 2,
-         "denomination": 6,
-         "bonus": "",
-         "custom": {
-          "enabled": false,
-          "formula": ""
-         },
-         "types": [
-          "necrotic"
          ],
          "modifiers": [],
          "scaling": {
@@ -1144,6 +1364,101 @@
       },
       "flags": {},
       "behaviors": []
+     },
+     "ARYctRIzslOiLZET": {
+      "type": "save",
+      "name": "Efeito do acerto",
+      "activation": {
+       "type": "",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [
+       {
+        "_id": "d6oOjz5EdnQlDENO",
+        "onSave": false
+       }
+      ],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "sort": 200000,
+      "img": null,
+      "save": {
+       "ability": [
+        "str"
+       ],
+       "dc": {
+        "calculation": "",
+        "formula": "16"
+       },
+       "bonus": "",
+       "visible": true
+      },
+      "behaviors": [],
+      "flags": {},
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "damage": {
+       "onSave": "none",
+       "parts": []
+      },
+      "_id": "ARYctRIzslOiLZET"
      }
     },
     "identifier": "investida",
@@ -1152,8 +1467,61 @@
      "type": ""
     }
    },
-   "effects": [],
-   "sort": 300000,
+   "effects": [
+    {
+     "_id": "d6oOjz5EdnQlDENO",
+     "name": "Caído",
+     "img": "systems/dnd5e/icons/svg/statuses/prone.svg",
+     "type": "base",
+     "system": {
+      "changes": [],
+      "rider": {
+       "statuses": []
+      },
+      "origin": {
+       "actor": null,
+       "behavior": null,
+       "effect": null,
+       "item": null,
+       "message": null
+      },
+      "conditions": "{}",
+      "magical": false
+     },
+     "disabled": false,
+     "transfer": false,
+     "duration": {
+      "value": null,
+      "units": "seconds",
+      "expiry": null,
+      "expired": false
+     },
+     "description": "",
+     "origin": null,
+     "tint": "#ffffff",
+     "statuses": [
+      "prone"
+     ],
+     "sort": 0,
+     "flags": {},
+     "start": null,
+     "showIcon": 1,
+     "folder": null,
+     "_stats": {
+      "duplicateSource": null,
+      "coreVersion": "14.369",
+      "systemId": "dnd5e",
+      "systemVersion": "6.1.2",
+      "createdTime": 1796083200000,
+      "modifiedTime": 1796083200000,
+      "lastModifiedBy": "shvbuilder000000",
+      "exportSource": null,
+      "compendiumSource": null
+     },
+     "_key": "!actors.items.effects!NltHmyJmxMa3QSEw.CVTASZk4ZzOHrgfu.d6oOjz5EdnQlDENO"
+    }
+   ],
+   "sort": 400000,
    "ownership": {
     "default": 0
    },
@@ -1173,13 +1541,13 @@
    "folder": null
   },
   {
-   "_id": "BlqRkoh1dS745cQw",
-   "name": "Onda Sombria",
+   "_id": "JJkErV8IFgi4bL8F",
+   "name": "Erupção",
    "type": "feat",
-   "img": "icons/magic/death/skull-energy-light-purple.webp",
+   "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 15 pés faz teste de Destreza CD 16. Falha: 27 (6d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>Cada criatura a até 15 pés faz teste de Destreza CD 16. Falha: 36 (8d8) concussão; sucesso: metade. (Recarga 5-6)</p>",
      "chat": ""
     },
     "source": {
@@ -1212,9 +1580,9 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "onda-sombria",
+    "identifier": "erupcao",
     "activities": {
-     "CLxNTrJac4ojDl7c": {
+     "ltvBuHYIGdeFEBFm": {
       "type": "save",
       "name": "",
       "activation": {
@@ -1309,7 +1677,7 @@
        "onSave": "half",
        "parts": [
         {
-         "number": 6,
+         "number": 8,
          "denomination": 8,
          "bonus": "",
          "custom": {
@@ -1317,7 +1685,7 @@
           "formula": ""
          },
          "types": [
-          "necrotic"
+          "bludgeoning"
          ],
          "modifiers": [],
          "scaling": {
@@ -1328,14 +1696,14 @@
         }
        ]
       },
-      "_id": "CLxNTrJac4ojDl7c"
+      "_id": "ltvBuHYIGdeFEBFm"
      }
     },
     "advancement": {},
     "enchant": {}
    },
    "effects": [],
-   "sort": 400000,
+   "sort": 500000,
    "ownership": {
     "default": 0
    },
@@ -1351,7 +1719,7 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!NltHmyJmxMa3QSEw.BlqRkoh1dS745cQw",
+   "_key": "!actors.items!NltHmyJmxMa3QSEw.JJkErV8IFgi4bL8F",
    "folder": null
   },
   {
@@ -1361,7 +1729,7 @@
    "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>Um ataque com Investida.</p>",
+     "value": "<p>Faz um ataque com Cauda.</p>",
      "chat": ""
     },
     "source": {
@@ -1483,7 +1851,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 500000,
+   "sort": 600000,
    "ownership": {
     "default": 0
    },
@@ -1509,7 +1877,7 @@
    "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>Move metade do deslocamento sem provocar ataques.</p>",
+     "value": "<p>Move até metade do deslocamento sem provocar ataques de oportunidade.</p>",
      "chat": ""
     },
     "source": {
@@ -1631,7 +1999,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 600000,
+   "sort": 700000,
    "ownership": {
     "default": 0
    },
@@ -1652,7 +2020,7 @@
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "KAZo2qKUa9RZJA02",
  "sort": 0,
  "ownership": {
   "default": 0
@@ -1773,13 +2141,13 @@
       "update": {},
       "criar": [
        {
-        "_id": "aCk5wYvXXPC2sbB5",
-        "name": "Onda Sombria da Segunda Fase",
+        "_id": "h2ybq5pJ6nCTCeLk",
+        "name": "Golpe Devastador da Segunda Fase",
         "type": "feat",
-        "img": "icons/magic/death/skull-energy-light-purple.webp",
+        "img": "icons/svg/book.svg",
         "system": {
          "description": {
-          "value": "<p>Cada criatura a até 15 pés faz teste de Destreza CD 16. Falha: 27 (6d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
+          "value": "<p>Cada criatura a até 15 pés faz teste de Destreza CD 16. Falha: 27 (6d8) concussão; sucesso: metade. (Recarga 5-6)</p>",
           "chat": ""
          },
          "source": {
@@ -1812,9 +2180,9 @@
          },
          "properties": [],
          "requirements": "",
-         "identifier": "onda-sombria-da-segunda-fase",
+         "identifier": "golpe-devastador-da-segunda-fase",
          "activities": {
-          "SSq3s2Zxc43936g4": {
+          "u02nHr2YrcDVOFNU": {
            "type": "save",
            "name": "",
            "activation": {
@@ -1917,7 +2285,7 @@
                "formula": ""
               },
               "types": [
-               "necrotic"
+               "bludgeoning"
               ],
               "modifiers": [],
               "scaling": {
@@ -1928,7 +2296,7 @@
              }
             ]
            },
-           "_id": "SSq3s2Zxc43936g4"
+           "_id": "u02nHr2YrcDVOFNU"
           }
          },
          "advancement": {},

@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls III em Archdragon Peak.</em></p></blockquote><p>Man-Serpent Summoner costuma aparecer em Archdragon Peak. Pontos fracos conhecidos: elétrico, frio, perfurante.</p><p class=\"shv-fonte\"><small>Original: Man-Serpent Summoner · Jogo: DS3</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls III em Archdragon Peak.</em></p></blockquote><p>Man-Serpent Summoner é uma fera de Dark Souls III, encontrada em Archdragon Peak. Em combate, ataca de perto, em sequências curtas e rápidas, guarda um ataque de área para quando o grupo se junta e usa dano fogo e força em boa parte dos golpes. É vulnerável a elétrico, frio, perfurante e resiste a força. Gancho: alguém da região paga para saber o que Man-Serpent Summoner protege em Archdragon Peak.</p><p class=\"shv-fonte\"><small>Original: Man-Serpent Summoner · Jogo: DS3</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -636,7 +636,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Esmagar.</p>",
+     "value": "<p>Dois ataques, usando Chicote ou Projétil Mágico em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -771,13 +771,13 @@
    "folder": null
   },
   {
-   "_id": "4OhDI6HG2c8BAUwu",
-   "name": "Esmagar",
+   "_id": "1gEgPEjf6M9t42qe",
+   "name": "Chicote",
    "type": "weapon",
-   "img": "icons/magic/death/skull-energy-light-purple.webp",
+   "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>+4, 5 pés. Acerto: 11 (2d8+2) concussão + 3 (1d6) necrótico.</p>",
+     "value": "<p>+4, 5 pés. Acerto: 11 (2d8+2) cortante.</p>",
      "chat": ""
     },
     "source": {
@@ -865,10 +865,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "zxJA3UvBCNSbYrZg": {
+     "YAo1N7reqLQgStEF": {
       "type": "attack",
       "name": "",
-      "_id": "zxJA3UvBCNSbYrZg",
+      "_id": "YAo1N7reqLQgStEF",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -953,25 +953,7 @@
           "formula": ""
          },
          "types": [
-          "bludgeoning"
-         ],
-         "modifiers": [],
-         "scaling": {
-          "number": 1,
-          "mode": "",
-          "formula": ""
-         }
-        },
-        {
-         "number": 1,
-         "denomination": 6,
-         "bonus": "",
-         "custom": {
-          "enabled": false,
-          "formula": ""
-         },
-         "types": [
-          "necrotic"
+          "slashing"
          ],
          "modifiers": [],
          "scaling": {
@@ -1000,7 +982,7 @@
       "behaviors": []
      }
     },
-    "identifier": "esmagar",
+    "identifier": "chicote",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -1023,17 +1005,193 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!ITmP4b0eHyPT8DXC.4OhDI6HG2c8BAUwu",
+   "_key": "!actors.items!ITmP4b0eHyPT8DXC.1gEgPEjf6M9t42qe",
    "folder": null
   },
   {
-   "_id": "UC04md65ew9VjNhv",
-   "name": "Onda Sombria",
+   "_id": "BqhxDMKb8yDc6bQU",
+   "name": "Projétil Mágico",
    "type": "feat",
-   "img": "icons/magic/death/skull-energy-light-purple.webp",
+   "img": "icons/magic/light/projectile-bolts-salvo-white.webp",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 13. Falha: 9 (2d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>Ataque mágico à distância: +4, alcance 120 pés. Acerto: 11 (2d10) força.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [],
+    "requirements": "",
+    "identifier": "projetil-magico",
+    "activities": {
+     "QOiB82qs36vKnUul": {
+      "type": "attack",
+      "name": "",
+      "_id": "QOiB82qs36vKnUul",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "ft",
+       "special": "",
+       "value": "120"
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "4",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "ranged",
+        "classification": "spell"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 2,
+         "denomination": 10,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "force"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!ITmP4b0eHyPT8DXC.BqhxDMKb8yDc6bQU",
+   "folder": null
+  },
+  {
+   "_id": "wDlNl5WbZNSHtsVs",
+   "name": "Sopro",
+   "type": "feat",
+   "img": "icons/creatures/abilities/dragon-fire-breath-orange.webp",
+   "system": {
+    "description": {
+     "value": "<p>Cone de 30 pés. Cada criatura na área faz teste de Destreza CD 13. Falha: 14 (4d6) fogo; sucesso: metade. (Recarga 5-6)</p>",
      "chat": ""
     },
     "source": {
@@ -1066,9 +1224,9 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "onda-sombria",
+    "identifier": "sopro",
     "activities": {
-     "Ykoca7eqo7medXms": {
+     "663QtVi7ghELOfOt": {
       "type": "save",
       "name": "",
       "activation": {
@@ -1113,9 +1271,9 @@
        "template": {
         "contiguous": false,
         "units": "ft",
-        "type": "radius",
+        "type": "cone",
         "stationary": false,
-        "size": "10",
+        "size": "30",
         "count": "1",
         "width": "",
         "height": ""
@@ -1163,15 +1321,15 @@
        "onSave": "half",
        "parts": [
         {
-         "number": 2,
-         "denomination": 8,
+         "number": 4,
+         "denomination": 6,
          "bonus": "",
          "custom": {
           "enabled": false,
           "formula": ""
          },
          "types": [
-          "necrotic"
+          "fire"
          ],
          "modifiers": [],
          "scaling": {
@@ -1182,14 +1340,14 @@
         }
        ]
       },
-      "_id": "Ykoca7eqo7medXms"
+      "_id": "663QtVi7ghELOfOt"
      }
     },
     "advancement": {},
     "enchant": {}
    },
    "effects": [],
-   "sort": 300000,
+   "sort": 400000,
    "ownership": {
     "default": 0
    },
@@ -1205,12 +1363,12 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!ITmP4b0eHyPT8DXC.UC04md65ew9VjNhv",
+   "_key": "!actors.items!ITmP4b0eHyPT8DXC.wDlNl5WbZNSHtsVs",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "brmkGHIs6xSgGJNT",
  "sort": 0,
  "ownership": {
   "default": 0

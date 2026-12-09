@@ -474,7 +474,8 @@
     "special": "",
     "bonus": "",
     "speeds": {
-     "walk": "40"
+     "walk": "40",
+     "fly": "40"
     }
    },
    "attunement": {
@@ -540,7 +541,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Chefe de Hollow Knight em Ancient Basin.</em></p></blockquote><p>Lost Kin é um dos chefes de Hollow Knight em Ancient Basin. Recompensa ao vencer: 400 Essence.</p><h3>Fases</h3><p><strong>Segunda fase — Fúria.</strong> Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.</p><p><strong>Recompensa:</strong> 400 Essence</p><p class=\"shv-fonte\"><small>Original: Lost Kin · Jogo: HK</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Chefe de Hollow Knight em Ancient Basin.</em></p></blockquote><p>Lost Kin é um chefe de Hollow Knight, encontrado em Ancient Basin. Em combate, pressiona sem pausa, sem dar tempo para curas e usa dano psíquico em boa parte dos golpes. Abaixo de 50% dos PV, muda de postura e entra numa segunda fase mais agressiva. Recompensa: 400 Essence. Gancho: o grupo encontra marcas de quem tentou vencer Lost Kin antes e falhou.</p><h3>Fases</h3><p><strong>Segunda fase — Fúria.</strong> Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.</p><p><strong>Recompensa:</strong> 400 Essence</p><p class=\"shv-fonte\"><small>Original: Lost Kin · Jogo: HK</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -782,7 +783,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Três ataques com Golpe Cortante.</p>",
+     "value": "<p>Três ataques, usando Contato ou Golpe em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -917,13 +918,13 @@
    "folder": null
   },
   {
-   "_id": "wIeEnjX4STdfZCL6",
-   "name": "Golpe Cortante",
+   "_id": "TsHzOneeerKA1CuT",
+   "name": "Contato",
    "type": "weapon",
-   "img": "icons/magic/control/hypnosis-mesmerism-eye-tan.webp",
+   "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>+14, 15 pés. Acerto: 27 (3d12+8) cortante + 10 (3d6) psíquico.</p>",
+     "value": "<p>+14, 15 pés. Acerto: 34 (4d12+8) concussão.</p>",
      "chat": ""
     },
     "source": {
@@ -1011,10 +1012,248 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "xfgPcLcXE5ud1nAm": {
+     "I8uaw9bUwLNljf2Q": {
       "type": "attack",
       "name": "",
-      "_id": "xfgPcLcXE5ud1nAm",
+      "_id": "I8uaw9bUwLNljf2Q",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "14",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "",
+        "classification": ""
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 4,
+         "denomination": 12,
+         "bonus": "8",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "bludgeoning"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "identifier": "contato",
+    "mastery": "",
+    "ammunition": {
+     "type": ""
+    }
+   },
+   "effects": [],
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!s1EnDih5P7wPkc31.TsHzOneeerKA1CuT",
+   "folder": null
+  },
+  {
+   "_id": "7qJ0guVf9D3mfuK9",
+   "name": "Golpe",
+   "type": "weapon",
+   "img": "icons/magic/control/hypnosis-mesmerism-eye-tan.webp",
+   "system": {
+    "description": {
+     "value": "<p>+14, 15 pés. Acerto: 27 (3d12+8) concussão + 10 (3d6) psíquico.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "identified": true,
+    "unidentified": {
+     "description": ""
+    },
+    "container": null,
+    "quantity": 1,
+    "weight": {
+     "value": 0,
+     "units": "lb"
+    },
+    "price": {
+     "value": 0,
+     "denomination": "gp"
+    },
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "equipped": true,
+    "cover": null,
+    "crewed": false,
+    "range": {
+     "value": null,
+     "long": null,
+     "units": "ft",
+     "reach": 15
+    },
+    "uses": {
+     "max": "",
+     "spent": 0,
+     "recovery": []
+    },
+    "damage": {
+     "base": {
+      "number": null,
+      "denomination": 0,
+      "types": [],
+      "custom": {
+       "enabled": false
+      },
+      "scaling": {
+       "number": 1
+      },
+      "bonus": ""
+     },
+     "versatile": {
+      "number": null,
+      "denomination": null,
+      "bonus": "",
+      "types": [],
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "scaling": {
+       "mode": "",
+       "number": null,
+       "formula": ""
+      }
+     }
+    },
+    "armor": {
+     "value": null
+    },
+    "hp": {
+     "value": null,
+     "max": null,
+     "dt": null,
+     "conditions": ""
+    },
+    "type": {
+     "value": "natural",
+     "baseItem": ""
+    },
+    "magicalBonus": null,
+    "properties": [],
+    "proficient": null,
+    "activities": {
+     "GgFNxReLIpkDoZH1": {
+      "type": "attack",
+      "name": "",
+      "_id": "GgFNxReLIpkDoZH1",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -1099,7 +1338,7 @@
           "formula": ""
          },
          "types": [
-          "slashing"
+          "bludgeoning"
          ],
          "modifiers": [],
          "scaling": {
@@ -1146,14 +1385,14 @@
       "behaviors": []
      }
     },
-    "identifier": "golpe-cortante",
+    "identifier": "golpe",
     "mastery": "",
     "ammunition": {
      "type": ""
     }
    },
    "effects": [],
-   "sort": 300000,
+   "sort": 400000,
    "ownership": {
     "default": 0
    },
@@ -1169,17 +1408,17 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!s1EnDih5P7wPkc31.wIeEnjX4STdfZCL6",
+   "_key": "!actors.items!s1EnDih5P7wPkc31.7qJ0guVf9D3mfuK9",
    "folder": null
   },
   {
-   "_id": "zhF8J3rPSuFobEMq",
-   "name": "Grito Enlouquecedor",
-   "type": "feat",
-   "img": "icons/magic/control/hypnosis-mesmerism-eye-tan.webp",
+   "_id": "DAwGWppFYeZrWgKD",
+   "name": "Disparo",
+   "type": "weapon",
+   "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 15 pés faz teste de Destreza CD 19. Falha: 54 (12d8) psíquico; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>+14, alcance 60/120 pés. Acerto: 34 (4d12+8) concussão.</p>",
      "chat": ""
     },
     "source": {
@@ -1190,33 +1429,88 @@
      "license": "",
      "revision": 1
     },
+    "identified": true,
+    "unidentified": {
+     "description": ""
+    },
+    "container": null,
+    "quantity": 1,
+    "weight": {
+     "value": 0,
+     "units": "lb"
+    },
+    "price": {
+     "value": 0,
+     "denomination": "gp"
+    },
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "equipped": true,
+    "cover": null,
+    "crewed": false,
+    "range": {
+     "value": 60,
+     "long": null,
+     "units": "ft",
+     "reach": null
+    },
     "uses": {
-     "max": "1",
-     "recovery": [
-      {
-       "period": "recharge",
-       "formula": "5",
-       "type": "recoverAll"
+     "max": "",
+     "spent": 0,
+     "recovery": []
+    },
+    "damage": {
+     "base": {
+      "number": null,
+      "denomination": 0,
+      "types": [],
+      "custom": {
+       "enabled": false
+      },
+      "scaling": {
+       "number": 1
+      },
+      "bonus": ""
+     },
+     "versatile": {
+      "number": null,
+      "denomination": null,
+      "bonus": "",
+      "types": [],
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "scaling": {
+       "mode": "",
+       "number": null,
+       "formula": ""
       }
-     ],
-     "spent": 0
+     }
+    },
+    "armor": {
+     "value": null
+    },
+    "hp": {
+     "value": null,
+     "max": null,
+     "dt": null,
+     "conditions": ""
     },
     "type": {
-     "value": "monster",
-     "subtype": ""
+     "value": "natural",
+     "baseItem": ""
     },
-    "prerequisites": {
-     "level": null,
-     "items": [],
-     "repeatable": false
-    },
+    "magicalBonus": null,
     "properties": [],
-    "requirements": "",
-    "identifier": "grito-enlouquecedor",
+    "proficient": null,
     "activities": {
-     "B6W0PQkg45jJicG5": {
-      "type": "save",
+     "OMZlCC1TQ7RaRjEm": {
+      "type": "attack",
       "name": "",
+      "_id": "OMZlCC1TQ7RaRjEm",
+      "sort": 100000,
       "activation": {
        "type": "action",
        "value": null,
@@ -1229,14 +1523,7 @@
         "max": ""
        },
        "spellSlot": true,
-       "targets": [
-        {
-         "type": "itemUses",
-         "value": "1",
-         "target": "",
-         "scaling": {}
-        }
-       ]
+       "targets": []
       },
       "description": {
        "chatFlavor": ""
@@ -1259,10 +1546,10 @@
        "template": {
         "contiguous": false,
         "units": "ft",
-        "type": "radius",
+        "type": "",
         "stationary": false,
-        "size": "15",
-        "count": "1",
+        "size": "",
+        "count": "",
         "width": "",
         "height": ""
        },
@@ -1280,44 +1567,34 @@
        "recovery": [],
        "max": ""
       },
-      "sort": 100000,
-      "img": null,
-      "save": {
-       "ability": [
-        "dex"
-       ],
-       "dc": {
-        "calculation": "",
-        "formula": "19"
+      "attack": {
+       "ability": "",
+       "bonus": "14",
+       "critical": {
+        "threshold": null
        },
-       "bonus": "",
-       "visible": true
-      },
-      "behaviors": [],
-      "flags": {},
-      "visibility": {
-       "identifier": "",
-       "level": {
-        "min": null,
-        "max": null
-       },
-       "requireAttunement": false,
-       "requireIdentification": false,
-       "requireMagic": false
+       "flat": true,
+       "type": {
+        "value": "ranged",
+        "classification": "weapon"
+       }
       },
       "damage": {
-       "onSave": "half",
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
        "parts": [
         {
-         "number": 12,
-         "denomination": 8,
-         "bonus": "",
+         "number": 4,
+         "denomination": 12,
+         "bonus": "8",
          "custom": {
           "enabled": false,
           "formula": ""
          },
          "types": [
-          "psychic"
+          "bludgeoning"
          ],
          "modifiers": [],
          "scaling": {
@@ -1328,14 +1605,32 @@
         }
        ]
       },
-      "_id": "B6W0PQkg45jJicG5"
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
      }
     },
-    "advancement": {},
-    "enchant": {}
+    "identifier": "disparo",
+    "mastery": "",
+    "ammunition": {
+     "type": ""
+    }
    },
    "effects": [],
-   "sort": 400000,
+   "sort": 500000,
    "ownership": {
     "default": 0
    },
@@ -1351,7 +1646,7 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!s1EnDih5P7wPkc31.zhF8J3rPSuFobEMq",
+   "_key": "!actors.items!s1EnDih5P7wPkc31.DAwGWppFYeZrWgKD",
    "folder": null
   },
   {
@@ -1361,7 +1656,7 @@
    "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>Um ataque com Golpe Cortante.</p>",
+     "value": "<p>Faz um ataque com Contato.</p>",
      "chat": ""
     },
     "source": {
@@ -1483,7 +1778,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 500000,
+   "sort": 600000,
    "ownership": {
     "default": 0
    },
@@ -1509,7 +1804,7 @@
    "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>Move metade do deslocamento sem provocar ataques.</p>",
+     "value": "<p>Move até metade do deslocamento sem provocar ataques de oportunidade.</p>",
      "chat": ""
     },
     "source": {
@@ -1631,7 +1926,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 600000,
+   "sort": 700000,
    "ownership": {
     "default": 0
    },
@@ -1652,7 +1947,7 @@
   }
  ],
  "effects": [],
- "folder": "FZNBIBa6SqmiJT5P",
+ "folder": "rsvvPZhZLOtH7977",
  "sort": 0,
  "ownership": {
   "default": 0

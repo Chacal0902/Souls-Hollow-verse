@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Bloodborne em Nightmare Cathedral, Nightmare Church.</em></p></blockquote><p>Nightmare Executioner costuma aparecer em Nightmare Cathedral, Nightmare Church.</p><p><strong>Recompensa:</strong> Blood Vials (axe) Quicksilver Bullets (cannon)</p><p class=\"shv-fonte\"><small>Original: Nightmare Executioner · Jogo: BB</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Bloodborne em Nightmare Cathedral, Nightmare Church.</em></p></blockquote><p>Nightmare Executioner é um gigante de Bloodborne, encontrado em Nightmare Cathedral, Nightmare Church. Em combate, pressiona sem pausa, sem dar tempo para curas, guarda um ataque de área para quando o grupo se junta, esquiva com passos rápidos e usa dano psíquico em boa parte dos golpes. Recompensa: Blood Vials (axe) Quicksilver Bullets (cannon). Gancho: rastros recentes indicam que Nightmare Executioner está se aproximando de um lugar seguro.</p><p><strong>Recompensa:</strong> Blood Vials (axe) Quicksilver Bullets (cannon)</p><p class=\"shv-fonte\"><small>Original: Nightmare Executioner · Jogo: BB</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -624,13 +624,74 @@
  },
  "items": [
   {
+   "_id": "nPifw6kLhiVx8dpt",
+   "name": "Guarda Aberta",
+   "type": "feat",
+   "img": "icons/svg/aura.svg",
+   "system": {
+    "description": {
+     "value": "<p>Um ataque aparado ou um acerto crítico deixa a criatura Exposta até o início do próximo turno dela.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [
+     "trait"
+    ],
+    "requirements": "",
+    "identifier": "guarda-aberta",
+    "activities": {},
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!mE4U3XDBQLEAQGW5.nPifw6kLhiVx8dpt",
+   "folder": null
+  },
+  {
    "_id": "QQAlhcWipWHRYGId",
    "name": "Ataques Múltiplos",
    "type": "feat",
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Corte.</p>",
+     "value": "<p>Dois ataques, usando Machado ou Disparo em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -745,7 +806,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 100000,
+   "sort": 200000,
    "ownership": {
     "default": 0
    },
@@ -765,10 +826,10 @@
    "folder": null
   },
   {
-   "_id": "9du44b90mVIWyKKh",
-   "name": "Corte",
+   "_id": "e7gmqWrSaOrYQhSw",
+   "name": "Machado",
    "type": "weapon",
-   "img": "icons/skills/melee/weapons-crossed-swords-white-blue.webp",
+   "img": "icons/skills/melee/strike-axe-blood-red.webp",
    "system": {
     "description": {
      "value": "<p>+5, 15 pés. Acerto: 9 (1d12+3) cortante + 3 (1d6) psíquico.</p>",
@@ -859,10 +920,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "aIPSdKP3JlND25OX": {
+     "vnuT0X0RHxsO0dMS": {
       "type": "attack",
       "name": "",
-      "_id": "aIPSdKP3JlND25OX",
+      "_id": "vnuT0X0RHxsO0dMS",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -994,14 +1055,14 @@
       "behaviors": []
      }
     },
-    "identifier": "corte",
+    "identifier": "machado",
     "mastery": "",
     "ammunition": {
      "type": ""
     }
    },
    "effects": [],
-   "sort": 200000,
+   "sort": 300000,
    "ownership": {
     "default": 0
    },
@@ -1017,17 +1078,273 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!mE4U3XDBQLEAQGW5.9du44b90mVIWyKKh",
+   "_key": "!actors.items!mE4U3XDBQLEAQGW5.e7gmqWrSaOrYQhSw",
    "folder": null
   },
   {
-   "_id": "7gyfuOPb5vNZrorc",
-   "name": "Grito Enlouquecedor",
-   "type": "feat",
+   "_id": "jhUUkeGnFg7wKJLe",
+   "name": "Disparo",
+   "type": "weapon",
    "img": "icons/magic/control/hypnosis-mesmerism-eye-tan.webp",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 15 pés faz teste de Destreza CD 13. Falha: 9 (2d8) psíquico; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>+5, alcance 80/160 pés. Acerto: 9 (1d12+3) cortante + 3 (1d6) psíquico.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "identified": true,
+    "unidentified": {
+     "description": ""
+    },
+    "container": null,
+    "quantity": 1,
+    "weight": {
+     "value": 0,
+     "units": "lb"
+    },
+    "price": {
+     "value": 0,
+     "denomination": "gp"
+    },
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "equipped": true,
+    "cover": null,
+    "crewed": false,
+    "range": {
+     "value": 80,
+     "long": null,
+     "units": "ft",
+     "reach": null
+    },
+    "uses": {
+     "max": "",
+     "spent": 0,
+     "recovery": []
+    },
+    "damage": {
+     "base": {
+      "number": null,
+      "denomination": 0,
+      "types": [],
+      "custom": {
+       "enabled": false
+      },
+      "scaling": {
+       "number": 1
+      },
+      "bonus": ""
+     },
+     "versatile": {
+      "number": null,
+      "denomination": null,
+      "bonus": "",
+      "types": [],
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "scaling": {
+       "mode": "",
+       "number": null,
+       "formula": ""
+      }
+     }
+    },
+    "armor": {
+     "value": null
+    },
+    "hp": {
+     "value": null,
+     "max": null,
+     "dt": null,
+     "conditions": ""
+    },
+    "type": {
+     "value": "natural",
+     "baseItem": ""
+    },
+    "magicalBonus": null,
+    "properties": [],
+    "proficient": null,
+    "activities": {
+     "R5Gp3qKoDcxNRdHc": {
+      "type": "attack",
+      "name": "",
+      "_id": "R5Gp3qKoDcxNRdHc",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "5",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "ranged",
+        "classification": "weapon"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 1,
+         "denomination": 12,
+         "bonus": "3",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "slashing"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        },
+        {
+         "number": 1,
+         "denomination": 6,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "psychic"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "identifier": "disparo",
+    "mastery": "",
+    "ammunition": {
+     "type": ""
+    }
+   },
+   "effects": [],
+   "sort": 400000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!mE4U3XDBQLEAQGW5.jhUUkeGnFg7wKJLe",
+   "folder": null
+  },
+  {
+   "_id": "a86f7YfBel1WmC7Z",
+   "name": "Rugido",
+   "type": "feat",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": {
+     "value": "<p>Cada criatura a até 30 pés que possa ouvir faz teste de Sabedoria CD 13 ou fica amedrontada até o fim do próximo turno dela. (Recarga 5-6)</p>",
      "chat": ""
     },
     "source": {
@@ -1060,9 +1377,9 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "grito-enlouquecedor",
+    "identifier": "rugido",
     "activities": {
-     "EErlMRBSQkf12eVE": {
+     "Jm7OqCWdIuWczjpE": {
       "type": "save",
       "name": "",
       "activation": {
@@ -1096,7 +1413,12 @@
        "value": "",
        "special": ""
       },
-      "effects": [],
+      "effects": [
+       {
+        "_id": "bDDRplDltEn9JsSr",
+        "onSave": false
+       }
+      ],
       "range": {
        "override": false,
        "units": "self",
@@ -1109,7 +1431,7 @@
         "units": "ft",
         "type": "radius",
         "stationary": false,
-        "size": "15",
+        "size": "30",
         "count": "1",
         "width": "",
         "height": ""
@@ -1132,7 +1454,7 @@
       "img": null,
       "save": {
        "ability": [
-        "dex"
+        "wis"
        ],
        "dc": {
         "calculation": "",
@@ -1154,36 +1476,70 @@
        "requireMagic": false
       },
       "damage": {
-       "onSave": "half",
-       "parts": [
-        {
-         "number": 2,
-         "denomination": 8,
-         "bonus": "",
-         "custom": {
-          "enabled": false,
-          "formula": ""
-         },
-         "types": [
-          "psychic"
-         ],
-         "modifiers": [],
-         "scaling": {
-          "number": 1,
-          "mode": "",
-          "formula": ""
-         }
-        }
-       ]
+       "onSave": "none",
+       "parts": []
       },
-      "_id": "EErlMRBSQkf12eVE"
+      "_id": "Jm7OqCWdIuWczjpE"
      }
     },
     "advancement": {},
     "enchant": {}
    },
-   "effects": [],
-   "sort": 300000,
+   "effects": [
+    {
+     "_id": "bDDRplDltEn9JsSr",
+     "name": "Amedrontado",
+     "img": "systems/dnd5e/icons/svg/statuses/frightened.svg",
+     "type": "base",
+     "system": {
+      "changes": [],
+      "rider": {
+       "statuses": []
+      },
+      "origin": {
+       "actor": null,
+       "behavior": null,
+       "effect": null,
+       "item": null,
+       "message": null
+      },
+      "conditions": "{}",
+      "magical": false
+     },
+     "disabled": false,
+     "transfer": false,
+     "duration": {
+      "value": null,
+      "units": "seconds",
+      "expiry": null,
+      "expired": false
+     },
+     "description": "",
+     "origin": null,
+     "tint": "#ffffff",
+     "statuses": [
+      "frightened"
+     ],
+     "sort": 0,
+     "flags": {},
+     "start": null,
+     "showIcon": 1,
+     "folder": null,
+     "_stats": {
+      "duplicateSource": null,
+      "coreVersion": "14.369",
+      "systemId": "dnd5e",
+      "systemVersion": "6.1.2",
+      "createdTime": 1796083200000,
+      "modifiedTime": 1796083200000,
+      "lastModifiedBy": "shvbuilder000000",
+      "exportSource": null,
+      "compendiumSource": null
+     },
+     "_key": "!actors.items.effects!mE4U3XDBQLEAQGW5.a86f7YfBel1WmC7Z.bDDRplDltEn9JsSr"
+    }
+   ],
+   "sort": 500000,
    "ownership": {
     "default": 0
    },
@@ -1199,12 +1555,153 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!mE4U3XDBQLEAQGW5.7gyfuOPb5vNZrorc",
+   "_key": "!actors.items!mE4U3XDBQLEAQGW5.a86f7YfBel1WmC7Z",
+   "folder": null
+  },
+  {
+   "_id": "rYSHsfix1Y3H998v",
+   "name": "Passo Rápido",
+   "type": "feat",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": {
+     "value": "<p>Move até 15 pés sem provocar ataques de oportunidade.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [],
+    "requirements": "",
+    "identifier": "passo-rapido",
+    "activities": {
+     "3h5bslLhsheSrRcK": {
+      "type": "utility",
+      "name": "",
+      "_id": "3h5bslLhsheSrRcK",
+      "activation": {
+       "type": "bonus",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "sort": 100000,
+      "roll": {
+       "prompt": false,
+       "visible": false,
+       "name": "",
+       "formula": ""
+      },
+      "img": null,
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "behaviors": [],
+      "flags": {}
+     }
+    },
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 600000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!mE4U3XDBQLEAQGW5.rYSHsfix1Y3H998v",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "622AVVJ6ISBmdivQ",
+ "folder": "35KnLVxhTixu9Mo9",
  "sort": 0,
  "ownership": {
   "default": 0

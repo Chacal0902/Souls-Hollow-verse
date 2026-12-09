@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Personagem de Dark Souls II encontrado.</em></p></blockquote><p>Holy Knight Aurheim é uma das figuras que o jogador encontra. Pode ser aliado, mercador ou inimigo, conforme as escolhas do grupo. A ficha serve para quando a conversa acaba em luta.</p><p><strong>Recompensa:</strong> Human Effigy x1 1,612 Souls</p><p class=\"shv-fonte\"><small>Original: Holy Knight Aurheim · Jogo: DS2</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Personagem de Dark Souls II em luta.</em></p></blockquote><p>Holy Knight Aurheim é um personagem de Dark Souls II, encontrado em luta. Em combate, pressiona sem pausa, sem dar tempo para curas, guarda um ataque de área para quando o grupo se junta e usa dano radiante em boa parte dos golpes. Recompensa: Human Effigy x1 1,612 Souls. Gancho: Holy Knight Aurheim desaparece e deixa para trás um objeto estranho.</p><p><strong>Recompensa:</strong> Human Effigy x1 1,612 Souls</p><p class=\"shv-fonte\"><small>Original: Holy Knight Aurheim · Jogo: DS2</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -632,7 +632,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Investida.</p>",
+     "value": "<p>Dois ataques, usando Golpe Selvagem ou Disparo em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -767,13 +767,13 @@
    "folder": null
   },
   {
-   "_id": "ofPP74NBCMWkOjcp",
-   "name": "Investida",
+   "_id": "wuOOuH2yAzXvuVNk",
+   "name": "Golpe Selvagem",
    "type": "weapon",
-   "img": "icons/magic/movement/trail-streak-zigzag-yellow.webp",
+   "img": "icons/magic/light/explosion-star-glow-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>+7, 5 pés. Acerto: 22 (4d8+4) concussão + 7 (2d6) necrótico.</p>",
+     "value": "<p>+7, 5 pés. Acerto: 22 (4d8+4) concussão + 7 (2d6) radiante.</p>",
      "chat": ""
     },
     "source": {
@@ -861,10 +861,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "MzzP9dtbYehk9wtt": {
+     "kFu0OgnZSLRIIVyD": {
       "type": "attack",
       "name": "",
-      "_id": "MzzP9dtbYehk9wtt",
+      "_id": "kFu0OgnZSLRIIVyD",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -967,7 +967,7 @@
           "formula": ""
          },
          "types": [
-          "necrotic"
+          "radiant"
          ],
          "modifiers": [],
          "scaling": {
@@ -996,7 +996,7 @@
       "behaviors": []
      }
     },
-    "identifier": "investida",
+    "identifier": "golpe-selvagem",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -1019,17 +1019,273 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!RPtDLZ2n9xBLKhjI.ofPP74NBCMWkOjcp",
+   "_key": "!actors.items!RPtDLZ2n9xBLKhjI.wuOOuH2yAzXvuVNk",
+   "folder": null
+  },
+  {
+   "_id": "ljl1r7WtKLV7XQQY",
+   "name": "Disparo",
+   "type": "weapon",
+   "img": "icons/magic/light/explosion-star-glow-yellow.webp",
+   "system": {
+    "description": {
+     "value": "<p>+7, alcance 80/160 pés. Acerto: 17 (3d8+4) perfurante + 3 (1d6) radiante.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "identified": true,
+    "unidentified": {
+     "description": ""
+    },
+    "container": null,
+    "quantity": 1,
+    "weight": {
+     "value": 0,
+     "units": "lb"
+    },
+    "price": {
+     "value": 0,
+     "denomination": "gp"
+    },
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "equipped": true,
+    "cover": null,
+    "crewed": false,
+    "range": {
+     "value": 80,
+     "long": null,
+     "units": "ft",
+     "reach": null
+    },
+    "uses": {
+     "max": "",
+     "spent": 0,
+     "recovery": []
+    },
+    "damage": {
+     "base": {
+      "number": null,
+      "denomination": 0,
+      "types": [],
+      "custom": {
+       "enabled": false
+      },
+      "scaling": {
+       "number": 1
+      },
+      "bonus": ""
+     },
+     "versatile": {
+      "number": null,
+      "denomination": null,
+      "bonus": "",
+      "types": [],
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "scaling": {
+       "mode": "",
+       "number": null,
+       "formula": ""
+      }
+     }
+    },
+    "armor": {
+     "value": null
+    },
+    "hp": {
+     "value": null,
+     "max": null,
+     "dt": null,
+     "conditions": ""
+    },
+    "type": {
+     "value": "natural",
+     "baseItem": ""
+    },
+    "magicalBonus": null,
+    "properties": [],
+    "proficient": null,
+    "activities": {
+     "VHlgJFFSutsSvc6l": {
+      "type": "attack",
+      "name": "",
+      "_id": "VHlgJFFSutsSvc6l",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "7",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "ranged",
+        "classification": "weapon"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 3,
+         "denomination": 8,
+         "bonus": "4",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "piercing"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        },
+        {
+         "number": 1,
+         "denomination": 6,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "radiant"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "identifier": "disparo",
+    "mastery": "",
+    "ammunition": {
+     "type": ""
+    }
+   },
+   "effects": [],
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!RPtDLZ2n9xBLKhjI.ljl1r7WtKLV7XQQY",
    "folder": null
   },
   {
    "_id": "X3Jpfh10mlKxJMUa",
    "name": "Onda Sombria",
    "type": "feat",
-   "img": "icons/magic/death/skull-energy-light-purple.webp",
+   "img": "icons/magic/light/explosion-star-glow-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 16. Falha: 27 (6d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>Cada criatura a até 10 pés faz teste de Destreza CD 16. Falha: 31 (7d8) radiante; sucesso: metade. (Recarga 5-6)</p>",
      "chat": ""
     },
     "source": {
@@ -1159,7 +1415,7 @@
        "onSave": "half",
        "parts": [
         {
-         "number": 6,
+         "number": 7,
          "denomination": 8,
          "bonus": "",
          "custom": {
@@ -1167,7 +1423,7 @@
           "formula": ""
          },
          "types": [
-          "necrotic"
+          "radiant"
          ],
          "modifiers": [],
          "scaling": {
@@ -1185,7 +1441,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 300000,
+   "sort": 400000,
    "ownership": {
     "default": 0
    },
@@ -1206,7 +1462,7 @@
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "9xF0MQyXBnHo7gTt",
  "sort": 0,
  "ownership": {
   "default": 0

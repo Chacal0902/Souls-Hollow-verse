@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Personagem de Dark Souls encontrado em Oolacile Sanctuary.</em></p></blockquote><p>Elizabeth é uma das figuras que o jogador encontra em Oolacile Sanctuary. Pode ser aliado, mercador ou inimigo, conforme as escolhas do grupo. A ficha serve para quando a conversa acaba em luta.</p><p><strong>Recompensa:</strong> 3,000 Souls [3,601 Souls with Overkill bonus/Silver Covetous Ring/Symbol of Avarice] Elizabeth's Mushroom</p><p class=\"shv-fonte\"><small>Original: Elizabeth · Jogo: DS1</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Personagem de Dark Souls em Oolacile Sanctuary.</em></p></blockquote><p>Elizabeth é um personagem de Dark Souls, encontrado em Oolacile Sanctuary. Em combate, luta de perto, com golpes largos e pesados, guarda um ataque de área para quando o grupo se junta e usa dano necrótico em boa parte dos golpes. Também vende itens a quem chega em paz. Recompensa: 3,000 Souls [3,601 Souls with Overkill bonus/Silver Covetous Ring/Symbol of Avarice] Elizabeth's Mushroom. Gancho: Elizabeth sabe de um atalho e cobra caro pela informação.</p><p><strong>Recompensa:</strong> 3,000 Souls [3,601 Souls with Overkill bonus/Silver Covetous Ring/Symbol of Avarice] Elizabeth's Mushroom</p><p class=\"shv-fonte\"><small>Original: Elizabeth · Jogo: DS1</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -626,13 +626,168 @@
  },
  "items": [
   {
+   "_id": "y8gu1RJHOZNIL9c7",
+   "name": "Regeneração",
+   "type": "feat",
+   "img": "icons/svg/aura.svg",
+   "system": {
+    "description": {
+     "value": "<p>Recupera 15 PV no início de cada turno se tiver ao menos 1 PV. Dano de fogo ou radiante impede a regeneração no turno seguinte.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [
+     "trait"
+    ],
+    "requirements": "",
+    "identifier": "regeneracao",
+    "activities": {
+     "MDbkpxQP5ioPpw9s": {
+      "type": "heal",
+      "_id": "MDbkpxQP5ioPpw9s",
+      "activation": {
+       "type": "special",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "sort": 0,
+      "healing": {
+       "number": null,
+       "denomination": null,
+       "bonus": "",
+       "custom": {
+        "enabled": true,
+        "formula": "15"
+       },
+       "types": [
+        "healing"
+       ],
+       "modifiers": [],
+       "scaling": {
+        "number": 1,
+        "mode": "",
+        "formula": ""
+       }
+      },
+      "name": "",
+      "img": null,
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "behaviors": [],
+      "flags": {}
+     }
+    },
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!ceE75GgIXAf4hjTu.y8gu1RJHOZNIL9c7",
+   "folder": null
+  },
+  {
    "_id": "PZxsgemPySgCRLii",
    "name": "Ataques Múltiplos",
    "type": "feat",
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Investida.</p>",
+     "value": "<p>Dois ataques, usando Pancada ou Projétil Mágico em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -747,7 +902,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 100000,
+   "sort": 200000,
    "ownership": {
     "default": 0
    },
@@ -767,10 +922,10 @@
    "folder": null
   },
   {
-   "_id": "00bW5NSX612y4GBk",
-   "name": "Investida",
+   "_id": "dKx9kOHgrbOWDgdV",
+   "name": "Pancada",
    "type": "weapon",
-   "img": "icons/magic/movement/trail-streak-zigzag-yellow.webp",
+   "img": "icons/skills/melee/unarmed-punch-fist-white.webp",
    "system": {
     "description": {
      "value": "<p>+6, 5 pés. Acerto: 12 (2d8+3) concussão + 3 (1d6) necrótico.</p>",
@@ -861,10 +1016,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "dlhCvCsF3a5pOORQ": {
+     "JTB8oDnXIyqWN2tP": {
       "type": "attack",
       "name": "",
-      "_id": "dlhCvCsF3a5pOORQ",
+      "_id": "JTB8oDnXIyqWN2tP",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -996,14 +1151,14 @@
       "behaviors": []
      }
     },
-    "identifier": "investida",
+    "identifier": "pancada",
     "mastery": "",
     "ammunition": {
      "type": ""
     }
    },
    "effects": [],
-   "sort": 200000,
+   "sort": 300000,
    "ownership": {
     "default": 0
    },
@@ -1019,7 +1174,183 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!ceE75GgIXAf4hjTu.00bW5NSX612y4GBk",
+   "_key": "!actors.items!ceE75GgIXAf4hjTu.dKx9kOHgrbOWDgdV",
+   "folder": null
+  },
+  {
+   "_id": "wBfsjCqaS3kB9uP8",
+   "name": "Projétil Mágico",
+   "type": "feat",
+   "img": "icons/magic/death/skull-energy-light-purple.webp",
+   "system": {
+    "description": {
+     "value": "<p>Ataque mágico à distância: +6, alcance 120 pés. Acerto: 16 (3d10) necrótico.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [],
+    "requirements": "",
+    "identifier": "projetil-magico",
+    "activities": {
+     "XPvSU3GVKVQ5cXsi": {
+      "type": "attack",
+      "name": "",
+      "_id": "XPvSU3GVKVQ5cXsi",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "ft",
+       "special": "",
+       "value": "120"
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "6",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "ranged",
+        "classification": "spell"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 3,
+         "denomination": 10,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "necrotic"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 400000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!ceE75GgIXAf4hjTu.wBfsjCqaS3kB9uP8",
    "folder": null
   },
   {
@@ -1029,7 +1360,7 @@
    "img": "icons/magic/death/skull-energy-light-purple.webp",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 15. Falha: 18 (4d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>Cada criatura a até 10 pés faz teste de Destreza CD 15. Falha: 22 (5d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
      "chat": ""
     },
     "source": {
@@ -1159,7 +1490,7 @@
        "onSave": "half",
        "parts": [
         {
-         "number": 4,
+         "number": 5,
          "denomination": 8,
          "bonus": "",
          "custom": {
@@ -1185,7 +1516,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 300000,
+   "sort": 500000,
    "ownership": {
     "default": 0
    },
@@ -1206,7 +1537,7 @@
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "9xF0MQyXBnHo7gTt",
  "sort": 0,
  "ownership": {
   "default": 0

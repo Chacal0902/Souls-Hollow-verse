@@ -474,7 +474,8 @@
     "special": "",
     "bonus": "",
     "speeds": {
-     "walk": "30"
+     "walk": "30",
+     "fly": "40"
     }
    },
    "attunement": {
@@ -538,7 +539,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Hollow Knight em Royal Waterways.</em></p></blockquote><p>Flukefey é uma criatura comum em Royal Waterways.</p><p class=\"shv-fonte\"><small>Original: Flukefey · Jogo: HK</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Hollow Knight em Royal Waterways.</em></p></blockquote><p>Flukefey é uma fera de Hollow Knight, encontrada em Royal Waterways. Em combate, luta de perto, com golpes largos e pesados e esquiva com passos rápidos. Gancho: alguém da região paga para saber o que Flukefey protege em Royal Waterways.</p><p class=\"shv-fonte\"><small>Original: Flukefey · Jogo: HK</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -624,10 +625,10 @@
  },
  "items": [
   {
-   "_id": "rYNMUaww63tieccZ",
-   "name": "Pancada",
+   "_id": "w8mUmtOHIKNjHXWA",
+   "name": "Garras",
    "type": "weapon",
-   "img": "icons/skills/melee/unarmed-punch-fist-white.webp",
+   "img": "icons/commodities/claws/claw-bear-brown-grey.webp",
    "system": {
     "description": {
      "value": "<p>+4, 5 pés. Acerto: 11 (2d8+2) concussão.</p>",
@@ -718,10 +719,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "QTdx3mnMFljRk2KH": {
+     "a5WttycB7REzap4e": {
       "type": "attack",
       "name": "",
-      "_id": "QTdx3mnMFljRk2KH",
+      "_id": "a5WttycB7REzap4e",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -835,7 +836,7 @@
       "behaviors": []
      }
     },
-    "identifier": "pancada",
+    "identifier": "garras",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -858,12 +859,153 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!IdpOJ1ubjME1JzjK.rYNMUaww63tieccZ",
+   "_key": "!actors.items!IdpOJ1ubjME1JzjK.w8mUmtOHIKNjHXWA",
+   "folder": null
+  },
+  {
+   "_id": "HQ9YErkw2GSoQIz2",
+   "name": "Passo Rápido",
+   "type": "feat",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": {
+     "value": "<p>Move até 15 pés sem provocar ataques de oportunidade.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [],
+    "requirements": "",
+    "identifier": "passo-rapido",
+    "activities": {
+     "S6IEriMDHuEakQx6": {
+      "type": "utility",
+      "name": "",
+      "_id": "S6IEriMDHuEakQx6",
+      "activation": {
+       "type": "bonus",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "sort": 100000,
+      "roll": {
+       "prompt": false,
+       "visible": false,
+       "name": "",
+       "formula": ""
+      },
+      "img": null,
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "behaviors": [],
+      "flags": {}
+     }
+    },
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!IdpOJ1ubjME1JzjK.HQ9YErkw2GSoQIz2",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "FZNBIBa6SqmiJT5P",
+ "folder": "WN2ngWvQDBlXayj8",
  "sort": 0,
  "ownership": {
   "default": 0

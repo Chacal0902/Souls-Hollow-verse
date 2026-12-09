@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Bloodborne em Chalice Dungeons.</em></p></blockquote><p>Keeper's Hunting Dog costuma aparecer em Chalice Dungeons.</p><p><strong>Recompensa:</strong> ??</p><p class=\"shv-fonte\"><small>Original: Keeper's Hunting Dog · Jogo: BB</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Bloodborne em Chalice Dungeons.</em></p></blockquote><p>Keeper's Hunting Dog é uma fera de Bloodborne, encontrada em Chalice Dungeons. Em combate, ataca de perto, em sequências curtas e rápidas, guarda um ataque de área para quando o grupo se junta, esquiva com passos rápidos e usa dano fogo e força em boa parte dos golpes. Patrulha a área em rotas fixas. Recompensa: ??. Gancho: rastros recentes indicam que Keeper's Hunting Dog está se aproximando de um lugar seguro.</p><p><strong>Recompensa:</strong> ??</p><p class=\"shv-fonte\"><small>Original: Keeper's Hunting Dog · Jogo: BB</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -624,13 +624,74 @@
  },
  "items": [
   {
+   "_id": "zj1FwmTB1kBiQmhW",
+   "name": "Emboscador",
+   "type": "feat",
+   "img": "icons/svg/aura.svg",
+   "system": {
+    "description": {
+     "value": "<p>Tem vantagem em testes de Destreza (Furtividade). Na primeira rodada de combate, tem vantagem nas jogadas de ataque contra criaturas que ainda não agiram.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [
+     "trait"
+    ],
+    "requirements": "",
+    "identifier": "emboscador",
+    "activities": {},
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!7TCaNbUZJpdABV5X.zj1FwmTB1kBiQmhW",
+   "folder": null
+  },
+  {
    "_id": "iGwwBi5S6L7r7U6X",
    "name": "Ataques Múltiplos",
    "type": "feat",
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Esmagar.</p>",
+     "value": "<p>Dois ataques, usando Chifrada ou Projétil Mágico em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -745,7 +806,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 100000,
+   "sort": 200000,
    "ownership": {
     "default": 0
    },
@@ -765,13 +826,13 @@
    "folder": null
   },
   {
-   "_id": "cNhjI2kgMFjp3bxB",
-   "name": "Esmagar",
+   "_id": "VNRGVOS05B34wfFw",
+   "name": "Chifrada",
    "type": "weapon",
-   "img": "icons/magic/fire/explosion-fireball-large-red-orange.webp",
+   "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>+5, 5 pés. Acerto: 7 (1d8+3) concussão + 3 (1d6) fogo.</p>",
+     "value": "<p>+5, 5 pés. Acerto: 12 (2d8+3) perfurante.</p>",
      "chat": ""
     },
     "source": {
@@ -859,10 +920,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "GSk8DwLKOcnOa0Vi": {
+     "8rJyXOcmU1E7HqmS": {
       "type": "attack",
       "name": "",
-      "_id": "GSk8DwLKOcnOa0Vi",
+      "_id": "8rJyXOcmU1E7HqmS",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -939,7 +1000,7 @@
        "includeBase": false,
        "parts": [
         {
-         "number": 1,
+         "number": 2,
          "denomination": 8,
          "bonus": "3",
          "custom": {
@@ -947,25 +1008,7 @@
           "formula": ""
          },
          "types": [
-          "bludgeoning"
-         ],
-         "modifiers": [],
-         "scaling": {
-          "number": 1,
-          "mode": "",
-          "formula": ""
-         }
-        },
-        {
-         "number": 1,
-         "denomination": 6,
-         "bonus": "",
-         "custom": {
-          "enabled": false,
-          "formula": ""
-         },
-         "types": [
-          "fire"
+          "piercing"
          ],
          "modifiers": [],
          "scaling": {
@@ -994,14 +1037,14 @@
       "behaviors": []
      }
     },
-    "identifier": "esmagar",
+    "identifier": "chifrada",
     "mastery": "",
     "ammunition": {
      "type": ""
     }
    },
    "effects": [],
-   "sort": 200000,
+   "sort": 300000,
    "ownership": {
     "default": 0
    },
@@ -1017,17 +1060,193 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!7TCaNbUZJpdABV5X.cNhjI2kgMFjp3bxB",
+   "_key": "!actors.items!7TCaNbUZJpdABV5X.VNRGVOS05B34wfFw",
    "folder": null
   },
   {
-   "_id": "rqw3AhqnktXo6e7w",
-   "name": "Explosão de Chamas",
+   "_id": "Tl8nqAUOmpo1wode",
+   "name": "Projétil Mágico",
+   "type": "feat",
+   "img": "icons/magic/light/projectile-bolts-salvo-white.webp",
+   "system": {
+    "description": {
+     "value": "<p>Ataque mágico à distância: +5, alcance 120 pés. Acerto: 11 (2d10) força.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [],
+    "requirements": "",
+    "identifier": "projetil-magico",
+    "activities": {
+     "KjmQK26CRgd7oFym": {
+      "type": "attack",
+      "name": "",
+      "_id": "KjmQK26CRgd7oFym",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "ft",
+       "special": "",
+       "value": "120"
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "5",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "ranged",
+        "classification": "spell"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 2,
+         "denomination": 10,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "force"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 400000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!7TCaNbUZJpdABV5X.Tl8nqAUOmpo1wode",
+   "folder": null
+  },
+  {
+   "_id": "3WiVgI5TEH5uT0Ge",
+   "name": "Erupção",
    "type": "feat",
    "img": "icons/magic/fire/explosion-fireball-large-red-orange.webp",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 13. Falha: 9 (2d8) fogo; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>Cada criatura a até 10 pés faz teste de Destreza CD 13. Falha: 14 (4d6) fogo; sucesso: metade. (Recarga 5-6)</p>",
      "chat": ""
     },
     "source": {
@@ -1060,9 +1279,9 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "explosao-de-chamas",
+    "identifier": "erupcao",
     "activities": {
-     "HXE1lR26VYgel5dV": {
+     "Mr5cyZchCMfxejsG": {
       "type": "save",
       "name": "",
       "activation": {
@@ -1157,8 +1376,8 @@
        "onSave": "half",
        "parts": [
         {
-         "number": 2,
-         "denomination": 8,
+         "number": 4,
+         "denomination": 6,
          "bonus": "",
          "custom": {
           "enabled": false,
@@ -1176,14 +1395,14 @@
         }
        ]
       },
-      "_id": "HXE1lR26VYgel5dV"
+      "_id": "Mr5cyZchCMfxejsG"
      }
     },
     "advancement": {},
     "enchant": {}
    },
    "effects": [],
-   "sort": 300000,
+   "sort": 500000,
    "ownership": {
     "default": 0
    },
@@ -1199,12 +1418,153 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!7TCaNbUZJpdABV5X.rqw3AhqnktXo6e7w",
+   "_key": "!actors.items!7TCaNbUZJpdABV5X.3WiVgI5TEH5uT0Ge",
+   "folder": null
+  },
+  {
+   "_id": "oF50bxFlK4kNq6q1",
+   "name": "Passo Rápido",
+   "type": "feat",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": {
+     "value": "<p>Move até 15 pés sem provocar ataques de oportunidade.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [],
+    "requirements": "",
+    "identifier": "passo-rapido",
+    "activities": {
+     "CSUrkLCr7w3FXzIM": {
+      "type": "utility",
+      "name": "",
+      "_id": "CSUrkLCr7w3FXzIM",
+      "activation": {
+       "type": "bonus",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "sort": 100000,
+      "roll": {
+       "prompt": false,
+       "visible": false,
+       "name": "",
+       "formula": ""
+      },
+      "img": null,
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "behaviors": [],
+      "flags": {}
+     }
+    },
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 600000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!7TCaNbUZJpdABV5X.oF50bxFlK4kNq6q1",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "622AVVJ6ISBmdivQ",
+ "folder": "35KnLVxhTixu9Mo9",
  "sort": 0,
  "ownership": {
   "default": 0

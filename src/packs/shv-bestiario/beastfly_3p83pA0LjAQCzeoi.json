@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Silksong em Deep Docks.</em></p></blockquote><p>Beastfly é uma criatura comum em Deep Docks.</p><p class=\"shv-fonte\"><small>Original: Beastfly · Jogo: HKS</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Hollow Knight: Silksong em Deep Docks.</em></p></blockquote><p>Beastfly é uma fera de Hollow Knight: Silksong, encontrada em Deep Docks. Em combate, pressiona sem pausa, sem dar tempo para curas. Gancho: um sobrevivente jura ter visto Beastfly carregando algo que não lhe pertence.</p><p class=\"shv-fonte\"><small>Original: Beastfly · Jogo: HKS</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -624,13 +624,13 @@
  },
  "items": [
   {
-   "_id": "arwvBGYor05hm19q",
-   "name": "Pancada",
+   "_id": "GJXs82fGQPJldH8E",
+   "name": "Chifrada",
    "type": "weapon",
-   "img": "icons/skills/melee/unarmed-punch-fist-white.webp",
+   "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>+3, 5 pés. Acerto: 11 (3d6+1) concussão.</p>",
+     "value": "<p>+3, 5 pés. Acerto: 11 (3d6+1) perfurante.</p>",
      "chat": ""
     },
     "source": {
@@ -718,10 +718,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "WEJMWOCVUOvxJiG5": {
+     "L5osrDYYKE0Orhwg": {
       "type": "attack",
       "name": "",
-      "_id": "WEJMWOCVUOvxJiG5",
+      "_id": "L5osrDYYKE0Orhwg",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -806,7 +806,7 @@
           "formula": ""
          },
          "types": [
-          "bludgeoning"
+          "piercing"
          ],
          "modifiers": [],
          "scaling": {
@@ -835,7 +835,7 @@
       "behaviors": []
      }
     },
-    "identifier": "pancada",
+    "identifier": "chifrada",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -858,12 +858,250 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!3p83pA0LjAQCzeoi.arwvBGYor05hm19q",
+   "_key": "!actors.items!3p83pA0LjAQCzeoi.GJXs82fGQPJldH8E",
+   "folder": null
+  },
+  {
+   "_id": "UkAV0D3AXp0KDEZ7",
+   "name": "Disparo",
+   "type": "weapon",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": {
+     "value": "<p>+3, alcance 80/160 pés. Acerto: 11 (3d6+1) perfurante.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "identified": true,
+    "unidentified": {
+     "description": ""
+    },
+    "container": null,
+    "quantity": 1,
+    "weight": {
+     "value": 0,
+     "units": "lb"
+    },
+    "price": {
+     "value": 0,
+     "denomination": "gp"
+    },
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "equipped": true,
+    "cover": null,
+    "crewed": false,
+    "range": {
+     "value": 80,
+     "long": null,
+     "units": "ft",
+     "reach": null
+    },
+    "uses": {
+     "max": "",
+     "spent": 0,
+     "recovery": []
+    },
+    "damage": {
+     "base": {
+      "number": null,
+      "denomination": 0,
+      "types": [],
+      "custom": {
+       "enabled": false
+      },
+      "scaling": {
+       "number": 1
+      },
+      "bonus": ""
+     },
+     "versatile": {
+      "number": null,
+      "denomination": null,
+      "bonus": "",
+      "types": [],
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "scaling": {
+       "mode": "",
+       "number": null,
+       "formula": ""
+      }
+     }
+    },
+    "armor": {
+     "value": null
+    },
+    "hp": {
+     "value": null,
+     "max": null,
+     "dt": null,
+     "conditions": ""
+    },
+    "type": {
+     "value": "natural",
+     "baseItem": ""
+    },
+    "magicalBonus": null,
+    "properties": [],
+    "proficient": null,
+    "activities": {
+     "CaDP4M3xX8CWNYd0": {
+      "type": "attack",
+      "name": "",
+      "_id": "CaDP4M3xX8CWNYd0",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "3",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "ranged",
+        "classification": "weapon"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 3,
+         "denomination": 6,
+         "bonus": "1",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "piercing"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "identifier": "disparo",
+    "mastery": "",
+    "ammunition": {
+     "type": ""
+    }
+   },
+   "effects": [],
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!3p83pA0LjAQCzeoi.UkAV0D3AXp0KDEZ7",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "FZNBIBa6SqmiJT5P",
+ "folder": "WN2ngWvQDBlXayj8",
  "sort": 0,
  "ownership": {
   "default": 0

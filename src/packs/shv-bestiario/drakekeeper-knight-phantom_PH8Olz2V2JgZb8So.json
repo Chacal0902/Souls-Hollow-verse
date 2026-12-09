@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls II em Drangleic Castle.</em></p></blockquote><p>Drakekeeper Knight Phantom costuma aparecer em Drangleic Castle.</p><p><strong>Recompensa:</strong> Drakekeeper's Warpick Souls: NG+: 3,560 NG+7: 7,120</p><p class=\"shv-fonte\"><small>Original: Drakekeeper Knight Phantom · Jogo: DS2</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls II em Drangleic Castle.</em></p></blockquote><p>Drakekeeper Knight Phantom é uma monstruosidade de Dark Souls II, encontrada em Drangleic Castle. Em combate, avança com golpes pesados que derrubam quem estiver no caminho, guarda um ataque de área para quando o grupo se junta e usa dano força em boa parte dos golpes. Recompensa: Drakekeeper's Warpick Souls: NG+: 3,560 NG+7: 7,120. Gancho: um estudioso quer um pedaço de Drakekeeper Knight Phantom para pesquisa, vivo ou morto.</p><p><strong>Recompensa:</strong> Drakekeeper's Warpick Souls: NG+: 3,560 NG+7: 7,120</p><p class=\"shv-fonte\"><small>Original: Drakekeeper Knight Phantom · Jogo: DS2</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -630,7 +630,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Três ataques com Investida.</p>",
+     "value": "<p>Três ataques, usando Mordida ou Investida em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -765,13 +765,251 @@
    "folder": null
   },
   {
+   "_id": "2YIJB83goU6xiyWv",
+   "name": "Mordida",
+   "type": "weapon",
+   "img": "icons/creatures/abilities/fangs-teeth-bite.webp",
+   "system": {
+    "description": {
+     "value": "<p>+11, 10 pés. Acerto: 23 (3d10+7) concussão.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "identified": true,
+    "unidentified": {
+     "description": ""
+    },
+    "container": null,
+    "quantity": 1,
+    "weight": {
+     "value": 0,
+     "units": "lb"
+    },
+    "price": {
+     "value": 0,
+     "denomination": "gp"
+    },
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "equipped": true,
+    "cover": null,
+    "crewed": false,
+    "range": {
+     "value": null,
+     "long": null,
+     "units": "ft",
+     "reach": 10
+    },
+    "uses": {
+     "max": "",
+     "spent": 0,
+     "recovery": []
+    },
+    "damage": {
+     "base": {
+      "number": null,
+      "denomination": 0,
+      "types": [],
+      "custom": {
+       "enabled": false
+      },
+      "scaling": {
+       "number": 1
+      },
+      "bonus": ""
+     },
+     "versatile": {
+      "number": null,
+      "denomination": null,
+      "bonus": "",
+      "types": [],
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "scaling": {
+       "mode": "",
+       "number": null,
+       "formula": ""
+      }
+     }
+    },
+    "armor": {
+     "value": null
+    },
+    "hp": {
+     "value": null,
+     "max": null,
+     "dt": null,
+     "conditions": ""
+    },
+    "type": {
+     "value": "natural",
+     "baseItem": ""
+    },
+    "magicalBonus": null,
+    "properties": [],
+    "proficient": null,
+    "activities": {
+     "muz2J62UpWopF2OQ": {
+      "type": "attack",
+      "name": "",
+      "_id": "muz2J62UpWopF2OQ",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "11",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "",
+        "classification": ""
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 3,
+         "denomination": 10,
+         "bonus": "7",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "bludgeoning"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "identifier": "mordida",
+    "mastery": "",
+    "ammunition": {
+     "type": ""
+    }
+   },
+   "effects": [],
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!PH8Olz2V2JgZb8So.2YIJB83goU6xiyWv",
+   "folder": null
+  },
+  {
    "_id": "HK3ElxuKuYO4akOA",
    "name": "Investida",
    "type": "weapon",
    "img": "icons/magic/movement/trail-streak-zigzag-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>+11, 10 pés. Acerto: 18 (2d10+7) concussão + 7 (2d6) necrótico.</p>",
+     "value": "<p>+11, 10 pés. Acerto: 23 (3d10+7) concussão, e o alvo faz teste de Força CD 17 ou fica caído.</p>",
      "chat": ""
     },
     "source": {
@@ -939,7 +1177,7 @@
        "includeBase": false,
        "parts": [
         {
-         "number": 2,
+         "number": 3,
          "denomination": 10,
          "bonus": "7",
          "custom": {
@@ -948,24 +1186,6 @@
          },
          "types": [
           "bludgeoning"
-         ],
-         "modifiers": [],
-         "scaling": {
-          "number": 1,
-          "mode": "",
-          "formula": ""
-         }
-        },
-        {
-         "number": 2,
-         "denomination": 6,
-         "bonus": "",
-         "custom": {
-          "enabled": false,
-          "formula": ""
-         },
-         "types": [
-          "necrotic"
          ],
          "modifiers": [],
          "scaling": {
@@ -992,6 +1212,101 @@
       },
       "flags": {},
       "behaviors": []
+     },
+     "Lmy3PIj1C1bLmO1L": {
+      "type": "save",
+      "name": "Efeito do acerto",
+      "activation": {
+       "type": "",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [
+       {
+        "_id": "gGOa28kcAUhAR7UA",
+        "onSave": false
+       }
+      ],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "sort": 200000,
+      "img": null,
+      "save": {
+       "ability": [
+        "str"
+       ],
+       "dc": {
+        "calculation": "",
+        "formula": "17"
+       },
+       "bonus": "",
+       "visible": true
+      },
+      "behaviors": [],
+      "flags": {},
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "damage": {
+       "onSave": "none",
+       "parts": []
+      },
+      "_id": "Lmy3PIj1C1bLmO1L"
      }
     },
     "identifier": "investida",
@@ -1000,8 +1315,61 @@
      "type": ""
     }
    },
-   "effects": [],
-   "sort": 200000,
+   "effects": [
+    {
+     "_id": "gGOa28kcAUhAR7UA",
+     "name": "Caído",
+     "img": "systems/dnd5e/icons/svg/statuses/prone.svg",
+     "type": "base",
+     "system": {
+      "changes": [],
+      "rider": {
+       "statuses": []
+      },
+      "origin": {
+       "actor": null,
+       "behavior": null,
+       "effect": null,
+       "item": null,
+       "message": null
+      },
+      "conditions": "{}",
+      "magical": false
+     },
+     "disabled": false,
+     "transfer": false,
+     "duration": {
+      "value": null,
+      "units": "seconds",
+      "expiry": null,
+      "expired": false
+     },
+     "description": "",
+     "origin": null,
+     "tint": "#ffffff",
+     "statuses": [
+      "prone"
+     ],
+     "sort": 0,
+     "flags": {},
+     "start": null,
+     "showIcon": 1,
+     "folder": null,
+     "_stats": {
+      "duplicateSource": null,
+      "coreVersion": "14.369",
+      "systemId": "dnd5e",
+      "systemVersion": "6.1.2",
+      "createdTime": 1796083200000,
+      "modifiedTime": 1796083200000,
+      "lastModifiedBy": "shvbuilder000000",
+      "exportSource": null,
+      "compendiumSource": null
+     },
+     "_key": "!actors.items.effects!PH8Olz2V2JgZb8So.HK3ElxuKuYO4akOA.gGOa28kcAUhAR7UA"
+    }
+   ],
+   "sort": 300000,
    "ownership": {
     "default": 0
    },
@@ -1021,13 +1389,13 @@
    "folder": null
   },
   {
-   "_id": "IExxIIDqRHfRzo34",
-   "name": "Onda Sombria",
+   "_id": "sEZq9bip3xlp4FAL",
+   "name": "Golpe Amplo",
    "type": "feat",
-   "img": "icons/magic/death/skull-energy-light-purple.webp",
+   "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 17. Falha: 36 (8d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>Cada criatura a até 15 pés faz teste de Destreza CD 17. Falha: 45 (10d8) concussão; sucesso: metade. (Recarga 5-6)</p>",
      "chat": ""
     },
     "source": {
@@ -1060,9 +1428,9 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "onda-sombria",
+    "identifier": "golpe-amplo",
     "activities": {
-     "tzYiVRGrlKiEL1GK": {
+     "zuljloM8kT7jCjYe": {
       "type": "save",
       "name": "",
       "activation": {
@@ -1109,7 +1477,7 @@
         "units": "ft",
         "type": "radius",
         "stationary": false,
-        "size": "10",
+        "size": "15",
         "count": "1",
         "width": "",
         "height": ""
@@ -1157,7 +1525,7 @@
        "onSave": "half",
        "parts": [
         {
-         "number": 8,
+         "number": 10,
          "denomination": 8,
          "bonus": "",
          "custom": {
@@ -1165,7 +1533,7 @@
           "formula": ""
          },
          "types": [
-          "necrotic"
+          "bludgeoning"
          ],
          "modifiers": [],
          "scaling": {
@@ -1176,14 +1544,14 @@
         }
        ]
       },
-      "_id": "tzYiVRGrlKiEL1GK"
+      "_id": "zuljloM8kT7jCjYe"
      }
     },
     "advancement": {},
     "enchant": {}
    },
    "effects": [],
-   "sort": 300000,
+   "sort": 400000,
    "ownership": {
     "default": 0
    },
@@ -1199,12 +1567,12 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!PH8Olz2V2JgZb8So.IExxIIDqRHfRzo34",
+   "_key": "!actors.items!PH8Olz2V2JgZb8So.sEZq9bip3xlp4FAL",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "brmkGHIs6xSgGJNT",
  "sort": 0,
  "ownership": {
   "default": 0

@@ -474,7 +474,8 @@
     "special": "",
     "bonus": "",
     "speeds": {
-     "walk": "30"
+     "walk": "30",
+     "fly": "40"
     }
    },
    "attunement": {
@@ -538,7 +539,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls em Anor Londo.</em></p></blockquote><p>Gargoyle (Lightning) costuma aparecer em Anor Londo.</p><p><strong>Recompensa:</strong> 2500 (7500 NG+) Gargoyle Tail Axe (Acquired cutting the tail) Gargoyle Helm Gargoyle's Shield Gargoyle's Halberd</p><p class=\"shv-fonte\"><small>Original: Gargoyle (Lightning) · Jogo: DS1</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls em Anor Londo.</em></p></blockquote><p>Gargoyle (Lightning) é um constructo de Dark Souls, encontrado em Anor Londo. Em combate, luta de perto, com golpes largos e pesados, guarda um ataque de área para quando o grupo se junta e usa dano relâmpago em boa parte dos golpes. Recompensa: 2500 (7500 NG+) Gargoyle Tail Axe (Acquired cutting the tail) Gargoyle Helm Gargoyle's Shield Gargoyle's Halberd. Gancho: rastros recentes indicam que Gargoyle (Lightning) está se aproximando de um lugar seguro.</p><p><strong>Recompensa:</strong> 2500 (7500 NG+) Gargoyle Tail Axe (Acquired cutting the tail) Gargoyle Helm Gargoyle's Shield Gargoyle's Halberd</p><p class=\"shv-fonte\"><small>Original: Gargoyle (Lightning) · Jogo: DS1</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -630,7 +631,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Três ataques com Pancada.</p>",
+     "value": "<p>Três ataques com Golpe.</p>",
      "chat": ""
     },
     "source": {
@@ -765,13 +766,13 @@
    "folder": null
   },
   {
-   "_id": "ihoImr7BOGdrvs64",
-   "name": "Pancada",
+   "_id": "rkKQxxMMdhQNAEeQ",
+   "name": "Golpe",
    "type": "weapon",
-   "img": "icons/skills/melee/unarmed-punch-fist-white.webp",
+   "img": "icons/magic/lightning/bolt-strike-blue.webp",
    "system": {
     "description": {
-     "value": "<p>+8, 5 pés. Acerto: 17 (3d8+4) concussão + 3 (1d6) elétrico.</p>",
+     "value": "<p>+8, 5 pés. Acerto: 17 (3d8+4) cortante + 3 (1d6) relâmpago.</p>",
      "chat": ""
     },
     "source": {
@@ -859,10 +860,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "dqJgrIzSa769LwZj": {
+     "E55VkUvIrTRKBGUi": {
       "type": "attack",
       "name": "",
-      "_id": "dqJgrIzSa769LwZj",
+      "_id": "E55VkUvIrTRKBGUi",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -947,7 +948,7 @@
           "formula": ""
          },
          "types": [
-          "bludgeoning"
+          "slashing"
          ],
          "modifiers": [],
          "scaling": {
@@ -994,7 +995,7 @@
       "behaviors": []
      }
     },
-    "identifier": "pancada",
+    "identifier": "golpe",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -1017,17 +1018,17 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!Ek5uU9g28O1C0KFY.ihoImr7BOGdrvs64",
+   "_key": "!actors.items!Ek5uU9g28O1C0KFY.rkKQxxMMdhQNAEeQ",
    "folder": null
   },
   {
-   "_id": "eilDcNnNgS7EQQD0",
-   "name": "Descarga",
+   "_id": "KA1HlatKoPcH1Amb",
+   "name": "Corte Horizontal",
    "type": "feat",
-   "img": "icons/magic/lightning/bolt-strike-blue.webp",
+   "img": "icons/skills/melee/weapons-crossed-swords-white-blue.webp",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 17. Falha: 36 (8d8) elétrico; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>Cone de 60 pés. Cada criatura na área faz teste de Destreza CD 17. Falha: 49 (14d6) relâmpago; sucesso: metade. (Recarga 5-6)</p>",
      "chat": ""
     },
     "source": {
@@ -1060,9 +1061,9 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "descarga",
+    "identifier": "corte-horizontal",
     "activities": {
-     "mz7DybbF8zDFJXWa": {
+     "lJjb3tV4UMpEKv3N": {
       "type": "save",
       "name": "",
       "activation": {
@@ -1107,9 +1108,9 @@
        "template": {
         "contiguous": false,
         "units": "ft",
-        "type": "radius",
+        "type": "cone",
         "stationary": false,
-        "size": "10",
+        "size": "60",
         "count": "1",
         "width": "",
         "height": ""
@@ -1157,8 +1158,8 @@
        "onSave": "half",
        "parts": [
         {
-         "number": 8,
-         "denomination": 8,
+         "number": 14,
+         "denomination": 6,
          "bonus": "",
          "custom": {
           "enabled": false,
@@ -1176,7 +1177,7 @@
         }
        ]
       },
-      "_id": "mz7DybbF8zDFJXWa"
+      "_id": "lJjb3tV4UMpEKv3N"
      }
     },
     "advancement": {},
@@ -1199,12 +1200,12 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!Ek5uU9g28O1C0KFY.eilDcNnNgS7EQQD0",
+   "_key": "!actors.items!Ek5uU9g28O1C0KFY.KA1HlatKoPcH1Amb",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "brmkGHIs6xSgGJNT",
  "sort": 0,
  "ownership": {
   "default": 0

@@ -485,7 +485,7 @@
     "special": "",
     "ranges": {}
    },
-   "spellcasting": "str",
+   "spellcasting": "cha",
    "exhaustion": 0,
    "concentration": {
     "ability": "",
@@ -526,7 +526,7 @@
     }
    },
    "spell": {
-    "level": 0
+    "level": 2
    },
    "loyalty": {
     "value": null
@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls II em Undead Crypt.</em></p></blockquote><p>Leydia Pyromancer costuma aparecer em Undead Crypt. Pontos fracos conhecidos: elétrico.</p><p><strong>Recompensa:</strong> Leydia White Set Blue Flame Magic Shield Darknight Stone Faintstone Magic stone NG: 380 Souls,NG+ 760 Souls, NG+7: 1,520 Souls</p><p class=\"shv-fonte\"><small>Original: Leydia Pyromancer · Jogo: DS2</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls II em Undead Crypt.</em></p></blockquote><p>Leydia Pyromancer é uma monstruosidade de Dark Souls II, encontrada em Undead Crypt. Em combate, luta como conjurador, mantendo distância e trocando de feitiço conforme o alvo, guarda um ataque de área para quando o grupo se junta e usa dano fogo e necrótico em boa parte dos golpes. É vulnerável a elétrico e resiste a veneno. Recompensa: Leydia White Set Blue Flame Magic Shield Darknight Stone Faintstone Magic stone NG: 380 Souls,NG+ 760 Souls, NG+7: 1,520. Gancho: um estudioso quer um pedaço de Leydia Pyromancer para pesquisa, vivo ou morto.</p><p><strong>Recompensa:</strong> Leydia White Set Blue Flame Magic Shield Darknight Stone Faintstone Magic stone NG: 380 Souls,NG+ 760 Souls, NG+7: 1,520 Souls</p><p class=\"shv-fonte\"><small>Original: Leydia Pyromancer · Jogo: DS2</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -628,10 +628,71 @@
  },
  "items": [
   {
-   "_id": "Z0VFEjBMaDdF0EjL",
-   "name": "Garras",
+   "_id": "hueLbOGBtUNyg8zC",
+   "name": "Emboscador",
+   "type": "feat",
+   "img": "icons/svg/aura.svg",
+   "system": {
+    "description": {
+     "value": "<p>Tem vantagem em testes de Destreza (Furtividade). Na primeira rodada de combate, tem vantagem nas jogadas de ataque contra criaturas que ainda não agiram.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [
+     "trait"
+    ],
+    "requirements": "",
+    "identifier": "emboscador",
+    "activities": {},
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!AUiPX4z898mlKGUe.hueLbOGBtUNyg8zC",
+   "folder": null
+  },
+  {
+   "_id": "0AbhL5tusCu5w2dI",
+   "name": "Golpe",
    "type": "weapon",
-   "img": "icons/commodities/claws/claw-bear-brown-grey.webp",
+   "img": "icons/magic/death/skull-energy-light-purple.webp",
    "system": {
     "description": {
      "value": "<p>+4, 5 pés. Acerto: 11 (2d8+2) cortante + 3 (1d6) necrótico.</p>",
@@ -722,10 +783,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "y2eDSfxbjcPR7eRM": {
+     "2xlxISj5QJtNbdJX": {
       "type": "attack",
       "name": "",
-      "_id": "y2eDSfxbjcPR7eRM",
+      "_id": "2xlxISj5QJtNbdJX",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -857,14 +918,14 @@
       "behaviors": []
      }
     },
-    "identifier": "garras",
+    "identifier": "golpe",
     "mastery": "",
     "ammunition": {
      "type": ""
     }
    },
    "effects": [],
-   "sort": 100000,
+   "sort": 200000,
    "ownership": {
     "default": 0
    },
@@ -880,12 +941,819 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!AUiPX4z898mlKGUe.Z0VFEjBMaDdF0EjL",
+   "_key": "!actors.items!AUiPX4z898mlKGUe.0AbhL5tusCu5w2dI",
+   "folder": null
+  },
+  {
+   "_id": "I5nctjxvnFnL1Qjf",
+   "name": "Pilar de Chamas",
+   "type": "feat",
+   "img": "icons/magic/fire/explosion-fireball-large-red-orange.webp",
+   "system": {
+    "description": {
+     "value": "<p>Cada criatura num raio de 10 pés de um ponto a até 60 pés faz teste de Destreza CD 13. Falha: 10 (3d6) fogo; sucesso: metade. (Recarga 5-6)</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "max": "1",
+     "recovery": [
+      {
+       "period": "recharge",
+       "formula": "5",
+       "type": "recoverAll"
+      }
+     ],
+     "spent": 0
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [],
+    "requirements": "",
+    "identifier": "pilar-de-chamas",
+    "activities": {
+     "pzLfJzCccfqXZSIr": {
+      "type": "save",
+      "name": "",
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": [
+        {
+         "type": "itemUses",
+         "value": "1",
+         "target": "",
+         "scaling": {}
+        }
+       ]
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "ft",
+       "special": "",
+       "value": "60"
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "sphere",
+        "stationary": false,
+        "size": "10",
+        "count": "1",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "sort": 100000,
+      "img": null,
+      "save": {
+       "ability": [
+        "dex"
+       ],
+       "dc": {
+        "calculation": "",
+        "formula": "13"
+       },
+       "bonus": "",
+       "visible": true
+      },
+      "behaviors": [],
+      "flags": {},
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "damage": {
+       "onSave": "half",
+       "parts": [
+        {
+         "number": 3,
+         "denomination": 6,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "fire"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "_id": "pzLfJzCccfqXZSIr"
+     }
+    },
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!AUiPX4z898mlKGUe.I5nctjxvnFnL1Qjf",
+   "folder": null
+  },
+  {
+   "_id": "2Fr5qPdTYMVd6ysb",
+   "name": "Great Chaos Fireball",
+   "type": "spell",
+   "img": "icons/magic/fire/projectile-fireball-smoke-orange.webp",
+   "system": {
+    "description": {
+     "value": "<p>Piromancia de Dark Souls.</p><p>Cada criatura num raio de 15 pés faz teste de Destreza: 4d6 de dano fogo se falhar, metade se passar.</p><p><strong><em>Usando um Espaço de Magia de Nível Superior.</em></strong> +1 dado por nível acima do 2º.</p><p><strong>Tradição:</strong> Piromancia (Dark Souls). <strong>Listas:</strong> Feiticeiro, Druida, Bruxo.</p><p class=\"shv-fonte\"><small>Original: Great Chaos Fireball · Jogo: DS1</small></p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "activation": {
+     "type": "action",
+     "value": null,
+     "condition": ""
+    },
+    "duration": {
+     "value": "",
+     "units": "inst",
+     "special": ""
+    },
+    "target": {
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "",
+      "special": ""
+     },
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "sphere",
+      "stationary": false,
+      "size": "15",
+      "count": "1",
+      "width": "",
+      "height": ""
+     }
+    },
+    "range": {
+     "value": "",
+     "units": "self",
+     "special": ""
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "level": 2,
+    "school": "evo",
+    "properties": [
+     "vocal",
+     "somatic",
+     "material"
+    ],
+    "materials": {
+     "value": "catalisador",
+     "consumed": false,
+     "cost": 0,
+     "supply": 0
+    },
+    "method": "atwill",
+    "prepared": 1,
+    "identifier": "great-chaos-fireball",
+    "activities": {
+     "EKFhdnMGtNyxyPqH": {
+      "type": "save",
+      "name": "Great Chaos Fireball",
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "sort": 100000,
+      "img": null,
+      "save": {
+       "ability": [
+        "dex"
+       ],
+       "dc": {
+        "calculation": "spellcasting",
+        "formula": ""
+       },
+       "bonus": "",
+       "visible": true
+      },
+      "behaviors": [],
+      "flags": {},
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "damage": {
+       "onSave": "half",
+       "parts": [
+        {
+         "number": 4,
+         "denomination": 6,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "fire"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "whole",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "_id": "EKFhdnMGtNyxyPqH"
+     }
+    },
+    "sourceClass": ""
+   },
+   "effects": [],
+   "sort": 400000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "souls-hollow-verse": {
+     "dbId": "ds-mag-great-chaos-fireball",
+     "classes": [
+      "sorcerer",
+      "druid",
+      "warlock"
+     ],
+     "tradicao": "Piromancia (Dark Souls)"
+    }
+   },
+   "_key": "!actors.items!AUiPX4z898mlKGUe.2Fr5qPdTYMVd6ysb",
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "folder": null
+  },
+  {
+   "_id": "qePzL431wAckStOp",
+   "name": "Magic Shield",
+   "type": "spell",
+   "img": "icons/magic/light/projectiles-salvo-blue.webp",
+   "system": {
+    "description": {
+     "value": "<p>Feitiçaria de Dark Souls.</p><p>Uma proteção mágica: por 1 minuto você ganha +2 na CA ou um benefício de furtividade, conforme o nome da magia.</p><p><strong><em>Usando um Espaço de Magia de Nível Superior.</em></strong> +1 dado por nível acima do 2º.</p><p><strong>Tradição:</strong> Feitiçaria (Dark Souls). <strong>Listas:</strong> Mago, Feiticeiro.</p><p class=\"shv-fonte\"><small>Original: Magic Shield · Jogo: DS1</small></p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "activation": {
+     "type": "action",
+     "value": null,
+     "condition": ""
+    },
+    "duration": {
+     "value": "1",
+     "units": "minute",
+     "special": ""
+    },
+    "target": {
+     "affects": {
+      "choice": false,
+      "count": "1",
+      "type": "creature",
+      "special": ""
+     },
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     }
+    },
+    "range": {
+     "value": "",
+     "units": "self",
+     "special": ""
+    },
+    "uses": {
+     "max": "2",
+     "spent": 0,
+     "recovery": [
+      {
+       "period": "day",
+       "type": "recoverAll"
+      }
+     ]
+    },
+    "level": 2,
+    "school": "evo",
+    "properties": [
+     "vocal",
+     "somatic",
+     "material"
+    ],
+    "materials": {
+     "value": "catalisador",
+     "consumed": false,
+     "cost": 0,
+     "supply": 0
+    },
+    "method": "innate",
+    "prepared": 1,
+    "identifier": "magic-shield",
+    "activities": {
+     "y2xNdS50SxeueWxT": {
+      "type": "utility",
+      "name": "Magic Shield",
+      "_id": "y2xNdS50SxeueWxT",
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "sort": 100000,
+      "roll": {
+       "prompt": false,
+       "visible": false,
+       "name": "",
+       "formula": ""
+      },
+      "img": null,
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "behaviors": [],
+      "flags": {}
+     }
+    },
+    "sourceClass": ""
+   },
+   "effects": [],
+   "sort": 500000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "souls-hollow-verse": {
+     "dbId": "ds-mag-magic-shield",
+     "classes": [
+      "wizard",
+      "sorcerer"
+     ],
+     "tradicao": "Feitiçaria (Dark Souls)"
+    }
+   },
+   "_key": "!actors.items!AUiPX4z898mlKGUe.qePzL431wAckStOp",
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "folder": null
+  },
+  {
+   "_id": "Qv1hqE5SktIqhet4",
+   "name": "Soul Geyser",
+   "type": "spell",
+   "img": "icons/magic/light/projectiles-salvo-blue.webp",
+   "system": {
+    "description": {
+     "value": "<p>Feitiçaria de Dark Souls II.</p><p>Cada criatura num raio de 15 pés faz teste de Destreza: 11d6 de dano força se falhar, metade se passar.</p><p><strong><em>Usando um Espaço de Magia de Nível Superior.</em></strong> +1 dado por nível acima do 9º.</p><p><strong>Tradição:</strong> Feitiçaria (Dark Souls II). <strong>Listas:</strong> Mago, Feiticeiro.</p><p class=\"shv-fonte\"><small>Original: Soul Geyser · Jogo: DS2</small></p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "activation": {
+     "type": "action",
+     "value": null,
+     "condition": ""
+    },
+    "duration": {
+     "value": "",
+     "units": "inst",
+     "special": ""
+    },
+    "target": {
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "",
+      "special": ""
+     },
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "sphere",
+      "stationary": false,
+      "size": "15",
+      "count": "1",
+      "width": "",
+      "height": ""
+     }
+    },
+    "range": {
+     "value": "",
+     "units": "self",
+     "special": ""
+    },
+    "uses": {
+     "max": "1",
+     "spent": 0,
+     "recovery": [
+      {
+       "period": "day",
+       "type": "recoverAll"
+      }
+     ]
+    },
+    "level": 9,
+    "school": "evo",
+    "properties": [
+     "vocal",
+     "somatic",
+     "material"
+    ],
+    "materials": {
+     "value": "catalisador",
+     "consumed": false,
+     "cost": 0,
+     "supply": 0
+    },
+    "method": "innate",
+    "prepared": 1,
+    "identifier": "soul-geyser",
+    "activities": {
+     "tngXyFWa4c6vrjXf": {
+      "type": "save",
+      "name": "Soul Geyser",
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "sort": 100000,
+      "img": null,
+      "save": {
+       "ability": [
+        "dex"
+       ],
+       "dc": {
+        "calculation": "spellcasting",
+        "formula": ""
+       },
+       "bonus": "",
+       "visible": true
+      },
+      "behaviors": [],
+      "flags": {},
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "damage": {
+       "onSave": "half",
+       "parts": [
+        {
+         "number": 11,
+         "denomination": 6,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "force"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "whole",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "_id": "tngXyFWa4c6vrjXf"
+     }
+    },
+    "sourceClass": ""
+   },
+   "effects": [],
+   "sort": 600000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "souls-hollow-verse": {
+     "dbId": "ds-mag-soul-geyser",
+     "classes": [
+      "wizard",
+      "sorcerer"
+     ],
+     "tradicao": "Feitiçaria (Dark Souls II)"
+    }
+   },
+   "_key": "!actors.items!AUiPX4z898mlKGUe.Qv1hqE5SktIqhet4",
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
    "folder": null
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "brmkGHIs6xSgGJNT",
  "sort": 0,
  "ownership": {
   "default": 0

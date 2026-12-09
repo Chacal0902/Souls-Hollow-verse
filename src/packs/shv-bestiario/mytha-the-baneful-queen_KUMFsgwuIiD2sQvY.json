@@ -540,7 +540,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Chefe de Dark Souls II em Earthen Peak.</em></p></blockquote><p>Mytha, the Baneful Queen guarda em Earthen Peak e só cai depois de uma luta longa. Pontos fracos conhecidos: fogo, perfurante, veneno.</p><h3>Fases</h3><p><strong>Segunda fase — Fúria.</strong> Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.</p><p><strong>Recompensa:</strong> Mytha, the Baneful Queen Soul Covetous Silver Serpent Ring+2 (NG+) (Can also be acquired by burning a Bonfire Ascetic at the Upper Earthen Peak bonfire) Souls: 20,000 (Standard Game) 40,000 (NG+)</p><p class=\"shv-fonte\"><small>Original: Mytha, the Baneful Queen · Jogo: DS2</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Chefe de Dark Souls II em Earthen Peak.</em></p></blockquote><p>Mytha, the Baneful Queen é um chefe de Dark Souls II, encontrada em Earthen Peak. Em combate, pressiona sem pausa, sem dar tempo para curas, guarda um ataque de área para quando o grupo se junta, usa dano veneno em boa parte dos golpes e acumula veneno nas vítimas. Abaixo de 50% dos PV, muda de postura e entra numa segunda fase mais agressiva. É vulnerável a fogo, perfurante, veneno e resiste a cortante, elétrico, força. Recompensa: Mytha, the Baneful Queen Soul Covetous Silver Serpent Ring+2. Gancho: o grupo encontra marcas de quem tentou vencer Mytha, the Baneful Queen antes e falhou.</p><h3>Fases</h3><p><strong>Segunda fase — Fúria.</strong> Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.</p><p><strong>Recompensa:</strong> Mytha, the Baneful Queen Soul Covetous Silver Serpent Ring+2 (NG+) (Can also be acquired by burning a Bonfire Ascetic at the Upper Earthen Peak bonfire) Souls: 20,000 (Standard Game) 40,000 (NG+)</p><p class=\"shv-fonte\"><small>Original: Mytha, the Baneful Queen · Jogo: DS2</small></p>",
     "public": ""
    },
    "alignment": "Neutro e Mau",
@@ -784,13 +784,229 @@
    "folder": null
   },
   {
+   "_id": "LnvsaBeIheCsbB6q",
+   "name": "Regeneração",
+   "type": "feat",
+   "img": "icons/svg/aura.svg",
+   "system": {
+    "description": {
+     "value": "<p>Recupera 21 PV no início de cada turno se tiver ao menos 1 PV. Dano de fogo ou radiante impede a regeneração no turno seguinte.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [
+     "trait"
+    ],
+    "requirements": "",
+    "identifier": "regeneracao",
+    "activities": {
+     "yAlSyAuliFggrbQ6": {
+      "type": "heal",
+      "_id": "yAlSyAuliFggrbQ6",
+      "activation": {
+       "type": "special",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "sort": 0,
+      "healing": {
+       "number": null,
+       "denomination": null,
+       "bonus": "",
+       "custom": {
+        "enabled": true,
+        "formula": "21"
+       },
+       "types": [
+        "healing"
+       ],
+       "modifiers": [],
+       "scaling": {
+        "number": 1,
+        "mode": "",
+        "formula": ""
+       }
+      },
+      "name": "",
+      "img": null,
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "behaviors": [],
+      "flags": {}
+     }
+    },
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!KUMFsgwuIiD2sQvY.LnvsaBeIheCsbB6q",
+   "folder": null
+  },
+  {
+   "_id": "KPLBAGza6eSNG4l5",
+   "name": "Guarda Aberta",
+   "type": "feat",
+   "img": "icons/svg/aura.svg",
+   "system": {
+    "description": {
+     "value": "<p>Um ataque aparado ou um acerto crítico deixa a criatura Exposta até o início do próximo turno dela.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [
+     "trait"
+    ],
+    "requirements": "",
+    "identifier": "guarda-aberta",
+    "activities": {},
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!KUMFsgwuIiD2sQvY.KPLBAGza6eSNG4l5",
+   "folder": null
+  },
+  {
    "_id": "FIQYKgEdemyyTrNV",
    "name": "Ataques Múltiplos",
    "type": "feat",
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Estocada.</p>",
+     "value": "<p>Dois ataques, usando Lança ou Disparo em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -905,7 +1121,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 200000,
+   "sort": 400000,
    "ownership": {
     "default": 0
    },
@@ -925,13 +1141,13 @@
    "folder": null
   },
   {
-   "_id": "Jellin5dyk70o5Wt",
-   "name": "Estocada",
+   "_id": "D1tIywns6zhDb1uE",
+   "name": "Lança",
    "type": "weapon",
-   "img": "icons/magic/death/skull-energy-light-purple.webp",
+   "img": "icons/skills/melee/spear-tips-quintuple-orange.webp",
    "system": {
     "description": {
-     "value": "<p>+7, 10 pés. Acerto: 20 (3d10+4) perfurante + 7 (2d6) necrótico.</p>",
+     "value": "<p>+7, 10 pés. Acerto: 26 (4d10+4) perfurante.</p>",
      "chat": ""
     },
     "source": {
@@ -1019,10 +1235,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "nKWrPzmOhFPGT9T5": {
+     "Jsc2KhjVcuFDOWmr": {
       "type": "attack",
       "name": "",
-      "_id": "nKWrPzmOhFPGT9T5",
+      "_id": "Jsc2KhjVcuFDOWmr",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -1099,7 +1315,7 @@
        "includeBase": false,
        "parts": [
         {
-         "number": 3,
+         "number": 4,
          "denomination": 10,
          "bonus": "4",
          "custom": {
@@ -1108,24 +1324,6 @@
          },
          "types": [
           "piercing"
-         ],
-         "modifiers": [],
-         "scaling": {
-          "number": 1,
-          "mode": "",
-          "formula": ""
-         }
-        },
-        {
-         "number": 2,
-         "denomination": 6,
-         "bonus": "",
-         "custom": {
-          "enabled": false,
-          "formula": ""
-         },
-         "types": [
-          "necrotic"
          ],
          "modifiers": [],
          "scaling": {
@@ -1154,14 +1352,14 @@
       "behaviors": []
      }
     },
-    "identifier": "estocada",
+    "identifier": "lanca",
     "mastery": "",
     "ammunition": {
      "type": ""
     }
    },
    "effects": [],
-   "sort": 300000,
+   "sort": 500000,
    "ownership": {
     "default": 0
    },
@@ -1177,17 +1375,255 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!KUMFsgwuIiD2sQvY.Jellin5dyk70o5Wt",
+   "_key": "!actors.items!KUMFsgwuIiD2sQvY.D1tIywns6zhDb1uE",
    "folder": null
   },
   {
-   "_id": "ajFBqKsTAqY8tQET",
-   "name": "Onda Sombria",
-   "type": "feat",
-   "img": "icons/magic/death/skull-energy-light-purple.webp",
+   "_id": "ywIzWV6UQjfIq7pm",
+   "name": "Disparo",
+   "type": "weapon",
+   "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 16. Falha: 27 (6d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>+7, alcance 80/160 pés. Acerto: 20 (3d10+4) perfurante.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "identified": true,
+    "unidentified": {
+     "description": ""
+    },
+    "container": null,
+    "quantity": 1,
+    "weight": {
+     "value": 0,
+     "units": "lb"
+    },
+    "price": {
+     "value": 0,
+     "denomination": "gp"
+    },
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "equipped": true,
+    "cover": null,
+    "crewed": false,
+    "range": {
+     "value": 80,
+     "long": null,
+     "units": "ft",
+     "reach": null
+    },
+    "uses": {
+     "max": "",
+     "spent": 0,
+     "recovery": []
+    },
+    "damage": {
+     "base": {
+      "number": null,
+      "denomination": 0,
+      "types": [],
+      "custom": {
+       "enabled": false
+      },
+      "scaling": {
+       "number": 1
+      },
+      "bonus": ""
+     },
+     "versatile": {
+      "number": null,
+      "denomination": null,
+      "bonus": "",
+      "types": [],
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "scaling": {
+       "mode": "",
+       "number": null,
+       "formula": ""
+      }
+     }
+    },
+    "armor": {
+     "value": null
+    },
+    "hp": {
+     "value": null,
+     "max": null,
+     "dt": null,
+     "conditions": ""
+    },
+    "type": {
+     "value": "natural",
+     "baseItem": ""
+    },
+    "magicalBonus": null,
+    "properties": [],
+    "proficient": null,
+    "activities": {
+     "xYBPmF8W6xva57Pb": {
+      "type": "attack",
+      "name": "",
+      "_id": "xYBPmF8W6xva57Pb",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "7",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "ranged",
+        "classification": "weapon"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 3,
+         "denomination": 10,
+         "bonus": "4",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "piercing"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "identifier": "disparo",
+    "mastery": "",
+    "ammunition": {
+     "type": ""
+    }
+   },
+   "effects": [],
+   "sort": 600000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!KUMFsgwuIiD2sQvY.ywIzWV6UQjfIq7pm",
+   "folder": null
+  },
+  {
+   "_id": "RDZzleveDBaSdwVJ",
+   "name": "Nuvem Tóxica",
+   "type": "feat",
+   "img": "icons/creatures/abilities/stinger-poison-green.webp",
+   "system": {
+    "description": {
+     "value": "<p>Cada criatura a até 15 pés faz teste de Constituição CD 16. Falha: 31 (7d8) veneno e fica envenenada até o fim do próximo turno; sucesso: metade. Acúmulo de Veneno (1). (Recarga 5-6)</p>",
      "chat": ""
     },
     "source": {
@@ -1220,9 +1656,9 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "onda-sombria",
+    "identifier": "nuvem-toxica",
     "activities": {
-     "oocLrcEDUaYMHg1p": {
+     "EWREZZRNDzCGtZjx": {
       "type": "save",
       "name": "",
       "activation": {
@@ -1256,7 +1692,12 @@
        "value": "",
        "special": ""
       },
-      "effects": [],
+      "effects": [
+       {
+        "_id": "eBfcDtmEDHebLTOr",
+        "onSave": false
+       }
+      ],
       "range": {
        "override": false,
        "units": "self",
@@ -1269,7 +1710,7 @@
         "units": "ft",
         "type": "radius",
         "stationary": false,
-        "size": "10",
+        "size": "15",
         "count": "1",
         "width": "",
         "height": ""
@@ -1292,7 +1733,7 @@
       "img": null,
       "save": {
        "ability": [
-        "dex"
+        "con"
        ],
        "dc": {
         "calculation": "",
@@ -1302,7 +1743,14 @@
        "visible": true
       },
       "behaviors": [],
-      "flags": {},
+      "flags": {
+       "souls-hollow-verse": {
+        "acumulo": {
+         "tipo": "veneno",
+         "valor": 1
+        }
+       }
+      },
       "visibility": {
        "identifier": "",
        "level": {
@@ -1317,7 +1765,7 @@
        "onSave": "half",
        "parts": [
         {
-         "number": 6,
+         "number": 7,
          "denomination": 8,
          "bonus": "",
          "custom": {
@@ -1325,7 +1773,7 @@
           "formula": ""
          },
          "types": [
-          "necrotic"
+          "poison"
          ],
          "modifiers": [],
          "scaling": {
@@ -1336,14 +1784,67 @@
         }
        ]
       },
-      "_id": "oocLrcEDUaYMHg1p"
+      "_id": "EWREZZRNDzCGtZjx"
      }
     },
     "advancement": {},
     "enchant": {}
    },
-   "effects": [],
-   "sort": 400000,
+   "effects": [
+    {
+     "_id": "eBfcDtmEDHebLTOr",
+     "name": "Envenenado",
+     "img": "systems/dnd5e/icons/svg/statuses/poisoned.svg",
+     "type": "base",
+     "system": {
+      "changes": [],
+      "rider": {
+       "statuses": []
+      },
+      "origin": {
+       "actor": null,
+       "behavior": null,
+       "effect": null,
+       "item": null,
+       "message": null
+      },
+      "conditions": "{}",
+      "magical": false
+     },
+     "disabled": false,
+     "transfer": false,
+     "duration": {
+      "value": null,
+      "units": "seconds",
+      "expiry": null,
+      "expired": false
+     },
+     "description": "",
+     "origin": null,
+     "tint": "#ffffff",
+     "statuses": [
+      "poisoned"
+     ],
+     "sort": 0,
+     "flags": {},
+     "start": null,
+     "showIcon": 1,
+     "folder": null,
+     "_stats": {
+      "duplicateSource": null,
+      "coreVersion": "14.369",
+      "systemId": "dnd5e",
+      "systemVersion": "6.1.2",
+      "createdTime": 1796083200000,
+      "modifiedTime": 1796083200000,
+      "lastModifiedBy": "shvbuilder000000",
+      "exportSource": null,
+      "compendiumSource": null
+     },
+     "_key": "!actors.items.effects!KUMFsgwuIiD2sQvY.RDZzleveDBaSdwVJ.eBfcDtmEDHebLTOr"
+    }
+   ],
+   "sort": 700000,
    "ownership": {
     "default": 0
    },
@@ -1359,7 +1860,7 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!KUMFsgwuIiD2sQvY.ajFBqKsTAqY8tQET",
+   "_key": "!actors.items!KUMFsgwuIiD2sQvY.RDZzleveDBaSdwVJ",
    "folder": null
   },
   {
@@ -1369,7 +1870,7 @@
    "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>Um ataque com Estocada.</p>",
+     "value": "<p>Faz um ataque com Lança.</p>",
      "chat": ""
     },
     "source": {
@@ -1491,7 +1992,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 500000,
+   "sort": 800000,
    "ownership": {
     "default": 0
    },
@@ -1517,7 +2018,7 @@
    "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>Move metade do deslocamento sem provocar ataques.</p>",
+     "value": "<p>Move até metade do deslocamento sem provocar ataques de oportunidade.</p>",
      "chat": ""
     },
     "source": {
@@ -1639,7 +2140,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 600000,
+   "sort": 900000,
    "ownership": {
     "default": 0
    },
@@ -1660,7 +2161,7 @@
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "KAZo2qKUa9RZJA02",
  "sort": 0,
  "ownership": {
   "default": 0
@@ -1781,13 +2282,13 @@
       "update": {},
       "criar": [
        {
-        "_id": "fpCAaHK62Fq6BVKF",
-        "name": "Onda Sombria da Segunda Fase",
+        "_id": "1PxaPfPxPgAHUkN4",
+        "name": "Nuvem Tóxica da Segunda Fase",
         "type": "feat",
-        "img": "icons/magic/death/skull-energy-light-purple.webp",
+        "img": "icons/creatures/abilities/stinger-poison-green.webp",
         "system": {
          "description": {
-          "value": "<p>Cada criatura a até 15 pés faz teste de Destreza CD 16. Falha: 27 (6d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
+          "value": "<p>Cada criatura a até 15 pés faz teste de Destreza CD 16. Falha: 27 (6d8) veneno; sucesso: metade. (Recarga 5-6)</p>",
           "chat": ""
          },
          "source": {
@@ -1820,9 +2321,9 @@
          },
          "properties": [],
          "requirements": "",
-         "identifier": "onda-sombria-da-segunda-fase",
+         "identifier": "nuvem-toxica-da-segunda-fase",
          "activities": {
-          "kPWrRO2J88K09cMO": {
+          "cIlrHoFplzFuPewQ": {
            "type": "save",
            "name": "",
            "activation": {
@@ -1925,7 +2426,7 @@
                "formula": ""
               },
               "types": [
-               "necrotic"
+               "poison"
               ],
               "modifiers": [],
               "scaling": {
@@ -1936,7 +2437,7 @@
              }
             ]
            },
-           "_id": "kPWrRO2J88K09cMO"
+           "_id": "cIlrHoFplzFuPewQ"
           }
          },
          "advancement": {},

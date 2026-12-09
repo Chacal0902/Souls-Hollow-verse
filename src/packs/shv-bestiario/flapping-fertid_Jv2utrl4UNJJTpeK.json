@@ -474,7 +474,8 @@
     "special": "",
     "bonus": "",
     "speeds": {
-     "walk": "30"
+     "walk": "30",
+     "fly": "40"
     }
    },
    "attunement": {
@@ -538,7 +539,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Silksong em Deep Docks.</em></p></blockquote><p>Flapping Fertid é uma criatura comum em Deep Docks.</p><p class=\"shv-fonte\"><small>Original: Flapping Fertid · Jogo: HKS</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Hollow Knight: Silksong em Deep Docks.</em></p></blockquote><p>Flapping Fertid é uma fera de Hollow Knight: Silksong, encontrada em Deep Docks. Em combate, pressiona sem pausa, sem dar tempo para curas e esquiva com passos rápidos. Gancho: rastros recentes indicam que Flapping Fertid está se aproximando de um lugar seguro.</p><p class=\"shv-fonte\"><small>Original: Flapping Fertid · Jogo: HKS</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -624,13 +625,74 @@
  },
  "items": [
   {
-   "_id": "0Sx35cAZcB5dxFCE",
-   "name": "Investida",
-   "type": "weapon",
-   "img": "icons/magic/movement/trail-streak-zigzag-yellow.webp",
+   "_id": "hGB9IPATskWWUJR6",
+   "name": "Falsa Aparência",
+   "type": "feat",
+   "img": "icons/svg/aura.svg",
    "system": {
     "description": {
-     "value": "<p>+6, 5 pés. Acerto: 11 (2d6+4) concussão.</p>",
+     "value": "<p>Enquanto fica parado, não se distingue de um objeto comum (um baú, uma estátua).</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [
+     "trait"
+    ],
+    "requirements": "",
+    "identifier": "falsa-aparencia",
+    "activities": {},
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!Jv2utrl4UNJJTpeK.hGB9IPATskWWUJR6",
+   "folder": null
+  },
+  {
+   "_id": "bGQgQfqpFLBZJKjD",
+   "name": "Chifrada",
+   "type": "weapon",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": {
+     "value": "<p>+6, 5 pés. Acerto: 11 (2d6+4) perfurante.</p>",
      "chat": ""
     },
     "source": {
@@ -718,10 +780,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "Fb5ocZBZ107mNbw2": {
+     "Zi6MPvIQ7onIoK9p": {
       "type": "attack",
       "name": "",
-      "_id": "Fb5ocZBZ107mNbw2",
+      "_id": "Zi6MPvIQ7onIoK9p",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -806,7 +868,7 @@
           "formula": ""
          },
          "types": [
-          "bludgeoning"
+          "piercing"
          ],
          "modifiers": [],
          "scaling": {
@@ -835,14 +897,14 @@
       "behaviors": []
      }
     },
-    "identifier": "investida",
+    "identifier": "chifrada",
     "mastery": "",
     "ammunition": {
      "type": ""
     }
    },
    "effects": [],
-   "sort": 100000,
+   "sort": 200000,
    "ownership": {
     "default": 0
    },
@@ -858,12 +920,153 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!Jv2utrl4UNJJTpeK.0Sx35cAZcB5dxFCE",
+   "_key": "!actors.items!Jv2utrl4UNJJTpeK.bGQgQfqpFLBZJKjD",
+   "folder": null
+  },
+  {
+   "_id": "UFzJMGUSzDH0HeIG",
+   "name": "Passo Rápido",
+   "type": "feat",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": {
+     "value": "<p>Move até 15 pés sem provocar ataques de oportunidade.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [],
+    "requirements": "",
+    "identifier": "passo-rapido",
+    "activities": {
+     "MAVr4W73aRS7liTs": {
+      "type": "utility",
+      "name": "",
+      "_id": "MAVr4W73aRS7liTs",
+      "activation": {
+       "type": "bonus",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "sort": 100000,
+      "roll": {
+       "prompt": false,
+       "visible": false,
+       "name": "",
+       "formula": ""
+      },
+      "img": null,
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "behaviors": [],
+      "flags": {}
+     }
+    },
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!Jv2utrl4UNJJTpeK.UFzJMGUSzDH0HeIG",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "FZNBIBa6SqmiJT5P",
+ "folder": "WN2ngWvQDBlXayj8",
  "sort": 0,
  "ownership": {
   "default": 0

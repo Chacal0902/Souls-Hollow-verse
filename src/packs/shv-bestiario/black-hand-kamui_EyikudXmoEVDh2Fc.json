@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Personagem de Dark Souls III encontrado em Grand Archives.</em></p></blockquote><p>Black Hand Kamui é uma das figuras que o jogador encontra em Grand Archives. Pode ser aliado, mercador ou inimigo, conforme as escolhas do grupo. A ficha serve para quando a conversa acaba em luta.</p><p><strong>Recompensa:</strong> Onikiri and Ubadachi</p><p class=\"shv-fonte\"><small>Original: Black Hand Kamui · Jogo: DS3</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Personagem de Dark Souls III em Grand Archives.</em></p></blockquote><p>Black Hand Kamui é um personagem de Dark Souls III, encontrado em Grand Archives. Em combate, pressiona sem pausa, sem dar tempo para curas, usa dano fogo e veneno em boa parte dos golpes e acumula veneno nas vítimas. Recompensa: Onikiri and Ubadachi. Gancho: Black Hand Kamui desaparece e deixa para trás um objeto estranho.</p><p><strong>Recompensa:</strong> Onikiri and Ubadachi</p><p class=\"shv-fonte\"><small>Original: Black Hand Kamui · Jogo: DS3</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -632,7 +632,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Investida.</p>",
+     "value": "<p>Dois ataques com Disparo.</p>",
      "chat": ""
     },
     "source": {
@@ -767,13 +767,13 @@
    "folder": null
   },
   {
-   "_id": "7niq7nZVDS1neK3f",
-   "name": "Investida",
+   "_id": "Nq8GNZzSOGOrGjfL",
+   "name": "Disparo",
    "type": "weapon",
-   "img": "icons/magic/movement/trail-streak-zigzag-yellow.webp",
+   "img": "icons/magic/fire/explosion-fireball-large-red-orange.webp",
    "system": {
     "description": {
-     "value": "<p>+6, 5 pés. Acerto: 12 (2d8+3) concussão + 3 (1d6) necrótico.</p>",
+     "value": "<p>+6, alcance 60/120 pés. Acerto: 12 (2d8+3) perfurante + 3 (1d6) fogo. Acúmulo de Veneno (1).</p>",
      "chat": ""
     },
     "source": {
@@ -805,7 +805,7 @@
     "cover": null,
     "crewed": false,
     "range": {
-     "value": null,
+     "value": 60,
      "long": null,
      "units": "ft",
      "reach": null
@@ -861,10 +861,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "UKUT9Qw2tGqw1vRw": {
+     "BBNbEj7cNCtJfhss": {
       "type": "attack",
       "name": "",
-      "_id": "UKUT9Qw2tGqw1vRw",
+      "_id": "BBNbEj7cNCtJfhss",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -911,7 +911,7 @@
        "affects": {
         "choice": false,
         "count": "",
-        "type": "self",
+        "type": "",
         "special": ""
        },
        "override": false,
@@ -930,8 +930,8 @@
        },
        "flat": true,
        "type": {
-        "value": "",
-        "classification": ""
+        "value": "ranged",
+        "classification": "weapon"
        }
       },
       "damage": {
@@ -949,7 +949,7 @@
           "formula": ""
          },
          "types": [
-          "bludgeoning"
+          "piercing"
          ],
          "modifiers": [],
          "scaling": {
@@ -967,7 +967,7 @@
           "formula": ""
          },
          "types": [
-          "necrotic"
+          "fire"
          ],
          "modifiers": [],
          "scaling": {
@@ -992,11 +992,18 @@
        "requireIdentification": false,
        "requireMagic": false
       },
-      "flags": {},
+      "flags": {
+       "souls-hollow-verse": {
+        "acumulo": {
+         "tipo": "veneno",
+         "valor": 1
+        }
+       }
+      },
       "behaviors": []
      }
     },
-    "identifier": "investida",
+    "identifier": "disparo",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -1019,194 +1026,12 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!EyikudXmoEVDh2Fc.7niq7nZVDS1neK3f",
-   "folder": null
-  },
-  {
-   "_id": "ZNdWYU578KYcRCCj",
-   "name": "Onda Sombria",
-   "type": "feat",
-   "img": "icons/magic/death/skull-energy-light-purple.webp",
-   "system": {
-    "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 15. Falha: 18 (4d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
-     "chat": ""
-    },
-    "source": {
-     "custom": "",
-     "rules": "2024",
-     "book": "Souls Hollow Verse",
-     "page": "",
-     "license": "",
-     "revision": 1
-    },
-    "uses": {
-     "max": "1",
-     "recovery": [
-      {
-       "period": "recharge",
-       "formula": "5",
-       "type": "recoverAll"
-      }
-     ],
-     "spent": 0
-    },
-    "type": {
-     "value": "monster",
-     "subtype": ""
-    },
-    "prerequisites": {
-     "level": null,
-     "items": [],
-     "repeatable": false
-    },
-    "properties": [],
-    "requirements": "",
-    "identifier": "onda-sombria",
-    "activities": {
-     "XuohbUIvvsbrwY4w": {
-      "type": "save",
-      "name": "",
-      "activation": {
-       "type": "action",
-       "value": null,
-       "override": false,
-       "condition": ""
-      },
-      "consumption": {
-       "scaling": {
-        "allowed": false,
-        "max": ""
-       },
-       "spellSlot": true,
-       "targets": [
-        {
-         "type": "itemUses",
-         "value": "1",
-         "target": "",
-         "scaling": {}
-        }
-       ]
-      },
-      "description": {
-       "chatFlavor": ""
-      },
-      "duration": {
-       "units": "inst",
-       "concentration": false,
-       "override": false,
-       "value": "",
-       "special": ""
-      },
-      "effects": [],
-      "range": {
-       "override": false,
-       "units": "self",
-       "special": "",
-       "value": ""
-      },
-      "target": {
-       "template": {
-        "contiguous": false,
-        "units": "ft",
-        "type": "radius",
-        "stationary": false,
-        "size": "10",
-        "count": "1",
-        "width": "",
-        "height": ""
-       },
-       "affects": {
-        "choice": false,
-        "count": "",
-        "type": "",
-        "special": ""
-       },
-       "override": false,
-       "prompt": true
-      },
-      "uses": {
-       "spent": 0,
-       "recovery": [],
-       "max": ""
-      },
-      "sort": 100000,
-      "img": null,
-      "save": {
-       "ability": [
-        "dex"
-       ],
-       "dc": {
-        "calculation": "",
-        "formula": "15"
-       },
-       "bonus": "",
-       "visible": true
-      },
-      "behaviors": [],
-      "flags": {},
-      "visibility": {
-       "identifier": "",
-       "level": {
-        "min": null,
-        "max": null
-       },
-       "requireAttunement": false,
-       "requireIdentification": false,
-       "requireMagic": false
-      },
-      "damage": {
-       "onSave": "half",
-       "parts": [
-        {
-         "number": 4,
-         "denomination": 8,
-         "bonus": "",
-         "custom": {
-          "enabled": false,
-          "formula": ""
-         },
-         "types": [
-          "necrotic"
-         ],
-         "modifiers": [],
-         "scaling": {
-          "number": 1,
-          "mode": "",
-          "formula": ""
-         }
-        }
-       ]
-      },
-      "_id": "XuohbUIvvsbrwY4w"
-     }
-    },
-    "advancement": {},
-    "enchant": {}
-   },
-   "effects": [],
-   "sort": 300000,
-   "ownership": {
-    "default": 0
-   },
-   "flags": {},
-   "_stats": {
-    "duplicateSource": null,
-    "coreVersion": "14.369",
-    "systemId": "dnd5e",
-    "systemVersion": "6.1.2",
-    "createdTime": 1796083200000,
-    "modifiedTime": 1796083200000,
-    "lastModifiedBy": "shvbuilder000000",
-    "exportSource": null,
-    "compendiumSource": null
-   },
-   "_key": "!actors.items!EyikudXmoEVDh2Fc.ZNdWYU578KYcRCCj",
+   "_key": "!actors.items!EyikudXmoEVDh2Fc.Nq8GNZzSOGOrGjfL",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "9xF0MQyXBnHo7gTt",
  "sort": 0,
  "ownership": {
   "default": 0

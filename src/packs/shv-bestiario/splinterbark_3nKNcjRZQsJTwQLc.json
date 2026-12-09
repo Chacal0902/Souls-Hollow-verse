@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Silksong em Shellwood.</em></p></blockquote><p>Splinterbark é uma criatura comum em Shellwood.</p><p class=\"shv-fonte\"><small>Original: Splinterbark · Jogo: HKS</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Hollow Knight: Silksong em Shellwood.</em></p></blockquote><p>Splinterbark é uma fera de Hollow Knight: Silksong, encontrada em Shellwood. Em combate, ataca de perto, em sequências curtas e rápidas e esquiva com passos rápidos. Gancho: alguém da região paga para saber o que Splinterbark protege em Shellwood.</p><p class=\"shv-fonte\"><small>Original: Splinterbark · Jogo: HKS</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -624,13 +624,74 @@
  },
  "items": [
   {
-   "_id": "H89Uc5rRWwMZiufN",
-   "name": "Esmagar",
+   "_id": "RbwpSKooqAVysJ5r",
+   "name": "Falsa Aparência",
+   "type": "feat",
+   "img": "icons/svg/aura.svg",
+   "system": {
+    "description": {
+     "value": "<p>Enquanto fica parado, não se distingue de um objeto comum (um baú, uma estátua).</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [
+     "trait"
+    ],
+    "requirements": "",
+    "identifier": "falsa-aparencia",
+    "activities": {},
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!3nKNcjRZQsJTwQLc.RbwpSKooqAVysJ5r",
+   "folder": null
+  },
+  {
+   "_id": "JAX4Su5K659Sn3VA",
+   "name": "Chifrada",
    "type": "weapon",
    "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>+5, 5 pés. Acerto: 10 (2d6+3) concussão.</p>",
+     "value": "<p>+5, 5 pés. Acerto: 10 (2d6+3) perfurante.</p>",
      "chat": ""
     },
     "source": {
@@ -718,10 +779,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "ZFQu8PKKjrKJMUgo": {
+     "gJ2JCTseizLsF05f": {
       "type": "attack",
       "name": "",
-      "_id": "ZFQu8PKKjrKJMUgo",
+      "_id": "gJ2JCTseizLsF05f",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -806,7 +867,7 @@
           "formula": ""
          },
          "types": [
-          "bludgeoning"
+          "piercing"
          ],
          "modifiers": [],
          "scaling": {
@@ -835,14 +896,14 @@
       "behaviors": []
      }
     },
-    "identifier": "esmagar",
+    "identifier": "chifrada",
     "mastery": "",
     "ammunition": {
      "type": ""
     }
    },
    "effects": [],
-   "sort": 100000,
+   "sort": 200000,
    "ownership": {
     "default": 0
    },
@@ -858,12 +919,153 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!3nKNcjRZQsJTwQLc.H89Uc5rRWwMZiufN",
+   "_key": "!actors.items!3nKNcjRZQsJTwQLc.JAX4Su5K659Sn3VA",
+   "folder": null
+  },
+  {
+   "_id": "EDYl5e0dXQvBPwYD",
+   "name": "Passo Rápido",
+   "type": "feat",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": {
+     "value": "<p>Move até 15 pés sem provocar ataques de oportunidade.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [],
+    "requirements": "",
+    "identifier": "passo-rapido",
+    "activities": {
+     "tPdl4vWte83TCN9f": {
+      "type": "utility",
+      "name": "",
+      "_id": "tPdl4vWte83TCN9f",
+      "activation": {
+       "type": "bonus",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "sort": 100000,
+      "roll": {
+       "prompt": false,
+       "visible": false,
+       "name": "",
+       "formula": ""
+      },
+      "img": null,
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "behaviors": [],
+      "flags": {}
+     }
+    },
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!3nKNcjRZQsJTwQLc.EDYl5e0dXQvBPwYD",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "FZNBIBa6SqmiJT5P",
+ "folder": "WN2ngWvQDBlXayj8",
  "sort": 0,
  "ownership": {
   "default": 0

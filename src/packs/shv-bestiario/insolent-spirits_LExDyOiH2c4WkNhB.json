@@ -540,7 +540,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls II.</em></p></blockquote><p>Insolent Spirits costuma aparecer pelo mundo.</p><p><strong>Recompensa:</strong> Frequency</p><p class=\"shv-fonte\"><small>Original: Insolent Spirits · Jogo: DS2</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls II.</em></p></blockquote><p>Insolent Spirits é um morto-vivo de Dark Souls II. Em combate, ataca de perto, em sequências curtas e rápidas, guarda um ataque de área para quando o grupo se junta e usa dano radiante e força em boa parte dos golpes. Gosta de emboscar quem passa distraído. Recompensa: Frequency. Gancho: alguém da região paga para saber o que Insolent Spirits protege.</p><p><strong>Recompensa:</strong> Frequency</p><p class=\"shv-fonte\"><small>Original: Insolent Spirits · Jogo: DS2</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -626,13 +626,74 @@
  },
  "items": [
   {
+   "_id": "r59PLgTQtOUOjYws",
+   "name": "Emboscador",
+   "type": "feat",
+   "img": "icons/svg/aura.svg",
+   "system": {
+    "description": {
+     "value": "<p>Tem vantagem em testes de Destreza (Furtividade). Na primeira rodada de combate, tem vantagem nas jogadas de ataque contra criaturas que ainda não agiram.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [
+     "trait"
+    ],
+    "requirements": "",
+    "identifier": "emboscador",
+    "activities": {},
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!LExDyOiH2c4WkNhB.r59PLgTQtOUOjYws",
+   "folder": null
+  },
+  {
    "_id": "6UF4iKVt7aWBtGC8",
    "name": "Ataques Múltiplos",
    "type": "feat",
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Investida.</p>",
+     "value": "<p>Dois ataques, usando Golpe ou Projétil Mágico em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -747,7 +808,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 100000,
+   "sort": 200000,
    "ownership": {
     "default": 0
    },
@@ -767,13 +828,13 @@
    "folder": null
   },
   {
-   "_id": "d9x8re1A37uV1cPO",
-   "name": "Investida",
+   "_id": "f8vVGhM4WTnc87Vc",
+   "name": "Golpe",
    "type": "weapon",
-   "img": "icons/magic/movement/trail-streak-zigzag-yellow.webp",
+   "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>+7, 5 pés. Acerto: 22 (4d8+4) concussão + 7 (2d6) necrótico.</p>",
+     "value": "<p>+7, 5 pés. Acerto: 26 (5d8+4) concussão.</p>",
      "chat": ""
     },
     "source": {
@@ -861,10 +922,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "auQIvApdt4lsH26Y": {
+     "jWSMuiwzUjCxzREh": {
       "type": "attack",
       "name": "",
-      "_id": "auQIvApdt4lsH26Y",
+      "_id": "jWSMuiwzUjCxzREh",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -941,7 +1002,7 @@
        "includeBase": false,
        "parts": [
         {
-         "number": 4,
+         "number": 5,
          "denomination": 8,
          "bonus": "4",
          "custom": {
@@ -950,24 +1011,6 @@
          },
          "types": [
           "bludgeoning"
-         ],
-         "modifiers": [],
-         "scaling": {
-          "number": 1,
-          "mode": "",
-          "formula": ""
-         }
-        },
-        {
-         "number": 2,
-         "denomination": 6,
-         "bonus": "",
-         "custom": {
-          "enabled": false,
-          "formula": ""
-         },
-         "types": [
-          "necrotic"
          ],
          "modifiers": [],
          "scaling": {
@@ -996,14 +1039,14 @@
       "behaviors": []
      }
     },
-    "identifier": "investida",
+    "identifier": "golpe",
     "mastery": "",
     "ammunition": {
      "type": ""
     }
    },
    "effects": [],
-   "sort": 200000,
+   "sort": 300000,
    "ownership": {
     "default": 0
    },
@@ -1019,17 +1062,193 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!LExDyOiH2c4WkNhB.d9x8re1A37uV1cPO",
+   "_key": "!actors.items!LExDyOiH2c4WkNhB.f8vVGhM4WTnc87Vc",
    "folder": null
   },
   {
-   "_id": "Y96LppC310I58a8Y",
-   "name": "Onda Sombria",
+   "_id": "2cxrispy1eKFmcqn",
+   "name": "Projétil Mágico",
    "type": "feat",
-   "img": "icons/magic/death/skull-energy-light-purple.webp",
+   "img": "icons/magic/light/projectile-bolts-salvo-white.webp",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 16. Falha: 27 (6d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>Ataque mágico à distância: +7, alcance 120 pés. Acerto: 22 (4d10) força.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [],
+    "requirements": "",
+    "identifier": "projetil-magico",
+    "activities": {
+     "mwDcda2Ap0zGoQjJ": {
+      "type": "attack",
+      "name": "",
+      "_id": "mwDcda2Ap0zGoQjJ",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "ft",
+       "special": "",
+       "value": "120"
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "7",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "ranged",
+        "classification": "spell"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 4,
+         "denomination": 10,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "force"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 400000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!LExDyOiH2c4WkNhB.2cxrispy1eKFmcqn",
+   "folder": null
+  },
+  {
+   "_id": "sHBvk48NZ9AYfj9D",
+   "name": "Clarão",
+   "type": "feat",
+   "img": "icons/magic/light/explosion-star-glow-yellow.webp",
+   "system": {
+    "description": {
+     "value": "<p>Cada criatura a até 10 pés faz teste de Destreza CD 16. Falha: 31 (7d8) radiante; sucesso: metade. (Recarga 5-6)</p>",
      "chat": ""
     },
     "source": {
@@ -1062,9 +1281,9 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "onda-sombria",
+    "identifier": "clarao",
     "activities": {
-     "BlT5Bo7HGovvlqO1": {
+     "tEGYpD3iBEHNNrxr": {
       "type": "save",
       "name": "",
       "activation": {
@@ -1159,7 +1378,7 @@
        "onSave": "half",
        "parts": [
         {
-         "number": 6,
+         "number": 7,
          "denomination": 8,
          "bonus": "",
          "custom": {
@@ -1167,7 +1386,7 @@
           "formula": ""
          },
          "types": [
-          "necrotic"
+          "radiant"
          ],
          "modifiers": [],
          "scaling": {
@@ -1178,14 +1397,14 @@
         }
        ]
       },
-      "_id": "BlT5Bo7HGovvlqO1"
+      "_id": "tEGYpD3iBEHNNrxr"
      }
     },
     "advancement": {},
     "enchant": {}
    },
    "effects": [],
-   "sort": 300000,
+   "sort": 500000,
    "ownership": {
     "default": 0
    },
@@ -1201,12 +1420,12 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!LExDyOiH2c4WkNhB.Y96LppC310I58a8Y",
+   "_key": "!actors.items!LExDyOiH2c4WkNhB.sHBvk48NZ9AYfj9D",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "brmkGHIs6xSgGJNT",
  "sort": 0,
  "ownership": {
   "default": 0

@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Personagem de Dark Souls II encontrado em Majula.</em></p></blockquote><p>Benhart of Jugo é uma das figuras que o jogador encontra em Majula. Pode ser aliado, mercador ou inimigo, conforme as escolhas do grupo. A ficha serve para quando a conversa acaba em luta.</p><p><strong>Recompensa:</strong> Bluemoon Greatsword</p><p class=\"shv-fonte\"><small>Original: Benhart of Jugo · Jogo: DS2</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Personagem de Dark Souls II em Majula.</em></p></blockquote><p>Benhart of Jugo é um personagem de Dark Souls II, encontrado em Majula. Em combate, pressiona sem pausa, sem dar tempo para curas, guarda um ataque de área para quando o grupo se junta e usa dano força e psíquico em boa parte dos golpes. Também vende itens a quem chega em paz. Tem uma história própria que avança conforme as escolhas do grupo. Pode ser chamado como aliado contra um chefe próximo. Recompensa: Bluemoon Greatsword. Gancho: Benhart of Jugo desaparece e deixa para trás um objeto estranho.</p><p><strong>Recompensa:</strong> Bluemoon Greatsword</p><p class=\"shv-fonte\"><small>Original: Benhart of Jugo · Jogo: DS2</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -626,13 +626,74 @@
  },
  "items": [
   {
+   "_id": "1vahI5DU0oTRPuxJ",
+   "name": "Falsa Aparência",
+   "type": "feat",
+   "img": "icons/svg/aura.svg",
+   "system": {
+    "description": {
+     "value": "<p>Enquanto fica parado, não se distingue de um objeto comum (um baú, uma estátua).</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [
+     "trait"
+    ],
+    "requirements": "",
+    "identifier": "falsa-aparencia",
+    "activities": {},
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!JTt1a8YGJorMYDQ9.1vahI5DU0oTRPuxJ",
+   "folder": null
+  },
+  {
    "_id": "tPfT8uUjwUbViPPj",
    "name": "Ataques Múltiplos",
    "type": "feat",
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Garras.</p>",
+     "value": "<p>Dois ataques, usando Espadão ou Projétil Mágico em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -747,7 +808,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 100000,
+   "sort": 200000,
    "ownership": {
     "default": 0
    },
@@ -767,13 +828,13 @@
    "folder": null
   },
   {
-   "_id": "a8QvkUwTmtcotMLj",
-   "name": "Garras",
+   "_id": "zWxK1wGlFNBDRS3R",
+   "name": "Espadão",
    "type": "weapon",
-   "img": "icons/commodities/claws/claw-bear-brown-grey.webp",
+   "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>+6, 5 pés. Acerto: 12 (2d8+3) cortante + 3 (1d6) necrótico.</p>",
+     "value": "<p>+6, 5 pés. Acerto: 16 (3d8+3) cortante.</p>",
      "chat": ""
     },
     "source": {
@@ -861,10 +922,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "TGKvaRbrtGNLYm5I": {
+     "FDmLCw8sSuPAJcfj": {
       "type": "attack",
       "name": "",
-      "_id": "TGKvaRbrtGNLYm5I",
+      "_id": "FDmLCw8sSuPAJcfj",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -941,7 +1002,7 @@
        "includeBase": false,
        "parts": [
         {
-         "number": 2,
+         "number": 3,
          "denomination": 8,
          "bonus": "3",
          "custom": {
@@ -950,24 +1011,6 @@
          },
          "types": [
           "slashing"
-         ],
-         "modifiers": [],
-         "scaling": {
-          "number": 1,
-          "mode": "",
-          "formula": ""
-         }
-        },
-        {
-         "number": 1,
-         "denomination": 6,
-         "bonus": "",
-         "custom": {
-          "enabled": false,
-          "formula": ""
-         },
-         "types": [
-          "necrotic"
          ],
          "modifiers": [],
          "scaling": {
@@ -996,14 +1039,14 @@
       "behaviors": []
      }
     },
-    "identifier": "garras",
+    "identifier": "espadao",
     "mastery": "",
     "ammunition": {
      "type": ""
     }
    },
    "effects": [],
-   "sort": 200000,
+   "sort": 300000,
    "ownership": {
     "default": 0
    },
@@ -1019,17 +1062,193 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!JTt1a8YGJorMYDQ9.a8QvkUwTmtcotMLj",
+   "_key": "!actors.items!JTt1a8YGJorMYDQ9.zWxK1wGlFNBDRS3R",
    "folder": null
   },
   {
-   "_id": "eJffJ8EBknUUIhPC",
-   "name": "Onda Sombria",
+   "_id": "AHOwqUyuUMS4cGSn",
+   "name": "Projétil Mágico",
    "type": "feat",
-   "img": "icons/magic/death/skull-energy-light-purple.webp",
+   "img": "icons/magic/light/projectile-bolts-salvo-white.webp",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 15. Falha: 18 (4d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>Ataque mágico à distância: +6, alcance 120 pés. Acerto: 16 (3d10) força.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [],
+    "requirements": "",
+    "identifier": "projetil-magico",
+    "activities": {
+     "6usrBKG4c1sEcciN": {
+      "type": "attack",
+      "name": "",
+      "_id": "6usrBKG4c1sEcciN",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "ft",
+       "special": "",
+       "value": "120"
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "6",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "ranged",
+        "classification": "spell"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 3,
+         "denomination": 10,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "force"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 400000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!JTt1a8YGJorMYDQ9.AHOwqUyuUMS4cGSn",
+   "folder": null
+  },
+  {
+   "_id": "RkHnHM3jMUxKD6D5",
+   "name": "Onda Arcana",
+   "type": "feat",
+   "img": "icons/magic/control/hypnosis-mesmerism-eye-tan.webp",
+   "system": {
+    "description": {
+     "value": "<p>Cada criatura a até 10 pés faz teste de Destreza CD 15. Falha: 22 (5d8) psíquico; sucesso: metade. (Recarga 5-6)</p>",
      "chat": ""
     },
     "source": {
@@ -1062,9 +1281,9 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "onda-sombria",
+    "identifier": "onda-arcana",
     "activities": {
-     "eHjJ7zOGNi3nbDMQ": {
+     "vLvGXvhy28b1Gpqc": {
       "type": "save",
       "name": "",
       "activation": {
@@ -1159,7 +1378,7 @@
        "onSave": "half",
        "parts": [
         {
-         "number": 4,
+         "number": 5,
          "denomination": 8,
          "bonus": "",
          "custom": {
@@ -1167,7 +1386,7 @@
           "formula": ""
          },
          "types": [
-          "necrotic"
+          "psychic"
          ],
          "modifiers": [],
          "scaling": {
@@ -1178,14 +1397,14 @@
         }
        ]
       },
-      "_id": "eHjJ7zOGNi3nbDMQ"
+      "_id": "vLvGXvhy28b1Gpqc"
      }
     },
     "advancement": {},
     "enchant": {}
    },
    "effects": [],
-   "sort": 300000,
+   "sort": 500000,
    "ownership": {
     "default": 0
    },
@@ -1201,12 +1420,12 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!JTt1a8YGJorMYDQ9.eJffJ8EBknUUIhPC",
+   "_key": "!actors.items!JTt1a8YGJorMYDQ9.RkHnHM3jMUxKD6D5",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "9xF0MQyXBnHo7gTt",
  "sort": 0,
  "ownership": {
   "default": 0

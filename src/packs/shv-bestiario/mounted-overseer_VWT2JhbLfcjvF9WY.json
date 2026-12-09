@@ -485,7 +485,7 @@
     "special": "",
     "ranges": {}
    },
-   "spellcasting": "str",
+   "spellcasting": "int",
    "exhaustion": 0,
    "concentration": {
     "ability": "",
@@ -526,7 +526,7 @@
     }
    },
    "spell": {
-    "level": 0
+    "level": 3
    },
    "loyalty": {
     "value": null
@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls II.</em></p></blockquote><p>Mounted Overseer costuma aparecer pelo mundo.</p><p class=\"shv-fonte\"><small>Original: Mounted Overseer · Jogo: DS2</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls II.</em></p></blockquote><p>Mounted Overseer é uma monstruosidade de Dark Souls II. Em combate, luta como conjurador, mantendo distância e trocando de feitiço conforme o alvo, esquiva com passos rápidos e usa dano necrótico em boa parte dos golpes. Gancho: um estudioso quer um pedaço de Mounted Overseer para pesquisa, vivo ou morto.</p><p class=\"shv-fonte\"><small>Original: Mounted Overseer · Jogo: DS2</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -624,13 +624,74 @@
  },
  "items": [
   {
+   "_id": "37dRbNLWEzHTuz8Y",
+   "name": "Guarda Aberta",
+   "type": "feat",
+   "img": "icons/svg/aura.svg",
+   "system": {
+    "description": {
+     "value": "<p>Um ataque aparado ou um acerto crítico deixa a criatura Exposta até o início do próximo turno dela.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [
+     "trait"
+    ],
+    "requirements": "",
+    "identifier": "guarda-aberta",
+    "activities": {},
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!VWT2JhbLfcjvF9WY.37dRbNLWEzHTuz8Y",
+   "folder": null
+  },
+  {
    "_id": "5nrtvt1lcy2auFi1",
    "name": "Ataques Múltiplos",
    "type": "feat",
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Pancada.</p>",
+     "value": "<p>Dois ataques, usando Orbe Sombrio ou Golpe em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -745,7 +806,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 100000,
+   "sort": 200000,
    "ownership": {
     "default": 0
    },
@@ -765,10 +826,186 @@
    "folder": null
   },
   {
-   "_id": "WdPZuGA6qSpdjuST",
-   "name": "Pancada",
+   "_id": "UWtaQDjJUqD0iANf",
+   "name": "Orbe Sombrio",
+   "type": "feat",
+   "img": "icons/magic/death/skull-energy-light-purple.webp",
+   "system": {
+    "description": {
+     "value": "<p>Ataque mágico à distância: +6, alcance 120 pés. Acerto: 11 (2d10) necrótico.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [],
+    "requirements": "",
+    "identifier": "orbe-sombrio",
+    "activities": {
+     "6CLS35zwAImYfApu": {
+      "type": "attack",
+      "name": "",
+      "_id": "6CLS35zwAImYfApu",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "ft",
+       "special": "",
+       "value": "120"
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "6",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "ranged",
+        "classification": "spell"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 2,
+         "denomination": 10,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "necrotic"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!VWT2JhbLfcjvF9WY.UWtaQDjJUqD0iANf",
+   "folder": null
+  },
+  {
+   "_id": "X9y7VOUTf0MRB98m",
+   "name": "Golpe",
    "type": "weapon",
-   "img": "icons/skills/melee/unarmed-punch-fist-white.webp",
+   "img": "icons/magic/death/skull-energy-light-purple.webp",
    "system": {
     "description": {
      "value": "<p>+6, 5 pés. Acerto: 8 (1d8+4) concussão + 3 (1d6) necrótico.</p>",
@@ -859,10 +1096,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "2K9XgfMq7HCfLsmj": {
+     "ZSusdVg6lUKr5KZq": {
       "type": "attack",
       "name": "",
-      "_id": "2K9XgfMq7HCfLsmj",
+      "_id": "ZSusdVg6lUKr5KZq",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -994,14 +1231,14 @@
       "behaviors": []
      }
     },
-    "identifier": "pancada",
+    "identifier": "golpe",
     "mastery": "",
     "ammunition": {
      "type": ""
     }
    },
    "effects": [],
-   "sort": 200000,
+   "sort": 400000,
    "ownership": {
     "default": 0
    },
@@ -1017,17 +1254,17 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!VWT2JhbLfcjvF9WY.WdPZuGA6qSpdjuST",
+   "_key": "!actors.items!VWT2JhbLfcjvF9WY.X9y7VOUTf0MRB98m",
    "folder": null
   },
   {
-   "_id": "Q2Iu4Dv2y4TQzvJw",
-   "name": "Onda Sombria",
+   "_id": "z1vcxBD34I3rf2zc",
+   "name": "Passo Rápido",
    "type": "feat",
-   "img": "icons/magic/death/skull-energy-light-purple.webp",
+   "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 13. Falha: 9 (2d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>Move até 15 pés sem provocar ataques de oportunidade.</p>",
      "chat": ""
     },
     "source": {
@@ -1039,15 +1276,9 @@
      "revision": 1
     },
     "uses": {
-     "max": "1",
-     "recovery": [
-      {
-       "period": "recharge",
-       "formula": "5",
-       "type": "recoverAll"
-      }
-     ],
-     "spent": 0
+     "spent": 0,
+     "recovery": [],
+     "max": ""
     },
     "type": {
      "value": "monster",
@@ -1060,13 +1291,14 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "onda-sombria",
+    "identifier": "passo-rapido",
     "activities": {
-     "lExTZZ5sNIhCn7FX": {
-      "type": "save",
+     "031uds0v4yvCpVIt": {
+      "type": "utility",
       "name": "",
+      "_id": "031uds0v4yvCpVIt",
       "activation": {
-       "type": "action",
+       "type": "bonus",
        "value": null,
        "override": false,
        "condition": ""
@@ -1077,14 +1309,7 @@
         "max": ""
        },
        "spellSlot": true,
-       "targets": [
-        {
-         "type": "itemUses",
-         "value": "1",
-         "target": "",
-         "scaling": {}
-        }
-       ]
+       "targets": []
       },
       "description": {
        "chatFlavor": ""
@@ -1107,17 +1332,17 @@
        "template": {
         "contiguous": false,
         "units": "ft",
-        "type": "radius",
+        "type": "",
         "stationary": false,
-        "size": "10",
-        "count": "1",
+        "size": "",
+        "count": "",
         "width": "",
         "height": ""
        },
        "affects": {
         "choice": false,
         "count": "",
-        "type": "",
+        "type": "self",
         "special": ""
        },
        "override": false,
@@ -1129,20 +1354,13 @@
        "max": ""
       },
       "sort": 100000,
-      "img": null,
-      "save": {
-       "ability": [
-        "dex"
-       ],
-       "dc": {
-        "calculation": "",
-        "formula": "13"
-       },
-       "bonus": "",
-       "visible": true
+      "roll": {
+       "prompt": false,
+       "visible": false,
+       "name": "",
+       "formula": ""
       },
-      "behaviors": [],
-      "flags": {},
+      "img": null,
       "visibility": {
        "identifier": "",
        "level": {
@@ -1153,37 +1371,15 @@
        "requireIdentification": false,
        "requireMagic": false
       },
-      "damage": {
-       "onSave": "half",
-       "parts": [
-        {
-         "number": 2,
-         "denomination": 8,
-         "bonus": "",
-         "custom": {
-          "enabled": false,
-          "formula": ""
-         },
-         "types": [
-          "necrotic"
-         ],
-         "modifiers": [],
-         "scaling": {
-          "number": 1,
-          "mode": "",
-          "formula": ""
-         }
-        }
-       ]
-      },
-      "_id": "lExTZZ5sNIhCn7FX"
+      "behaviors": [],
+      "flags": {}
      }
     },
     "advancement": {},
     "enchant": {}
    },
    "effects": [],
-   "sort": 300000,
+   "sort": 500000,
    "ownership": {
     "default": 0
    },
@@ -1199,12 +1395,650 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!VWT2JhbLfcjvF9WY.Q2Iu4Dv2y4TQzvJw",
+   "_key": "!actors.items!VWT2JhbLfcjvF9WY.z1vcxBD34I3rf2zc",
+   "folder": null
+  },
+  {
+   "_id": "8FcsMvw5ttS7tKFj",
+   "name": "Bolha Escura",
+   "type": "spell",
+   "img": "icons/magic/unholy/orb-glowing-purple.webp",
+   "system": {
+    "description": {
+     "value": "<p>Uma bola de escuridão densa e pesada.</p><p>Faça um ataque mágico à distância: 4d6 de necrótico.</p><p><strong><em>Usando um Espaço de Magia de Nível Superior.</em></strong> +1d6 por nível acima do 2º.</p><p><strong>Tradição:</strong> Magia Sombria. <strong>Listas:</strong> Bruxo, Feiticeiro, Mago.</p><p class=\"shv-fonte\"><small>Original: Dark Orb · Jogo: DS</small></p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "activation": {
+     "type": "action",
+     "value": null,
+     "condition": ""
+    },
+    "duration": {
+     "value": "",
+     "units": "inst",
+     "special": ""
+    },
+    "target": {
+     "affects": {
+      "choice": false,
+      "count": "1",
+      "type": "creature",
+      "special": ""
+     },
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     }
+    },
+    "range": {
+     "value": "90",
+     "units": "ft",
+     "special": ""
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "level": 2,
+    "school": "nec",
+    "properties": [
+     "vocal",
+     "somatic"
+    ],
+    "materials": {
+     "value": "",
+     "consumed": false,
+     "cost": 0,
+     "supply": 0
+    },
+    "method": "atwill",
+    "prepared": 1,
+    "identifier": "bolha-escura",
+    "activities": {
+     "BAtF8Z73uV9yirGJ": {
+      "type": "attack",
+      "name": "Bolha Escura",
+      "_id": "BAtF8Z73uV9yirGJ",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "",
+       "critical": {
+        "threshold": null
+       },
+       "flat": false,
+       "type": {
+        "value": "ranged",
+        "classification": "spell"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 4,
+         "denomination": 6,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "necrotic"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "whole",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "sourceClass": ""
+   },
+   "effects": [],
+   "sort": 600000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "souls-hollow-verse": {
+     "dbId": "ds-mag-abismo-sombrio",
+     "classes": [
+      "warlock",
+      "sorcerer",
+      "wizard"
+     ],
+     "tradicao": "Magia Sombria"
+    }
+   },
+   "_key": "!actors.items!VWT2JhbLfcjvF9WY.8FcsMvw5ttS7tKFj",
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "folder": null
+  },
+  {
+   "_id": "5f90f4sPBPxCjJBM",
+   "name": "Soul Spear Barrage",
+   "type": "spell",
+   "img": "icons/magic/light/projectiles-salvo-blue.webp",
+   "system": {
+    "description": {
+     "value": "<p>Feitiçaria de Dark Souls II.</p><p>Uma proteção mágica: por 1 minuto você ganha +2 na CA ou um benefício de furtividade, conforme o nome da magia.</p><p><strong><em>Usando um Espaço de Magia de Nível Superior.</em></strong> +1 dado por nível acima do 2º.</p><p><strong>Tradição:</strong> Feitiçaria (Dark Souls II). <strong>Listas:</strong> Mago, Feiticeiro.</p><p class=\"shv-fonte\"><small>Original: Soul Spear Barrage · Jogo: DS2</small></p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "activation": {
+     "type": "action",
+     "value": null,
+     "condition": ""
+    },
+    "duration": {
+     "value": "1",
+     "units": "minute",
+     "special": ""
+    },
+    "target": {
+     "affects": {
+      "choice": false,
+      "count": "1",
+      "type": "creature",
+      "special": ""
+     },
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     }
+    },
+    "range": {
+     "value": "",
+     "units": "self",
+     "special": ""
+    },
+    "uses": {
+     "max": "2",
+     "spent": 0,
+     "recovery": [
+      {
+       "period": "day",
+       "type": "recoverAll"
+      }
+     ]
+    },
+    "level": 2,
+    "school": "evo",
+    "properties": [
+     "vocal",
+     "somatic",
+     "material"
+    ],
+    "materials": {
+     "value": "catalisador",
+     "consumed": false,
+     "cost": 0,
+     "supply": 0
+    },
+    "method": "innate",
+    "prepared": 1,
+    "identifier": "soul-spear-barrage",
+    "activities": {
+     "FddJD4OzUPJHWdql": {
+      "type": "utility",
+      "name": "Soul Spear Barrage",
+      "_id": "FddJD4OzUPJHWdql",
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "sort": 100000,
+      "roll": {
+       "prompt": false,
+       "visible": false,
+       "name": "",
+       "formula": ""
+      },
+      "img": null,
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "behaviors": [],
+      "flags": {}
+     }
+    },
+    "sourceClass": ""
+   },
+   "effects": [],
+   "sort": 700000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "souls-hollow-verse": {
+     "dbId": "ds-mag-soul-spear-barrage",
+     "classes": [
+      "wizard",
+      "sorcerer"
+     ],
+     "tradicao": "Feitiçaria (Dark Souls II)"
+    }
+   },
+   "_key": "!actors.items!VWT2JhbLfcjvF9WY.5f90f4sPBPxCjJBM",
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "folder": null
+  },
+  {
+   "_id": "v9wMBawHkMyAXBLM",
+   "name": "Profound Still",
+   "type": "spell",
+   "img": "icons/magic/unholy/projectile-missile-green.webp",
+   "system": {
+    "description": {
+     "value": "<p>Maleficência de Dark Souls II.</p><p>Um projétil mágico: ataque mágico à distância, 4d10 de dano necrótico.</p><p><strong><em>Usando um Espaço de Magia de Nível Superior.</em></strong> +1 dado por nível acima do 3º.</p><p><strong>Tradição:</strong> Maleficência (Dark Souls II). <strong>Listas:</strong> Bruxo, Mago.</p><p class=\"shv-fonte\"><small>Original: Profound Still · Jogo: DS2</small></p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "activation": {
+     "type": "action",
+     "value": null,
+     "condition": ""
+    },
+    "duration": {
+     "value": "",
+     "units": "inst",
+     "special": ""
+    },
+    "target": {
+     "affects": {
+      "choice": false,
+      "count": "1",
+      "type": "creature",
+      "special": ""
+     },
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     }
+    },
+    "range": {
+     "value": "120",
+     "units": "ft",
+     "special": ""
+    },
+    "uses": {
+     "max": "2",
+     "spent": 0,
+     "recovery": [
+      {
+       "period": "day",
+       "type": "recoverAll"
+      }
+     ]
+    },
+    "level": 3,
+    "school": "nec",
+    "properties": [
+     "vocal",
+     "somatic",
+     "material"
+    ],
+    "materials": {
+     "value": "catalisador",
+     "consumed": false,
+     "cost": 0,
+     "supply": 0
+    },
+    "method": "innate",
+    "prepared": 1,
+    "identifier": "profound-still",
+    "activities": {
+     "lQkBoGKHu1eriEvg": {
+      "type": "attack",
+      "name": "Profound Still",
+      "_id": "lQkBoGKHu1eriEvg",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "",
+       "critical": {
+        "threshold": null
+       },
+       "flat": false,
+       "type": {
+        "value": "ranged",
+        "classification": "spell"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 4,
+         "denomination": 10,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "necrotic"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "whole",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "sourceClass": ""
+   },
+   "effects": [],
+   "sort": 800000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "souls-hollow-verse": {
+     "dbId": "ds-mag-profound-still",
+     "classes": [
+      "warlock",
+      "wizard"
+     ],
+     "tradicao": "Maleficência (Dark Souls II)"
+    }
+   },
+   "_key": "!actors.items!VWT2JhbLfcjvF9WY.v9wMBawHkMyAXBLM",
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
    "folder": null
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "brmkGHIs6xSgGJNT",
  "sort": 0,
  "ownership": {
   "default": 0

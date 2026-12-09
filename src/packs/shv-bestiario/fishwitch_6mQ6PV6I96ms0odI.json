@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Bloodborne em Fishing Hamlet.</em></p></blockquote><p>Fishwitch costuma aparecer em Fishing Hamlet.</p><p><strong>Recompensa:</strong> Nothing</p><p class=\"shv-fonte\"><small>Original: Fishwitch · Jogo: BB</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Bloodborne em Fishing Hamlet.</em></p></blockquote><p>Fishwitch é uma monstruosidade de Bloodborne, encontrada em Fishing Hamlet. Em combate, ataca de perto, em sequências curtas e rápidas e usa dano força em boa parte dos golpes. Recompensa: Nothing. Gancho: rastros recentes indicam que Fishwitch está se aproximando de um lugar seguro.</p><p><strong>Recompensa:</strong> Nothing</p><p class=\"shv-fonte\"><small>Original: Fishwitch · Jogo: BB</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -624,13 +624,13 @@
  },
  "items": [
   {
-   "_id": "t0JuKna2c4VJfo42",
-   "name": "Esmagar",
+   "_id": "7qdRH41H3vDt5BVs",
+   "name": "Mordida",
    "type": "weapon",
-   "img": "icons/magic/lightning/bolt-strike-blue.webp",
+   "img": "icons/creatures/abilities/fangs-teeth-bite.webp",
    "system": {
     "description": {
-     "value": "<p>+3, 5 pés. Acerto: 5 (1d8+1) concussão + 3 (1d6) elétrico.</p>",
+     "value": "<p>+3, 5 pés. Acerto: 5 (1d8+1) concussão.</p>",
      "chat": ""
     },
     "source": {
@@ -718,10 +718,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "ETQtt2UyzPPQKIqu": {
+     "dWE9pOi7swK33JtR": {
       "type": "attack",
       "name": "",
-      "_id": "ETQtt2UyzPPQKIqu",
+      "_id": "dWE9pOi7swK33JtR",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -814,17 +814,178 @@
           "mode": "",
           "formula": ""
          }
-        },
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "identifier": "mordida",
+    "mastery": "",
+    "ammunition": {
+     "type": ""
+    }
+   },
+   "effects": [],
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!6mQ6PV6I96ms0odI.7qdRH41H3vDt5BVs",
+   "folder": null
+  },
+  {
+   "_id": "3uvf3eiu101wntPk",
+   "name": "Projétil Mágico",
+   "type": "feat",
+   "img": "icons/magic/light/projectile-bolts-salvo-white.webp",
+   "system": {
+    "description": {
+     "value": "<p>Ataque mágico à distância: +3, alcance 120 pés. Acerto: 5 (1d10) força.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [],
+    "requirements": "",
+    "identifier": "projetil-magico",
+    "activities": {
+     "VdavvmGcZi9AD0mM": {
+      "type": "attack",
+      "name": "",
+      "_id": "VdavvmGcZi9AD0mM",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "ft",
+       "special": "",
+       "value": "120"
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "3",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "ranged",
+        "classification": "spell"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
         {
          "number": 1,
-         "denomination": 6,
+         "denomination": 10,
          "bonus": "",
          "custom": {
           "enabled": false,
           "formula": ""
          },
          "types": [
-          "lightning"
+          "force"
          ],
          "modifiers": [],
          "scaling": {
@@ -853,14 +1014,11 @@
       "behaviors": []
      }
     },
-    "identifier": "esmagar",
-    "mastery": "",
-    "ammunition": {
-     "type": ""
-    }
+    "advancement": {},
+    "enchant": {}
    },
    "effects": [],
-   "sort": 100000,
+   "sort": 200000,
    "ownership": {
     "default": 0
    },
@@ -876,12 +1034,12 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!6mQ6PV6I96ms0odI.t0JuKna2c4VJfo42",
+   "_key": "!actors.items!6mQ6PV6I96ms0odI.3uvf3eiu101wntPk",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "622AVVJ6ISBmdivQ",
+ "folder": "35KnLVxhTixu9Mo9",
  "sort": 0,
  "ownership": {
   "default": 0

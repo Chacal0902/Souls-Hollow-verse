@@ -485,7 +485,7 @@
     "special": "",
     "ranges": {}
    },
-   "spellcasting": "str",
+   "spellcasting": "int",
    "exhaustion": 0,
    "concentration": {
     "ability": "",
@@ -526,7 +526,7 @@
     }
    },
    "spell": {
-    "level": 0
+    "level": 7
    },
    "loyalty": {
     "value": null
@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Personagem de Dark Souls II encontrado em Belfry Luna.</em></p></blockquote><p>Bell Keeper é uma das figuras que o jogador encontra em Belfry Luna. Pode ser aliado, mercador ou inimigo, conforme as escolhas do grupo. A ficha serve para quando a conversa acaba em luta.</p><p><strong>Recompensa:</strong> Rusted Coin</p><p class=\"shv-fonte\"><small>Original: Bell Keeper · Jogo: DS2</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Personagem de Dark Souls II em Belfry Luna.</em></p></blockquote><p>Bell Keeper é um personagem de Dark Souls II, encontrado em Belfry Luna. Em combate, luta como conjurador, mantendo distância e trocando de feitiço conforme o alvo e usa dano fogo em boa parte dos golpes. Tem uma história própria que avança conforme as escolhas do grupo. Às vezes aparece como invasor, caçando quem passa pela região. Está ligado a um pacto e recebe quem quiser jurar lealdade. Recompensa: Rusted Coin. Gancho: Bell Keeper sabe de um atalho e cobra caro pela informação.</p><p><strong>Recompensa:</strong> Rusted Coin</p><p class=\"shv-fonte\"><small>Original: Bell Keeper · Jogo: DS2</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -632,7 +632,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Golpe Cortante.</p>",
+     "value": "<p>Dois ataques, usando Machado ou Disparo em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -767,10 +767,10 @@
    "folder": null
   },
   {
-   "_id": "h5eCYMLyhbTHYWW1",
-   "name": "Golpe Cortante",
+   "_id": "Eaqq2qgYO7fG0mkf",
+   "name": "Machado",
    "type": "weapon",
-   "img": "icons/magic/fire/explosion-fireball-large-red-orange.webp",
+   "img": "icons/skills/melee/strike-axe-blood-red.webp",
    "system": {
     "description": {
      "value": "<p>+6, 5 pés. Acerto: 16 (3d8+3) cortante + 3 (1d6) fogo.</p>",
@@ -861,10 +861,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "Pw8rRKVkP8b0FBVY": {
+     "q4WjAV0eND5YWO6s": {
       "type": "attack",
       "name": "",
-      "_id": "Pw8rRKVkP8b0FBVY",
+      "_id": "q4WjAV0eND5YWO6s",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -996,7 +996,7 @@
       "behaviors": []
      }
     },
-    "identifier": "golpe-cortante",
+    "identifier": "machado",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -1019,17 +1019,17 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!oepOJS1gvpLcEyYd.h5eCYMLyhbTHYWW1",
+   "_key": "!actors.items!oepOJS1gvpLcEyYd.Eaqq2qgYO7fG0mkf",
    "folder": null
   },
   {
-   "_id": "9tp0WsSru4wYjNZq",
-   "name": "Explosão de Chamas",
-   "type": "feat",
+   "_id": "22JDxpa0puAjNx5U",
+   "name": "Disparo",
+   "type": "weapon",
    "img": "icons/magic/fire/explosion-fireball-large-red-orange.webp",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 15. Falha: 22 (5d8) fogo; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>+6, alcance 80/160 pés. Acerto: 16 (3d8+3) cortante + 3 (1d6) fogo.</p>",
      "chat": ""
     },
     "source": {
@@ -1040,33 +1040,88 @@
      "license": "",
      "revision": 1
     },
+    "identified": true,
+    "unidentified": {
+     "description": ""
+    },
+    "container": null,
+    "quantity": 1,
+    "weight": {
+     "value": 0,
+     "units": "lb"
+    },
+    "price": {
+     "value": 0,
+     "denomination": "gp"
+    },
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "equipped": true,
+    "cover": null,
+    "crewed": false,
+    "range": {
+     "value": 80,
+     "long": null,
+     "units": "ft",
+     "reach": null
+    },
     "uses": {
-     "max": "1",
-     "recovery": [
-      {
-       "period": "recharge",
-       "formula": "5",
-       "type": "recoverAll"
+     "max": "",
+     "spent": 0,
+     "recovery": []
+    },
+    "damage": {
+     "base": {
+      "number": null,
+      "denomination": 0,
+      "types": [],
+      "custom": {
+       "enabled": false
+      },
+      "scaling": {
+       "number": 1
+      },
+      "bonus": ""
+     },
+     "versatile": {
+      "number": null,
+      "denomination": null,
+      "bonus": "",
+      "types": [],
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "scaling": {
+       "mode": "",
+       "number": null,
+       "formula": ""
       }
-     ],
-     "spent": 0
+     }
+    },
+    "armor": {
+     "value": null
+    },
+    "hp": {
+     "value": null,
+     "max": null,
+     "dt": null,
+     "conditions": ""
     },
     "type": {
-     "value": "monster",
-     "subtype": ""
+     "value": "natural",
+     "baseItem": ""
     },
-    "prerequisites": {
-     "level": null,
-     "items": [],
-     "repeatable": false
-    },
+    "magicalBonus": null,
     "properties": [],
-    "requirements": "",
-    "identifier": "explosao-de-chamas",
+    "proficient": null,
     "activities": {
-     "Y3Xx67m4BxnAySix": {
-      "type": "save",
+     "FayvqgG3vHnOiY9u": {
+      "type": "attack",
       "name": "",
+      "_id": "FayvqgG3vHnOiY9u",
+      "sort": 100000,
       "activation": {
        "type": "action",
        "value": null,
@@ -1079,14 +1134,7 @@
         "max": ""
        },
        "spellSlot": true,
-       "targets": [
-        {
-         "type": "itemUses",
-         "value": "1",
-         "target": "",
-         "scaling": {}
-        }
-       ]
+       "targets": []
       },
       "description": {
        "chatFlavor": ""
@@ -1109,10 +1157,10 @@
        "template": {
         "contiguous": false,
         "units": "ft",
-        "type": "radius",
+        "type": "",
         "stationary": false,
-        "size": "10",
-        "count": "1",
+        "size": "",
+        "count": "",
         "width": "",
         "height": ""
        },
@@ -1130,6 +1178,530 @@
        "recovery": [],
        "max": ""
       },
+      "attack": {
+       "ability": "",
+       "bonus": "6",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "ranged",
+        "classification": "weapon"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 3,
+         "denomination": 8,
+         "bonus": "3",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "slashing"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        },
+        {
+         "number": 1,
+         "denomination": 6,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "fire"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "identifier": "disparo",
+    "mastery": "",
+    "ammunition": {
+     "type": ""
+    }
+   },
+   "effects": [],
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!oepOJS1gvpLcEyYd.22JDxpa0puAjNx5U",
+   "folder": null
+  },
+  {
+   "_id": "SxBsXmB1fUIjVZMN",
+   "name": "Lança Profunda",
+   "type": "spell",
+   "img": "icons/magic/unholy/projectile-missile-green.webp",
+   "system": {
+    "description": {
+     "value": "<p>Um projétil escuro e pesado das profundezas.</p><p>Ataque mágico: 3d6 necrótico e o alvo tem desvantagem no próximo teste de Sabedoria.</p><p><strong><em>Usando um Espaço de Magia de Nível Superior.</em></strong> +1d6 por nível acima do 1º.</p><p><strong>Tradição:</strong> Feitiçaria (Profunda). <strong>Listas:</strong> Mago, Bruxo, Feiticeiro.</p><p class=\"shv-fonte\"><small>Original: Deep Soul · Jogo: DS3</small></p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "activation": {
+     "type": "action",
+     "value": null,
+     "condition": ""
+    },
+    "duration": {
+     "value": "",
+     "units": "inst",
+     "special": ""
+    },
+    "target": {
+     "affects": {
+      "choice": false,
+      "count": "1",
+      "type": "creature",
+      "special": ""
+     },
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     }
+    },
+    "range": {
+     "value": "90",
+     "units": "ft",
+     "special": ""
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "level": 1,
+    "school": "evo",
+    "properties": [
+     "vocal",
+     "somatic"
+    ],
+    "materials": {
+     "value": "",
+     "consumed": false,
+     "cost": 0,
+     "supply": 0
+    },
+    "method": "atwill",
+    "prepared": 1,
+    "identifier": "lanca-profunda",
+    "activities": {
+     "OgamSs4lbYpf8kgq": {
+      "type": "attack",
+      "name": "Lança Profunda",
+      "_id": "OgamSs4lbYpf8kgq",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [
+       {
+        "_id": "95b2MQQUxQIAoD0O"
+       }
+      ],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "",
+       "critical": {
+        "threshold": null
+       },
+       "flat": false,
+       "type": {
+        "value": "ranged",
+        "classification": "spell"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 3,
+         "denomination": 6,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "necrotic"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "whole",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "sourceClass": ""
+   },
+   "effects": [
+    {
+     "_id": "95b2MQQUxQIAoD0O",
+     "name": "Mente Afogada",
+     "img": "icons/svg/aura.svg",
+     "type": "base",
+     "system": {
+      "changes": [
+       {
+        "key": "system.abilities.wis.save.roll.mode",
+        "value": -1,
+        "type": "add",
+        "phase": "initial",
+        "priority": null,
+        "_id": "lKmw4qXqPU7R81tZ",
+        "conditions": "{}",
+        "replacement": ""
+       }
+      ],
+      "rider": {
+       "statuses": []
+      },
+      "origin": {
+       "actor": null,
+       "behavior": null,
+       "effect": null,
+       "item": null,
+       "message": null
+      },
+      "conditions": "{}",
+      "magical": false
+     },
+     "disabled": false,
+     "transfer": false,
+     "duration": {
+      "value": 1,
+      "units": "rounds",
+      "expiry": "turnStart",
+      "expired": false
+     },
+     "description": "Desvantagem no próximo teste de Sabedoria.",
+     "origin": null,
+     "tint": "#ffffff",
+     "statuses": [],
+     "sort": 0,
+     "flags": {},
+     "start": null,
+     "showIcon": 1,
+     "folder": null,
+     "_stats": {
+      "duplicateSource": null,
+      "coreVersion": "14.369",
+      "systemId": "dnd5e",
+      "systemVersion": "6.1.2",
+      "createdTime": 1796083200000,
+      "modifiedTime": 1796083200000,
+      "lastModifiedBy": "shvbuilder000000",
+      "exportSource": null,
+      "compendiumSource": null
+     },
+     "_key": "!actors.items.effects!oepOJS1gvpLcEyYd.SxBsXmB1fUIjVZMN.95b2MQQUxQIAoD0O"
+    }
+   ],
+   "sort": 400000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "souls-hollow-verse": {
+     "dbId": "ds-mag-lanca-profunda",
+     "classes": [
+      "wizard",
+      "warlock",
+      "sorcerer"
+     ],
+     "tradicao": "Feitiçaria (Profunda)"
+    }
+   },
+   "_key": "!actors.items!oepOJS1gvpLcEyYd.SxBsXmB1fUIjVZMN",
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "folder": null
+  },
+  {
+   "_id": "zYmVbFyTl5g69nMx",
+   "name": "Fire Snake",
+   "type": "spell",
+   "img": "icons/magic/fire/projectile-fireball-smoke-orange.webp",
+   "system": {
+    "description": {
+     "value": "<p>Piromancia de Dark Souls II.</p><p>Cada criatura num raio de 15 pés faz teste de Destreza: 4d6 de dano fogo se falhar, metade se passar.</p><p><strong><em>Usando um Espaço de Magia de Nível Superior.</em></strong> +1 dado por nível acima do 2º.</p><p><strong>Tradição:</strong> Piromancia (Dark Souls II). <strong>Listas:</strong> Feiticeiro, Druida, Bruxo.</p><p class=\"shv-fonte\"><small>Original: Fire Snake · Jogo: DS2</small></p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "activation": {
+     "type": "action",
+     "value": null,
+     "condition": ""
+    },
+    "duration": {
+     "value": "",
+     "units": "inst",
+     "special": ""
+    },
+    "target": {
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "",
+      "special": ""
+     },
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "sphere",
+      "stationary": false,
+      "size": "15",
+      "count": "1",
+      "width": "",
+      "height": ""
+     }
+    },
+    "range": {
+     "value": "",
+     "units": "self",
+     "special": ""
+    },
+    "uses": {
+     "max": "2",
+     "spent": 0,
+     "recovery": [
+      {
+       "period": "day",
+       "type": "recoverAll"
+      }
+     ]
+    },
+    "level": 2,
+    "school": "evo",
+    "properties": [
+     "vocal",
+     "somatic",
+     "material"
+    ],
+    "materials": {
+     "value": "catalisador",
+     "consumed": false,
+     "cost": 0,
+     "supply": 0
+    },
+    "method": "innate",
+    "prepared": 1,
+    "identifier": "fire-snake",
+    "activities": {
+     "DISWymDDjuFOjT7J": {
+      "type": "save",
+      "name": "Fire Snake",
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
       "sort": 100000,
       "img": null,
       "save": {
@@ -1137,8 +1709,8 @@
         "dex"
        ],
        "dc": {
-        "calculation": "",
-        "formula": "15"
+        "calculation": "spellcasting",
+        "formula": ""
        },
        "bonus": "",
        "visible": true
@@ -1159,8 +1731,8 @@
        "onSave": "half",
        "parts": [
         {
-         "number": 5,
-         "denomination": 8,
+         "number": 4,
+         "denomination": 6,
          "bonus": "",
          "custom": {
           "enabled": false,
@@ -1172,24 +1744,34 @@
          "modifiers": [],
          "scaling": {
           "number": 1,
-          "mode": "",
+          "mode": "whole",
           "formula": ""
          }
         }
        ]
       },
-      "_id": "Y3Xx67m4BxnAySix"
+      "_id": "DISWymDDjuFOjT7J"
      }
     },
-    "advancement": {},
-    "enchant": {}
+    "sourceClass": ""
    },
    "effects": [],
-   "sort": 300000,
+   "sort": 500000,
    "ownership": {
     "default": 0
    },
-   "flags": {},
+   "flags": {
+    "souls-hollow-verse": {
+     "dbId": "ds-mag-fire-snake",
+     "classes": [
+      "sorcerer",
+      "druid",
+      "warlock"
+     ],
+     "tradicao": "Piromancia (Dark Souls II)"
+    }
+   },
+   "_key": "!actors.items!oepOJS1gvpLcEyYd.zYmVbFyTl5g69nMx",
    "_stats": {
     "duplicateSource": null,
     "coreVersion": "14.369",
@@ -1201,12 +1783,457 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!oepOJS1gvpLcEyYd.9tp0WsSru4wYjNZq",
+   "folder": null
+  },
+  {
+   "_id": "UF4K81idU4W4nn54",
+   "name": "Flame Swathe",
+   "type": "spell",
+   "img": "icons/magic/unholy/projectile-missile-green.webp",
+   "system": {
+    "description": {
+     "value": "<p>Piromancia de Dark Souls II.</p><p>Um projétil mágico: ataque mágico à distância, 3d10 de dano necrótico.</p><p><strong><em>Usando um Espaço de Magia de Nível Superior.</em></strong> +1 dado por nível acima do 2º.</p><p><strong>Tradição:</strong> Piromancia (Dark Souls II). <strong>Listas:</strong> Feiticeiro, Druida, Bruxo.</p><p class=\"shv-fonte\"><small>Original: Flame Swathe · Jogo: DS2</small></p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "activation": {
+     "type": "action",
+     "value": null,
+     "condition": ""
+    },
+    "duration": {
+     "value": "",
+     "units": "inst",
+     "special": ""
+    },
+    "target": {
+     "affects": {
+      "choice": false,
+      "count": "1",
+      "type": "creature",
+      "special": ""
+     },
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     }
+    },
+    "range": {
+     "value": "120",
+     "units": "ft",
+     "special": ""
+    },
+    "uses": {
+     "max": "2",
+     "spent": 0,
+     "recovery": [
+      {
+       "period": "day",
+       "type": "recoverAll"
+      }
+     ]
+    },
+    "level": 2,
+    "school": "evo",
+    "properties": [
+     "vocal",
+     "somatic",
+     "material"
+    ],
+    "materials": {
+     "value": "catalisador",
+     "consumed": false,
+     "cost": 0,
+     "supply": 0
+    },
+    "method": "innate",
+    "prepared": 1,
+    "identifier": "flame-swathe",
+    "activities": {
+     "fW05MOjfWeTNWs4X": {
+      "type": "attack",
+      "name": "Flame Swathe",
+      "_id": "fW05MOjfWeTNWs4X",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "",
+       "critical": {
+        "threshold": null
+       },
+       "flat": false,
+       "type": {
+        "value": "ranged",
+        "classification": "spell"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 3,
+         "denomination": 10,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "necrotic"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "whole",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "sourceClass": ""
+   },
+   "effects": [],
+   "sort": 600000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "souls-hollow-verse": {
+     "dbId": "ds-mag-flame-swathe",
+     "classes": [
+      "sorcerer",
+      "druid",
+      "warlock"
+     ],
+     "tradicao": "Piromancia (Dark Souls II)"
+    }
+   },
+   "_key": "!actors.items!oepOJS1gvpLcEyYd.UF4K81idU4W4nn54",
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "folder": null
+  },
+  {
+   "_id": "N24wg153bBn5wBW6",
+   "name": "Crystal Hail",
+   "type": "spell",
+   "img": "icons/magic/light/projectiles-salvo-blue.webp",
+   "system": {
+    "description": {
+     "value": "<p>Feitiçaria de Dark Souls III.</p><p>Cada criatura num raio de 15 pés faz teste de Destreza: 4d6 de dano força se falhar, metade se passar.</p><p><strong><em>Usando um Espaço de Magia de Nível Superior.</em></strong> +1 dado por nível acima do 2º.</p><p><strong>Tradição:</strong> Feitiçaria (Dark Souls III). <strong>Listas:</strong> Mago, Feiticeiro.</p><p class=\"shv-fonte\"><small>Original: Crystal Hail · Jogo: DS3</small></p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "activation": {
+     "type": "action",
+     "value": null,
+     "condition": ""
+    },
+    "duration": {
+     "value": "",
+     "units": "inst",
+     "special": ""
+    },
+    "target": {
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "",
+      "special": ""
+     },
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "sphere",
+      "stationary": false,
+      "size": "15",
+      "count": "1",
+      "width": "",
+      "height": ""
+     }
+    },
+    "range": {
+     "value": "",
+     "units": "self",
+     "special": ""
+    },
+    "uses": {
+     "max": "2",
+     "spent": 0,
+     "recovery": [
+      {
+       "period": "day",
+       "type": "recoverAll"
+      }
+     ]
+    },
+    "level": 2,
+    "school": "evo",
+    "properties": [
+     "vocal",
+     "somatic",
+     "material"
+    ],
+    "materials": {
+     "value": "catalisador",
+     "consumed": false,
+     "cost": 0,
+     "supply": 0
+    },
+    "method": "innate",
+    "prepared": 1,
+    "identifier": "crystal-hail",
+    "activities": {
+     "d4yG5UXXLhsizEVk": {
+      "type": "save",
+      "name": "Crystal Hail",
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "sort": 100000,
+      "img": null,
+      "save": {
+       "ability": [
+        "dex"
+       ],
+       "dc": {
+        "calculation": "spellcasting",
+        "formula": ""
+       },
+       "bonus": "",
+       "visible": true
+      },
+      "behaviors": [],
+      "flags": {},
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "damage": {
+       "onSave": "half",
+       "parts": [
+        {
+         "number": 4,
+         "denomination": 6,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "force"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "whole",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "_id": "d4yG5UXXLhsizEVk"
+     }
+    },
+    "sourceClass": ""
+   },
+   "effects": [],
+   "sort": 700000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "souls-hollow-verse": {
+     "dbId": "ds-mag-crystal-hail",
+     "classes": [
+      "wizard",
+      "sorcerer"
+     ],
+     "tradicao": "Feitiçaria (Dark Souls III)"
+    }
+   },
+   "_key": "!actors.items!oepOJS1gvpLcEyYd.N24wg153bBn5wBW6",
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
    "folder": null
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "9xF0MQyXBnHo7gTt",
  "sort": 0,
  "ownership": {
   "default": 0

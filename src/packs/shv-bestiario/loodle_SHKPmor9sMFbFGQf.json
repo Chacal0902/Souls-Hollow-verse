@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Hollow Knight em Queen’s Gardens.</em></p></blockquote><p>Loodle é uma criatura comum em Queen’s Gardens.</p><p class=\"shv-fonte\"><small>Original: Loodle · Jogo: HK</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Hollow Knight em Queen’s Gardens.</em></p></blockquote><p>Loodle é uma fera de Hollow Knight, encontrada em Queen’s Gardens. Em combate, avança com golpes pesados que derrubam quem estiver no caminho, guarda um ataque de área para quando o grupo se junta, usa dano força em boa parte dos golpes e acumula sono nas vítimas. Gancho: rastros recentes indicam que Loodle está se aproximando de um lugar seguro.</p><p class=\"shv-fonte\"><small>Original: Loodle · Jogo: HK</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -630,7 +630,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Esmagar.</p>",
+     "value": "<p>Dois ataques, usando Mordida ou Investida em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -765,13 +765,13 @@
    "folder": null
   },
   {
-   "_id": "sWh7AfyTZqBNwoev",
-   "name": "Esmagar",
+   "_id": "XPdYbl62X3TsJfnk",
+   "name": "Mordida",
    "type": "weapon",
-   "img": "icons/svg/book.svg",
+   "img": "icons/creatures/abilities/fangs-teeth-bite.webp",
    "system": {
     "description": {
-     "value": "<p>+7, 10 pés. Acerto: 15 (2d10+4) concussão.</p>",
+     "value": "<p>+7, 10 pés. Acerto: 15 (2d10+4) concussão. Acúmulo de Sono (1).</p>",
      "chat": ""
     },
     "source": {
@@ -859,10 +859,255 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "xaNENpOTbU2LzTVp": {
+     "BmQpXjSexLTDaAUF": {
       "type": "attack",
       "name": "",
-      "_id": "xaNENpOTbU2LzTVp",
+      "_id": "BmQpXjSexLTDaAUF",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "7",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "",
+        "classification": ""
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 2,
+         "denomination": 10,
+         "bonus": "4",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "bludgeoning"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {
+       "souls-hollow-verse": {
+        "acumulo": {
+         "tipo": "sono",
+         "valor": 1
+        }
+       }
+      },
+      "behaviors": []
+     }
+    },
+    "identifier": "mordida",
+    "mastery": "",
+    "ammunition": {
+     "type": ""
+    }
+   },
+   "effects": [],
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!SHKPmor9sMFbFGQf.XPdYbl62X3TsJfnk",
+   "folder": null
+  },
+  {
+   "_id": "h2v3iDPmGzw2vJtR",
+   "name": "Investida",
+   "type": "weapon",
+   "img": "icons/magic/movement/trail-streak-zigzag-yellow.webp",
+   "system": {
+    "description": {
+     "value": "<p>+7, 10 pés. Acerto: 15 (2d10+4) concussão, e o alvo faz teste de Força CD 15 ou fica caído.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "identified": true,
+    "unidentified": {
+     "description": ""
+    },
+    "container": null,
+    "quantity": 1,
+    "weight": {
+     "value": 0,
+     "units": "lb"
+    },
+    "price": {
+     "value": 0,
+     "denomination": "gp"
+    },
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "equipped": true,
+    "cover": null,
+    "crewed": false,
+    "range": {
+     "value": null,
+     "long": null,
+     "units": "ft",
+     "reach": 10
+    },
+    "uses": {
+     "max": "",
+     "spent": 0,
+     "recovery": []
+    },
+    "damage": {
+     "base": {
+      "number": null,
+      "denomination": 0,
+      "types": [],
+      "custom": {
+       "enabled": false
+      },
+      "scaling": {
+       "number": 1
+      },
+      "bonus": ""
+     },
+     "versatile": {
+      "number": null,
+      "denomination": null,
+      "bonus": "",
+      "types": [],
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "scaling": {
+       "mode": "",
+       "number": null,
+       "formula": ""
+      }
+     }
+    },
+    "armor": {
+     "value": null
+    },
+    "hp": {
+     "value": null,
+     "max": null,
+     "dt": null,
+     "conditions": ""
+    },
+    "type": {
+     "value": "natural",
+     "baseItem": ""
+    },
+    "magicalBonus": null,
+    "properties": [],
+    "proficient": null,
+    "activities": {
+     "pENAMOukAa7BlT3F": {
+      "type": "attack",
+      "name": "",
+      "_id": "pENAMOukAa7BlT3F",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -974,16 +1219,164 @@
       },
       "flags": {},
       "behaviors": []
+     },
+     "Vhl4095yckKfGvgy": {
+      "type": "save",
+      "name": "Efeito do acerto",
+      "activation": {
+       "type": "",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [
+       {
+        "_id": "AMTuz2VCPTNWY32Y",
+        "onSave": false
+       }
+      ],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "sort": 200000,
+      "img": null,
+      "save": {
+       "ability": [
+        "str"
+       ],
+       "dc": {
+        "calculation": "",
+        "formula": "15"
+       },
+       "bonus": "",
+       "visible": true
+      },
+      "behaviors": [],
+      "flags": {},
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "damage": {
+       "onSave": "none",
+       "parts": []
+      },
+      "_id": "Vhl4095yckKfGvgy"
      }
     },
-    "identifier": "esmagar",
+    "identifier": "investida",
     "mastery": "",
     "ammunition": {
      "type": ""
     }
    },
-   "effects": [],
-   "sort": 200000,
+   "effects": [
+    {
+     "_id": "AMTuz2VCPTNWY32Y",
+     "name": "Caído",
+     "img": "systems/dnd5e/icons/svg/statuses/prone.svg",
+     "type": "base",
+     "system": {
+      "changes": [],
+      "rider": {
+       "statuses": []
+      },
+      "origin": {
+       "actor": null,
+       "behavior": null,
+       "effect": null,
+       "item": null,
+       "message": null
+      },
+      "conditions": "{}",
+      "magical": false
+     },
+     "disabled": false,
+     "transfer": false,
+     "duration": {
+      "value": null,
+      "units": "seconds",
+      "expiry": null,
+      "expired": false
+     },
+     "description": "",
+     "origin": null,
+     "tint": "#ffffff",
+     "statuses": [
+      "prone"
+     ],
+     "sort": 0,
+     "flags": {},
+     "start": null,
+     "showIcon": 1,
+     "folder": null,
+     "_stats": {
+      "duplicateSource": null,
+      "coreVersion": "14.369",
+      "systemId": "dnd5e",
+      "systemVersion": "6.1.2",
+      "createdTime": 1796083200000,
+      "modifiedTime": 1796083200000,
+      "lastModifiedBy": "shvbuilder000000",
+      "exportSource": null,
+      "compendiumSource": null
+     },
+     "_key": "!actors.items.effects!SHKPmor9sMFbFGQf.h2v3iDPmGzw2vJtR.AMTuz2VCPTNWY32Y"
+    }
+   ],
+   "sort": 300000,
    "ownership": {
     "default": 0
    },
@@ -999,17 +1392,17 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!SHKPmor9sMFbFGQf.sWh7AfyTZqBNwoev",
+   "_key": "!actors.items!SHKPmor9sMFbFGQf.h2v3iDPmGzw2vJtR",
    "folder": null
   },
   {
-   "_id": "ja0OQ403KvdgYmzu",
-   "name": "Ataque Giratório",
+   "_id": "4xPa5lDZeyo3ET64",
+   "name": "Golpe Amplo",
    "type": "feat",
    "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 15. Falha: 18 (4d8) concussão; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>Cada criatura a até 15 pés faz teste de Destreza CD 15. Falha: 22 (5d8) concussão; sucesso: metade. Acúmulo de Sono (1). (Recarga 5-6)</p>",
      "chat": ""
     },
     "source": {
@@ -1042,9 +1435,9 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "ataque-giratorio",
+    "identifier": "golpe-amplo",
     "activities": {
-     "OyulSC3piNCqzmx5": {
+     "RPGwaxN71JHNaY2j": {
       "type": "save",
       "name": "",
       "activation": {
@@ -1091,7 +1484,7 @@
         "units": "ft",
         "type": "radius",
         "stationary": false,
-        "size": "10",
+        "size": "15",
         "count": "1",
         "width": "",
         "height": ""
@@ -1124,7 +1517,14 @@
        "visible": true
       },
       "behaviors": [],
-      "flags": {},
+      "flags": {
+       "souls-hollow-verse": {
+        "acumulo": {
+         "tipo": "sono",
+         "valor": 1
+        }
+       }
+      },
       "visibility": {
        "identifier": "",
        "level": {
@@ -1139,7 +1539,7 @@
        "onSave": "half",
        "parts": [
         {
-         "number": 4,
+         "number": 5,
          "denomination": 8,
          "bonus": "",
          "custom": {
@@ -1158,14 +1558,14 @@
         }
        ]
       },
-      "_id": "OyulSC3piNCqzmx5"
+      "_id": "RPGwaxN71JHNaY2j"
      }
     },
     "advancement": {},
     "enchant": {}
    },
    "effects": [],
-   "sort": 300000,
+   "sort": 400000,
    "ownership": {
     "default": 0
    },
@@ -1181,12 +1581,12 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!SHKPmor9sMFbFGQf.ja0OQ403KvdgYmzu",
+   "_key": "!actors.items!SHKPmor9sMFbFGQf.4xPa5lDZeyo3ET64",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "FZNBIBa6SqmiJT5P",
+ "folder": "WN2ngWvQDBlXayj8",
  "sort": 0,
  "ownership": {
   "default": 0

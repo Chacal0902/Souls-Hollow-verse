@@ -474,7 +474,8 @@
     "special": "",
     "bonus": "",
     "speeds": {
-     "walk": "30"
+     "walk": "30",
+     "swim": "30"
     }
    },
    "attunement": {
@@ -538,7 +539,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Hollow Knight em City of Tears.</em></p></blockquote><p>Gorgeous Husk é uma criatura comum em City of Tears.</p><p class=\"shv-fonte\"><small>Original: Gorgeous Husk · Jogo: HK</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Hollow Knight em City of Tears.</em></p></blockquote><p>Gorgeous Husk é uma fera de Hollow Knight, encontrada em City of Tears. Em combate, pressiona sem pausa, sem dar tempo para curas, guarda um ataque de área para quando o grupo se junta e usa dano radiante em boa parte dos golpes. Gancho: rastros recentes indicam que Gorgeous Husk está se aproximando de um lugar seguro.</p><p class=\"shv-fonte\"><small>Original: Gorgeous Husk · Jogo: HK</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -630,7 +631,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Três ataques com Pancada.</p>",
+     "value": "<p>Três ataques com Investida.</p>",
      "chat": ""
     },
     "source": {
@@ -765,13 +766,13 @@
    "folder": null
   },
   {
-   "_id": "i2Cl2LRk7CSmG56r",
-   "name": "Pancada",
+   "_id": "pJAR9pYGdAds6Lel",
+   "name": "Investida",
    "type": "weapon",
-   "img": "icons/skills/melee/unarmed-punch-fist-white.webp",
+   "img": "icons/magic/movement/trail-streak-zigzag-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>+9, 5 pés. Acerto: 23 (4d8+5) concussão.</p>",
+     "value": "<p>+9, 5 pés. Acerto: 18 (3d8+5) concussão + 7 (2d6) radiante.</p>",
      "chat": ""
     },
     "source": {
@@ -859,10 +860,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "L6t6h5RNTiSYa6Hl": {
+     "puEW9ycC6v4YOWUd": {
       "type": "attack",
       "name": "",
-      "_id": "L6t6h5RNTiSYa6Hl",
+      "_id": "puEW9ycC6v4YOWUd",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -939,7 +940,7 @@
        "includeBase": false,
        "parts": [
         {
-         "number": 4,
+         "number": 3,
          "denomination": 8,
          "bonus": "5",
          "custom": {
@@ -948,6 +949,24 @@
          },
          "types": [
           "bludgeoning"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        },
+        {
+         "number": 2,
+         "denomination": 6,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "radiant"
          ],
          "modifiers": [],
          "scaling": {
@@ -976,7 +995,7 @@
       "behaviors": []
      }
     },
-    "identifier": "pancada",
+    "identifier": "investida",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -999,17 +1018,17 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!2zASu44DCvlHbUxG.i2Cl2LRk7CSmG56r",
+   "_key": "!actors.items!2zASu44DCvlHbUxG.pJAR9pYGdAds6Lel",
    "folder": null
   },
   {
-   "_id": "rjskOGf54Q3Q2kaC",
-   "name": "Fúria",
+   "_id": "Iw9YymewCIETPjR1",
+   "name": "Clarão",
    "type": "feat",
-   "img": "icons/svg/book.svg",
+   "img": "icons/magic/light/explosion-star-glow-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 17. Falha: 36 (8d8) concussão; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>Cada criatura a até 10 pés faz teste de Destreza CD 17. Falha: 45 (10d8) radiante; sucesso: metade. (Recarga 5-6)</p>",
      "chat": ""
     },
     "source": {
@@ -1042,9 +1061,9 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "furia",
+    "identifier": "clarao",
     "activities": {
-     "0BfzgjVsbHt11Ina": {
+     "xY5t0CLfA29Cr7k7": {
       "type": "save",
       "name": "",
       "activation": {
@@ -1139,7 +1158,7 @@
        "onSave": "half",
        "parts": [
         {
-         "number": 8,
+         "number": 10,
          "denomination": 8,
          "bonus": "",
          "custom": {
@@ -1147,7 +1166,7 @@
           "formula": ""
          },
          "types": [
-          "bludgeoning"
+          "radiant"
          ],
          "modifiers": [],
          "scaling": {
@@ -1158,7 +1177,7 @@
         }
        ]
       },
-      "_id": "0BfzgjVsbHt11Ina"
+      "_id": "xY5t0CLfA29Cr7k7"
      }
     },
     "advancement": {},
@@ -1181,12 +1200,12 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!2zASu44DCvlHbUxG.rjskOGf54Q3Q2kaC",
+   "_key": "!actors.items!2zASu44DCvlHbUxG.Iw9YymewCIETPjR1",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "FZNBIBa6SqmiJT5P",
+ "folder": "WN2ngWvQDBlXayj8",
  "sort": 0,
  "ownership": {
   "default": 0

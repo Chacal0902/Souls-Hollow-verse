@@ -474,7 +474,8 @@
     "special": "",
     "bonus": "",
     "speeds": {
-     "walk": "30"
+     "walk": "30",
+     "swim": "30"
     }
    },
    "attunement": {
@@ -538,7 +539,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls III em Cathedral of the Deep.</em></p></blockquote><p>Smoldering Rotten Flesh costuma aparecer em Cathedral of the Deep. Pontos fracos conhecidos: elétrico, necrótico.</p><p class=\"shv-fonte\"><small>Original: Smoldering Rotten Flesh · Jogo: DS3</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls III em Cathedral of the Deep.</em></p></blockquote><p>Smoldering Rotten Flesh é uma monstruosidade de Dark Souls III, encontrada em Cathedral of the Deep. Em combate, pressiona sem pausa, sem dar tempo para curas, usa dano fogo em boa parte dos golpes e acumula toxina nas vítimas. O ponto fraco é elétrico, necrótico. Gancho: um sobrevivente jura ter visto Smoldering Rotten Flesh carregando algo que não lhe pertence.</p><p class=\"shv-fonte\"><small>Original: Smoldering Rotten Flesh · Jogo: DS3</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -637,7 +638,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Investida.</p>",
+     "value": "<p>Dois ataques com Fogo.</p>",
      "chat": ""
     },
     "source": {
@@ -772,13 +773,13 @@
    "folder": null
   },
   {
-   "_id": "J5A0xguh9AAXtndk",
-   "name": "Investida",
+   "_id": "zNaPvG6YPWjH0MuP",
+   "name": "Fogo",
    "type": "weapon",
-   "img": "icons/magic/movement/trail-streak-zigzag-yellow.webp",
+   "img": "icons/magic/fire/explosion-fireball-large-red-orange.webp",
    "system": {
     "description": {
-     "value": "<p>+5, 5 pés. Acerto: 7 (1d8+3) concussão + 3 (1d6) necrótico.</p>",
+     "value": "<p>+5, 5 pés. Acerto: 7 (1d8+3) concussão + 3 (1d6) fogo. Acúmulo de Toxina (1).</p>",
      "chat": ""
     },
     "source": {
@@ -866,10 +867,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "zOdiL44Wrplk3KSs": {
+     "ZaJct9sCpn4NSPVK": {
       "type": "attack",
       "name": "",
-      "_id": "zOdiL44Wrplk3KSs",
+      "_id": "ZaJct9sCpn4NSPVK",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -972,7 +973,7 @@
           "formula": ""
          },
          "types": [
-          "necrotic"
+          "fire"
          ],
          "modifiers": [],
          "scaling": {
@@ -997,11 +998,18 @@
        "requireIdentification": false,
        "requireMagic": false
       },
-      "flags": {},
+      "flags": {
+       "souls-hollow-verse": {
+        "acumulo": {
+         "tipo": "toxina",
+         "valor": 1
+        }
+       }
+      },
       "behaviors": []
      }
     },
-    "identifier": "investida",
+    "identifier": "fogo",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -1024,194 +1032,12 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!qlvF00Yw0d7eZ01z.J5A0xguh9AAXtndk",
-   "folder": null
-  },
-  {
-   "_id": "wXZXLUUrELgRoGIu",
-   "name": "Onda Sombria",
-   "type": "feat",
-   "img": "icons/magic/death/skull-energy-light-purple.webp",
-   "system": {
-    "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 13. Falha: 9 (2d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
-     "chat": ""
-    },
-    "source": {
-     "custom": "",
-     "rules": "2024",
-     "book": "Souls Hollow Verse",
-     "page": "",
-     "license": "",
-     "revision": 1
-    },
-    "uses": {
-     "max": "1",
-     "recovery": [
-      {
-       "period": "recharge",
-       "formula": "5",
-       "type": "recoverAll"
-      }
-     ],
-     "spent": 0
-    },
-    "type": {
-     "value": "monster",
-     "subtype": ""
-    },
-    "prerequisites": {
-     "level": null,
-     "items": [],
-     "repeatable": false
-    },
-    "properties": [],
-    "requirements": "",
-    "identifier": "onda-sombria",
-    "activities": {
-     "y8qlTBDrzdc8Whiv": {
-      "type": "save",
-      "name": "",
-      "activation": {
-       "type": "action",
-       "value": null,
-       "override": false,
-       "condition": ""
-      },
-      "consumption": {
-       "scaling": {
-        "allowed": false,
-        "max": ""
-       },
-       "spellSlot": true,
-       "targets": [
-        {
-         "type": "itemUses",
-         "value": "1",
-         "target": "",
-         "scaling": {}
-        }
-       ]
-      },
-      "description": {
-       "chatFlavor": ""
-      },
-      "duration": {
-       "units": "inst",
-       "concentration": false,
-       "override": false,
-       "value": "",
-       "special": ""
-      },
-      "effects": [],
-      "range": {
-       "override": false,
-       "units": "self",
-       "special": "",
-       "value": ""
-      },
-      "target": {
-       "template": {
-        "contiguous": false,
-        "units": "ft",
-        "type": "radius",
-        "stationary": false,
-        "size": "10",
-        "count": "1",
-        "width": "",
-        "height": ""
-       },
-       "affects": {
-        "choice": false,
-        "count": "",
-        "type": "",
-        "special": ""
-       },
-       "override": false,
-       "prompt": true
-      },
-      "uses": {
-       "spent": 0,
-       "recovery": [],
-       "max": ""
-      },
-      "sort": 100000,
-      "img": null,
-      "save": {
-       "ability": [
-        "dex"
-       ],
-       "dc": {
-        "calculation": "",
-        "formula": "13"
-       },
-       "bonus": "",
-       "visible": true
-      },
-      "behaviors": [],
-      "flags": {},
-      "visibility": {
-       "identifier": "",
-       "level": {
-        "min": null,
-        "max": null
-       },
-       "requireAttunement": false,
-       "requireIdentification": false,
-       "requireMagic": false
-      },
-      "damage": {
-       "onSave": "half",
-       "parts": [
-        {
-         "number": 2,
-         "denomination": 8,
-         "bonus": "",
-         "custom": {
-          "enabled": false,
-          "formula": ""
-         },
-         "types": [
-          "necrotic"
-         ],
-         "modifiers": [],
-         "scaling": {
-          "number": 1,
-          "mode": "",
-          "formula": ""
-         }
-        }
-       ]
-      },
-      "_id": "y8qlTBDrzdc8Whiv"
-     }
-    },
-    "advancement": {},
-    "enchant": {}
-   },
-   "effects": [],
-   "sort": 300000,
-   "ownership": {
-    "default": 0
-   },
-   "flags": {},
-   "_stats": {
-    "duplicateSource": null,
-    "coreVersion": "14.369",
-    "systemId": "dnd5e",
-    "systemVersion": "6.1.2",
-    "createdTime": 1796083200000,
-    "modifiedTime": 1796083200000,
-    "lastModifiedBy": "shvbuilder000000",
-    "exportSource": null,
-    "compendiumSource": null
-   },
-   "_key": "!actors.items!qlvF00Yw0d7eZ01z.wXZXLUUrELgRoGIu",
+   "_key": "!actors.items!qlvF00Yw0d7eZ01z.zNaPvG6YPWjH0MuP",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "brmkGHIs6xSgGJNT",
  "sort": 0,
  "ownership": {
   "default": 0

@@ -474,7 +474,8 @@
     "special": "",
     "bonus": "",
     "speeds": {
-     "walk": "40"
+     "walk": "40",
+     "fly": "40"
     }
    },
    "attunement": {
@@ -540,7 +541,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Chefe de Hollow Knight em Crystal Peak.</em></p></blockquote><p>Enraged Guardian é um dos chefes de Hollow Knight em Crystal Peak. Recompensa ao vencer: Mask Shard.</p><h3>Fases</h3><p><strong>Segunda fase — Fúria.</strong> Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.</p><p><strong>Recompensa:</strong> Mask Shard</p><p class=\"shv-fonte\"><small>Original: Enraged Guardian · Jogo: HK</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Chefe de Hollow Knight em Crystal Peak.</em></p></blockquote><p>Enraged Guardian é um chefe de Hollow Knight, encontrado em Crystal Peak. Em combate, ataca de perto, em sequências curtas e rápidas, guarda um ataque de área para quando o grupo se junta e usa dano força em boa parte dos golpes. Abaixo de 50% dos PV, muda de postura e entra numa segunda fase mais agressiva. Recompensa: Mask Shard. Gancho: a passagem adiante só abre com Enraged Guardian derrotado.</p><h3>Fases</h3><p><strong>Segunda fase — Fúria.</strong> Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.</p><p><strong>Recompensa:</strong> Mask Shard</p><p class=\"shv-fonte\"><small>Original: Enraged Guardian · Jogo: HK</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -632,7 +633,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Esmagar.</p>",
+     "value": "<p>Dois ataques com Golpe.</p>",
      "chat": ""
     },
     "source": {
@@ -767,8 +768,8 @@
    "folder": null
   },
   {
-   "_id": "b3s6XOrayeuZXq8f",
-   "name": "Esmagar",
+   "_id": "use4wB7PP18ucYdW",
+   "name": "Golpe",
    "type": "weapon",
    "img": "icons/magic/light/projectile-bolts-salvo-white.webp",
    "system": {
@@ -861,10 +862,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "PL9U85EztT9Pz9u3": {
+     "fGjpOQz4OUly3ZO7": {
       "type": "attack",
       "name": "",
-      "_id": "PL9U85EztT9Pz9u3",
+      "_id": "fGjpOQz4OUly3ZO7",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -996,7 +997,7 @@
       "behaviors": []
      }
     },
-    "identifier": "esmagar",
+    "identifier": "golpe",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -1019,17 +1020,17 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!pqbq9D1PccYsGTSh.b3s6XOrayeuZXq8f",
+   "_key": "!actors.items!pqbq9D1PccYsGTSh.use4wB7PP18ucYdW",
    "folder": null
   },
   {
-   "_id": "emzSLFyN7jDGzxGS",
-   "name": "Rajada Arcana",
+   "_id": "qYQPiL9MNsjcDsOd",
+   "name": "Raio",
    "type": "feat",
-   "img": "icons/magic/light/projectile-bolts-salvo-white.webp",
+   "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 15. Falha: 22 (5d8) força; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>Linha de 60 pés de comprimento e 5 de largura. Cada criatura na linha faz teste de Destreza CD 15. Falha: 31 (7d8) concussão; sucesso: metade. (Recarga 5-6)</p>",
      "chat": ""
     },
     "source": {
@@ -1062,9 +1063,9 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "rajada-arcana",
+    "identifier": "raio",
     "activities": {
-     "LpLQZlNKaOJxAD6r": {
+     "H2mNmLO20jP8nZVc": {
       "type": "save",
       "name": "",
       "activation": {
@@ -1109,11 +1110,11 @@
        "template": {
         "contiguous": false,
         "units": "ft",
-        "type": "radius",
+        "type": "line",
         "stationary": false,
-        "size": "10",
+        "size": "60",
         "count": "1",
-        "width": "",
+        "width": "5",
         "height": ""
        },
        "affects": {
@@ -1159,7 +1160,7 @@
        "onSave": "half",
        "parts": [
         {
-         "number": 5,
+         "number": 7,
          "denomination": 8,
          "bonus": "",
          "custom": {
@@ -1167,7 +1168,7 @@
           "formula": ""
          },
          "types": [
-          "force"
+          "bludgeoning"
          ],
          "modifiers": [],
          "scaling": {
@@ -1178,7 +1179,7 @@
         }
        ]
       },
-      "_id": "LpLQZlNKaOJxAD6r"
+      "_id": "H2mNmLO20jP8nZVc"
      }
     },
     "advancement": {},
@@ -1201,12 +1202,12 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!pqbq9D1PccYsGTSh.emzSLFyN7jDGzxGS",
+   "_key": "!actors.items!pqbq9D1PccYsGTSh.qYQPiL9MNsjcDsOd",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "FZNBIBa6SqmiJT5P",
+ "folder": "rsvvPZhZLOtH7977",
  "sort": 0,
  "ownership": {
   "default": 0

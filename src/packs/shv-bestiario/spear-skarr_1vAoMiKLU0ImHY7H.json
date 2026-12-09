@@ -474,7 +474,8 @@
     "special": "",
     "bonus": "",
     "speeds": {
-     "walk": "30"
+     "walk": "30",
+     "fly": "40"
     }
    },
    "attunement": {
@@ -538,7 +539,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Silksong em Far Fields.</em></p></blockquote><p>Spear Skarr é uma criatura comum em Far Fields.</p><p class=\"shv-fonte\"><small>Original: Spear Skarr · Jogo: HKS</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Hollow Knight: Silksong em Far Fields.</em></p></blockquote><p>Spear Skarr é uma fera de Hollow Knight: Silksong, encontrada em Far Fields. Em combate, pressiona sem pausa, sem dar tempo para curas. Gancho: rastros recentes indicam que Spear Skarr está se aproximando de um lugar seguro.</p><p class=\"shv-fonte\"><small>Original: Spear Skarr · Jogo: HKS</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -630,7 +631,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Perfuração.</p>",
+     "value": "<p>Dois ataques, usando Contato ou Golpe de Osso em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -765,13 +766,13 @@
    "folder": null
   },
   {
-   "_id": "v5zExJrb5KkHpxoB",
-   "name": "Perfuração",
+   "_id": "IiR5ELeHMlj4dn9f",
+   "name": "Contato",
    "type": "weapon",
    "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>+9, 5 pés. Acerto: 32 (6d8+5) perfurante.</p>",
+     "value": "<p>+9, 5 pés. Acerto: 32 (6d8+5) concussão.</p>",
      "chat": ""
     },
     "source": {
@@ -859,10 +860,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "8wIn0tTV8eMaI89F": {
+     "VTnjW0DjTmBWYR0e": {
       "type": "attack",
       "name": "",
-      "_id": "8wIn0tTV8eMaI89F",
+      "_id": "VTnjW0DjTmBWYR0e",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -947,7 +948,7 @@
           "formula": ""
          },
          "types": [
-          "piercing"
+          "bludgeoning"
          ],
          "modifiers": [],
          "scaling": {
@@ -976,7 +977,7 @@
       "behaviors": []
      }
     },
-    "identifier": "perfuracao",
+    "identifier": "contato",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -999,17 +1000,17 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!1vAoMiKLU0ImHY7H.v5zExJrb5KkHpxoB",
+   "_key": "!actors.items!1vAoMiKLU0ImHY7H.IiR5ELeHMlj4dn9f",
    "folder": null
   },
   {
-   "_id": "iXpopd72bDUxveKd",
-   "name": "Fúria",
-   "type": "feat",
+   "_id": "zTSAyBLs4TbJva9H",
+   "name": "Golpe de Osso",
+   "type": "weapon",
    "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 16. Falha: 31 (7d8) perfurante; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>+9, 5 pés. Acerto: 32 (6d8+5) concussão.</p>",
      "chat": ""
     },
     "source": {
@@ -1020,33 +1021,88 @@
      "license": "",
      "revision": 1
     },
+    "identified": true,
+    "unidentified": {
+     "description": ""
+    },
+    "container": null,
+    "quantity": 1,
+    "weight": {
+     "value": 0,
+     "units": "lb"
+    },
+    "price": {
+     "value": 0,
+     "denomination": "gp"
+    },
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "equipped": true,
+    "cover": null,
+    "crewed": false,
+    "range": {
+     "value": null,
+     "long": null,
+     "units": "ft",
+     "reach": null
+    },
     "uses": {
-     "max": "1",
-     "recovery": [
-      {
-       "period": "recharge",
-       "formula": "5",
-       "type": "recoverAll"
+     "max": "",
+     "spent": 0,
+     "recovery": []
+    },
+    "damage": {
+     "base": {
+      "number": null,
+      "denomination": 0,
+      "types": [],
+      "custom": {
+       "enabled": false
+      },
+      "scaling": {
+       "number": 1
+      },
+      "bonus": ""
+     },
+     "versatile": {
+      "number": null,
+      "denomination": null,
+      "bonus": "",
+      "types": [],
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "scaling": {
+       "mode": "",
+       "number": null,
+       "formula": ""
       }
-     ],
-     "spent": 0
+     }
+    },
+    "armor": {
+     "value": null
+    },
+    "hp": {
+     "value": null,
+     "max": null,
+     "dt": null,
+     "conditions": ""
     },
     "type": {
-     "value": "monster",
-     "subtype": ""
+     "value": "natural",
+     "baseItem": ""
     },
-    "prerequisites": {
-     "level": null,
-     "items": [],
-     "repeatable": false
-    },
+    "magicalBonus": null,
     "properties": [],
-    "requirements": "",
-    "identifier": "furia",
+    "proficient": null,
     "activities": {
-     "HHHmTYxbJWY2va5N": {
-      "type": "save",
+     "iGm7tXX6S7vFc9vh": {
+      "type": "attack",
       "name": "",
+      "_id": "iGm7tXX6S7vFc9vh",
+      "sort": 100000,
       "activation": {
        "type": "action",
        "value": null,
@@ -1059,14 +1115,7 @@
         "max": ""
        },
        "spellSlot": true,
-       "targets": [
-        {
-         "type": "itemUses",
-         "value": "1",
-         "target": "",
-         "scaling": {}
-        }
-       ]
+       "targets": []
       },
       "description": {
        "chatFlavor": ""
@@ -1089,17 +1138,17 @@
        "template": {
         "contiguous": false,
         "units": "ft",
-        "type": "radius",
+        "type": "",
         "stationary": false,
-        "size": "10",
-        "count": "1",
+        "size": "",
+        "count": "",
         "width": "",
         "height": ""
        },
        "affects": {
         "choice": false,
         "count": "",
-        "type": "",
+        "type": "self",
         "special": ""
        },
        "override": false,
@@ -1110,44 +1159,34 @@
        "recovery": [],
        "max": ""
       },
-      "sort": 100000,
-      "img": null,
-      "save": {
-       "ability": [
-        "dex"
-       ],
-       "dc": {
-        "calculation": "",
-        "formula": "16"
+      "attack": {
+       "ability": "",
+       "bonus": "9",
+       "critical": {
+        "threshold": null
        },
-       "bonus": "",
-       "visible": true
-      },
-      "behaviors": [],
-      "flags": {},
-      "visibility": {
-       "identifier": "",
-       "level": {
-        "min": null,
-        "max": null
-       },
-       "requireAttunement": false,
-       "requireIdentification": false,
-       "requireMagic": false
+       "flat": true,
+       "type": {
+        "value": "",
+        "classification": ""
+       }
       },
       "damage": {
-       "onSave": "half",
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
        "parts": [
         {
-         "number": 7,
+         "number": 6,
          "denomination": 8,
-         "bonus": "",
+         "bonus": "5",
          "custom": {
           "enabled": false,
           "formula": ""
          },
          "types": [
-          "piercing"
+          "bludgeoning"
          ],
          "modifiers": [],
          "scaling": {
@@ -1158,11 +1197,29 @@
         }
        ]
       },
-      "_id": "HHHmTYxbJWY2va5N"
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
      }
     },
-    "advancement": {},
-    "enchant": {}
+    "identifier": "golpe-de-osso",
+    "mastery": "",
+    "ammunition": {
+     "type": ""
+    }
    },
    "effects": [],
    "sort": 300000,
@@ -1181,12 +1238,12 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!1vAoMiKLU0ImHY7H.iXpopd72bDUxveKd",
+   "_key": "!actors.items!1vAoMiKLU0ImHY7H.zTSAyBLs4TbJva9H",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "FZNBIBa6SqmiJT5P",
+ "folder": "WN2ngWvQDBlXayj8",
  "sort": 0,
  "ownership": {
   "default": 0

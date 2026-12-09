@@ -540,7 +540,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Bloodborne em Fishing Hamlet.</em></p></blockquote><p>Hamlet Fishmen costuma aparecer em Fishing Hamlet.</p><p><strong>Recompensa:</strong> Blood Vials, Quick Silver Bullets</p><p class=\"shv-fonte\"><small>Original: Hamlet Fishmen · Jogo: BB</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Bloodborne em Fishing Hamlet.</em></p></blockquote><p>Hamlet Fishmen é um morto-vivo de Bloodborne, encontrado em Fishing Hamlet. Em combate, luta de perto, com golpes largos e pesados, guarda um ataque de área para quando o grupo se junta, esquiva com passos rápidos e usa dano fogo em boa parte dos golpes. Raramente aparece sozinho. Recompensa: Blood Vials, Quick Silver Bullets. Gancho: um sobrevivente jura ter visto Hamlet Fishmen carregando algo que não lhe pertence.</p><p><strong>Recompensa:</strong> Blood Vials, Quick Silver Bullets</p><p class=\"shv-fonte\"><small>Original: Hamlet Fishmen · Jogo: BB</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -626,13 +626,74 @@
  },
  "items": [
   {
+   "_id": "1h3bDe9w9RxzEoTL",
+   "name": "Táticas de Bando",
+   "type": "feat",
+   "img": "icons/svg/aura.svg",
+   "system": {
+    "description": {
+     "value": "<p>Tem vantagem nas jogadas de ataque contra uma criatura se ao menos um aliado não incapacitado estiver a até 5 pés dela.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [
+     "trait"
+    ],
+    "requirements": "",
+    "identifier": "taticas-de-bando",
+    "activities": {},
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!jn03Lnm9cXpdKLtA.1h3bDe9w9RxzEoTL",
+   "folder": null
+  },
+  {
    "_id": "teFfktbH9BUeskvV",
    "name": "Ataques Múltiplos",
    "type": "feat",
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Esmagar.</p>",
+     "value": "<p>Dois ataques, usando Lança ou Arremesso em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -747,7 +808,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 100000,
+   "sort": 200000,
    "ownership": {
     "default": 0
    },
@@ -767,13 +828,13 @@
    "folder": null
   },
   {
-   "_id": "TI4bJbQ8dOJyLEtM",
-   "name": "Esmagar",
+   "_id": "TxzeNruwBorAbvab",
+   "name": "Lança",
    "type": "weapon",
-   "img": "icons/svg/book.svg",
+   "img": "icons/skills/melee/spear-tips-quintuple-orange.webp",
    "system": {
     "description": {
-     "value": "<p>+4, 5 pés. Acerto: 11 (2d8+2) concussão.</p>",
+     "value": "<p>+4, 5 pés. Acerto: 11 (2d8+2) perfurante.</p>",
      "chat": ""
     },
     "source": {
@@ -861,10 +922,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "0px28YfCW3rKkLDE": {
+     "FsWK5DY9oMTdrZGV": {
       "type": "attack",
       "name": "",
-      "_id": "0px28YfCW3rKkLDE",
+      "_id": "FsWK5DY9oMTdrZGV",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -949,7 +1010,7 @@
           "formula": ""
          },
          "types": [
-          "bludgeoning"
+          "piercing"
          ],
          "modifiers": [],
          "scaling": {
@@ -978,14 +1039,14 @@
       "behaviors": []
      }
     },
-    "identifier": "esmagar",
+    "identifier": "lanca",
     "mastery": "",
     "ammunition": {
      "type": ""
     }
    },
    "effects": [],
-   "sort": 200000,
+   "sort": 300000,
    "ownership": {
     "default": 0
    },
@@ -1001,17 +1062,193 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!jn03Lnm9cXpdKLtA.TI4bJbQ8dOJyLEtM",
+   "_key": "!actors.items!jn03Lnm9cXpdKLtA.TxzeNruwBorAbvab",
    "folder": null
   },
   {
-   "_id": "7jgBHeR0xp7QsDOQ",
-   "name": "Onda de Choque",
+   "_id": "LGwO4PvliLuYhVMW",
+   "name": "Arremesso",
+   "type": "feat",
+   "img": "icons/magic/fire/explosion-fireball-large-red-orange.webp",
+   "system": {
+    "description": {
+     "value": "<p>Ataque mágico à distância: +4, alcance 30 pés. Acerto: 11 (2d10) fogo.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [],
+    "requirements": "",
+    "identifier": "arremesso",
+    "activities": {
+     "p3hgdb3YGxs4Yudk": {
+      "type": "attack",
+      "name": "",
+      "_id": "p3hgdb3YGxs4Yudk",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "ft",
+       "special": "",
+       "value": "30"
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "4",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "ranged",
+        "classification": "spell"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 2,
+         "denomination": 10,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "fire"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 400000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!jn03Lnm9cXpdKLtA.LGwO4PvliLuYhVMW",
+   "folder": null
+  },
+  {
+   "_id": "ojfa1oChAOQYkGCA",
+   "name": "Explosão",
    "type": "feat",
    "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 13. Falha: 9 (2d8) concussão; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>Cada criatura a até 10 pés faz teste de Destreza CD 13. Falha: 13 (3d8) concussão; sucesso: metade. (Recarga 5-6)</p>",
      "chat": ""
     },
     "source": {
@@ -1044,9 +1281,9 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "onda-de-choque",
+    "identifier": "explosao",
     "activities": {
-     "XnMpZZr3cqWzLoU9": {
+     "QUpsebkhmzVOcGBI": {
       "type": "save",
       "name": "",
       "activation": {
@@ -1141,7 +1378,7 @@
        "onSave": "half",
        "parts": [
         {
-         "number": 2,
+         "number": 3,
          "denomination": 8,
          "bonus": "",
          "custom": {
@@ -1160,14 +1397,14 @@
         }
        ]
       },
-      "_id": "XnMpZZr3cqWzLoU9"
+      "_id": "QUpsebkhmzVOcGBI"
      }
     },
     "advancement": {},
     "enchant": {}
    },
    "effects": [],
-   "sort": 300000,
+   "sort": 500000,
    "ownership": {
     "default": 0
    },
@@ -1183,12 +1420,153 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!jn03Lnm9cXpdKLtA.7jgBHeR0xp7QsDOQ",
+   "_key": "!actors.items!jn03Lnm9cXpdKLtA.ojfa1oChAOQYkGCA",
+   "folder": null
+  },
+  {
+   "_id": "8LlMmGAgrqzl5Ie0",
+   "name": "Passo Rápido",
+   "type": "feat",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": {
+     "value": "<p>Move até 15 pés sem provocar ataques de oportunidade.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [],
+    "requirements": "",
+    "identifier": "passo-rapido",
+    "activities": {
+     "P3mJSqCrwGlvKfbY": {
+      "type": "utility",
+      "name": "",
+      "_id": "P3mJSqCrwGlvKfbY",
+      "activation": {
+       "type": "bonus",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "sort": 100000,
+      "roll": {
+       "prompt": false,
+       "visible": false,
+       "name": "",
+       "formula": ""
+      },
+      "img": null,
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "behaviors": [],
+      "flags": {}
+     }
+    },
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 600000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!jn03Lnm9cXpdKLtA.8LlMmGAgrqzl5Ie0",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "622AVVJ6ISBmdivQ",
+ "folder": "35KnLVxhTixu9Mo9",
  "sort": 0,
  "ownership": {
   "default": 0

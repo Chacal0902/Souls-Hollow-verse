@@ -474,7 +474,8 @@
     "special": "",
     "bonus": "",
     "speeds": {
-     "walk": "30"
+     "walk": "30",
+     "fly": "40"
     }
    },
    "attunement": {
@@ -538,7 +539,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Personagem de Dark Souls III encontrado em Undead Settlement.</em></p></blockquote><p>Irina of Carim é uma das figuras que o jogador encontra em Undead Settlement. Pode ser aliado, mercador ou inimigo, conforme as escolhas do grupo. A ficha serve para quando a conversa acaba em luta.</p><p><strong>Recompensa:</strong> Irina's Ashes Tower Key</p><p class=\"shv-fonte\"><small>Original: Irina of Carim · Jogo: DS3</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Personagem de Dark Souls III em Undead Settlement.</em></p></blockquote><p>Irina of Carim é um personagem de Dark Souls III, encontrado em Undead Settlement. Em combate, avança com golpes pesados que derrubam quem estiver no caminho, guarda um ataque de área para quando o grupo se junta e usa dano fogo e radiante em boa parte dos golpes. Também vende itens a quem chega em paz. Tem uma história própria que avança conforme as escolhas do grupo. Pode ser chamado como aliado contra um chefe próximo. Recompensa: Irina's Ashes Tower Key. Gancho: Irina of Carim desaparece e deixa para trás um objeto estranho.</p><p><strong>Recompensa:</strong> Irina's Ashes Tower Key</p><p class=\"shv-fonte\"><small>Original: Irina of Carim · Jogo: DS3</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -632,7 +633,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Pancada.</p>",
+     "value": "<p>Dois ataques, usando Golpe Selvagem ou Investida em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -767,13 +768,13 @@
    "folder": null
   },
   {
-   "_id": "OE3X0wIveQhuzh9l",
-   "name": "Pancada",
+   "_id": "LfJE9sKscxzumjx6",
+   "name": "Golpe Selvagem",
    "type": "weapon",
-   "img": "icons/skills/melee/unarmed-punch-fist-white.webp",
+   "img": "icons/magic/light/explosion-star-glow-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>+6, 5 pés. Acerto: 16 (3d8+3) concussão + 3 (1d6) fogo.</p>",
+     "value": "<p>+6, 5 pés. Acerto: 16 (3d8+3) concussão + 3 (1d6) radiante.</p>",
      "chat": ""
     },
     "source": {
@@ -861,10 +862,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "ezH27hCjQChuYFsw": {
+     "6WklPcwueBKQcHtz": {
       "type": "attack",
       "name": "",
-      "_id": "ezH27hCjQChuYFsw",
+      "_id": "6WklPcwueBKQcHtz",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -967,7 +968,7 @@
           "formula": ""
          },
          "types": [
-          "fire"
+          "radiant"
          ],
          "modifiers": [],
          "scaling": {
@@ -996,7 +997,7 @@
       "behaviors": []
      }
     },
-    "identifier": "pancada",
+    "identifier": "golpe-selvagem",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -1019,17 +1020,421 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!t79GjMv8bjKtPiFu.OE3X0wIveQhuzh9l",
+   "_key": "!actors.items!t79GjMv8bjKtPiFu.LfJE9sKscxzumjx6",
    "folder": null
   },
   {
-   "_id": "W3Ky9tiGK2cEoUv4",
-   "name": "Explosão de Chamas",
+   "_id": "agB8eQ0BjVUOSUx7",
+   "name": "Investida",
+   "type": "weapon",
+   "img": "icons/magic/movement/trail-streak-zigzag-yellow.webp",
+   "system": {
+    "description": {
+     "value": "<p>+6, 5 pés. Acerto: 16 (3d8+3) concussão + 3 (1d6) radiante, e o alvo faz teste de Força CD 15 ou fica caído.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "identified": true,
+    "unidentified": {
+     "description": ""
+    },
+    "container": null,
+    "quantity": 1,
+    "weight": {
+     "value": 0,
+     "units": "lb"
+    },
+    "price": {
+     "value": 0,
+     "denomination": "gp"
+    },
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "equipped": true,
+    "cover": null,
+    "crewed": false,
+    "range": {
+     "value": null,
+     "long": null,
+     "units": "ft",
+     "reach": null
+    },
+    "uses": {
+     "max": "",
+     "spent": 0,
+     "recovery": []
+    },
+    "damage": {
+     "base": {
+      "number": null,
+      "denomination": 0,
+      "types": [],
+      "custom": {
+       "enabled": false
+      },
+      "scaling": {
+       "number": 1
+      },
+      "bonus": ""
+     },
+     "versatile": {
+      "number": null,
+      "denomination": null,
+      "bonus": "",
+      "types": [],
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "scaling": {
+       "mode": "",
+       "number": null,
+       "formula": ""
+      }
+     }
+    },
+    "armor": {
+     "value": null
+    },
+    "hp": {
+     "value": null,
+     "max": null,
+     "dt": null,
+     "conditions": ""
+    },
+    "type": {
+     "value": "natural",
+     "baseItem": ""
+    },
+    "magicalBonus": null,
+    "properties": [],
+    "proficient": null,
+    "activities": {
+     "BlkLDJ68qpBJoDRp": {
+      "type": "attack",
+      "name": "",
+      "_id": "BlkLDJ68qpBJoDRp",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "6",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "",
+        "classification": ""
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 3,
+         "denomination": 8,
+         "bonus": "3",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "bludgeoning"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        },
+        {
+         "number": 1,
+         "denomination": 6,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "radiant"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     },
+     "On5NO9zo0jo2NS1T": {
+      "type": "save",
+      "name": "Efeito do acerto",
+      "activation": {
+       "type": "",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [
+       {
+        "_id": "Qyu3bv28ITfGGzKg",
+        "onSave": false
+       }
+      ],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "sort": 200000,
+      "img": null,
+      "save": {
+       "ability": [
+        "str"
+       ],
+       "dc": {
+        "calculation": "",
+        "formula": "15"
+       },
+       "bonus": "",
+       "visible": true
+      },
+      "behaviors": [],
+      "flags": {},
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "damage": {
+       "onSave": "none",
+       "parts": []
+      },
+      "_id": "On5NO9zo0jo2NS1T"
+     }
+    },
+    "identifier": "investida",
+    "mastery": "",
+    "ammunition": {
+     "type": ""
+    }
+   },
+   "effects": [
+    {
+     "_id": "Qyu3bv28ITfGGzKg",
+     "name": "Caído",
+     "img": "systems/dnd5e/icons/svg/statuses/prone.svg",
+     "type": "base",
+     "system": {
+      "changes": [],
+      "rider": {
+       "statuses": []
+      },
+      "origin": {
+       "actor": null,
+       "behavior": null,
+       "effect": null,
+       "item": null,
+       "message": null
+      },
+      "conditions": "{}",
+      "magical": false
+     },
+     "disabled": false,
+     "transfer": false,
+     "duration": {
+      "value": null,
+      "units": "seconds",
+      "expiry": null,
+      "expired": false
+     },
+     "description": "",
+     "origin": null,
+     "tint": "#ffffff",
+     "statuses": [
+      "prone"
+     ],
+     "sort": 0,
+     "flags": {},
+     "start": null,
+     "showIcon": 1,
+     "folder": null,
+     "_stats": {
+      "duplicateSource": null,
+      "coreVersion": "14.369",
+      "systemId": "dnd5e",
+      "systemVersion": "6.1.2",
+      "createdTime": 1796083200000,
+      "modifiedTime": 1796083200000,
+      "lastModifiedBy": "shvbuilder000000",
+      "exportSource": null,
+      "compendiumSource": null
+     },
+     "_key": "!actors.items.effects!t79GjMv8bjKtPiFu.agB8eQ0BjVUOSUx7.Qyu3bv28ITfGGzKg"
+    }
+   ],
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!t79GjMv8bjKtPiFu.agB8eQ0BjVUOSUx7",
+   "folder": null
+  },
+  {
+   "_id": "5ko2RCNST7BIJiPm",
+   "name": "Erupção",
    "type": "feat",
    "img": "icons/magic/fire/explosion-fireball-large-red-orange.webp",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 15. Falha: 18 (4d8) fogo; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>Cada criatura a até 10 pés faz teste de Destreza CD 15. Falha: 24 (7d6) fogo; sucesso: metade. (Recarga 5-6)</p>",
      "chat": ""
     },
     "source": {
@@ -1062,9 +1467,9 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "explosao-de-chamas",
+    "identifier": "erupcao",
     "activities": {
-     "JDV2nayJczKwXCqU": {
+     "tqPrszrfjV7IfL9b": {
       "type": "save",
       "name": "",
       "activation": {
@@ -1159,8 +1564,8 @@
        "onSave": "half",
        "parts": [
         {
-         "number": 4,
-         "denomination": 8,
+         "number": 7,
+         "denomination": 6,
          "bonus": "",
          "custom": {
           "enabled": false,
@@ -1178,14 +1583,14 @@
         }
        ]
       },
-      "_id": "JDV2nayJczKwXCqU"
+      "_id": "tqPrszrfjV7IfL9b"
      }
     },
     "advancement": {},
     "enchant": {}
    },
    "effects": [],
-   "sort": 300000,
+   "sort": 400000,
    "ownership": {
     "default": 0
    },
@@ -1201,12 +1606,12 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!t79GjMv8bjKtPiFu.W3Ky9tiGK2cEoUv4",
+   "_key": "!actors.items!t79GjMv8bjKtPiFu.5ko2RCNST7BIJiPm",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "9xF0MQyXBnHo7gTt",
  "sort": 0,
  "ownership": {
   "default": 0

@@ -540,7 +540,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Chefe de Hollow Knight em Resting Grounds.</em></p></blockquote><p>Xero é um dos chefes de Hollow Knight em Resting Grounds. Recompensa ao vencer: 100 Essence.</p><h3>Fases</h3><p><strong>Segunda fase — Fúria.</strong> Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.</p><p><strong>Recompensa:</strong> 100 Essence</p><p class=\"shv-fonte\"><small>Original: Xero · Jogo: HK</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Chefe de Hollow Knight em Resting Grounds.</em></p></blockquote><p>Xero é um chefe de Hollow Knight, encontrado em Resting Grounds. Em combate, pressiona sem pausa, sem dar tempo para curas. Abaixo de 50% dos PV, muda de postura e entra numa segunda fase mais agressiva. Recompensa: 100 Essence. Gancho: o grupo encontra marcas de quem tentou vencer Xero antes e falhou.</p><h3>Fases</h3><p><strong>Segunda fase — Fúria.</strong> Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.</p><p><strong>Recompensa:</strong> 100 Essence</p><p class=\"shv-fonte\"><small>Original: Xero · Jogo: HK</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -632,7 +632,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Pancada.</p>",
+     "value": "<p>Dois ataques com Contato.</p>",
      "chat": ""
     },
     "source": {
@@ -767,13 +767,13 @@
    "folder": null
   },
   {
-   "_id": "HiLHNrhTtrwua8SR",
-   "name": "Pancada",
+   "_id": "nUfEK3R1O8de5i24",
+   "name": "Contato",
    "type": "weapon",
-   "img": "icons/skills/melee/unarmed-punch-fist-white.webp",
+   "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>+5, 10 pés. Acerto: 8 (1d10+3) concussão + 3 (1d6) psíquico.</p>",
+     "value": "<p>+5, 10 pés. Acerto: 14 (2d10+3) concussão.</p>",
      "chat": ""
     },
     "source": {
@@ -861,10 +861,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "OGY9SxB14jpqsLNh": {
+     "lG5B5ujD96Sqoxd7": {
       "type": "attack",
       "name": "",
-      "_id": "OGY9SxB14jpqsLNh",
+      "_id": "lG5B5ujD96Sqoxd7",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -941,7 +941,7 @@
        "includeBase": false,
        "parts": [
         {
-         "number": 1,
+         "number": 2,
          "denomination": 10,
          "bonus": "3",
          "custom": {
@@ -950,24 +950,6 @@
          },
          "types": [
           "bludgeoning"
-         ],
-         "modifiers": [],
-         "scaling": {
-          "number": 1,
-          "mode": "",
-          "formula": ""
-         }
-        },
-        {
-         "number": 1,
-         "denomination": 6,
-         "bonus": "",
-         "custom": {
-          "enabled": false,
-          "formula": ""
-         },
-         "types": [
-          "psychic"
          ],
          "modifiers": [],
          "scaling": {
@@ -996,7 +978,7 @@
       "behaviors": []
      }
     },
-    "identifier": "pancada",
+    "identifier": "contato",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -1019,194 +1001,12 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!gF7Uaw9zxNbbZ34p.HiLHNrhTtrwua8SR",
-   "folder": null
-  },
-  {
-   "_id": "esfqLh8ce8qvyfRK",
-   "name": "Grito Enlouquecedor",
-   "type": "feat",
-   "img": "icons/magic/control/hypnosis-mesmerism-eye-tan.webp",
-   "system": {
-    "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 14. Falha: 13 (3d8) psíquico; sucesso: metade. (Recarga 5-6)</p>",
-     "chat": ""
-    },
-    "source": {
-     "custom": "",
-     "rules": "2024",
-     "book": "Souls Hollow Verse",
-     "page": "",
-     "license": "",
-     "revision": 1
-    },
-    "uses": {
-     "max": "1",
-     "recovery": [
-      {
-       "period": "recharge",
-       "formula": "5",
-       "type": "recoverAll"
-      }
-     ],
-     "spent": 0
-    },
-    "type": {
-     "value": "monster",
-     "subtype": ""
-    },
-    "prerequisites": {
-     "level": null,
-     "items": [],
-     "repeatable": false
-    },
-    "properties": [],
-    "requirements": "",
-    "identifier": "grito-enlouquecedor",
-    "activities": {
-     "cX9USMMN9wlKBIEI": {
-      "type": "save",
-      "name": "",
-      "activation": {
-       "type": "action",
-       "value": null,
-       "override": false,
-       "condition": ""
-      },
-      "consumption": {
-       "scaling": {
-        "allowed": false,
-        "max": ""
-       },
-       "spellSlot": true,
-       "targets": [
-        {
-         "type": "itemUses",
-         "value": "1",
-         "target": "",
-         "scaling": {}
-        }
-       ]
-      },
-      "description": {
-       "chatFlavor": ""
-      },
-      "duration": {
-       "units": "inst",
-       "concentration": false,
-       "override": false,
-       "value": "",
-       "special": ""
-      },
-      "effects": [],
-      "range": {
-       "override": false,
-       "units": "self",
-       "special": "",
-       "value": ""
-      },
-      "target": {
-       "template": {
-        "contiguous": false,
-        "units": "ft",
-        "type": "radius",
-        "stationary": false,
-        "size": "10",
-        "count": "1",
-        "width": "",
-        "height": ""
-       },
-       "affects": {
-        "choice": false,
-        "count": "",
-        "type": "",
-        "special": ""
-       },
-       "override": false,
-       "prompt": true
-      },
-      "uses": {
-       "spent": 0,
-       "recovery": [],
-       "max": ""
-      },
-      "sort": 100000,
-      "img": null,
-      "save": {
-       "ability": [
-        "dex"
-       ],
-       "dc": {
-        "calculation": "",
-        "formula": "14"
-       },
-       "bonus": "",
-       "visible": true
-      },
-      "behaviors": [],
-      "flags": {},
-      "visibility": {
-       "identifier": "",
-       "level": {
-        "min": null,
-        "max": null
-       },
-       "requireAttunement": false,
-       "requireIdentification": false,
-       "requireMagic": false
-      },
-      "damage": {
-       "onSave": "half",
-       "parts": [
-        {
-         "number": 3,
-         "denomination": 8,
-         "bonus": "",
-         "custom": {
-          "enabled": false,
-          "formula": ""
-         },
-         "types": [
-          "psychic"
-         ],
-         "modifiers": [],
-         "scaling": {
-          "number": 1,
-          "mode": "",
-          "formula": ""
-         }
-        }
-       ]
-      },
-      "_id": "cX9USMMN9wlKBIEI"
-     }
-    },
-    "advancement": {},
-    "enchant": {}
-   },
-   "effects": [],
-   "sort": 300000,
-   "ownership": {
-    "default": 0
-   },
-   "flags": {},
-   "_stats": {
-    "duplicateSource": null,
-    "coreVersion": "14.369",
-    "systemId": "dnd5e",
-    "systemVersion": "6.1.2",
-    "createdTime": 1796083200000,
-    "modifiedTime": 1796083200000,
-    "lastModifiedBy": "shvbuilder000000",
-    "exportSource": null,
-    "compendiumSource": null
-   },
-   "_key": "!actors.items!gF7Uaw9zxNbbZ34p.esfqLh8ce8qvyfRK",
+   "_key": "!actors.items!gF7Uaw9zxNbbZ34p.nUfEK3R1O8de5i24",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "FZNBIBa6SqmiJT5P",
+ "folder": "rsvvPZhZLOtH7977",
  "sort": 0,
  "ownership": {
   "default": 0
@@ -1327,13 +1127,13 @@
       "update": {},
       "criar": [
        {
-        "_id": "u6NbK7bkRHBcN4Nx",
-        "name": "Grito da Segunda Fase",
+        "_id": "U4XpOMVM5o9bvAnk",
+        "name": "Golpe Devastador da Segunda Fase",
         "type": "feat",
-        "img": "icons/magic/control/hypnosis-mesmerism-eye-tan.webp",
+        "img": "icons/svg/book.svg",
         "system": {
          "description": {
-          "value": "<p>Cada criatura a até 15 pés faz teste de Destreza CD 14. Falha: 18 (4d8) psíquico; sucesso: metade. (Recarga 5-6)</p>",
+          "value": "<p>Cada criatura a até 15 pés faz teste de Destreza CD 12. Falha: 18 (4d8) concussão; sucesso: metade. (Recarga 5-6)</p>",
           "chat": ""
          },
          "source": {
@@ -1366,9 +1166,9 @@
          },
          "properties": [],
          "requirements": "",
-         "identifier": "grito-da-segunda-fase",
+         "identifier": "golpe-devastador-da-segunda-fase",
          "activities": {
-          "Lx5T3jcvKNsYfQkM": {
+          "Z8pqkRi75bMvtNDj": {
            "type": "save",
            "name": "",
            "activation": {
@@ -1442,7 +1242,7 @@
             ],
             "dc": {
              "calculation": "",
-             "formula": "14"
+             "formula": "12"
             },
             "bonus": "",
             "visible": true
@@ -1471,7 +1271,7 @@
                "formula": ""
               },
               "types": [
-               "psychic"
+               "bludgeoning"
               ],
               "modifiers": [],
               "scaling": {
@@ -1482,7 +1282,7 @@
              }
             ]
            },
-           "_id": "Lx5T3jcvKNsYfQkM"
+           "_id": "Z8pqkRi75bMvtNDj"
           }
          },
          "advancement": {},

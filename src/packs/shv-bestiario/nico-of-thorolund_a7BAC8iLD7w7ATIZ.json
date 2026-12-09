@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Personagem de Dark Souls encontrado em Firelink Shrine Tomb of the Giants.</em></p></blockquote><p>Nico of Thorolund é uma das figuras que o jogador encontra em Firelink Shrine Tomb of the Giants. Pode ser aliado, mercador ou inimigo, conforme as escolhas do grupo. A ficha serve para quando a conversa acaba em luta.</p><p><strong>Recompensa:</strong> 1000 souls, both as human and hollow</p><p class=\"shv-fonte\"><small>Original: Nico of Thorolund · Jogo: DS1</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Personagem de Dark Souls em Firelink Shrine Tomb of the Giants.</em></p></blockquote><p>Nico of Thorolund é um personagem de Dark Souls, encontrado em Firelink Shrine Tomb of the Giants. Em combate, luta de perto, com golpes largos e pesados, guarda um ataque de área para quando o grupo se junta, apara golpes quando vê a abertura e usa dano fogo e força em boa parte dos golpes. Recompensa: 1000 souls, both as human and hollow. Gancho: Nico of Thorolund sabe de um atalho e cobra caro pela informação.</p><p><strong>Recompensa:</strong> 1000 souls, both as human and hollow</p><p class=\"shv-fonte\"><small>Original: Nico of Thorolund · Jogo: DS1</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -632,7 +632,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Esmagar.</p>",
+     "value": "<p>Dois ataques, usando Machado ou Projétil Mágico em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -767,13 +767,13 @@
    "folder": null
   },
   {
-   "_id": "zzW622HK7ITIgAmn",
-   "name": "Esmagar",
+   "_id": "vHdMfctPon4WCt6B",
+   "name": "Machado",
    "type": "weapon",
-   "img": "icons/magic/death/skull-energy-light-purple.webp",
+   "img": "icons/skills/melee/strike-axe-blood-red.webp",
    "system": {
     "description": {
-     "value": "<p>+6, 5 pés. Acerto: 16 (3d8+3) concussão + 3 (1d6) necrótico.</p>",
+     "value": "<p>+6, 5 pés. Acerto: 16 (3d8+3) cortante + 3 (1d6) fogo.</p>",
      "chat": ""
     },
     "source": {
@@ -861,10 +861,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "rb5y6pkKs9Q3COjg": {
+     "V0RkuwPdHKvQImWP": {
       "type": "attack",
       "name": "",
-      "_id": "rb5y6pkKs9Q3COjg",
+      "_id": "V0RkuwPdHKvQImWP",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -949,7 +949,7 @@
           "formula": ""
          },
          "types": [
-          "bludgeoning"
+          "slashing"
          ],
          "modifiers": [],
          "scaling": {
@@ -967,7 +967,7 @@
           "formula": ""
          },
          "types": [
-          "necrotic"
+          "fire"
          ],
          "modifiers": [],
          "scaling": {
@@ -996,7 +996,7 @@
       "behaviors": []
      }
     },
-    "identifier": "esmagar",
+    "identifier": "machado",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -1019,17 +1019,193 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!a7BAC8iLD7w7ATIZ.zzW622HK7ITIgAmn",
+   "_key": "!actors.items!a7BAC8iLD7w7ATIZ.vHdMfctPon4WCt6B",
    "folder": null
   },
   {
-   "_id": "RaX5C7FS416mUMrK",
-   "name": "Onda Sombria",
+   "_id": "dNwZtnGreqbVIIFg",
+   "name": "Projétil Mágico",
    "type": "feat",
-   "img": "icons/magic/death/skull-energy-light-purple.webp",
+   "img": "icons/magic/light/projectile-bolts-salvo-white.webp",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 15. Falha: 22 (5d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>Ataque mágico à distância: +6, alcance 120 pés. Acerto: 22 (4d10) força.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [],
+    "requirements": "",
+    "identifier": "projetil-magico",
+    "activities": {
+     "7jBRKpB3oTXjNqdF": {
+      "type": "attack",
+      "name": "",
+      "_id": "7jBRKpB3oTXjNqdF",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "ft",
+       "special": "",
+       "value": "120"
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "6",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "ranged",
+        "classification": "spell"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 4,
+         "denomination": 10,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "force"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!a7BAC8iLD7w7ATIZ.dNwZtnGreqbVIIFg",
+   "folder": null
+  },
+  {
+   "_id": "ZpPWi1lJjvidOSEy",
+   "name": "Erupção",
+   "type": "feat",
+   "img": "icons/magic/fire/explosion-fireball-large-red-orange.webp",
+   "system": {
+    "description": {
+     "value": "<p>Cada criatura a até 10 pés faz teste de Destreza CD 15. Falha: 28 (8d6) fogo; sucesso: metade. (Recarga 5-6)</p>",
      "chat": ""
     },
     "source": {
@@ -1062,9 +1238,9 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "onda-sombria",
+    "identifier": "erupcao",
     "activities": {
-     "LuCSXEBgUaBIETdj": {
+     "yiUIVAGPZMxNTWpP": {
       "type": "save",
       "name": "",
       "activation": {
@@ -1159,15 +1335,15 @@
        "onSave": "half",
        "parts": [
         {
-         "number": 5,
-         "denomination": 8,
+         "number": 8,
+         "denomination": 6,
          "bonus": "",
          "custom": {
           "enabled": false,
           "formula": ""
          },
          "types": [
-          "necrotic"
+          "fire"
          ],
          "modifiers": [],
          "scaling": {
@@ -1178,14 +1354,14 @@
         }
        ]
       },
-      "_id": "LuCSXEBgUaBIETdj"
+      "_id": "yiUIVAGPZMxNTWpP"
      }
     },
     "advancement": {},
     "enchant": {}
    },
    "effects": [],
-   "sort": 300000,
+   "sort": 400000,
    "ownership": {
     "default": 0
    },
@@ -1201,12 +1377,153 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!a7BAC8iLD7w7ATIZ.RaX5C7FS416mUMrK",
+   "_key": "!actors.items!a7BAC8iLD7w7ATIZ.ZpPWi1lJjvidOSEy",
+   "folder": null
+  },
+  {
+   "_id": "3lIVf2FwyxspFWZP",
+   "name": "Erguer Escudo",
+   "type": "feat",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": {
+     "value": "<p>Soma +2 à CA contra um ataque que o atingiria. Precisa estar empunhando o escudo.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [],
+    "requirements": "",
+    "identifier": "erguer-escudo",
+    "activities": {
+     "B6abZVQxhD1yhNnx": {
+      "type": "utility",
+      "name": "",
+      "_id": "B6abZVQxhD1yhNnx",
+      "activation": {
+       "type": "reaction",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "sort": 100000,
+      "roll": {
+       "prompt": false,
+       "visible": false,
+       "name": "",
+       "formula": ""
+      },
+      "img": null,
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "behaviors": [],
+      "flags": {}
+     }
+    },
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 500000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!a7BAC8iLD7w7ATIZ.3lIVf2FwyxspFWZP",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "9xF0MQyXBnHo7gTt",
  "sort": 0,
  "ownership": {
   "default": 0

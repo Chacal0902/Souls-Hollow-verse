@@ -540,7 +540,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Chefe de Silksong em Bonegrave.</em></p></blockquote><p>Summoned Saviour é um dos chefes de Silksong em Bonegrave. Recompensa ao vencer: None (it ends the A Vassal Lost wish, which Steel Seer Zi rewards).</p><h3>Fases</h3><p><strong>Segunda fase — Fúria.</strong> Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.</p><p><strong>Recompensa:</strong> None (it ends the A Vassal Lost wish, which Steel Seer Zi rewards)</p><p class=\"shv-fonte\"><small>Original: Summoned Saviour · Jogo: HKS</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Chefe de Hollow Knight: Silksong em Bonegrave.</em></p></blockquote><p>Summoned Saviour é um chefe de Hollow Knight: Silksong, encontrado em Bonegrave. Em combate, pressiona sem pausa, sem dar tempo para curas, guarda um ataque de área para quando o grupo se junta e usa dano necrótico em boa parte dos golpes. Abaixo de 50% dos PV, muda de postura e entra numa segunda fase mais agressiva. Recompensa: None (it ends the A Vassal Lost wish, which Steel Seer Zi rewards). Gancho: o grupo encontra marcas de quem tentou vencer Summoned Saviour antes e falhou.</p><h3>Fases</h3><p><strong>Segunda fase — Fúria.</strong> Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.</p><p><strong>Recompensa:</strong> None (it ends the A Vassal Lost wish, which Steel Seer Zi rewards)</p><p class=\"shv-fonte\"><small>Original: Summoned Saviour · Jogo: HKS</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -782,7 +782,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Esmagar.</p>",
+     "value": "<p>Dois ataques, usando Contato ou Golpe de Abismo em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -917,8 +917,8 @@
    "folder": null
   },
   {
-   "_id": "JhxpYwUdtxgN5FUg",
-   "name": "Esmagar",
+   "_id": "y0PbgwdFGN9PXKor",
+   "name": "Contato",
    "type": "weapon",
    "img": "icons/svg/book.svg",
    "system": {
@@ -1011,10 +1011,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "NGzRoQwJBgmH3mVt": {
+     "x6BaOfD5zZYHIiVE": {
       "type": "attack",
       "name": "",
-      "_id": "NGzRoQwJBgmH3mVt",
+      "_id": "x6BaOfD5zZYHIiVE",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -1128,7 +1128,7 @@
       "behaviors": []
      }
     },
-    "identifier": "esmagar",
+    "identifier": "contato",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -1151,17 +1151,17 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!6fpiZH5QobVdgSph.JhxpYwUdtxgN5FUg",
+   "_key": "!actors.items!6fpiZH5QobVdgSph.y0PbgwdFGN9PXKor",
    "folder": null
   },
   {
-   "_id": "V1smcM2Yq5DzPL5t",
-   "name": "Fúria",
+   "_id": "sTAMYEXYVQl2ORFx",
+   "name": "Vômito de Abismo",
    "type": "feat",
-   "img": "icons/svg/book.svg",
+   "img": "icons/creatures/abilities/dragon-fire-breath-orange.webp",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 15 pés faz teste de Destreza CD 16. Falha: 27 (6d8) concussão; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>Cone de 30 pés. Cada criatura na área faz teste de Destreza CD 16. Falha: 36 (8d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
      "chat": ""
     },
     "source": {
@@ -1194,9 +1194,9 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "furia",
+    "identifier": "vomito-de-abismo",
     "activities": {
-     "DJ05ihhi4hPFVRzq": {
+     "hJBfy3qwmFH5ZdYj": {
       "type": "save",
       "name": "",
       "activation": {
@@ -1241,9 +1241,9 @@
        "template": {
         "contiguous": false,
         "units": "ft",
-        "type": "radius",
+        "type": "cone",
         "stationary": false,
-        "size": "15",
+        "size": "30",
         "count": "1",
         "width": "",
         "height": ""
@@ -1291,7 +1291,7 @@
        "onSave": "half",
        "parts": [
         {
-         "number": 6,
+         "number": 8,
          "denomination": 8,
          "bonus": "",
          "custom": {
@@ -1299,7 +1299,7 @@
           "formula": ""
          },
          "types": [
-          "bludgeoning"
+          "necrotic"
          ],
          "modifiers": [],
          "scaling": {
@@ -1310,7 +1310,7 @@
         }
        ]
       },
-      "_id": "DJ05ihhi4hPFVRzq"
+      "_id": "hJBfy3qwmFH5ZdYj"
      }
     },
     "advancement": {},
@@ -1333,7 +1333,501 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!6fpiZH5QobVdgSph.V1smcM2Yq5DzPL5t",
+   "_key": "!actors.items!6fpiZH5QobVdgSph.sTAMYEXYVQl2ORFx",
+   "folder": null
+  },
+  {
+   "_id": "r75DF7F3W3csOR0L",
+   "name": "Golpe de Abismo",
+   "type": "weapon",
+   "img": "icons/magic/death/skull-energy-light-purple.webp",
+   "system": {
+    "description": {
+     "value": "<p>+8, 15 pés. Acerto: 18 (2d12+5) concussão + 7 (2d6) necrótico.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "identified": true,
+    "unidentified": {
+     "description": ""
+    },
+    "container": null,
+    "quantity": 1,
+    "weight": {
+     "value": 0,
+     "units": "lb"
+    },
+    "price": {
+     "value": 0,
+     "denomination": "gp"
+    },
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "equipped": true,
+    "cover": null,
+    "crewed": false,
+    "range": {
+     "value": null,
+     "long": null,
+     "units": "ft",
+     "reach": 15
+    },
+    "uses": {
+     "max": "",
+     "spent": 0,
+     "recovery": []
+    },
+    "damage": {
+     "base": {
+      "number": null,
+      "denomination": 0,
+      "types": [],
+      "custom": {
+       "enabled": false
+      },
+      "scaling": {
+       "number": 1
+      },
+      "bonus": ""
+     },
+     "versatile": {
+      "number": null,
+      "denomination": null,
+      "bonus": "",
+      "types": [],
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "scaling": {
+       "mode": "",
+       "number": null,
+       "formula": ""
+      }
+     }
+    },
+    "armor": {
+     "value": null
+    },
+    "hp": {
+     "value": null,
+     "max": null,
+     "dt": null,
+     "conditions": ""
+    },
+    "type": {
+     "value": "natural",
+     "baseItem": ""
+    },
+    "magicalBonus": null,
+    "properties": [],
+    "proficient": null,
+    "activities": {
+     "wjmI2fHNloHPtPMp": {
+      "type": "attack",
+      "name": "",
+      "_id": "wjmI2fHNloHPtPMp",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "8",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "",
+        "classification": ""
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 2,
+         "denomination": 12,
+         "bonus": "5",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "bludgeoning"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        },
+        {
+         "number": 2,
+         "denomination": 6,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "necrotic"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "identifier": "golpe-de-abismo",
+    "mastery": "",
+    "ammunition": {
+     "type": ""
+    }
+   },
+   "effects": [],
+   "sort": 500000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!6fpiZH5QobVdgSph.r75DF7F3W3csOR0L",
+   "folder": null
+  },
+  {
+   "_id": "rZ4zPiX8b4oQqyoc",
+   "name": "Debatida",
+   "type": "weapon",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": {
+     "value": "<p>+8, 15 pés. Acerto: 24 (3d12+5) concussão.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "identified": true,
+    "unidentified": {
+     "description": ""
+    },
+    "container": null,
+    "quantity": 1,
+    "weight": {
+     "value": 0,
+     "units": "lb"
+    },
+    "price": {
+     "value": 0,
+     "denomination": "gp"
+    },
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "equipped": true,
+    "cover": null,
+    "crewed": false,
+    "range": {
+     "value": null,
+     "long": null,
+     "units": "ft",
+     "reach": 15
+    },
+    "uses": {
+     "max": "",
+     "spent": 0,
+     "recovery": []
+    },
+    "damage": {
+     "base": {
+      "number": null,
+      "denomination": 0,
+      "types": [],
+      "custom": {
+       "enabled": false
+      },
+      "scaling": {
+       "number": 1
+      },
+      "bonus": ""
+     },
+     "versatile": {
+      "number": null,
+      "denomination": null,
+      "bonus": "",
+      "types": [],
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "scaling": {
+       "mode": "",
+       "number": null,
+       "formula": ""
+      }
+     }
+    },
+    "armor": {
+     "value": null
+    },
+    "hp": {
+     "value": null,
+     "max": null,
+     "dt": null,
+     "conditions": ""
+    },
+    "type": {
+     "value": "natural",
+     "baseItem": ""
+    },
+    "magicalBonus": null,
+    "properties": [],
+    "proficient": null,
+    "activities": {
+     "KEw5YGTERH94H1SW": {
+      "type": "attack",
+      "name": "",
+      "_id": "KEw5YGTERH94H1SW",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "8",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "",
+        "classification": ""
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 3,
+         "denomination": 12,
+         "bonus": "5",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "bludgeoning"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "identifier": "debatida",
+    "mastery": "",
+    "ammunition": {
+     "type": ""
+    }
+   },
+   "effects": [],
+   "sort": 600000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!6fpiZH5QobVdgSph.rZ4zPiX8b4oQqyoc",
    "folder": null
   },
   {
@@ -1343,7 +1837,7 @@
    "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>Um ataque com Esmagar.</p>",
+     "value": "<p>Faz um ataque com Contato.</p>",
      "chat": ""
     },
     "source": {
@@ -1465,7 +1959,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 500000,
+   "sort": 700000,
    "ownership": {
     "default": 0
    },
@@ -1491,7 +1985,7 @@
    "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>Move metade do deslocamento sem provocar ataques.</p>",
+     "value": "<p>Move até metade do deslocamento sem provocar ataques de oportunidade.</p>",
      "chat": ""
     },
     "source": {
@@ -1613,7 +2107,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 600000,
+   "sort": 800000,
    "ownership": {
     "default": 0
    },
@@ -1634,7 +2128,7 @@
   }
  ],
  "effects": [],
- "folder": "FZNBIBa6SqmiJT5P",
+ "folder": "rsvvPZhZLOtH7977",
  "sort": 0,
  "ownership": {
   "default": 0
@@ -1755,13 +2249,13 @@
       "update": {},
       "criar": [
        {
-        "_id": "Xhl6c2LcsgkqweUC",
-        "name": "Golpe Devastador da Segunda Fase",
+        "_id": "snXDDJUUy9lmFQkh",
+        "name": "Onda Sombria da Segunda Fase",
         "type": "feat",
-        "img": "icons/svg/book.svg",
+        "img": "icons/magic/death/skull-energy-light-purple.webp",
         "system": {
          "description": {
-          "value": "<p>Cada criatura a até 15 pés faz teste de Destreza CD 16. Falha: 27 (6d8) concussão; sucesso: metade. (Recarga 5-6)</p>",
+          "value": "<p>Cada criatura a até 15 pés faz teste de Destreza CD 16. Falha: 27 (6d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
           "chat": ""
          },
          "source": {
@@ -1794,9 +2288,9 @@
          },
          "properties": [],
          "requirements": "",
-         "identifier": "golpe-devastador-da-segunda-fase",
+         "identifier": "onda-sombria-da-segunda-fase",
          "activities": {
-          "WO6JuudRNXiMPFuZ": {
+          "L0NLfkDXzC6K08JE": {
            "type": "save",
            "name": "",
            "activation": {
@@ -1899,7 +2393,7 @@
                "formula": ""
               },
               "types": [
-               "bludgeoning"
+               "necrotic"
               ],
               "modifiers": [],
               "scaling": {
@@ -1910,7 +2404,7 @@
              }
             ]
            },
-           "_id": "WO6JuudRNXiMPFuZ"
+           "_id": "L0NLfkDXzC6K08JE"
           }
          },
          "advancement": {},

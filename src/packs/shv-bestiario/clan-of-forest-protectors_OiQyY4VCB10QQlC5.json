@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls em Darkroot Garden.</em></p></blockquote><p>Clan of Forest Protectors costuma aparecer em Darkroot Garden.</p><p><strong>Recompensa:</strong> 1000 - 5000 Souls (NG+ 3000 - 15000) Black Bow of Pharis Pharis's Hat Twin Humanities</p><p class=\"shv-fonte\"><small>Original: Clan of Forest Protectors · Jogo: DS1</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls em Darkroot Garden.</em></p></blockquote><p>Clan of Forest Protectors é uma monstruosidade de Dark Souls, encontrada em Darkroot Garden. Em combate, pressiona sem pausa, sem dar tempo para curas, guarda um ataque de área para quando o grupo se junta e usa dano necrótico em boa parte dos golpes. Recompensa: 1000 - 5000 Souls. Gancho: um sobrevivente jura ter visto Clan of Forest Protectors carregando algo que não lhe pertence.</p><p><strong>Recompensa:</strong> 1000 - 5000 Souls (NG+ 3000 - 15000) Black Bow of Pharis Pharis's Hat Twin Humanities</p><p class=\"shv-fonte\"><small>Original: Clan of Forest Protectors · Jogo: DS1</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -624,13 +624,74 @@
  },
  "items": [
   {
+   "_id": "4zmLHWtY5Fr9cfRt",
+   "name": "Quase Invisível",
+   "type": "feat",
+   "img": "icons/svg/aura.svg",
+   "system": {
+    "description": {
+     "value": "<p>Fica invisível enquanto não se move nem ataca. Revela-se ao atacar, até o início do próximo turno.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [
+     "trait"
+    ],
+    "requirements": "",
+    "identifier": "quase-invisivel",
+    "activities": {},
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!OiQyY4VCB10QQlC5.4zmLHWtY5Fr9cfRt",
+   "folder": null
+  },
+  {
    "_id": "okpYofQqtUvve9RR",
    "name": "Ataques Múltiplos",
    "type": "feat",
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Esmagar.</p>",
+     "value": "<p>Dois ataques, usando Investida ou Disparo em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -745,7 +806,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 100000,
+   "sort": 200000,
    "ownership": {
     "default": 0
    },
@@ -765,10 +826,10 @@
    "folder": null
   },
   {
-   "_id": "WRGg9Pow4lzrUens",
-   "name": "Esmagar",
+   "_id": "aoYfyQVBwlWEigN6",
+   "name": "Investida",
    "type": "weapon",
-   "img": "icons/magic/death/skull-energy-light-purple.webp",
+   "img": "icons/magic/movement/trail-streak-zigzag-yellow.webp",
    "system": {
     "description": {
      "value": "<p>+9, 5 pés. Acerto: 23 (4d8+5) concussão + 7 (2d6) necrótico.</p>",
@@ -859,10 +920,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "GYlIeclknn0cFiBR": {
+     "1IhnnZtER9itIhVW": {
       "type": "attack",
       "name": "",
-      "_id": "GYlIeclknn0cFiBR",
+      "_id": "1IhnnZtER9itIhVW",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -994,14 +1055,14 @@
       "behaviors": []
      }
     },
-    "identifier": "esmagar",
+    "identifier": "investida",
     "mastery": "",
     "ammunition": {
      "type": ""
     }
    },
    "effects": [],
-   "sort": 200000,
+   "sort": 300000,
    "ownership": {
     "default": 0
    },
@@ -1017,17 +1078,273 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!OiQyY4VCB10QQlC5.WRGg9Pow4lzrUens",
+   "_key": "!actors.items!OiQyY4VCB10QQlC5.aoYfyQVBwlWEigN6",
    "folder": null
   },
   {
-   "_id": "T51Dz0rRNmtYaxaX",
-   "name": "Onda Sombria",
+   "_id": "TumTxy09uNUn93Jn",
+   "name": "Disparo",
+   "type": "weapon",
+   "img": "icons/magic/death/skull-energy-light-purple.webp",
+   "system": {
+    "description": {
+     "value": "<p>+9, alcance 80/160 pés. Acerto: 23 (4d8+5) perfurante + 7 (2d6) necrótico.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "identified": true,
+    "unidentified": {
+     "description": ""
+    },
+    "container": null,
+    "quantity": 1,
+    "weight": {
+     "value": 0,
+     "units": "lb"
+    },
+    "price": {
+     "value": 0,
+     "denomination": "gp"
+    },
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "equipped": true,
+    "cover": null,
+    "crewed": false,
+    "range": {
+     "value": 80,
+     "long": null,
+     "units": "ft",
+     "reach": null
+    },
+    "uses": {
+     "max": "",
+     "spent": 0,
+     "recovery": []
+    },
+    "damage": {
+     "base": {
+      "number": null,
+      "denomination": 0,
+      "types": [],
+      "custom": {
+       "enabled": false
+      },
+      "scaling": {
+       "number": 1
+      },
+      "bonus": ""
+     },
+     "versatile": {
+      "number": null,
+      "denomination": null,
+      "bonus": "",
+      "types": [],
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "scaling": {
+       "mode": "",
+       "number": null,
+       "formula": ""
+      }
+     }
+    },
+    "armor": {
+     "value": null
+    },
+    "hp": {
+     "value": null,
+     "max": null,
+     "dt": null,
+     "conditions": ""
+    },
+    "type": {
+     "value": "natural",
+     "baseItem": ""
+    },
+    "magicalBonus": null,
+    "properties": [],
+    "proficient": null,
+    "activities": {
+     "HUIQ4JbFDqNkA7mL": {
+      "type": "attack",
+      "name": "",
+      "_id": "HUIQ4JbFDqNkA7mL",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "9",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "ranged",
+        "classification": "weapon"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 4,
+         "denomination": 8,
+         "bonus": "5",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "piercing"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        },
+        {
+         "number": 2,
+         "denomination": 6,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "necrotic"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "identifier": "disparo",
+    "mastery": "",
+    "ammunition": {
+     "type": ""
+    }
+   },
+   "effects": [],
+   "sort": 400000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!OiQyY4VCB10QQlC5.TumTxy09uNUn93Jn",
+   "folder": null
+  },
+  {
+   "_id": "zqHS6KeFvILFfZef",
+   "name": "Erupção",
    "type": "feat",
    "img": "icons/magic/death/skull-energy-light-purple.webp",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 16. Falha: 31 (7d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>Cada criatura a até 10 pés faz teste de Destreza CD 16. Falha: 40 (9d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
      "chat": ""
     },
     "source": {
@@ -1060,9 +1377,9 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "onda-sombria",
+    "identifier": "erupcao",
     "activities": {
-     "LcNo2pKplOYEyczh": {
+     "GKh8ASX7u1w2QgZR": {
       "type": "save",
       "name": "",
       "activation": {
@@ -1157,7 +1474,7 @@
        "onSave": "half",
        "parts": [
         {
-         "number": 7,
+         "number": 9,
          "denomination": 8,
          "bonus": "",
          "custom": {
@@ -1176,14 +1493,14 @@
         }
        ]
       },
-      "_id": "LcNo2pKplOYEyczh"
+      "_id": "GKh8ASX7u1w2QgZR"
      }
     },
     "advancement": {},
     "enchant": {}
    },
    "effects": [],
-   "sort": 300000,
+   "sort": 500000,
    "ownership": {
     "default": 0
    },
@@ -1199,12 +1516,12 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!OiQyY4VCB10QQlC5.T51Dz0rRNmtYaxaX",
+   "_key": "!actors.items!OiQyY4VCB10QQlC5.zqHS6KeFvILFfZef",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "brmkGHIs6xSgGJNT",
  "sort": 0,
  "ownership": {
   "default": 0

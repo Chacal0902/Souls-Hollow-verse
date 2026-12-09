@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls II em Memory of Jeigh, Memory of Orro.</em></p></blockquote><p>Giant Warrior costuma aparecer em Memory of Jeigh, Memory of Orro.</p><p><strong>Recompensa:</strong> NG: 800 Souls,NG+ 1,600 Souls, NG+7: 3,200 Souls</p><p class=\"shv-fonte\"><small>Original: Giant Warrior · Jogo: DS2</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls II em Memory of Jeigh, Memory of Orro.</em></p></blockquote><p>Giant Warrior é um gigante de Dark Souls II, encontrado em Memory of Jeigh, Memory of Orro. Em combate, pressiona sem pausa, sem dar tempo para curas, guarda um ataque de área para quando o grupo se junta e usa dano força em boa parte dos golpes. Recompensa: NG: 800 Souls,NG+ 1,600 Souls, NG+7: 3,200 Souls. Gancho: um sobrevivente jura ter visto Giant Warrior carregando algo que não lhe pertence.</p><p><strong>Recompensa:</strong> NG: 800 Souls,NG+ 1,600 Souls, NG+7: 3,200 Souls</p><p class=\"shv-fonte\"><small>Original: Giant Warrior · Jogo: DS2</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -630,7 +630,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Investida.</p>",
+     "value": "<p>Dois ataques, usando Clava ou Projétil Mágico em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -765,13 +765,13 @@
    "folder": null
   },
   {
-   "_id": "NaxhYv18dkySMtpi",
-   "name": "Investida",
+   "_id": "eeoC4ue3gTL8OvAe",
+   "name": "Clava",
    "type": "weapon",
-   "img": "icons/magic/movement/trail-streak-zigzag-yellow.webp",
+   "img": "icons/skills/melee/hand-grip-hammer-spiked-blue.webp",
    "system": {
     "description": {
-     "value": "<p>+8, 15 pés. Acerto: 18 (2d12+5) concussão + 3 (1d6) necrótico.</p>",
+     "value": "<p>+8, 15 pés. Acerto: 18 (2d12+5) concussão + 3 (1d6) força.</p>",
      "chat": ""
     },
     "source": {
@@ -859,10 +859,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "TevIODwt0wCDeXBh": {
+     "ikrYKMsYS1HhiVNH": {
       "type": "attack",
       "name": "",
-      "_id": "TevIODwt0wCDeXBh",
+      "_id": "ikrYKMsYS1HhiVNH",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -965,7 +965,7 @@
           "formula": ""
          },
          "types": [
-          "necrotic"
+          "force"
          ],
          "modifiers": [],
          "scaling": {
@@ -994,7 +994,7 @@
       "behaviors": []
      }
     },
-    "identifier": "investida",
+    "identifier": "clava",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -1017,17 +1017,193 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!5DegsFT3PO2ufylm.NaxhYv18dkySMtpi",
+   "_key": "!actors.items!5DegsFT3PO2ufylm.eeoC4ue3gTL8OvAe",
    "folder": null
   },
   {
-   "_id": "G7md6JYU9AHz8J87",
-   "name": "Onda Sombria",
+   "_id": "fgO8TSrXBQl8P0Jq",
+   "name": "Projétil Mágico",
    "type": "feat",
-   "img": "icons/magic/death/skull-energy-light-purple.webp",
+   "img": "icons/magic/light/projectile-bolts-salvo-white.webp",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 15 pés faz teste de Destreza CD 15. Falha: 22 (5d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>Ataque mágico à distância: +8, alcance 120 pés. Acerto: 22 (4d10) força.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [],
+    "requirements": "",
+    "identifier": "projetil-magico",
+    "activities": {
+     "Cak8kzMGQQrUqJ7Q": {
+      "type": "attack",
+      "name": "",
+      "_id": "Cak8kzMGQQrUqJ7Q",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "ft",
+       "special": "",
+       "value": "120"
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "8",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "ranged",
+        "classification": "spell"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 4,
+         "denomination": 10,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "force"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!5DegsFT3PO2ufylm.fgO8TSrXBQl8P0Jq",
+   "folder": null
+  },
+  {
+   "_id": "TAVi9DSEJNqxy3yP",
+   "name": "Nuvem Tóxica",
+   "type": "feat",
+   "img": "icons/magic/light/projectile-bolts-salvo-white.webp",
+   "system": {
+    "description": {
+     "value": "<p>Cada criatura a até 15 pés faz teste de Constituição CD 15. Falha: 27 (6d8) força e fica envenenada até o fim do próximo turno; sucesso: metade. (Recarga 5-6)</p>",
      "chat": ""
     },
     "source": {
@@ -1060,9 +1236,9 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "onda-sombria",
+    "identifier": "nuvem-toxica",
     "activities": {
-     "hKhvXoxG1x2TK2nw": {
+     "gxaiUcJFxau6HPE9": {
       "type": "save",
       "name": "",
       "activation": {
@@ -1096,7 +1272,12 @@
        "value": "",
        "special": ""
       },
-      "effects": [],
+      "effects": [
+       {
+        "_id": "aiUqHTHmGihaTfMH",
+        "onSave": false
+       }
+      ],
       "range": {
        "override": false,
        "units": "self",
@@ -1132,7 +1313,7 @@
       "img": null,
       "save": {
        "ability": [
-        "dex"
+        "con"
        ],
        "dc": {
         "calculation": "",
@@ -1157,7 +1338,7 @@
        "onSave": "half",
        "parts": [
         {
-         "number": 5,
+         "number": 6,
          "denomination": 8,
          "bonus": "",
          "custom": {
@@ -1165,7 +1346,7 @@
           "formula": ""
          },
          "types": [
-          "necrotic"
+          "force"
          ],
          "modifiers": [],
          "scaling": {
@@ -1176,14 +1357,67 @@
         }
        ]
       },
-      "_id": "hKhvXoxG1x2TK2nw"
+      "_id": "gxaiUcJFxau6HPE9"
      }
     },
     "advancement": {},
     "enchant": {}
    },
-   "effects": [],
-   "sort": 300000,
+   "effects": [
+    {
+     "_id": "aiUqHTHmGihaTfMH",
+     "name": "Envenenado",
+     "img": "systems/dnd5e/icons/svg/statuses/poisoned.svg",
+     "type": "base",
+     "system": {
+      "changes": [],
+      "rider": {
+       "statuses": []
+      },
+      "origin": {
+       "actor": null,
+       "behavior": null,
+       "effect": null,
+       "item": null,
+       "message": null
+      },
+      "conditions": "{}",
+      "magical": false
+     },
+     "disabled": false,
+     "transfer": false,
+     "duration": {
+      "value": null,
+      "units": "seconds",
+      "expiry": null,
+      "expired": false
+     },
+     "description": "",
+     "origin": null,
+     "tint": "#ffffff",
+     "statuses": [
+      "poisoned"
+     ],
+     "sort": 0,
+     "flags": {},
+     "start": null,
+     "showIcon": 1,
+     "folder": null,
+     "_stats": {
+      "duplicateSource": null,
+      "coreVersion": "14.369",
+      "systemId": "dnd5e",
+      "systemVersion": "6.1.2",
+      "createdTime": 1796083200000,
+      "modifiedTime": 1796083200000,
+      "lastModifiedBy": "shvbuilder000000",
+      "exportSource": null,
+      "compendiumSource": null
+     },
+     "_key": "!actors.items.effects!5DegsFT3PO2ufylm.TAVi9DSEJNqxy3yP.aiUqHTHmGihaTfMH"
+    }
+   ],
+   "sort": 400000,
    "ownership": {
     "default": 0
    },
@@ -1199,12 +1433,12 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!5DegsFT3PO2ufylm.G7md6JYU9AHz8J87",
+   "_key": "!actors.items!5DegsFT3PO2ufylm.TAVi9DSEJNqxy3yP",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "brmkGHIs6xSgGJNT",
  "sort": 0,
  "ownership": {
   "default": 0

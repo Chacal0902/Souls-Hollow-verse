@@ -540,7 +540,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Chefe de Dark Souls II em Events.</em></p></blockquote><p>Sellsword Luet guarda em Events e só cai depois de uma luta longa.</p><h3>Fases</h3><p><strong>Segunda fase — Fúria.</strong> Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.</p><p class=\"shv-fonte\"><small>Original: Sellsword Luet · Jogo: DS2</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Chefe de Dark Souls II em Events.</em></p></blockquote><p>Sellsword Luet é um chefe de Dark Souls II, encontrado em Events. Em combate, ataca de perto, em sequências curtas e rápidas, guarda um ataque de área para quando o grupo se junta e usa dano força em boa parte dos golpes. Abaixo de 50% dos PV, muda de postura e entra numa segunda fase mais agressiva. Também vende itens a quem chega em paz. Gancho: a passagem adiante só abre com Sellsword Luet derrotado.</p><h3>Fases</h3><p><strong>Segunda fase — Fúria.</strong> Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.</p><p class=\"shv-fonte\"><small>Original: Sellsword Luet · Jogo: DS2</small></p>",
     "public": ""
    },
    "alignment": "Neutro e Mau",
@@ -782,7 +782,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Três ataques com Golpe Cortante.</p>",
+     "value": "<p>Três ataques, usando Mordida ou Projétil Mágico em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -917,10 +917,10 @@
    "folder": null
   },
   {
-   "_id": "CsPL2ebFAWoENiLQ",
-   "name": "Golpe Cortante",
+   "_id": "aAxDlHT7P0gZNBIq",
+   "name": "Mordida",
    "type": "weapon",
-   "img": "icons/svg/book.svg",
+   "img": "icons/creatures/abilities/fangs-teeth-bite.webp",
    "system": {
     "description": {
      "value": "<p>+12, 10 pés. Acerto: 29 (4d10+7) cortante.</p>",
@@ -1011,10 +1011,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "exYJtdodrVhALRCz": {
+     "YddLrFi7ACIH7W8E": {
       "type": "attack",
       "name": "",
-      "_id": "exYJtdodrVhALRCz",
+      "_id": "YddLrFi7ACIH7W8E",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -1128,7 +1128,7 @@
       "behaviors": []
      }
     },
-    "identifier": "golpe-cortante",
+    "identifier": "mordida",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -1151,17 +1151,193 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!d7j0wJafFcSoVYu4.CsPL2ebFAWoENiLQ",
+   "_key": "!actors.items!d7j0wJafFcSoVYu4.aAxDlHT7P0gZNBIq",
    "folder": null
   },
   {
-   "_id": "zVoDfrG1U6iKO6gT",
-   "name": "Onda de Choque",
+   "_id": "h9uLN5VpgXHVjp9a",
+   "name": "Projétil Mágico",
+   "type": "feat",
+   "img": "icons/magic/light/projectile-bolts-salvo-white.webp",
+   "system": {
+    "description": {
+     "value": "<p>Ataque mágico à distância: +12, alcance 120 pés. Acerto: 27 (5d10) força.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [],
+    "requirements": "",
+    "identifier": "projetil-magico",
+    "activities": {
+     "3Dhjd8VMbXtCJBcr": {
+      "type": "attack",
+      "name": "",
+      "_id": "3Dhjd8VMbXtCJBcr",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "ft",
+       "special": "",
+       "value": "120"
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "12",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "ranged",
+        "classification": "spell"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 5,
+         "denomination": 10,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "force"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 400000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!d7j0wJafFcSoVYu4.h9uLN5VpgXHVjp9a",
+   "folder": null
+  },
+  {
+   "_id": "fEIyxVyDjnR6CcA8",
+   "name": "Golpe Amplo",
    "type": "feat",
    "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 18. Falha: 40 (9d8) cortante; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>Cada criatura a até 15 pés faz teste de Destreza CD 18. Falha: 49 (11d8) cortante; sucesso: metade. (Recarga 5-6)</p>",
      "chat": ""
     },
     "source": {
@@ -1194,9 +1370,9 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "onda-de-choque",
+    "identifier": "golpe-amplo",
     "activities": {
-     "5tYBonc6Tk36gHAD": {
+     "UVt55B4YU74AmPQm": {
       "type": "save",
       "name": "",
       "activation": {
@@ -1243,7 +1419,7 @@
         "units": "ft",
         "type": "radius",
         "stationary": false,
-        "size": "10",
+        "size": "15",
         "count": "1",
         "width": "",
         "height": ""
@@ -1291,7 +1467,7 @@
        "onSave": "half",
        "parts": [
         {
-         "number": 9,
+         "number": 11,
          "denomination": 8,
          "bonus": "",
          "custom": {
@@ -1310,14 +1486,14 @@
         }
        ]
       },
-      "_id": "5tYBonc6Tk36gHAD"
+      "_id": "UVt55B4YU74AmPQm"
      }
     },
     "advancement": {},
     "enchant": {}
    },
    "effects": [],
-   "sort": 400000,
+   "sort": 500000,
    "ownership": {
     "default": 0
    },
@@ -1333,7 +1509,7 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!d7j0wJafFcSoVYu4.zVoDfrG1U6iKO6gT",
+   "_key": "!actors.items!d7j0wJafFcSoVYu4.fEIyxVyDjnR6CcA8",
    "folder": null
   },
   {
@@ -1343,7 +1519,7 @@
    "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>Um ataque com Golpe Cortante.</p>",
+     "value": "<p>Faz um ataque com Mordida.</p>",
      "chat": ""
     },
     "source": {
@@ -1465,7 +1641,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 500000,
+   "sort": 600000,
    "ownership": {
     "default": 0
    },
@@ -1491,7 +1667,7 @@
    "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>Move metade do deslocamento sem provocar ataques.</p>",
+     "value": "<p>Move até metade do deslocamento sem provocar ataques de oportunidade.</p>",
      "chat": ""
     },
     "source": {
@@ -1613,7 +1789,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 600000,
+   "sort": 700000,
    "ownership": {
     "default": 0
    },
@@ -1634,7 +1810,7 @@
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "KAZo2qKUa9RZJA02",
  "sort": 0,
  "ownership": {
   "default": 0
@@ -1755,13 +1931,13 @@
       "update": {},
       "criar": [
        {
-        "_id": "tguCHfeIwJc8vIYZ",
-        "name": "Golpe Devastador da Segunda Fase",
+        "_id": "Ze16iPPlVPLt9IuR",
+        "name": "Onda de Choque da Segunda Fase",
         "type": "feat",
-        "img": "icons/svg/book.svg",
+        "img": "icons/magic/light/projectile-bolts-salvo-white.webp",
         "system": {
          "description": {
-          "value": "<p>Cada criatura a até 15 pés faz teste de Destreza CD 18. Falha: 36 (8d8) concussão; sucesso: metade. (Recarga 5-6)</p>",
+          "value": "<p>Cada criatura a até 15 pés faz teste de Destreza CD 18. Falha: 36 (8d8) força; sucesso: metade. (Recarga 5-6)</p>",
           "chat": ""
          },
          "source": {
@@ -1794,9 +1970,9 @@
          },
          "properties": [],
          "requirements": "",
-         "identifier": "golpe-devastador-da-segunda-fase",
+         "identifier": "onda-de-choque-da-segunda-fase",
          "activities": {
-          "9KkwV74DWQyPyG9I": {
+          "EvoZ7kZGZKZjAmwF": {
            "type": "save",
            "name": "",
            "activation": {
@@ -1899,7 +2075,7 @@
                "formula": ""
               },
               "types": [
-               "bludgeoning"
+               "force"
               ],
               "modifiers": [],
               "scaling": {
@@ -1910,7 +2086,7 @@
              }
             ]
            },
-           "_id": "9KkwV74DWQyPyG9I"
+           "_id": "EvoZ7kZGZKZjAmwF"
           }
          },
          "advancement": {},

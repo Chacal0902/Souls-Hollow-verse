@@ -540,7 +540,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Chefe de Dark Souls II em Events.</em></p></blockquote><p>Bashful Ray guarda em Events e só cai depois de uma luta longa.</p><h3>Fases</h3><p><strong>Segunda fase — Fúria.</strong> Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.</p><p class=\"shv-fonte\"><small>Original: Bashful Ray · Jogo: DS2</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Chefe de Dark Souls II em Events.</em></p></blockquote><p>Bashful Ray é um chefe de Dark Souls II, encontrado em Events. Em combate, ataca de perto, em sequências curtas e rápidas, guarda um ataque de área para quando o grupo se junta e usa dano necrótico em boa parte dos golpes. Abaixo de 50% dos PV, muda de postura e entra numa segunda fase mais agressiva. Gosta de emboscar quem passa distraído. Gancho: a passagem adiante só abre com Bashful Ray derrotado.</p><h3>Fases</h3><p><strong>Segunda fase — Fúria.</strong> Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.</p><p class=\"shv-fonte\"><small>Original: Bashful Ray · Jogo: DS2</small></p>",
     "public": ""
    },
    "alignment": "Neutro e Mau",
@@ -782,7 +782,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Três ataques com Esmagar.</p>",
+     "value": "<p>Três ataques, usando Adaga ou Disparo em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -917,13 +917,13 @@
    "folder": null
   },
   {
-   "_id": "4LCyzt69dORYwf8f",
-   "name": "Esmagar",
+   "_id": "wTvkF8NDUPkljsjQ",
+   "name": "Adaga",
    "type": "weapon",
-   "img": "icons/svg/book.svg",
+   "img": "icons/skills/melee/weapons-crossed-swords-white-blue.webp",
    "system": {
     "description": {
-     "value": "<p>+12, 10 pés. Acerto: 29 (4d10+7) concussão.</p>",
+     "value": "<p>+12, 10 pés. Acerto: 23 (3d10+7) concussão + 7 (2d6) necrótico.</p>",
      "chat": ""
     },
     "source": {
@@ -1011,10 +1011,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "nOVxhPH5opWl1fdr": {
+     "FK7w6VYg41aGf52z": {
       "type": "attack",
       "name": "",
-      "_id": "nOVxhPH5opWl1fdr",
+      "_id": "FK7w6VYg41aGf52z",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -1091,7 +1091,7 @@
        "includeBase": false,
        "parts": [
         {
-         "number": 4,
+         "number": 3,
          "denomination": 10,
          "bonus": "7",
          "custom": {
@@ -1100,6 +1100,24 @@
          },
          "types": [
           "bludgeoning"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        },
+        {
+         "number": 2,
+         "denomination": 6,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "necrotic"
          ],
          "modifiers": [],
          "scaling": {
@@ -1128,7 +1146,7 @@
       "behaviors": []
      }
     },
-    "identifier": "esmagar",
+    "identifier": "adaga",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -1151,17 +1169,273 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!bxPyb5HKaXNRoM2j.4LCyzt69dORYwf8f",
+   "_key": "!actors.items!bxPyb5HKaXNRoM2j.wTvkF8NDUPkljsjQ",
    "folder": null
   },
   {
-   "_id": "dxqTyRlnfAIWBVE3",
-   "name": "Golpe Amplo",
-   "type": "feat",
-   "img": "icons/svg/book.svg",
+   "_id": "Pr2fER2bYBP0mslS",
+   "name": "Disparo",
+   "type": "weapon",
+   "img": "icons/magic/death/skull-energy-light-purple.webp",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 18. Falha: 40 (9d8) concussão; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>+12, alcance 80/160 pés. Acerto: 18 (2d10+7) perfurante + 7 (2d6) necrótico.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "identified": true,
+    "unidentified": {
+     "description": ""
+    },
+    "container": null,
+    "quantity": 1,
+    "weight": {
+     "value": 0,
+     "units": "lb"
+    },
+    "price": {
+     "value": 0,
+     "denomination": "gp"
+    },
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "equipped": true,
+    "cover": null,
+    "crewed": false,
+    "range": {
+     "value": 80,
+     "long": null,
+     "units": "ft",
+     "reach": null
+    },
+    "uses": {
+     "max": "",
+     "spent": 0,
+     "recovery": []
+    },
+    "damage": {
+     "base": {
+      "number": null,
+      "denomination": 0,
+      "types": [],
+      "custom": {
+       "enabled": false
+      },
+      "scaling": {
+       "number": 1
+      },
+      "bonus": ""
+     },
+     "versatile": {
+      "number": null,
+      "denomination": null,
+      "bonus": "",
+      "types": [],
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "scaling": {
+       "mode": "",
+       "number": null,
+       "formula": ""
+      }
+     }
+    },
+    "armor": {
+     "value": null
+    },
+    "hp": {
+     "value": null,
+     "max": null,
+     "dt": null,
+     "conditions": ""
+    },
+    "type": {
+     "value": "natural",
+     "baseItem": ""
+    },
+    "magicalBonus": null,
+    "properties": [],
+    "proficient": null,
+    "activities": {
+     "62MFboYcgNKYKnjU": {
+      "type": "attack",
+      "name": "",
+      "_id": "62MFboYcgNKYKnjU",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "12",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "ranged",
+        "classification": "weapon"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 2,
+         "denomination": 10,
+         "bonus": "7",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "piercing"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        },
+        {
+         "number": 2,
+         "denomination": 6,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "necrotic"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "identifier": "disparo",
+    "mastery": "",
+    "ammunition": {
+     "type": ""
+    }
+   },
+   "effects": [],
+   "sort": 400000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!bxPyb5HKaXNRoM2j.Pr2fER2bYBP0mslS",
+   "folder": null
+  },
+  {
+   "_id": "YK3A4Ac222GAbChT",
+   "name": "Erupção",
+   "type": "feat",
+   "img": "icons/magic/death/skull-energy-light-purple.webp",
+   "system": {
+    "description": {
+     "value": "<p>Cada criatura a até 15 pés faz teste de Destreza CD 18. Falha: 49 (11d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
      "chat": ""
     },
     "source": {
@@ -1194,9 +1468,9 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "golpe-amplo",
+    "identifier": "erupcao",
     "activities": {
-     "Hn98i3mhLX8Wm0gX": {
+     "90MPT6xKlNNVLlEy": {
       "type": "save",
       "name": "",
       "activation": {
@@ -1243,7 +1517,7 @@
         "units": "ft",
         "type": "radius",
         "stationary": false,
-        "size": "10",
+        "size": "15",
         "count": "1",
         "width": "",
         "height": ""
@@ -1291,7 +1565,7 @@
        "onSave": "half",
        "parts": [
         {
-         "number": 9,
+         "number": 11,
          "denomination": 8,
          "bonus": "",
          "custom": {
@@ -1299,7 +1573,7 @@
           "formula": ""
          },
          "types": [
-          "bludgeoning"
+          "necrotic"
          ],
          "modifiers": [],
          "scaling": {
@@ -1310,14 +1584,14 @@
         }
        ]
       },
-      "_id": "Hn98i3mhLX8Wm0gX"
+      "_id": "90MPT6xKlNNVLlEy"
      }
     },
     "advancement": {},
     "enchant": {}
    },
    "effects": [],
-   "sort": 400000,
+   "sort": 500000,
    "ownership": {
     "default": 0
    },
@@ -1333,7 +1607,7 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!bxPyb5HKaXNRoM2j.dxqTyRlnfAIWBVE3",
+   "_key": "!actors.items!bxPyb5HKaXNRoM2j.YK3A4Ac222GAbChT",
    "folder": null
   },
   {
@@ -1343,7 +1617,7 @@
    "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>Um ataque com Esmagar.</p>",
+     "value": "<p>Faz um ataque com Adaga.</p>",
      "chat": ""
     },
     "source": {
@@ -1465,7 +1739,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 500000,
+   "sort": 600000,
    "ownership": {
     "default": 0
    },
@@ -1491,7 +1765,7 @@
    "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>Move metade do deslocamento sem provocar ataques.</p>",
+     "value": "<p>Move até metade do deslocamento sem provocar ataques de oportunidade.</p>",
      "chat": ""
     },
     "source": {
@@ -1613,7 +1887,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 600000,
+   "sort": 700000,
    "ownership": {
     "default": 0
    },
@@ -1634,7 +1908,7 @@
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "KAZo2qKUa9RZJA02",
  "sort": 0,
  "ownership": {
   "default": 0
@@ -1755,13 +2029,13 @@
       "update": {},
       "criar": [
        {
-        "_id": "h4uPxTgOkTafhnyS",
-        "name": "Golpe Devastador da Segunda Fase",
+        "_id": "ePl6m7OurByU0ibn",
+        "name": "Onda Sombria da Segunda Fase",
         "type": "feat",
-        "img": "icons/svg/book.svg",
+        "img": "icons/magic/death/skull-energy-light-purple.webp",
         "system": {
          "description": {
-          "value": "<p>Cada criatura a até 15 pés faz teste de Destreza CD 18. Falha: 36 (8d8) concussão; sucesso: metade. (Recarga 5-6)</p>",
+          "value": "<p>Cada criatura a até 15 pés faz teste de Destreza CD 18. Falha: 36 (8d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
           "chat": ""
          },
          "source": {
@@ -1794,9 +2068,9 @@
          },
          "properties": [],
          "requirements": "",
-         "identifier": "golpe-devastador-da-segunda-fase",
+         "identifier": "onda-sombria-da-segunda-fase",
          "activities": {
-          "9jMkSb2Y1zOj4g7X": {
+          "PlO4EGQbAFthAbxk": {
            "type": "save",
            "name": "",
            "activation": {
@@ -1899,7 +2173,7 @@
                "formula": ""
               },
               "types": [
-               "bludgeoning"
+               "necrotic"
               ],
               "modifiers": [],
               "scaling": {
@@ -1910,7 +2184,7 @@
              }
             ]
            },
-           "_id": "9jMkSb2Y1zOj4g7X"
+           "_id": "PlO4EGQbAFthAbxk"
           }
          },
          "advancement": {},

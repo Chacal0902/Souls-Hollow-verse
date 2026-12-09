@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Personagem de Bloodborne encontrado em Hypogean Gaol.</em></p></blockquote><p>Harrowed Hunter é uma das figuras que o jogador encontra em Hypogean Gaol. Pode ser aliado, mercador ou inimigo, conforme as escolhas do grupo. A ficha serve para quando a conversa acaba em luta.</p><p><strong>Recompensa:</strong> 9401 blood Simon's Bowblade</p><p class=\"shv-fonte\"><small>Original: Harrowed Hunter · Jogo: BB</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Personagem de Bloodborne em Hypogean Gaol.</em></p></blockquote><p>Harrowed Hunter é um personagem de Bloodborne, encontrado em Hypogean Gaol. Em combate, ataca de perto, em sequências curtas e rápidas, guarda um ataque de área para quando o grupo se junta e usa dano psíquico em boa parte dos golpes. Também vende itens a quem chega em paz. Tem uma história própria que avança conforme as escolhas do grupo. Recompensa: 9401 blood Simon's Bowblade. Gancho: Harrowed Hunter pede ajuda com um problema que pode virar armadilha.</p><p><strong>Recompensa:</strong> 9401 blood Simon's Bowblade</p><p class=\"shv-fonte\"><small>Original: Harrowed Hunter · Jogo: BB</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -632,7 +632,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Estocada.</p>",
+     "value": "<p>Dois ataques, usando Golpe ou Disparo em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -767,8 +767,8 @@
    "folder": null
   },
   {
-   "_id": "UqbfPaJxBv257BCL",
-   "name": "Estocada",
+   "_id": "pA8V9X6joDmIECca",
+   "name": "Golpe",
    "type": "weapon",
    "img": "icons/magic/control/hypnosis-mesmerism-eye-tan.webp",
    "system": {
@@ -861,10 +861,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "FtClySzKvgAgoMEC": {
+     "iiXuKdnHytHxdoQr": {
       "type": "attack",
       "name": "",
-      "_id": "FtClySzKvgAgoMEC",
+      "_id": "iiXuKdnHytHxdoQr",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -996,7 +996,7 @@
       "behaviors": []
      }
     },
-    "identifier": "estocada",
+    "identifier": "golpe",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -1019,17 +1019,273 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!n71NQDx2lPTXDOt7.UqbfPaJxBv257BCL",
+   "_key": "!actors.items!n71NQDx2lPTXDOt7.pA8V9X6joDmIECca",
    "folder": null
   },
   {
-   "_id": "dFYSy2U53WdkK1fL",
-   "name": "Grito Enlouquecedor",
+   "_id": "RFasCKqMluPVZ7JX",
+   "name": "Disparo",
+   "type": "weapon",
+   "img": "icons/magic/control/hypnosis-mesmerism-eye-tan.webp",
+   "system": {
+    "description": {
+     "value": "<p>+4, alcance 80/160 pés. Acerto: 6 (1d8+2) perfurante + 3 (1d6) psíquico.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "identified": true,
+    "unidentified": {
+     "description": ""
+    },
+    "container": null,
+    "quantity": 1,
+    "weight": {
+     "value": 0,
+     "units": "lb"
+    },
+    "price": {
+     "value": 0,
+     "denomination": "gp"
+    },
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "equipped": true,
+    "cover": null,
+    "crewed": false,
+    "range": {
+     "value": 80,
+     "long": null,
+     "units": "ft",
+     "reach": null
+    },
+    "uses": {
+     "max": "",
+     "spent": 0,
+     "recovery": []
+    },
+    "damage": {
+     "base": {
+      "number": null,
+      "denomination": 0,
+      "types": [],
+      "custom": {
+       "enabled": false
+      },
+      "scaling": {
+       "number": 1
+      },
+      "bonus": ""
+     },
+     "versatile": {
+      "number": null,
+      "denomination": null,
+      "bonus": "",
+      "types": [],
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "scaling": {
+       "mode": "",
+       "number": null,
+       "formula": ""
+      }
+     }
+    },
+    "armor": {
+     "value": null
+    },
+    "hp": {
+     "value": null,
+     "max": null,
+     "dt": null,
+     "conditions": ""
+    },
+    "type": {
+     "value": "natural",
+     "baseItem": ""
+    },
+    "magicalBonus": null,
+    "properties": [],
+    "proficient": null,
+    "activities": {
+     "jBVZZpWubDzXWlig": {
+      "type": "attack",
+      "name": "",
+      "_id": "jBVZZpWubDzXWlig",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "4",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "ranged",
+        "classification": "weapon"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 1,
+         "denomination": 8,
+         "bonus": "2",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "piercing"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        },
+        {
+         "number": 1,
+         "denomination": 6,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "psychic"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "identifier": "disparo",
+    "mastery": "",
+    "ammunition": {
+     "type": ""
+    }
+   },
+   "effects": [],
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!n71NQDx2lPTXDOt7.RFasCKqMluPVZ7JX",
+   "folder": null
+  },
+  {
+   "_id": "36zwSxxmcXdEOcG0",
+   "name": "Erupção",
    "type": "feat",
    "img": "icons/magic/control/hypnosis-mesmerism-eye-tan.webp",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 13. Falha: 9 (2d8) psíquico; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>Cada criatura a até 10 pés faz teste de Destreza CD 13. Falha: 13 (3d8) psíquico; sucesso: metade. (Recarga 5-6)</p>",
      "chat": ""
     },
     "source": {
@@ -1062,9 +1318,9 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "grito-enlouquecedor",
+    "identifier": "erupcao",
     "activities": {
-     "CEFpXrlaFQHSkc8U": {
+     "JdamHNqrgilMJiMJ": {
       "type": "save",
       "name": "",
       "activation": {
@@ -1159,7 +1415,7 @@
        "onSave": "half",
        "parts": [
         {
-         "number": 2,
+         "number": 3,
          "denomination": 8,
          "bonus": "",
          "custom": {
@@ -1178,14 +1434,14 @@
         }
        ]
       },
-      "_id": "CEFpXrlaFQHSkc8U"
+      "_id": "JdamHNqrgilMJiMJ"
      }
     },
     "advancement": {},
     "enchant": {}
    },
    "effects": [],
-   "sort": 300000,
+   "sort": 400000,
    "ownership": {
     "default": 0
    },
@@ -1201,12 +1457,12 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!n71NQDx2lPTXDOt7.dFYSy2U53WdkK1fL",
+   "_key": "!actors.items!n71NQDx2lPTXDOt7.36zwSxxmcXdEOcG0",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "622AVVJ6ISBmdivQ",
+ "folder": "TVxMgXpYi8Byj2Ma",
  "sort": 0,
  "ownership": {
   "default": 0

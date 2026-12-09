@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Bloodborne em Central Pthumeru Chalice Dungeon.</em></p></blockquote><p>Gravekeeper Scorpion costuma aparecer em Central Pthumeru Chalice Dungeon.</p><p><strong>Recompensa:</strong> ??</p><p class=\"shv-fonte\"><small>Original: Gravekeeper Scorpion · Jogo: BB</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Bloodborne em Central Pthumeru Chalice Dungeon.</em></p></blockquote><p>Gravekeeper Scorpion é uma monstruosidade de Bloodborne, encontrada em Central Pthumeru Chalice Dungeon. Em combate, pressiona sem pausa, sem dar tempo para curas, guarda um ataque de área para quando o grupo se junta, usa dano veneno e necrótico em boa parte dos golpes e acumula maldição nas vítimas. Recompensa: ??. Gancho: um sobrevivente jura ter visto Gravekeeper Scorpion carregando algo que não lhe pertence.</p><p><strong>Recompensa:</strong> ??</p><p class=\"shv-fonte\"><small>Original: Gravekeeper Scorpion · Jogo: BB</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -623,6 +623,67 @@
   }
  },
  "items": [
+  {
+   "_id": "fI6y4gpEbIQYrygM",
+   "name": "Explosão ao Morrer",
+   "type": "feat",
+   "img": "icons/svg/aura.svg",
+   "system": {
+    "description": {
+     "value": "<p>Ao cair a 0 PV, explode: cada criatura a até 10 pés faz teste de Destreza CD 13; falha: 14 (4d6) de fogo, sucesso: metade.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [
+     "trait"
+    ],
+    "requirements": "",
+    "identifier": "explosao-ao-morrer",
+    "activities": {},
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!5O4W1fC61xycIFfc.fI6y4gpEbIQYrygM",
+   "folder": null
+  },
   {
    "_id": "8LcxTg8udsBgo4Q1",
    "name": "Ataques Múltiplos",
@@ -745,7 +806,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 100000,
+   "sort": 200000,
    "ownership": {
     "default": 0
    },
@@ -1008,7 +1069,7 @@
     }
    },
    "effects": [],
-   "sort": 200000,
+   "sort": 300000,
    "ownership": {
     "default": 0
    },
@@ -1028,13 +1089,13 @@
    "folder": null
   },
   {
-   "_id": "rx498w5abCmKjLsx",
-   "name": "Onda Sombria",
+   "_id": "NDnqQOdKgYBn9a9j",
+   "name": "Explosão",
    "type": "feat",
-   "img": "icons/magic/death/skull-energy-light-purple.webp",
+   "img": "icons/creatures/abilities/stinger-poison-green.webp",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 13. Falha: 9 (2d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>Cada criatura a até 10 pés faz teste de Destreza CD 13. Falha: 13 (3d8) veneno; sucesso: metade. Acúmulo de Veneno (1). (Recarga 5-6)</p>",
      "chat": ""
     },
     "source": {
@@ -1067,9 +1128,9 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "onda-sombria",
+    "identifier": "explosao",
     "activities": {
-     "KOca3pobAfEhabKr": {
+     "z59ePiam8IgFMb6f": {
       "type": "save",
       "name": "",
       "activation": {
@@ -1149,7 +1210,14 @@
        "visible": true
       },
       "behaviors": [],
-      "flags": {},
+      "flags": {
+       "souls-hollow-verse": {
+        "acumulo": {
+         "tipo": "veneno",
+         "valor": 1
+        }
+       }
+      },
       "visibility": {
        "identifier": "",
        "level": {
@@ -1164,7 +1232,7 @@
        "onSave": "half",
        "parts": [
         {
-         "number": 2,
+         "number": 3,
          "denomination": 8,
          "bonus": "",
          "custom": {
@@ -1172,7 +1240,7 @@
           "formula": ""
          },
          "types": [
-          "necrotic"
+          "poison"
          ],
          "modifiers": [],
          "scaling": {
@@ -1183,14 +1251,14 @@
         }
        ]
       },
-      "_id": "KOca3pobAfEhabKr"
+      "_id": "z59ePiam8IgFMb6f"
      }
     },
     "advancement": {},
     "enchant": {}
    },
    "effects": [],
-   "sort": 300000,
+   "sort": 400000,
    "ownership": {
     "default": 0
    },
@@ -1206,12 +1274,12 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!5O4W1fC61xycIFfc.rx498w5abCmKjLsx",
+   "_key": "!actors.items!5O4W1fC61xycIFfc.NDnqQOdKgYBn9a9j",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "622AVVJ6ISBmdivQ",
+ "folder": "35KnLVxhTixu9Mo9",
  "sort": 0,
  "ownership": {
   "default": 0

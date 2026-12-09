@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Hollow Knight em King’s Pass.</em></p></blockquote><p>Grimmkin Master é uma criatura comum em King’s Pass.</p><p class=\"shv-fonte\"><small>Original: Grimmkin Master · Jogo: HK</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Hollow Knight em King’s Pass.</em></p></blockquote><p>Grimmkin Master é uma fera de Hollow Knight, encontrada em King’s Pass. Em combate, ataca de perto, em sequências curtas e rápidas e usa dano fogo em boa parte dos golpes. Gancho: um estudioso quer um pedaço de Grimmkin Master para pesquisa, vivo ou morto.</p><p class=\"shv-fonte\"><small>Original: Grimmkin Master · Jogo: HK</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -630,7 +630,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Investida.</p>",
+     "value": "<p>Dois ataques, usando Golpe ou Golpe II em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -765,10 +765,10 @@
    "folder": null
   },
   {
-   "_id": "L8UlQXGhX0bTm2Kx",
-   "name": "Investida",
+   "_id": "7Rm75rp9Pg9loFaf",
+   "name": "Golpe",
    "type": "weapon",
-   "img": "icons/magic/movement/trail-streak-zigzag-yellow.webp",
+   "img": "icons/magic/fire/explosion-fireball-large-red-orange.webp",
    "system": {
     "description": {
      "value": "<p>+9, 5 pés. Acerto: 23 (4d8+5) concussão + 7 (2d6) fogo.</p>",
@@ -859,10 +859,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "wfc63NnuCRPCyAg0": {
+     "DPSi8rGy65L6Ynvw": {
       "type": "attack",
       "name": "",
-      "_id": "wfc63NnuCRPCyAg0",
+      "_id": "DPSi8rGy65L6Ynvw",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -994,7 +994,7 @@
       "behaviors": []
      }
     },
-    "identifier": "investida",
+    "identifier": "golpe",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -1017,17 +1017,17 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!qEEgYygHDThIDPEy.L8UlQXGhX0bTm2Kx",
+   "_key": "!actors.items!qEEgYygHDThIDPEy.7Rm75rp9Pg9loFaf",
    "folder": null
   },
   {
-   "_id": "tLZXe0QgRnmHJeIN",
-   "name": "Explosão de Chamas",
-   "type": "feat",
+   "_id": "dVRkNIdkPIbngtpL",
+   "name": "Golpe II",
+   "type": "weapon",
    "img": "icons/magic/fire/explosion-fireball-large-red-orange.webp",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 16. Falha: 31 (7d8) fogo; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>+9, 5 pés. Acerto: 23 (4d8+5) concussão + 7 (2d6) fogo.</p>",
      "chat": ""
     },
     "source": {
@@ -1038,33 +1038,88 @@
      "license": "",
      "revision": 1
     },
+    "identified": true,
+    "unidentified": {
+     "description": ""
+    },
+    "container": null,
+    "quantity": 1,
+    "weight": {
+     "value": 0,
+     "units": "lb"
+    },
+    "price": {
+     "value": 0,
+     "denomination": "gp"
+    },
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "equipped": true,
+    "cover": null,
+    "crewed": false,
+    "range": {
+     "value": null,
+     "long": null,
+     "units": "ft",
+     "reach": null
+    },
     "uses": {
-     "max": "1",
-     "recovery": [
-      {
-       "period": "recharge",
-       "formula": "5",
-       "type": "recoverAll"
+     "max": "",
+     "spent": 0,
+     "recovery": []
+    },
+    "damage": {
+     "base": {
+      "number": null,
+      "denomination": 0,
+      "types": [],
+      "custom": {
+       "enabled": false
+      },
+      "scaling": {
+       "number": 1
+      },
+      "bonus": ""
+     },
+     "versatile": {
+      "number": null,
+      "denomination": null,
+      "bonus": "",
+      "types": [],
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "scaling": {
+       "mode": "",
+       "number": null,
+       "formula": ""
       }
-     ],
-     "spent": 0
+     }
+    },
+    "armor": {
+     "value": null
+    },
+    "hp": {
+     "value": null,
+     "max": null,
+     "dt": null,
+     "conditions": ""
     },
     "type": {
-     "value": "monster",
-     "subtype": ""
+     "value": "natural",
+     "baseItem": ""
     },
-    "prerequisites": {
-     "level": null,
-     "items": [],
-     "repeatable": false
-    },
+    "magicalBonus": null,
     "properties": [],
-    "requirements": "",
-    "identifier": "explosao-de-chamas",
+    "proficient": null,
     "activities": {
-     "BA7u37Hxsf47bi35": {
-      "type": "save",
+     "V1nhqZQzdqTYC5ur": {
+      "type": "attack",
       "name": "",
+      "_id": "V1nhqZQzdqTYC5ur",
+      "sort": 100000,
       "activation": {
        "type": "action",
        "value": null,
@@ -1077,14 +1132,7 @@
         "max": ""
        },
        "spellSlot": true,
-       "targets": [
-        {
-         "type": "itemUses",
-         "value": "1",
-         "target": "",
-         "scaling": {}
-        }
-       ]
+       "targets": []
       },
       "description": {
        "chatFlavor": ""
@@ -1107,17 +1155,17 @@
        "template": {
         "contiguous": false,
         "units": "ft",
-        "type": "radius",
+        "type": "",
         "stationary": false,
-        "size": "10",
-        "count": "1",
+        "size": "",
+        "count": "",
         "width": "",
         "height": ""
        },
        "affects": {
         "choice": false,
         "count": "",
-        "type": "",
+        "type": "self",
         "special": ""
        },
        "override": false,
@@ -1128,37 +1176,45 @@
        "recovery": [],
        "max": ""
       },
-      "sort": 100000,
-      "img": null,
-      "save": {
-       "ability": [
-        "dex"
-       ],
-       "dc": {
-        "calculation": "",
-        "formula": "16"
+      "attack": {
+       "ability": "",
+       "bonus": "9",
+       "critical": {
+        "threshold": null
        },
-       "bonus": "",
-       "visible": true
-      },
-      "behaviors": [],
-      "flags": {},
-      "visibility": {
-       "identifier": "",
-       "level": {
-        "min": null,
-        "max": null
-       },
-       "requireAttunement": false,
-       "requireIdentification": false,
-       "requireMagic": false
+       "flat": true,
+       "type": {
+        "value": "",
+        "classification": ""
+       }
       },
       "damage": {
-       "onSave": "half",
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
        "parts": [
         {
-         "number": 7,
+         "number": 4,
          "denomination": 8,
+         "bonus": "5",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "bludgeoning"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        },
+        {
+         "number": 2,
+         "denomination": 6,
          "bonus": "",
          "custom": {
           "enabled": false,
@@ -1176,11 +1232,29 @@
         }
        ]
       },
-      "_id": "BA7u37Hxsf47bi35"
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
      }
     },
-    "advancement": {},
-    "enchant": {}
+    "identifier": "golpe-ii",
+    "mastery": "",
+    "ammunition": {
+     "type": ""
+    }
    },
    "effects": [],
    "sort": 300000,
@@ -1199,12 +1273,12 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!qEEgYygHDThIDPEy.tLZXe0QgRnmHJeIN",
+   "_key": "!actors.items!qEEgYygHDThIDPEy.dVRkNIdkPIbngtpL",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "FZNBIBa6SqmiJT5P",
+ "folder": "WN2ngWvQDBlXayj8",
  "sort": 0,
  "ownership": {
   "default": 0

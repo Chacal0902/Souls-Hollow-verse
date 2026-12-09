@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Personagem de Dark Souls III encontrado em High Wall of Lothric Castle.</em></p></blockquote><p>Emma é uma das figuras que o jogador encontra em High Wall of Lothric Castle. Pode ser aliado, mercador ou inimigo, conforme as escolhas do grupo. A ficha serve para quando a conversa acaba em luta.</p><p><strong>Recompensa:</strong> Basin of Vows</p><p class=\"shv-fonte\"><small>Original: Emma · Jogo: DS3</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Personagem de Dark Souls III em High Wall of Lothric Castle.</em></p></blockquote><p>Emma é um personagem de Dark Souls III, encontrado em High Wall of Lothric Castle. Em combate, luta de perto, com golpes largos e pesados, guarda um ataque de área para quando o grupo se junta e usa dano força em boa parte dos golpes. Está ligado a um pacto e recebe quem quiser jurar lealdade. Recompensa: Basin of Vows. Gancho: Emma sabe de um atalho e cobra caro pela informação.</p><p><strong>Recompensa:</strong> Basin of Vows</p><p class=\"shv-fonte\"><small>Original: Emma · Jogo: DS3</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -632,7 +632,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Investida.</p>",
+     "value": "<p>Dois ataques, usando Pancada ou Projétil Mágico em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -767,13 +767,13 @@
    "folder": null
   },
   {
-   "_id": "cTXaHQ1wOW7JR8AE",
-   "name": "Investida",
+   "_id": "oX60mIyQF1lcI5l5",
+   "name": "Pancada",
    "type": "weapon",
-   "img": "icons/magic/movement/trail-streak-zigzag-yellow.webp",
+   "img": "icons/skills/melee/unarmed-punch-fist-white.webp",
    "system": {
     "description": {
-     "value": "<p>+7, 5 pés. Acerto: 22 (4d8+4) concussão + 7 (2d6) necrótico.</p>",
+     "value": "<p>+7, 5 pés. Acerto: 26 (5d8+4) concussão.</p>",
      "chat": ""
     },
     "source": {
@@ -861,10 +861,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "NdSDoUfw22c5LxK9": {
+     "Tcxlv20x1noy1YAP": {
       "type": "attack",
       "name": "",
-      "_id": "NdSDoUfw22c5LxK9",
+      "_id": "Tcxlv20x1noy1YAP",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -941,7 +941,7 @@
        "includeBase": false,
        "parts": [
         {
-         "number": 4,
+         "number": 5,
          "denomination": 8,
          "bonus": "4",
          "custom": {
@@ -950,24 +950,6 @@
          },
          "types": [
           "bludgeoning"
-         ],
-         "modifiers": [],
-         "scaling": {
-          "number": 1,
-          "mode": "",
-          "formula": ""
-         }
-        },
-        {
-         "number": 2,
-         "denomination": 6,
-         "bonus": "",
-         "custom": {
-          "enabled": false,
-          "formula": ""
-         },
-         "types": [
-          "necrotic"
          ],
          "modifiers": [],
          "scaling": {
@@ -996,7 +978,7 @@
       "behaviors": []
      }
     },
-    "identifier": "investida",
+    "identifier": "pancada",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -1019,17 +1001,193 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!OuQRKeQGliXUBRNS.cTXaHQ1wOW7JR8AE",
+   "_key": "!actors.items!OuQRKeQGliXUBRNS.oX60mIyQF1lcI5l5",
    "folder": null
   },
   {
-   "_id": "UAlnO8pJIVi9OBng",
-   "name": "Onda Sombria",
+   "_id": "Qpk2jbzNBCH36IPY",
+   "name": "Projétil Mágico",
    "type": "feat",
-   "img": "icons/magic/death/skull-energy-light-purple.webp",
+   "img": "icons/magic/light/projectile-bolts-salvo-white.webp",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 16. Falha: 27 (6d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>Ataque mágico à distância: +7, alcance 120 pés. Acerto: 22 (4d10) força.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [],
+    "requirements": "",
+    "identifier": "projetil-magico",
+    "activities": {
+     "xKkPvWCtsXlkbrvt": {
+      "type": "attack",
+      "name": "",
+      "_id": "xKkPvWCtsXlkbrvt",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "ft",
+       "special": "",
+       "value": "120"
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "7",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "ranged",
+        "classification": "spell"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 4,
+         "denomination": 10,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "force"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!OuQRKeQGliXUBRNS.Qpk2jbzNBCH36IPY",
+   "folder": null
+  },
+  {
+   "_id": "O70ZTS8CmE86yHSH",
+   "name": "Onda Arcana",
+   "type": "feat",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": {
+     "value": "<p>Cada criatura a até 10 pés faz teste de Destreza CD 16. Falha: 31 (7d8) concussão; sucesso: metade. (Recarga 5-6)</p>",
      "chat": ""
     },
     "source": {
@@ -1062,9 +1220,9 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "onda-sombria",
+    "identifier": "onda-arcana",
     "activities": {
-     "2TS0pHV93fNXjBs2": {
+     "FFmGBK2Qz5srkwLE": {
       "type": "save",
       "name": "",
       "activation": {
@@ -1159,7 +1317,7 @@
        "onSave": "half",
        "parts": [
         {
-         "number": 6,
+         "number": 7,
          "denomination": 8,
          "bonus": "",
          "custom": {
@@ -1167,7 +1325,7 @@
           "formula": ""
          },
          "types": [
-          "necrotic"
+          "bludgeoning"
          ],
          "modifiers": [],
          "scaling": {
@@ -1178,14 +1336,14 @@
         }
        ]
       },
-      "_id": "2TS0pHV93fNXjBs2"
+      "_id": "FFmGBK2Qz5srkwLE"
      }
     },
     "advancement": {},
     "enchant": {}
    },
    "effects": [],
-   "sort": 300000,
+   "sort": 400000,
    "ownership": {
     "default": 0
    },
@@ -1201,12 +1359,12 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!OuQRKeQGliXUBRNS.UAlnO8pJIVi9OBng",
+   "_key": "!actors.items!OuQRKeQGliXUBRNS.O70ZTS8CmE86yHSH",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "9xF0MQyXBnHo7gTt",
  "sort": 0,
  "ownership": {
   "default": 0

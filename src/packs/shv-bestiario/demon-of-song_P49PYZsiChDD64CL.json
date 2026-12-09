@@ -540,7 +540,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Chefe de Dark Souls II em Shrine of Amana.</em></p></blockquote><p>Demon of Song guarda em Shrine of Amana e só cai depois de uma luta longa. Pontos fracos conhecidos: força, necrótico.</p><h3>Fases</h3><p><strong>Segunda fase — Fúria.</strong> Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.</p><p><strong>Recompensa:</strong> Demon of Song Soul Key to the Embedded Souls: 26,000 (Standard Game) 52,000 (NG+)</p><p class=\"shv-fonte\"><small>Original: Demon of Song · Jogo: DS2</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Chefe de Dark Souls II em Shrine of Amana.</em></p></blockquote><p>Demon of Song é um chefe de Dark Souls II, encontrado em Shrine of Amana. Em combate, pressiona sem pausa, sem dar tempo para curas, guarda um ataque de área para quando o grupo se junta e usa dano força em boa parte dos golpes. Abaixo de 50% dos PV, muda de postura e entra numa segunda fase mais agressiva. É vulnerável a força, necrótico e resiste a veneno. Recompensa: Demon of Song Soul Key to the Embedded Souls: 26,000 (Standard Game) 52,000. Gancho: o grupo encontra marcas de quem tentou vencer Demon of Song antes e falhou.</p><h3>Fases</h3><p><strong>Segunda fase — Fúria.</strong> Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.</p><p><strong>Recompensa:</strong> Demon of Song Soul Key to the Embedded Souls: 26,000 (Standard Game) 52,000 (NG+)</p><p class=\"shv-fonte\"><small>Original: Demon of Song · Jogo: DS2</small></p>",
     "public": ""
    },
    "alignment": "Neutro e Mau",
@@ -787,7 +787,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Três ataques com Pancada.</p>",
+     "value": "<p>Três ataques, usando Maça ou Projétil Mágico em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -922,13 +922,13 @@
    "folder": null
   },
   {
-   "_id": "6E9X4mnVyJs9R1Fj",
-   "name": "Pancada",
+   "_id": "tABX37xdrKugJxbx",
+   "name": "Maça",
    "type": "weapon",
-   "img": "icons/skills/melee/unarmed-punch-fist-white.webp",
+   "img": "icons/skills/melee/hand-grip-hammer-spiked-blue.webp",
    "system": {
     "description": {
-     "value": "<p>+11, 15 pés. Acerto: 19 (2d12+6) concussão + 7 (2d6) necrótico.</p>",
+     "value": "<p>+11, 20 pés. Acerto: 25 (3d12+6) concussão.</p>",
      "chat": ""
     },
     "source": {
@@ -960,10 +960,10 @@
     "cover": null,
     "crewed": false,
     "range": {
-     "value": null,
+     "value": 20,
      "long": null,
      "units": "ft",
-     "reach": 15
+     "reach": null
     },
     "uses": {
      "max": "",
@@ -1016,10 +1016,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "BKaMuIhJ2bGXtUlp": {
+     "X12xGg7ZBcjX5fsE": {
       "type": "attack",
       "name": "",
-      "_id": "BKaMuIhJ2bGXtUlp",
+      "_id": "X12xGg7ZBcjX5fsE",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -1066,7 +1066,7 @@
        "affects": {
         "choice": false,
         "count": "",
-        "type": "self",
+        "type": "",
         "special": ""
        },
        "override": false,
@@ -1085,8 +1085,8 @@
        },
        "flat": true,
        "type": {
-        "value": "",
-        "classification": ""
+        "value": "ranged",
+        "classification": "weapon"
        }
       },
       "damage": {
@@ -1096,7 +1096,7 @@
        "includeBase": false,
        "parts": [
         {
-         "number": 2,
+         "number": 3,
          "denomination": 12,
          "bonus": "6",
          "custom": {
@@ -1105,24 +1105,6 @@
          },
          "types": [
           "bludgeoning"
-         ],
-         "modifiers": [],
-         "scaling": {
-          "number": 1,
-          "mode": "",
-          "formula": ""
-         }
-        },
-        {
-         "number": 2,
-         "denomination": 6,
-         "bonus": "",
-         "custom": {
-          "enabled": false,
-          "formula": ""
-         },
-         "types": [
-          "necrotic"
          ],
          "modifiers": [],
          "scaling": {
@@ -1151,7 +1133,7 @@
       "behaviors": []
      }
     },
-    "identifier": "pancada",
+    "identifier": "maca",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -1174,17 +1156,193 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!P49PYZsiChDD64CL.6E9X4mnVyJs9R1Fj",
+   "_key": "!actors.items!P49PYZsiChDD64CL.tABX37xdrKugJxbx",
+   "folder": null
+  },
+  {
+   "_id": "to8VXYWY4bRitDck",
+   "name": "Projétil Mágico",
+   "type": "feat",
+   "img": "icons/magic/light/projectile-bolts-salvo-white.webp",
+   "system": {
+    "description": {
+     "value": "<p>Ataque mágico à distância: +11, alcance 120 pés. Acerto: 27 (5d10) força.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [],
+    "requirements": "",
+    "identifier": "projetil-magico",
+    "activities": {
+     "tGIinvCm8Fnd6r41": {
+      "type": "attack",
+      "name": "",
+      "_id": "tGIinvCm8Fnd6r41",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "ft",
+       "special": "",
+       "value": "120"
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "11",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "ranged",
+        "classification": "spell"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 5,
+         "denomination": 10,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "force"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 400000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!P49PYZsiChDD64CL.to8VXYWY4bRitDck",
    "folder": null
   },
   {
    "_id": "Hz3qnvuDWUgWUmo5",
    "name": "Onda Sombria",
    "type": "feat",
-   "img": "icons/magic/death/skull-energy-light-purple.webp",
+   "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 15 pés faz teste de Destreza CD 18. Falha: 40 (9d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>Cada criatura a até 15 pés faz teste de Destreza CD 18. Falha: 49 (11d8) concussão; sucesso: metade. (Recarga 5-6)</p>",
      "chat": ""
     },
     "source": {
@@ -1314,7 +1472,7 @@
        "onSave": "half",
        "parts": [
         {
-         "number": 9,
+         "number": 11,
          "denomination": 8,
          "bonus": "",
          "custom": {
@@ -1322,7 +1480,7 @@
           "formula": ""
          },
          "types": [
-          "necrotic"
+          "bludgeoning"
          ],
          "modifiers": [],
          "scaling": {
@@ -1340,7 +1498,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 400000,
+   "sort": 500000,
    "ownership": {
     "default": 0
    },
@@ -1366,7 +1524,7 @@
    "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>Um ataque com Pancada.</p>",
+     "value": "<p>Faz um ataque com Maça.</p>",
      "chat": ""
     },
     "source": {
@@ -1488,7 +1646,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 500000,
+   "sort": 600000,
    "ownership": {
     "default": 0
    },
@@ -1514,7 +1672,7 @@
    "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>Move metade do deslocamento sem provocar ataques.</p>",
+     "value": "<p>Move até metade do deslocamento sem provocar ataques de oportunidade.</p>",
      "chat": ""
     },
     "source": {
@@ -1636,7 +1794,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 600000,
+   "sort": 700000,
    "ownership": {
     "default": 0
    },
@@ -1657,7 +1815,7 @@
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "KAZo2qKUa9RZJA02",
  "sort": 0,
  "ownership": {
   "default": 0
@@ -1778,13 +1936,13 @@
       "update": {},
       "criar": [
        {
-        "_id": "W3VdTnekHEkUkjD9",
-        "name": "Onda Sombria da Segunda Fase",
+        "_id": "5KEG7xRI4K8RKcUi",
+        "name": "Onda de Choque da Segunda Fase",
         "type": "feat",
-        "img": "icons/magic/death/skull-energy-light-purple.webp",
+        "img": "icons/magic/light/projectile-bolts-salvo-white.webp",
         "system": {
          "description": {
-          "value": "<p>Cada criatura a até 15 pés faz teste de Destreza CD 18. Falha: 36 (8d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
+          "value": "<p>Cada criatura a até 15 pés faz teste de Destreza CD 18. Falha: 36 (8d8) força; sucesso: metade. (Recarga 5-6)</p>",
           "chat": ""
          },
          "source": {
@@ -1817,9 +1975,9 @@
          },
          "properties": [],
          "requirements": "",
-         "identifier": "onda-sombria-da-segunda-fase",
+         "identifier": "onda-de-choque-da-segunda-fase",
          "activities": {
-          "9xGrDESJdU31srvX": {
+          "3tcJWymFCfSJMbbn": {
            "type": "save",
            "name": "",
            "activation": {
@@ -1922,7 +2080,7 @@
                "formula": ""
               },
               "types": [
-               "necrotic"
+               "force"
               ],
               "modifiers": [],
               "scaling": {
@@ -1933,7 +2091,7 @@
              }
             ]
            },
-           "_id": "9xGrDESJdU31srvX"
+           "_id": "3tcJWymFCfSJMbbn"
           }
          },
          "advancement": {},

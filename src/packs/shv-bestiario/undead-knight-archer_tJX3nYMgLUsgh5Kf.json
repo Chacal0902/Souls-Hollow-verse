@@ -540,7 +540,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls em Sen's Fortress.</em></p></blockquote><p>Undead Knight Archer costuma aparecer em Sen's Fortress.</p><p><strong>Recompensa:</strong> 160 ~ 500 Souls (NG+ 800~1500) Light Crossbow</p><p class=\"shv-fonte\"><small>Original: Undead Knight Archer · Jogo: DS1</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls em Sen's Fortress.</em></p></blockquote><p>Undead Knight Archer é um morto-vivo de Dark Souls, encontrado em Sen's Fortress. Em combate, ataca de perto, em sequências curtas e rápidas. Recompensa: 160 ~ 500 Souls. Gancho: um estudioso quer um pedaço de Undead Knight Archer para pesquisa, vivo ou morto.</p><p><strong>Recompensa:</strong> 160 ~ 500 Souls (NG+ 800~1500) Light Crossbow</p><p class=\"shv-fonte\"><small>Original: Undead Knight Archer · Jogo: DS1</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -626,13 +626,74 @@
  },
  "items": [
   {
-   "_id": "HdrkNcoJMqEbNbnX",
-   "name": "Investida",
-   "type": "weapon",
-   "img": "icons/magic/movement/trail-streak-zigzag-yellow.webp",
+   "_id": "iNOMkaa8saAXwaph",
+   "name": "Guarda Aberta",
+   "type": "feat",
+   "img": "icons/svg/aura.svg",
    "system": {
     "description": {
-     "value": "<p>+5, 10 pés. Acerto: 14 (2d10+3) concussão + 3 (1d6) necrótico.</p>",
+     "value": "<p>Um ataque aparado ou um acerto crítico deixa a criatura Exposta até o início do próximo turno dela.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [
+     "trait"
+    ],
+    "requirements": "",
+    "identifier": "guarda-aberta",
+    "activities": {},
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!tJX3nYMgLUsgh5Kf.iNOMkaa8saAXwaph",
+   "folder": null
+  },
+  {
+   "_id": "l4Bmj2vLbbDDDLYT",
+   "name": "Ataque de Besta",
+   "type": "weapon",
+   "img": "icons/containers/ammunition/arrows-quiver-black.webp",
+   "system": {
+    "description": {
+     "value": "<p>+5, alcance 60/120 pés. Acerto: 14 (2d10+3) perfurante.</p>",
      "chat": ""
     },
     "source": {
@@ -664,10 +725,10 @@
     "cover": null,
     "crewed": false,
     "range": {
-     "value": null,
+     "value": 60,
      "long": null,
      "units": "ft",
-     "reach": 10
+     "reach": null
     },
     "uses": {
      "max": "",
@@ -720,10 +781,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "iTTlW8EaT9hpSxHy": {
+     "Q142a56zGX5MpL2g": {
       "type": "attack",
       "name": "",
-      "_id": "iTTlW8EaT9hpSxHy",
+      "_id": "Q142a56zGX5MpL2g",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -770,7 +831,7 @@
        "affects": {
         "choice": false,
         "count": "",
-        "type": "self",
+        "type": "",
         "special": ""
        },
        "override": false,
@@ -789,8 +850,8 @@
        },
        "flat": true,
        "type": {
-        "value": "",
-        "classification": ""
+        "value": "ranged",
+        "classification": "weapon"
        }
       },
       "damage": {
@@ -808,25 +869,7 @@
           "formula": ""
          },
          "types": [
-          "bludgeoning"
-         ],
-         "modifiers": [],
-         "scaling": {
-          "number": 1,
-          "mode": "",
-          "formula": ""
-         }
-        },
-        {
-         "number": 1,
-         "denomination": 6,
-         "bonus": "",
-         "custom": {
-          "enabled": false,
-          "formula": ""
-         },
-         "types": [
-          "necrotic"
+          "piercing"
          ],
          "modifiers": [],
          "scaling": {
@@ -855,14 +898,14 @@
       "behaviors": []
      }
     },
-    "identifier": "investida",
+    "identifier": "ataque-de-besta",
     "mastery": "",
     "ammunition": {
      "type": ""
     }
    },
    "effects": [],
-   "sort": 100000,
+   "sort": 200000,
    "ownership": {
     "default": 0
    },
@@ -878,12 +921,12 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!tJX3nYMgLUsgh5Kf.HdrkNcoJMqEbNbnX",
+   "_key": "!actors.items!tJX3nYMgLUsgh5Kf.l4Bmj2vLbbDDDLYT",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "brmkGHIs6xSgGJNT",
  "sort": 0,
  "ownership": {
   "default": 0

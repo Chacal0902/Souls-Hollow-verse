@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Hollow Knight em Ancestral Mound.</em></p></blockquote><p>Elder Baldur é uma criatura comum em Ancestral Mound.</p><p class=\"shv-fonte\"><small>Original: Elder Baldur · Jogo: HK</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Hollow Knight em Ancestral Mound.</em></p></blockquote><p>Elder Baldur é uma fera de Hollow Knight, encontrada em Ancestral Mound. Em combate, pressiona sem pausa, sem dar tempo para curas, guarda um ataque de área para quando o grupo se junta e esquiva com passos rápidos. Gancho: um estudioso quer um pedaço de Elder Baldur para pesquisa, vivo ou morto.</p><p class=\"shv-fonte\"><small>Original: Elder Baldur · Jogo: HK</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -624,13 +624,74 @@
  },
  "items": [
   {
+   "_id": "TAZtt8JJVEH8mIyu",
+   "name": "Emboscador",
+   "type": "feat",
+   "img": "icons/svg/aura.svg",
+   "system": {
+    "description": {
+     "value": "<p>Tem vantagem em testes de Destreza (Furtividade). Na primeira rodada de combate, tem vantagem nas jogadas de ataque contra criaturas que ainda não agiram.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [
+     "trait"
+    ],
+    "requirements": "",
+    "identifier": "emboscador",
+    "activities": {},
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!QvUDq0bmstkHDoXN.TAZtt8JJVEH8mIyu",
+   "folder": null
+  },
+  {
    "_id": "7L9xAmSCZ0HjLeA8",
    "name": "Ataques Múltiplos",
    "type": "feat",
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Esmagar.</p>",
+     "value": "<p>Dois ataques com Investida.</p>",
      "chat": ""
     },
     "source": {
@@ -745,7 +806,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 100000,
+   "sort": 200000,
    "ownership": {
     "default": 0
    },
@@ -765,10 +826,10 @@
    "folder": null
   },
   {
-   "_id": "39RVgmaMuzX9hcA9",
-   "name": "Esmagar",
+   "_id": "uVBtk5sasWfK4bzA",
+   "name": "Investida",
    "type": "weapon",
-   "img": "icons/svg/book.svg",
+   "img": "icons/magic/movement/trail-streak-zigzag-yellow.webp",
    "system": {
     "description": {
      "value": "<p>+8, 5 pés. Acerto: 31 (6d8+4) concussão.</p>",
@@ -859,10 +920,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "WY7mP4zJqVG4E08r": {
+     "kAvX8m0S3Pm6y2Y0": {
       "type": "attack",
       "name": "",
-      "_id": "WY7mP4zJqVG4E08r",
+      "_id": "kAvX8m0S3Pm6y2Y0",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -976,14 +1037,14 @@
       "behaviors": []
      }
     },
-    "identifier": "esmagar",
+    "identifier": "investida",
     "mastery": "",
     "ammunition": {
      "type": ""
     }
    },
    "effects": [],
-   "sort": 200000,
+   "sort": 300000,
    "ownership": {
     "default": 0
    },
@@ -999,17 +1060,17 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!QvUDq0bmstkHDoXN.39RVgmaMuzX9hcA9",
+   "_key": "!actors.items!QvUDq0bmstkHDoXN.uVBtk5sasWfK4bzA",
    "folder": null
   },
   {
-   "_id": "X1UFcz5m5oJCOekW",
-   "name": "Golpe Amplo",
+   "_id": "PhdGfxGcTYmKMNLo",
+   "name": "Ataque Giratório",
    "type": "feat",
    "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 16. Falha: 27 (6d8) concussão; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>Cada criatura a até 10 pés faz teste de Destreza CD 16. Falha: 36 (8d8) concussão; sucesso: metade. (Recarga 5-6)</p>",
      "chat": ""
     },
     "source": {
@@ -1042,9 +1103,9 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "golpe-amplo",
+    "identifier": "ataque-giratorio",
     "activities": {
-     "fgxKWMDf6zXIKyBz": {
+     "O3Z3UF3NgS7qF5vi": {
       "type": "save",
       "name": "",
       "activation": {
@@ -1139,7 +1200,7 @@
        "onSave": "half",
        "parts": [
         {
-         "number": 6,
+         "number": 8,
          "denomination": 8,
          "bonus": "",
          "custom": {
@@ -1158,14 +1219,14 @@
         }
        ]
       },
-      "_id": "fgxKWMDf6zXIKyBz"
+      "_id": "O3Z3UF3NgS7qF5vi"
      }
     },
     "advancement": {},
     "enchant": {}
    },
    "effects": [],
-   "sort": 300000,
+   "sort": 400000,
    "ownership": {
     "default": 0
    },
@@ -1181,12 +1242,153 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!QvUDq0bmstkHDoXN.X1UFcz5m5oJCOekW",
+   "_key": "!actors.items!QvUDq0bmstkHDoXN.PhdGfxGcTYmKMNLo",
+   "folder": null
+  },
+  {
+   "_id": "cmzk7rVoWu02NdD3",
+   "name": "Passo Rápido",
+   "type": "feat",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": {
+     "value": "<p>Move até 15 pés sem provocar ataques de oportunidade.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [],
+    "requirements": "",
+    "identifier": "passo-rapido",
+    "activities": {
+     "ajewbWVSZwMBzUT3": {
+      "type": "utility",
+      "name": "",
+      "_id": "ajewbWVSZwMBzUT3",
+      "activation": {
+       "type": "bonus",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "sort": 100000,
+      "roll": {
+       "prompt": false,
+       "visible": false,
+       "name": "",
+       "formula": ""
+      },
+      "img": null,
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "behaviors": [],
+      "flags": {}
+     }
+    },
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 500000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!QvUDq0bmstkHDoXN.cmzk7rVoWu02NdD3",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "FZNBIBa6SqmiJT5P",
+ "folder": "WN2ngWvQDBlXayj8",
  "sort": 0,
  "ownership": {
   "default": 0

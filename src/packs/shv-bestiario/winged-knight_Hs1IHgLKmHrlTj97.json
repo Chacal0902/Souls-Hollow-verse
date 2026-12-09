@@ -539,7 +539,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls III em High Wall of Lothric.</em></p></blockquote><p>Winged Knight costuma aparecer em High Wall of Lothric. Pontos fracos conhecidos: força, necrótico, perfurante.</p><p><strong>Recompensa:</strong> Winged Knight Halberd Blessed Gem Titanite Shard Winged Knight Twinaxes Large Titanite Shard</p><p class=\"shv-fonte\"><small>Original: Winged Knight · Jogo: DS3</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls III em High Wall of Lothric.</em></p></blockquote><p>Winged Knight é uma monstruosidade de Dark Souls III, encontrada em High Wall of Lothric. Em combate, ataca de perto, em sequências curtas e rápidas, guarda um ataque de área para quando o grupo se junta e usa dano necrótico e força em boa parte dos golpes. É vulnerável a força, necrótico, perfurante e resiste a veneno. Recompensa: Winged Knight Halberd Blessed Gem Titanite Shard Winged Knight Twinaxes Large Titanite Shard. Gancho: alguém da região paga para saber o que Winged Knight protege em High Wall of Lothric.</p><p><strong>Recompensa:</strong> Winged Knight Halberd Blessed Gem Titanite Shard Winged Knight Twinaxes Large Titanite Shard</p><p class=\"shv-fonte\"><small>Original: Winged Knight · Jogo: DS3</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -631,13 +631,74 @@
  },
  "items": [
   {
+   "_id": "pZbmBrqV5RmXF6Iw",
+   "name": "Guarda Aberta",
+   "type": "feat",
+   "img": "icons/svg/aura.svg",
+   "system": {
+    "description": {
+     "value": "<p>Um ataque aparado ou um acerto crítico deixa a criatura Exposta até o início do próximo turno dela.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [
+     "trait"
+    ],
+    "requirements": "",
+    "identifier": "guarda-aberta",
+    "activities": {},
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!Hs1IHgLKmHrlTj97.pZbmBrqV5RmXF6Iw",
+   "folder": null
+  },
+  {
    "_id": "xjVavfPbejjLsExw",
    "name": "Ataques Múltiplos",
    "type": "feat",
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Esmagar.</p>",
+     "value": "<p>Dois ataques, usando Alabarda ou Projétil Mágico em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -752,7 +813,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 100000,
+   "sort": 200000,
    "ownership": {
     "default": 0
    },
@@ -772,13 +833,13 @@
    "folder": null
   },
   {
-   "_id": "M0F41reiyFcpRQw5",
-   "name": "Esmagar",
+   "_id": "1cKGssrsWUbESmej",
+   "name": "Alabarda",
    "type": "weapon",
-   "img": "icons/magic/death/skull-energy-light-purple.webp",
+   "img": "icons/skills/melee/weapons-crossed-swords-white-blue.webp",
    "system": {
     "description": {
-     "value": "<p>+5, 10 pés. Acerto: 8 (1d10+3) concussão + 3 (1d6) necrótico.</p>",
+     "value": "<p>+5, 10 pés. Acerto: 8 (1d10+3) concussão.</p>",
      "chat": ""
     },
     "source": {
@@ -866,10 +927,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "q1hPrRN2UnsyNErg": {
+     "19GdsYM5E6aDqWVp": {
       "type": "attack",
       "name": "",
-      "_id": "q1hPrRN2UnsyNErg",
+      "_id": "19GdsYM5E6aDqWVp",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -962,17 +1023,178 @@
           "mode": "",
           "formula": ""
          }
-        },
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "identifier": "alabarda",
+    "mastery": "",
+    "ammunition": {
+     "type": ""
+    }
+   },
+   "effects": [],
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!Hs1IHgLKmHrlTj97.1cKGssrsWUbESmej",
+   "folder": null
+  },
+  {
+   "_id": "Q2nLNv6C3bN8ZPdN",
+   "name": "Projétil Mágico",
+   "type": "feat",
+   "img": "icons/magic/light/projectile-bolts-salvo-white.webp",
+   "system": {
+    "description": {
+     "value": "<p>Ataque mágico à distância: +5, alcance 120 pés. Acerto: 11 (2d10) força.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [],
+    "requirements": "",
+    "identifier": "projetil-magico",
+    "activities": {
+     "pLl2DODAB2l6oV4R": {
+      "type": "attack",
+      "name": "",
+      "_id": "pLl2DODAB2l6oV4R",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "ft",
+       "special": "",
+       "value": "120"
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "5",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "ranged",
+        "classification": "spell"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
         {
-         "number": 1,
-         "denomination": 6,
+         "number": 2,
+         "denomination": 10,
          "bonus": "",
          "custom": {
           "enabled": false,
           "formula": ""
          },
          "types": [
-          "necrotic"
+          "force"
          ],
          "modifiers": [],
          "scaling": {
@@ -1001,14 +1223,11 @@
       "behaviors": []
      }
     },
-    "identifier": "esmagar",
-    "mastery": "",
-    "ammunition": {
-     "type": ""
-    }
+    "advancement": {},
+    "enchant": {}
    },
    "effects": [],
-   "sort": 200000,
+   "sort": 400000,
    "ownership": {
     "default": 0
    },
@@ -1024,17 +1243,17 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!Hs1IHgLKmHrlTj97.M0F41reiyFcpRQw5",
+   "_key": "!actors.items!Hs1IHgLKmHrlTj97.Q2nLNv6C3bN8ZPdN",
    "folder": null
   },
   {
-   "_id": "sXbcOnjHJSWqsPa7",
-   "name": "Onda Sombria",
+   "_id": "IrvYWMZA1AqypKh4",
+   "name": "Sopro",
    "type": "feat",
-   "img": "icons/magic/death/skull-energy-light-purple.webp",
+   "img": "icons/creatures/abilities/dragon-fire-breath-orange.webp",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 13. Falha: 9 (2d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>Cone de 30 pés. Cada criatura na área faz teste de Destreza CD 13. Falha: 13 (3d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
      "chat": ""
     },
     "source": {
@@ -1067,9 +1286,9 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "onda-sombria",
+    "identifier": "sopro",
     "activities": {
-     "8iLzQ62SqDdoToqv": {
+     "VnyA1Xfs0uyVP02u": {
       "type": "save",
       "name": "",
       "activation": {
@@ -1114,9 +1333,9 @@
        "template": {
         "contiguous": false,
         "units": "ft",
-        "type": "radius",
+        "type": "cone",
         "stationary": false,
-        "size": "10",
+        "size": "30",
         "count": "1",
         "width": "",
         "height": ""
@@ -1164,7 +1383,7 @@
        "onSave": "half",
        "parts": [
         {
-         "number": 2,
+         "number": 3,
          "denomination": 8,
          "bonus": "",
          "custom": {
@@ -1183,14 +1402,14 @@
         }
        ]
       },
-      "_id": "8iLzQ62SqDdoToqv"
+      "_id": "VnyA1Xfs0uyVP02u"
      }
     },
     "advancement": {},
     "enchant": {}
    },
    "effects": [],
-   "sort": 300000,
+   "sort": 500000,
    "ownership": {
     "default": 0
    },
@@ -1206,12 +1425,12 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!Hs1IHgLKmHrlTj97.sXbcOnjHJSWqsPa7",
+   "_key": "!actors.items!Hs1IHgLKmHrlTj97.IrvYWMZA1AqypKh4",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "brmkGHIs6xSgGJNT",
  "sort": 0,
  "ownership": {
   "default": 0

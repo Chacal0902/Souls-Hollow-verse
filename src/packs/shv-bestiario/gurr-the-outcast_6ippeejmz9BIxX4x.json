@@ -540,7 +540,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Chefe de Silksong em Far Fields.</em></p></blockquote><p>Gurr the Outcast é um dos chefes de Silksong em Far Fields. Recompensa ao vencer: Grass Doll (leads to a Mask Shard ).</p><h3>Fases</h3><p><strong>Segunda fase — Fúria.</strong> Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.</p><p><strong>Recompensa:</strong> Grass Doll (leads to a Mask Shard )</p><p class=\"shv-fonte\"><small>Original: Gurr the Outcast · Jogo: HKS</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Chefe de Hollow Knight: Silksong em Far Fields.</em></p></blockquote><p>Gurr the Outcast é um chefe de Hollow Knight: Silksong, encontrado em Far Fields. Em combate, ataca de perto, em sequências curtas e rápidas e guarda um ataque de área para quando o grupo se junta. Abaixo de 50% dos PV, muda de postura e entra numa segunda fase mais agressiva. Recompensa: Grass Doll (leads to a Mask Shard ). Gancho: a passagem adiante só abre com Gurr the Outcast derrotado.</p><h3>Fases</h3><p><strong>Segunda fase — Fúria.</strong> Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.</p><p><strong>Recompensa:</strong> Grass Doll (leads to a Mask Shard )</p><p class=\"shv-fonte\"><small>Original: Gurr the Outcast · Jogo: HKS</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -782,7 +782,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Três ataques com Esmagar.</p>",
+     "value": "<p>Três ataques com Espinhos.</p>",
      "chat": ""
     },
     "source": {
@@ -917,13 +917,13 @@
    "folder": null
   },
   {
-   "_id": "nlvJr7ohcDP1AXye",
-   "name": "Esmagar",
+   "_id": "H3GmgR5lhpEjlhKF",
+   "name": "Espinhos",
    "type": "weapon",
-   "img": "icons/svg/book.svg",
+   "img": "icons/creatures/abilities/stinger-poison-green.webp",
    "system": {
     "description": {
-     "value": "<p>+13, 10 pés. Acerto: 35 (5d10+8) concussão.</p>",
+     "value": "<p>+13, 10 pés. Acerto: 35 (5d10+8) perfurante.</p>",
      "chat": ""
     },
     "source": {
@@ -1011,10 +1011,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "LzBSVp4isnSiZpTa": {
+     "b3L7YWleMoJbbmoC": {
       "type": "attack",
       "name": "",
-      "_id": "LzBSVp4isnSiZpTa",
+      "_id": "b3L7YWleMoJbbmoC",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -1099,7 +1099,7 @@
           "formula": ""
          },
          "types": [
-          "bludgeoning"
+          "piercing"
          ],
          "modifiers": [],
          "scaling": {
@@ -1128,7 +1128,7 @@
       "behaviors": []
      }
     },
-    "identifier": "esmagar",
+    "identifier": "espinhos",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -1151,17 +1151,17 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!6ippeejmz9BIxX4x.nlvJr7ohcDP1AXye",
+   "_key": "!actors.items!6ippeejmz9BIxX4x.H3GmgR5lhpEjlhKF",
    "folder": null
   },
   {
-   "_id": "fLrjNkPFblntE7b9",
-   "name": "Ataque Giratório",
+   "_id": "KPwaSggXf8DXVfHv",
+   "name": "Invocação de Osso",
    "type": "feat",
-   "img": "icons/svg/book.svg",
+   "img": "icons/magic/death/undead-ghost-scream-teal.webp",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 18. Falha: 49 (11d8) concussão; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>Chama 1d4 aliados menores (Mestre escolhe criaturas da mesma área com ND até um quarto do seu). Eles chegam no fim do turno e agem logo depois dele na iniciativa. (Recarga 6)</p>",
      "chat": ""
     },
     "source": {
@@ -1177,7 +1177,7 @@
      "recovery": [
       {
        "period": "recharge",
-       "formula": "5",
+       "formula": "6",
        "type": "recoverAll"
       }
      ],
@@ -1194,11 +1194,13 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "ataque-giratorio",
+    "identifier": "invocacao-de-osso",
     "activities": {
-     "ozyBjIkZquvwWwqq": {
-      "type": "save",
+     "AfamoInvivE0oSkL": {
+      "type": "damage",
       "name": "",
+      "_id": "AfamoInvivE0oSkL",
+      "sort": 100000,
       "activation": {
        "type": "action",
        "value": null,
@@ -1241,17 +1243,17 @@
        "template": {
         "contiguous": false,
         "units": "ft",
-        "type": "radius",
+        "type": "",
         "stationary": false,
-        "size": "10",
-        "count": "1",
+        "size": "",
+        "count": "",
         "width": "",
         "height": ""
        },
        "affects": {
         "choice": false,
         "count": "",
-        "type": "",
+        "type": "self",
         "special": ""
        },
        "override": false,
@@ -1262,21 +1264,31 @@
        "recovery": [],
        "max": ""
       },
-      "sort": 100000,
-      "img": null,
-      "save": {
-       "ability": [
-        "dex"
-       ],
-       "dc": {
-        "calculation": "",
-        "formula": "18"
+      "damage": {
+       "critical": {
+        "allow": false,
+        "bonus": ""
        },
-       "bonus": "",
-       "visible": true
+       "parts": [
+        {
+         "number": 1,
+         "denomination": 4,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
       },
-      "behaviors": [],
-      "flags": {},
+      "img": null,
       "visibility": {
        "identifier": "",
        "level": {
@@ -1287,30 +1299,8 @@
        "requireIdentification": false,
        "requireMagic": false
       },
-      "damage": {
-       "onSave": "half",
-       "parts": [
-        {
-         "number": 11,
-         "denomination": 8,
-         "bonus": "",
-         "custom": {
-          "enabled": false,
-          "formula": ""
-         },
-         "types": [
-          "bludgeoning"
-         ],
-         "modifiers": [],
-         "scaling": {
-          "number": 1,
-          "mode": "",
-          "formula": ""
-         }
-        }
-       ]
-      },
-      "_id": "ozyBjIkZquvwWwqq"
+      "behaviors": [],
+      "flags": {}
      }
     },
     "advancement": {},
@@ -1333,7 +1323,7 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!6ippeejmz9BIxX4x.fLrjNkPFblntE7b9",
+   "_key": "!actors.items!6ippeejmz9BIxX4x.KPwaSggXf8DXVfHv",
    "folder": null
   },
   {
@@ -1343,7 +1333,7 @@
    "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>Um ataque com Esmagar.</p>",
+     "value": "<p>Faz um ataque com Espinhos.</p>",
      "chat": ""
     },
     "source": {
@@ -1491,7 +1481,7 @@
    "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>Move metade do deslocamento sem provocar ataques.</p>",
+     "value": "<p>Move até metade do deslocamento sem provocar ataques de oportunidade.</p>",
      "chat": ""
     },
     "source": {
@@ -1634,7 +1624,7 @@
   }
  ],
  "effects": [],
- "folder": "FZNBIBa6SqmiJT5P",
+ "folder": "rsvvPZhZLOtH7977",
  "sort": 0,
  "ownership": {
   "default": 0

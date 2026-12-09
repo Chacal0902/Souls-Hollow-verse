@@ -540,7 +540,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Chefe de Dark Souls II em Iron Passage.</em></p></blockquote><p>(Blue) Smelter Demon guarda em Iron Passage e só cai depois de uma luta longa. Pontos fracos conhecidos: concussão, elétrico, necrótico, veneno.</p><h3>Fases</h3><p><strong>Segunda fase — Fúria.</strong> Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.</p><p><strong>Recompensa:</strong> Smelter Demon Soul Souls: 75,000 (Standard Game) 112,500 (NG+)</p><p class=\"shv-fonte\"><small>Original: (Blue) Smelter Demon · Jogo: DS2</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Chefe de Dark Souls II em Iron Passage.</em></p></blockquote><p>(Blue) Smelter Demon é um chefe de Dark Souls II, encontrado em Iron Passage. Em combate, pressiona sem pausa, sem dar tempo para curas, guarda um ataque de área para quando o grupo se junta e usa dano fogo e força em boa parte dos golpes. Abaixo de 50% dos PV, muda de postura e entra numa segunda fase mais agressiva. É vulnerável a concussão, elétrico, necrótico, veneno e resiste a força. Recompensa: Smelter Demon Soul Souls: 75,000 (Standard Game) 112,500. Gancho: o grupo encontra marcas de quem tentou vencer (Blue) Smelter Demon antes e falhou.</p><h3>Fases</h3><p><strong>Segunda fase — Fúria.</strong> Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.</p><p><strong>Recompensa:</strong> Smelter Demon Soul Souls: 75,000 (Standard Game) 112,500 (NG+)</p><p class=\"shv-fonte\"><small>Original: (Blue) Smelter Demon · Jogo: DS2</small></p>",
     "public": ""
    },
    "alignment": "Neutro e Mau",
@@ -789,7 +789,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Três ataques com Esmagar.</p>",
+     "value": "<p>Três ataques, usando Golpe Selvagem ou Projétil Mágico em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -924,13 +924,13 @@
    "folder": null
   },
   {
-   "_id": "swX86325xVKX4r6N",
-   "name": "Esmagar",
+   "_id": "B3xnvJR2tGuO76hv",
+   "name": "Golpe Selvagem",
    "type": "weapon",
-   "img": "icons/magic/death/skull-energy-light-purple.webp",
+   "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>+14, 15 pés. Acerto: 27 (3d12+8) concussão + 10 (3d6) necrótico.</p>",
+     "value": "<p>+14, 15 pés. Acerto: 34 (4d12+8) concussão.</p>",
      "chat": ""
     },
     "source": {
@@ -1018,10 +1018,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "ydVAOqXvaL4KughC": {
+     "skIv8A3SwRO4ahZJ": {
       "type": "attack",
       "name": "",
-      "_id": "ydVAOqXvaL4KughC",
+      "_id": "skIv8A3SwRO4ahZJ",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -1098,7 +1098,7 @@
        "includeBase": false,
        "parts": [
         {
-         "number": 3,
+         "number": 4,
          "denomination": 12,
          "bonus": "8",
          "custom": {
@@ -1107,24 +1107,6 @@
          },
          "types": [
           "bludgeoning"
-         ],
-         "modifiers": [],
-         "scaling": {
-          "number": 1,
-          "mode": "",
-          "formula": ""
-         }
-        },
-        {
-         "number": 3,
-         "denomination": 6,
-         "bonus": "",
-         "custom": {
-          "enabled": false,
-          "formula": ""
-         },
-         "types": [
-          "necrotic"
          ],
          "modifiers": [],
          "scaling": {
@@ -1153,7 +1135,7 @@
       "behaviors": []
      }
     },
-    "identifier": "esmagar",
+    "identifier": "golpe-selvagem",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -1176,17 +1158,193 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!pybGUINT0M8M3ccy.swX86325xVKX4r6N",
+   "_key": "!actors.items!pybGUINT0M8M3ccy.B3xnvJR2tGuO76hv",
    "folder": null
   },
   {
-   "_id": "KbQSbe6XSwLWfvWd",
-   "name": "Onda Sombria",
+   "_id": "neO2PflAEXyI3Kdp",
+   "name": "Projétil Mágico",
    "type": "feat",
-   "img": "icons/magic/death/skull-energy-light-purple.webp",
+   "img": "icons/magic/light/projectile-bolts-salvo-white.webp",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 15 pés faz teste de Destreza CD 19. Falha: 54 (12d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>Ataque mágico à distância: +14, alcance 120 pés. Acerto: 33 (6d10) força.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [],
+    "requirements": "",
+    "identifier": "projetil-magico",
+    "activities": {
+     "iCnp6dA0rFOZvVqc": {
+      "type": "attack",
+      "name": "",
+      "_id": "iCnp6dA0rFOZvVqc",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "ft",
+       "special": "",
+       "value": "120"
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "14",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "ranged",
+        "classification": "spell"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 6,
+         "denomination": 10,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "force"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 400000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!pybGUINT0M8M3ccy.neO2PflAEXyI3Kdp",
+   "folder": null
+  },
+  {
+   "_id": "Xg4YTNyJgCE7i9DA",
+   "name": "Nuvem Tóxica",
+   "type": "feat",
+   "img": "icons/magic/fire/explosion-fireball-large-red-orange.webp",
+   "system": {
+    "description": {
+     "value": "<p>Cada criatura a até 15 pés faz teste de Constituição CD 19. Falha: 66 (19d6) fogo e fica envenenada até o fim do próximo turno; sucesso: metade. (Recarga 5-6)</p>",
      "chat": ""
     },
     "source": {
@@ -1219,9 +1377,9 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "onda-sombria",
+    "identifier": "nuvem-toxica",
     "activities": {
-     "5cS7JLwkWI8kQcdu": {
+     "yIVCrRm0f1DemmVu": {
       "type": "save",
       "name": "",
       "activation": {
@@ -1255,7 +1413,12 @@
        "value": "",
        "special": ""
       },
-      "effects": [],
+      "effects": [
+       {
+        "_id": "mWPLpAoHgLea8b2b",
+        "onSave": false
+       }
+      ],
       "range": {
        "override": false,
        "units": "self",
@@ -1291,7 +1454,7 @@
       "img": null,
       "save": {
        "ability": [
-        "dex"
+        "con"
        ],
        "dc": {
         "calculation": "",
@@ -1316,15 +1479,15 @@
        "onSave": "half",
        "parts": [
         {
-         "number": 12,
-         "denomination": 8,
+         "number": 19,
+         "denomination": 6,
          "bonus": "",
          "custom": {
           "enabled": false,
           "formula": ""
          },
          "types": [
-          "necrotic"
+          "fire"
          ],
          "modifiers": [],
          "scaling": {
@@ -1335,14 +1498,67 @@
         }
        ]
       },
-      "_id": "5cS7JLwkWI8kQcdu"
+      "_id": "yIVCrRm0f1DemmVu"
      }
     },
     "advancement": {},
     "enchant": {}
    },
-   "effects": [],
-   "sort": 400000,
+   "effects": [
+    {
+     "_id": "mWPLpAoHgLea8b2b",
+     "name": "Envenenado",
+     "img": "systems/dnd5e/icons/svg/statuses/poisoned.svg",
+     "type": "base",
+     "system": {
+      "changes": [],
+      "rider": {
+       "statuses": []
+      },
+      "origin": {
+       "actor": null,
+       "behavior": null,
+       "effect": null,
+       "item": null,
+       "message": null
+      },
+      "conditions": "{}",
+      "magical": false
+     },
+     "disabled": false,
+     "transfer": false,
+     "duration": {
+      "value": null,
+      "units": "seconds",
+      "expiry": null,
+      "expired": false
+     },
+     "description": "",
+     "origin": null,
+     "tint": "#ffffff",
+     "statuses": [
+      "poisoned"
+     ],
+     "sort": 0,
+     "flags": {},
+     "start": null,
+     "showIcon": 1,
+     "folder": null,
+     "_stats": {
+      "duplicateSource": null,
+      "coreVersion": "14.369",
+      "systemId": "dnd5e",
+      "systemVersion": "6.1.2",
+      "createdTime": 1796083200000,
+      "modifiedTime": 1796083200000,
+      "lastModifiedBy": "shvbuilder000000",
+      "exportSource": null,
+      "compendiumSource": null
+     },
+     "_key": "!actors.items.effects!pybGUINT0M8M3ccy.Xg4YTNyJgCE7i9DA.mWPLpAoHgLea8b2b"
+    }
+   ],
+   "sort": 500000,
    "ownership": {
     "default": 0
    },
@@ -1358,7 +1574,7 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!pybGUINT0M8M3ccy.KbQSbe6XSwLWfvWd",
+   "_key": "!actors.items!pybGUINT0M8M3ccy.Xg4YTNyJgCE7i9DA",
    "folder": null
   },
   {
@@ -1368,7 +1584,7 @@
    "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>Um ataque com Esmagar.</p>",
+     "value": "<p>Faz um ataque com Golpe Selvagem.</p>",
      "chat": ""
     },
     "source": {
@@ -1490,7 +1706,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 500000,
+   "sort": 600000,
    "ownership": {
     "default": 0
    },
@@ -1516,7 +1732,7 @@
    "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>Move metade do deslocamento sem provocar ataques.</p>",
+     "value": "<p>Move até metade do deslocamento sem provocar ataques de oportunidade.</p>",
      "chat": ""
     },
     "source": {
@@ -1638,7 +1854,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 600000,
+   "sort": 700000,
    "ownership": {
     "default": 0
    },
@@ -1656,10 +1872,244 @@
    },
    "_key": "!actors.items!pybGUINT0M8M3ccy.zcEz1rl6o5pa6B6l",
    "folder": null
+  },
+  {
+   "_id": "a3Yff2ooOWPUBPQx",
+   "name": "Nuvem Tóxica Menor",
+   "type": "feat",
+   "img": "icons/magic/fire/explosion-fireball-large-red-orange.webp",
+   "system": {
+    "description": {
+     "value": "<p>Cada criatura a até 15 pés faz teste de Constituição CD 19. Falha: 31 (9d6) fogo e fica envenenada até o fim do próximo turno; sucesso: metade.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [],
+    "requirements": "",
+    "identifier": "nuvem-toxica-menor",
+    "activities": {
+     "mSd51EM7mgPO67Ry": {
+      "type": "save",
+      "name": "",
+      "activation": {
+       "type": "legendary",
+       "value": 2,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": [
+        {
+         "type": "attribute",
+         "value": "2",
+         "target": "resources.legact.value",
+         "scaling": {}
+        }
+       ]
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [
+       {
+        "_id": "YwAqJXcacfPFhrW7",
+        "onSave": false
+       }
+      ],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "radius",
+        "stationary": false,
+        "size": "15",
+        "count": "1",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "sort": 100000,
+      "img": null,
+      "save": {
+       "ability": [
+        "con"
+       ],
+       "dc": {
+        "calculation": "",
+        "formula": "19"
+       },
+       "bonus": "",
+       "visible": true
+      },
+      "behaviors": [],
+      "flags": {},
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "damage": {
+       "onSave": "half",
+       "parts": [
+        {
+         "number": 9,
+         "denomination": 6,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "fire"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "_id": "mSd51EM7mgPO67Ry"
+     }
+    },
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [
+    {
+     "_id": "YwAqJXcacfPFhrW7",
+     "name": "Envenenado",
+     "img": "systems/dnd5e/icons/svg/statuses/poisoned.svg",
+     "type": "base",
+     "system": {
+      "changes": [],
+      "rider": {
+       "statuses": []
+      },
+      "origin": {
+       "actor": null,
+       "behavior": null,
+       "effect": null,
+       "item": null,
+       "message": null
+      },
+      "conditions": "{}",
+      "magical": false
+     },
+     "disabled": false,
+     "transfer": false,
+     "duration": {
+      "value": null,
+      "units": "seconds",
+      "expiry": null,
+      "expired": false
+     },
+     "description": "",
+     "origin": null,
+     "tint": "#ffffff",
+     "statuses": [
+      "poisoned"
+     ],
+     "sort": 0,
+     "flags": {},
+     "start": null,
+     "showIcon": 1,
+     "folder": null,
+     "_stats": {
+      "duplicateSource": null,
+      "coreVersion": "14.369",
+      "systemId": "dnd5e",
+      "systemVersion": "6.1.2",
+      "createdTime": 1796083200000,
+      "modifiedTime": 1796083200000,
+      "lastModifiedBy": "shvbuilder000000",
+      "exportSource": null,
+      "compendiumSource": null
+     },
+     "_key": "!actors.items.effects!pybGUINT0M8M3ccy.a3Yff2ooOWPUBPQx.YwAqJXcacfPFhrW7"
+    }
+   ],
+   "sort": 800000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!pybGUINT0M8M3ccy.a3Yff2ooOWPUBPQx",
+   "folder": null
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "KAZo2qKUa9RZJA02",
  "sort": 0,
  "ownership": {
   "default": 0
@@ -1780,13 +2230,13 @@
       "update": {},
       "criar": [
        {
-        "_id": "q6BZVAkM6tBMBYvL",
-        "name": "Onda Sombria da Segunda Fase",
+        "_id": "pCjH8IYqYnmNPrVW",
+        "name": "Erupção da Segunda Fase",
         "type": "feat",
-        "img": "icons/magic/death/skull-energy-light-purple.webp",
+        "img": "icons/magic/fire/explosion-fireball-large-red-orange.webp",
         "system": {
          "description": {
-          "value": "<p>Cada criatura a até 15 pés faz teste de Destreza CD 19. Falha: 49 (11d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
+          "value": "<p>Cada criatura a até 15 pés faz teste de Destreza CD 19. Falha: 49 (11d8) fogo; sucesso: metade. (Recarga 5-6)</p>",
           "chat": ""
          },
          "source": {
@@ -1819,9 +2269,9 @@
          },
          "properties": [],
          "requirements": "",
-         "identifier": "onda-sombria-da-segunda-fase",
+         "identifier": "erupcao-da-segunda-fase",
          "activities": {
-          "rfnBuSLVzkuC4rCr": {
+          "53zeCpcthWxLdnmn": {
            "type": "save",
            "name": "",
            "activation": {
@@ -1924,7 +2374,7 @@
                "formula": ""
               },
               "types": [
-               "necrotic"
+               "fire"
               ],
               "modifiers": [],
               "scaling": {
@@ -1935,7 +2385,7 @@
              }
             ]
            },
-           "_id": "rfnBuSLVzkuC4rCr"
+           "_id": "53zeCpcthWxLdnmn"
           }
          },
          "advancement": {},

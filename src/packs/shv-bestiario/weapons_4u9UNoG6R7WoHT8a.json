@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls II em Collapsing floor area.</em></p></blockquote><p>Weapons costuma aparecer em Collapsing floor area.</p><p class=\"shv-fonte\"><small>Original: Weapons · Jogo: DS2</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls II em Collapsing floor area.</em></p></blockquote><p>Weapons é uma monstruosidade de Dark Souls II, encontrada em Collapsing floor area. Em combate, pressiona sem pausa, sem dar tempo para curas e usa dano força em boa parte dos golpes. Gancho: um sobrevivente jura ter visto Weapons carregando algo que não lhe pertence.</p><p class=\"shv-fonte\"><small>Original: Weapons · Jogo: DS2</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -624,13 +624,13 @@
  },
  "items": [
   {
-   "_id": "EMHMje5l2MB5H63z",
-   "name": "Pancada",
+   "_id": "uFDJj2wKdSL294zP",
+   "name": "Investida",
    "type": "weapon",
-   "img": "icons/skills/melee/unarmed-punch-fist-white.webp",
+   "img": "icons/magic/movement/trail-streak-zigzag-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>+6, 5 pés. Acerto: 8 (1d8+4) concussão + 3 (1d6) necrótico.</p>",
+     "value": "<p>+6, 5 pés. Acerto: 8 (1d8+4) concussão.</p>",
      "chat": ""
     },
     "source": {
@@ -718,10 +718,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "rVpkZTuzeHIcCTVr": {
+     "rKCmj5d4LOZTGzaM": {
       "type": "attack",
       "name": "",
-      "_id": "rVpkZTuzeHIcCTVr",
+      "_id": "rKCmj5d4LOZTGzaM",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -814,17 +814,178 @@
           "mode": "",
           "formula": ""
          }
-        },
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "identifier": "investida",
+    "mastery": "",
+    "ammunition": {
+     "type": ""
+    }
+   },
+   "effects": [],
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!4u9UNoG6R7WoHT8a.uFDJj2wKdSL294zP",
+   "folder": null
+  },
+  {
+   "_id": "o5KYqCa1IL0F85W4",
+   "name": "Projétil Mágico",
+   "type": "feat",
+   "img": "icons/magic/light/projectile-bolts-salvo-white.webp",
+   "system": {
+    "description": {
+     "value": "<p>Ataque mágico à distância: +6, alcance 120 pés. Acerto: 5 (1d10) força.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [],
+    "requirements": "",
+    "identifier": "projetil-magico",
+    "activities": {
+     "iQY6L5zTqWkksPDV": {
+      "type": "attack",
+      "name": "",
+      "_id": "iQY6L5zTqWkksPDV",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "ft",
+       "special": "",
+       "value": "120"
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "6",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "ranged",
+        "classification": "spell"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
         {
          "number": 1,
-         "denomination": 6,
+         "denomination": 10,
          "bonus": "",
          "custom": {
           "enabled": false,
           "formula": ""
          },
          "types": [
-          "necrotic"
+          "force"
          ],
          "modifiers": [],
          "scaling": {
@@ -853,14 +1014,11 @@
       "behaviors": []
      }
     },
-    "identifier": "pancada",
-    "mastery": "",
-    "ammunition": {
-     "type": ""
-    }
+    "advancement": {},
+    "enchant": {}
    },
    "effects": [],
-   "sort": 100000,
+   "sort": 200000,
    "ownership": {
     "default": 0
    },
@@ -876,12 +1034,12 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!4u9UNoG6R7WoHT8a.EMHMje5l2MB5H63z",
+   "_key": "!actors.items!4u9UNoG6R7WoHT8a.o5KYqCa1IL0F85W4",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "brmkGHIs6xSgGJNT",
  "sort": 0,
  "ownership": {
   "default": 0

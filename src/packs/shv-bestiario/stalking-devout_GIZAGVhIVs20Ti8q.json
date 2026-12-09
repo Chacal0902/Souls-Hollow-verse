@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Hollow Knight em Beast’s Den.</em></p></blockquote><p>Stalking Devout é uma criatura comum em Beast’s Den.</p><p class=\"shv-fonte\"><small>Original: Stalking Devout · Jogo: HK</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Hollow Knight em Beast’s Den.</em></p></blockquote><p>Stalking Devout é uma fera de Hollow Knight, encontrada em Beast’s Den. Em combate, ataca de perto, em sequências curtas e rápidas e esquiva com passos rápidos. Gancho: rastros recentes indicam que Stalking Devout está se aproximando de um lugar seguro.</p><p class=\"shv-fonte\"><small>Original: Stalking Devout · Jogo: HK</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -630,7 +630,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Três ataques com Corte.</p>",
+     "value": "<p>Três ataques com Rajada de Garra.</p>",
      "chat": ""
     },
     "source": {
@@ -765,13 +765,13 @@
    "folder": null
   },
   {
-   "_id": "3JDnOym5GpFjYQj4",
-   "name": "Corte",
+   "_id": "ou1X70e7JjYXSJaW",
+   "name": "Rajada de Garra",
    "type": "weapon",
-   "img": "icons/skills/melee/weapons-crossed-swords-white-blue.webp",
+   "img": "icons/commodities/claws/claw-bear-brown-grey.webp",
    "system": {
     "description": {
-     "value": "<p>+9, 15 pés. Acerto: 24 (3d12+5) cortante.</p>",
+     "value": "<p>+9, 15 pés. Acerto: 31 (4d12+5) cortante.</p>",
      "chat": ""
     },
     "source": {
@@ -859,10 +859,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "6hLkQzS0EPV3eKKy": {
+     "baqnetxWAc1sI4f6": {
       "type": "attack",
       "name": "",
-      "_id": "6hLkQzS0EPV3eKKy",
+      "_id": "baqnetxWAc1sI4f6",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -939,7 +939,7 @@
        "includeBase": false,
        "parts": [
         {
-         "number": 3,
+         "number": 4,
          "denomination": 12,
          "bonus": "5",
          "custom": {
@@ -976,7 +976,7 @@
       "behaviors": []
      }
     },
-    "identifier": "corte",
+    "identifier": "rajada-de-garra",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -999,17 +999,17 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!GIZAGVhIVs20Ti8q.3JDnOym5GpFjYQj4",
+   "_key": "!actors.items!GIZAGVhIVs20Ti8q.ou1X70e7JjYXSJaW",
    "folder": null
   },
   {
-   "_id": "NRgpn37VTabPr3qz",
-   "name": "Fúria",
+   "_id": "hkMxnKNhXvxt9n1b",
+   "name": "Passo Rápido",
    "type": "feat",
    "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 15 pés faz teste de Destreza CD 17. Falha: 36 (8d8) cortante; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>Move até 15 pés sem provocar ataques de oportunidade.</p>",
      "chat": ""
     },
     "source": {
@@ -1021,15 +1021,9 @@
      "revision": 1
     },
     "uses": {
-     "max": "1",
-     "recovery": [
-      {
-       "period": "recharge",
-       "formula": "5",
-       "type": "recoverAll"
-      }
-     ],
-     "spent": 0
+     "spent": 0,
+     "recovery": [],
+     "max": ""
     },
     "type": {
      "value": "monster",
@@ -1042,13 +1036,14 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "furia",
+    "identifier": "passo-rapido",
     "activities": {
-     "ur6fuTPCvlqKf1K6": {
-      "type": "save",
+     "bguVVWnwf5Z5dh6A": {
+      "type": "utility",
       "name": "",
+      "_id": "bguVVWnwf5Z5dh6A",
       "activation": {
-       "type": "action",
+       "type": "bonus",
        "value": null,
        "override": false,
        "condition": ""
@@ -1059,14 +1054,7 @@
         "max": ""
        },
        "spellSlot": true,
-       "targets": [
-        {
-         "type": "itemUses",
-         "value": "1",
-         "target": "",
-         "scaling": {}
-        }
-       ]
+       "targets": []
       },
       "description": {
        "chatFlavor": ""
@@ -1089,17 +1077,17 @@
        "template": {
         "contiguous": false,
         "units": "ft",
-        "type": "radius",
+        "type": "",
         "stationary": false,
-        "size": "15",
-        "count": "1",
+        "size": "",
+        "count": "",
         "width": "",
         "height": ""
        },
        "affects": {
         "choice": false,
         "count": "",
-        "type": "",
+        "type": "self",
         "special": ""
        },
        "override": false,
@@ -1111,20 +1099,13 @@
        "max": ""
       },
       "sort": 100000,
-      "img": null,
-      "save": {
-       "ability": [
-        "dex"
-       ],
-       "dc": {
-        "calculation": "",
-        "formula": "17"
-       },
-       "bonus": "",
-       "visible": true
+      "roll": {
+       "prompt": false,
+       "visible": false,
+       "name": "",
+       "formula": ""
       },
-      "behaviors": [],
-      "flags": {},
+      "img": null,
       "visibility": {
        "identifier": "",
        "level": {
@@ -1135,30 +1116,8 @@
        "requireIdentification": false,
        "requireMagic": false
       },
-      "damage": {
-       "onSave": "half",
-       "parts": [
-        {
-         "number": 8,
-         "denomination": 8,
-         "bonus": "",
-         "custom": {
-          "enabled": false,
-          "formula": ""
-         },
-         "types": [
-          "slashing"
-         ],
-         "modifiers": [],
-         "scaling": {
-          "number": 1,
-          "mode": "",
-          "formula": ""
-         }
-        }
-       ]
-      },
-      "_id": "ur6fuTPCvlqKf1K6"
+      "behaviors": [],
+      "flags": {}
      }
     },
     "advancement": {},
@@ -1181,12 +1140,12 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!GIZAGVhIVs20Ti8q.NRgpn37VTabPr3qz",
+   "_key": "!actors.items!GIZAGVhIVs20Ti8q.hkMxnKNhXvxt9n1b",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "FZNBIBa6SqmiJT5P",
+ "folder": "WN2ngWvQDBlXayj8",
  "sort": 0,
  "ownership": {
   "default": 0

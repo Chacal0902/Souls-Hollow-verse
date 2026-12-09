@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Personagem de Dark Souls III encontrado em The Ringed City.</em></p></blockquote><p>Judicator Argo é uma das figuras que o jogador encontra em The Ringed City. Pode ser aliado, mercador ou inimigo, conforme as escolhas do grupo. A ficha serve para quando a conversa acaba em luta.</p><p><strong>Recompensa:</strong> Souls: NG (6000), NG+ (??), NG++ (??), NG+3 (??), NG+6 (??), NG+9 (??) (Remove irrelevant fields)</p><p class=\"shv-fonte\"><small>Original: Judicator Argo · Jogo: DS3</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Personagem de Dark Souls III em The Ringed City.</em></p></blockquote><p>Judicator Argo é um personagem de Dark Souls III, encontrado em The Ringed City. Em combate, ataca de perto, em sequências curtas e rápidas, guarda um ataque de área para quando o grupo se junta, usa dano frio e força em boa parte dos golpes e acumula sangramento nas vítimas. O ponto fraco é concussão, necrótico. Está ligado a um pacto e recebe quem quiser jurar lealdade. Recompensa: Souls: NG (6000), NG+ (??), NG++ (??), NG+3 (??), NG+6 (??), NG+9 (??) (Remove irrelevant fields). Gancho: Judicator Argo pede ajuda com um problema que pode virar armadilha.</p><p><strong>Recompensa:</strong> Souls: NG (6000), NG+ (??), NG++ (??), NG+3 (??), NG+6 (??), NG+9 (??) (Remove irrelevant fields)</p><p class=\"shv-fonte\"><small>Original: Judicator Argo · Jogo: DS3</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -638,7 +638,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Investida.</p>",
+     "value": "<p>Dois ataques, usando Lança ou Projétil Mágico em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -773,13 +773,13 @@
    "folder": null
   },
   {
-   "_id": "FXQfg70OZus2xHxe",
-   "name": "Investida",
+   "_id": "k4gV7HDqrolBWfoB",
+   "name": "Lança",
    "type": "weapon",
-   "img": "icons/magic/movement/trail-streak-zigzag-yellow.webp",
+   "img": "icons/skills/melee/spear-tips-quintuple-orange.webp",
    "system": {
     "description": {
-     "value": "<p>+7, 5 pés. Acerto: 22 (4d8+4) concussão + 7 (2d6) necrótico.</p>",
+     "value": "<p>+7, 5 pés. Acerto: 26 (5d8+4) perfurante.</p>",
      "chat": ""
     },
     "source": {
@@ -867,10 +867,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "ocr5Hevm6WzBqSok": {
+     "3ZokLAbSOa6eVAnl": {
       "type": "attack",
       "name": "",
-      "_id": "ocr5Hevm6WzBqSok",
+      "_id": "3ZokLAbSOa6eVAnl",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -947,7 +947,7 @@
        "includeBase": false,
        "parts": [
         {
-         "number": 4,
+         "number": 5,
          "denomination": 8,
          "bonus": "4",
          "custom": {
@@ -955,25 +955,7 @@
           "formula": ""
          },
          "types": [
-          "bludgeoning"
-         ],
-         "modifiers": [],
-         "scaling": {
-          "number": 1,
-          "mode": "",
-          "formula": ""
-         }
-        },
-        {
-         "number": 2,
-         "denomination": 6,
-         "bonus": "",
-         "custom": {
-          "enabled": false,
-          "formula": ""
-         },
-         "types": [
-          "necrotic"
+          "piercing"
          ],
          "modifiers": [],
          "scaling": {
@@ -1002,7 +984,7 @@
       "behaviors": []
      }
     },
-    "identifier": "investida",
+    "identifier": "lanca",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -1025,17 +1007,193 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!4qadym91Z5kKTZ75.FXQfg70OZus2xHxe",
+   "_key": "!actors.items!4qadym91Z5kKTZ75.k4gV7HDqrolBWfoB",
    "folder": null
   },
   {
-   "_id": "LvCrxxtmzOd4skUw",
-   "name": "Onda Sombria",
+   "_id": "Rlp5drVvfKDPgWmI",
+   "name": "Projétil Mágico",
    "type": "feat",
-   "img": "icons/magic/death/skull-energy-light-purple.webp",
+   "img": "icons/magic/light/projectile-bolts-salvo-white.webp",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 16. Falha: 27 (6d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>Ataque mágico à distância: +7, alcance 120 pés. Acerto: 22 (4d10) força.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [],
+    "requirements": "",
+    "identifier": "projetil-magico",
+    "activities": {
+     "kf1cNUsYjwBrgfVJ": {
+      "type": "attack",
+      "name": "",
+      "_id": "kf1cNUsYjwBrgfVJ",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "ft",
+       "special": "",
+       "value": "120"
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "7",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "ranged",
+        "classification": "spell"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 4,
+         "denomination": 10,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "force"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!4qadym91Z5kKTZ75.Rlp5drVvfKDPgWmI",
+   "folder": null
+  },
+  {
+   "_id": "gPe6X3FKWU8F9IQ2",
+   "name": "Nuvem Tóxica",
+   "type": "feat",
+   "img": "icons/magic/water/projectiles-ice-faceted-shard-salvo-gray.webp",
+   "system": {
+    "description": {
+     "value": "<p>Cada criatura a até 15 pés faz teste de Constituição CD 16. Falha: 31 (7d8) frio e fica envenenada até o fim do próximo turno; sucesso: metade. Acúmulo de Sangramento (1). (Recarga 5-6)</p>",
      "chat": ""
     },
     "source": {
@@ -1068,9 +1226,9 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "onda-sombria",
+    "identifier": "nuvem-toxica",
     "activities": {
-     "F2ePwaRL2MO9vs5e": {
+     "cyRLMzw3yf8CTr5G": {
       "type": "save",
       "name": "",
       "activation": {
@@ -1104,7 +1262,12 @@
        "value": "",
        "special": ""
       },
-      "effects": [],
+      "effects": [
+       {
+        "_id": "0TYK2DbAeHtxDWKs",
+        "onSave": false
+       }
+      ],
       "range": {
        "override": false,
        "units": "self",
@@ -1117,7 +1280,7 @@
         "units": "ft",
         "type": "radius",
         "stationary": false,
-        "size": "10",
+        "size": "15",
         "count": "1",
         "width": "",
         "height": ""
@@ -1140,7 +1303,7 @@
       "img": null,
       "save": {
        "ability": [
-        "dex"
+        "con"
        ],
        "dc": {
         "calculation": "",
@@ -1150,7 +1313,14 @@
        "visible": true
       },
       "behaviors": [],
-      "flags": {},
+      "flags": {
+       "souls-hollow-verse": {
+        "acumulo": {
+         "tipo": "sangramento",
+         "valor": 1
+        }
+       }
+      },
       "visibility": {
        "identifier": "",
        "level": {
@@ -1165,7 +1335,7 @@
        "onSave": "half",
        "parts": [
         {
-         "number": 6,
+         "number": 7,
          "denomination": 8,
          "bonus": "",
          "custom": {
@@ -1173,7 +1343,7 @@
           "formula": ""
          },
          "types": [
-          "necrotic"
+          "cold"
          ],
          "modifiers": [],
          "scaling": {
@@ -1184,14 +1354,67 @@
         }
        ]
       },
-      "_id": "F2ePwaRL2MO9vs5e"
+      "_id": "cyRLMzw3yf8CTr5G"
      }
     },
     "advancement": {},
     "enchant": {}
    },
-   "effects": [],
-   "sort": 300000,
+   "effects": [
+    {
+     "_id": "0TYK2DbAeHtxDWKs",
+     "name": "Envenenado",
+     "img": "systems/dnd5e/icons/svg/statuses/poisoned.svg",
+     "type": "base",
+     "system": {
+      "changes": [],
+      "rider": {
+       "statuses": []
+      },
+      "origin": {
+       "actor": null,
+       "behavior": null,
+       "effect": null,
+       "item": null,
+       "message": null
+      },
+      "conditions": "{}",
+      "magical": false
+     },
+     "disabled": false,
+     "transfer": false,
+     "duration": {
+      "value": null,
+      "units": "seconds",
+      "expiry": null,
+      "expired": false
+     },
+     "description": "",
+     "origin": null,
+     "tint": "#ffffff",
+     "statuses": [
+      "poisoned"
+     ],
+     "sort": 0,
+     "flags": {},
+     "start": null,
+     "showIcon": 1,
+     "folder": null,
+     "_stats": {
+      "duplicateSource": null,
+      "coreVersion": "14.369",
+      "systemId": "dnd5e",
+      "systemVersion": "6.1.2",
+      "createdTime": 1796083200000,
+      "modifiedTime": 1796083200000,
+      "lastModifiedBy": "shvbuilder000000",
+      "exportSource": null,
+      "compendiumSource": null
+     },
+     "_key": "!actors.items.effects!4qadym91Z5kKTZ75.gPe6X3FKWU8F9IQ2.0TYK2DbAeHtxDWKs"
+    }
+   ],
+   "sort": 400000,
    "ownership": {
     "default": 0
    },
@@ -1207,12 +1430,12 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!4qadym91Z5kKTZ75.LvCrxxtmzOd4skUw",
+   "_key": "!actors.items!4qadym91Z5kKTZ75.gPe6X3FKWU8F9IQ2",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "9xF0MQyXBnHo7gTt",
  "sort": 0,
  "ownership": {
   "default": 0

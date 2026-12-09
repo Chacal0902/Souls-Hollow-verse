@@ -540,7 +540,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Chefe de Silksong em Wormways.</em></p></blockquote><p>Plasmified Zango é um dos chefes de Silksong em Wormways.</p><h3>Fases</h3><p><strong>Segunda fase — Fúria.</strong> Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.</p><p class=\"shv-fonte\"><small>Original: Plasmified Zango · Jogo: HKS</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Chefe de Hollow Knight: Silksong em Wormways.</em></p></blockquote><p>Plasmified Zango é um chefe de Hollow Knight: Silksong, encontrado em Wormways. Em combate, luta de perto, com golpes largos e pesados e usa dano radiante em boa parte dos golpes. Abaixo de 50% dos PV, muda de postura e entra numa segunda fase mais agressiva. Gancho: rumores dizem que Plasmified Zango guarda uma lembrança que interessa a alguém poderoso.</p><h3>Fases</h3><p><strong>Segunda fase — Fúria.</strong> Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.</p><p class=\"shv-fonte\"><small>Original: Plasmified Zango · Jogo: HKS</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -782,7 +782,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Três ataques com Esmagar.</p>",
+     "value": "<p>Três ataques, usando Contato ou Golpe Leve em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -917,8 +917,8 @@
    "folder": null
   },
   {
-   "_id": "TenGmoGEkQsW6tyC",
-   "name": "Esmagar",
+   "_id": "VQzv757p3BM3jIs9",
+   "name": "Contato",
    "type": "weapon",
    "img": "icons/svg/book.svg",
    "system": {
@@ -1011,10 +1011,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "DNoGReQc1nXEtN0Z": {
+     "HP5kZ9GM0TK9Mpjs": {
       "type": "attack",
       "name": "",
-      "_id": "DNoGReQc1nXEtN0Z",
+      "_id": "HP5kZ9GM0TK9Mpjs",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -1128,7 +1128,7 @@
       "behaviors": []
      }
     },
-    "identifier": "esmagar",
+    "identifier": "contato",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -1151,17 +1151,17 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!0TqN1Fkjx94iJtMC.TenGmoGEkQsW6tyC",
+   "_key": "!actors.items!0TqN1Fkjx94iJtMC.VQzv757p3BM3jIs9",
    "folder": null
   },
   {
-   "_id": "vsCk6sZr5QIVTKOi",
-   "name": "Golpe Amplo",
-   "type": "feat",
-   "img": "icons/svg/book.svg",
+   "_id": "xoqxJs1NekLqLK9g",
+   "name": "Golpe Leve",
+   "type": "weapon",
+   "img": "icons/magic/light/explosion-star-glow-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 18. Falha: 49 (11d8) concussão; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>+13, 10 pés. Acerto: 24 (3d10+8) concussão + 7 (2d6) radiante.</p>",
      "chat": ""
     },
     "source": {
@@ -1172,33 +1172,88 @@
      "license": "",
      "revision": 1
     },
+    "identified": true,
+    "unidentified": {
+     "description": ""
+    },
+    "container": null,
+    "quantity": 1,
+    "weight": {
+     "value": 0,
+     "units": "lb"
+    },
+    "price": {
+     "value": 0,
+     "denomination": "gp"
+    },
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "equipped": true,
+    "cover": null,
+    "crewed": false,
+    "range": {
+     "value": null,
+     "long": null,
+     "units": "ft",
+     "reach": 10
+    },
     "uses": {
-     "max": "1",
-     "recovery": [
-      {
-       "period": "recharge",
-       "formula": "5",
-       "type": "recoverAll"
+     "max": "",
+     "spent": 0,
+     "recovery": []
+    },
+    "damage": {
+     "base": {
+      "number": null,
+      "denomination": 0,
+      "types": [],
+      "custom": {
+       "enabled": false
+      },
+      "scaling": {
+       "number": 1
+      },
+      "bonus": ""
+     },
+     "versatile": {
+      "number": null,
+      "denomination": null,
+      "bonus": "",
+      "types": [],
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "scaling": {
+       "mode": "",
+       "number": null,
+       "formula": ""
       }
-     ],
-     "spent": 0
+     }
+    },
+    "armor": {
+     "value": null
+    },
+    "hp": {
+     "value": null,
+     "max": null,
+     "dt": null,
+     "conditions": ""
     },
     "type": {
-     "value": "monster",
-     "subtype": ""
+     "value": "natural",
+     "baseItem": ""
     },
-    "prerequisites": {
-     "level": null,
-     "items": [],
-     "repeatable": false
-    },
+    "magicalBonus": null,
     "properties": [],
-    "requirements": "",
-    "identifier": "golpe-amplo",
+    "proficient": null,
     "activities": {
-     "afnfN1fO0mj8acga": {
-      "type": "save",
+     "Le6D2nOKXDyu2Mr1": {
+      "type": "attack",
       "name": "",
+      "_id": "Le6D2nOKXDyu2Mr1",
+      "sort": 100000,
       "activation": {
        "type": "action",
        "value": null,
@@ -1211,14 +1266,7 @@
         "max": ""
        },
        "spellSlot": true,
-       "targets": [
-        {
-         "type": "itemUses",
-         "value": "1",
-         "target": "",
-         "scaling": {}
-        }
-       ]
+       "targets": []
       },
       "description": {
        "chatFlavor": ""
@@ -1241,17 +1289,17 @@
        "template": {
         "contiguous": false,
         "units": "ft",
-        "type": "radius",
+        "type": "",
         "stationary": false,
-        "size": "10",
-        "count": "1",
+        "size": "",
+        "count": "",
         "width": "",
         "height": ""
        },
        "affects": {
         "choice": false,
         "count": "",
-        "type": "",
+        "type": "self",
         "special": ""
        },
        "override": false,
@@ -1262,38 +1310,28 @@
        "recovery": [],
        "max": ""
       },
-      "sort": 100000,
-      "img": null,
-      "save": {
-       "ability": [
-        "dex"
-       ],
-       "dc": {
-        "calculation": "",
-        "formula": "18"
+      "attack": {
+       "ability": "",
+       "bonus": "13",
+       "critical": {
+        "threshold": null
        },
-       "bonus": "",
-       "visible": true
-      },
-      "behaviors": [],
-      "flags": {},
-      "visibility": {
-       "identifier": "",
-       "level": {
-        "min": null,
-        "max": null
-       },
-       "requireAttunement": false,
-       "requireIdentification": false,
-       "requireMagic": false
+       "flat": true,
+       "type": {
+        "value": "",
+        "classification": ""
+       }
       },
       "damage": {
-       "onSave": "half",
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
        "parts": [
         {
-         "number": 11,
-         "denomination": 8,
-         "bonus": "",
+         "number": 3,
+         "denomination": 10,
+         "bonus": "8",
          "custom": {
           "enabled": false,
           "formula": ""
@@ -1307,14 +1345,50 @@
           "mode": "",
           "formula": ""
          }
+        },
+        {
+         "number": 2,
+         "denomination": 6,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "radiant"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
         }
        ]
       },
-      "_id": "afnfN1fO0mj8acga"
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
      }
     },
-    "advancement": {},
-    "enchant": {}
+    "identifier": "golpe-leve",
+    "mastery": "",
+    "ammunition": {
+     "type": ""
+    }
    },
    "effects": [],
    "sort": 400000,
@@ -1333,7 +1407,7 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!0TqN1Fkjx94iJtMC.vsCk6sZr5QIVTKOi",
+   "_key": "!actors.items!0TqN1Fkjx94iJtMC.xoqxJs1NekLqLK9g",
    "folder": null
   },
   {
@@ -1343,7 +1417,7 @@
    "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>Um ataque com Esmagar.</p>",
+     "value": "<p>Faz um ataque com Contato.</p>",
      "chat": ""
     },
     "source": {
@@ -1491,7 +1565,7 @@
    "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>Move metade do deslocamento sem provocar ataques.</p>",
+     "value": "<p>Move até metade do deslocamento sem provocar ataques de oportunidade.</p>",
      "chat": ""
     },
     "source": {
@@ -1634,7 +1708,7 @@
   }
  ],
  "effects": [],
- "folder": "FZNBIBa6SqmiJT5P",
+ "folder": "rsvvPZhZLOtH7977",
  "sort": 0,
  "ownership": {
   "default": 0
@@ -1755,13 +1829,13 @@
       "update": {},
       "criar": [
        {
-        "_id": "ZmZcIH4rEKOS8DJ4",
-        "name": "Golpe Devastador da Segunda Fase",
+        "_id": "mYJPsKJ1PhSyN09l",
+        "name": "Clarão da Segunda Fase",
         "type": "feat",
-        "img": "icons/svg/book.svg",
+        "img": "icons/magic/light/explosion-star-glow-yellow.webp",
         "system": {
          "description": {
-          "value": "<p>Cada criatura a até 15 pés faz teste de Destreza CD 18. Falha: 45 (10d8) concussão; sucesso: metade. (Recarga 5-6)</p>",
+          "value": "<p>Cada criatura a até 15 pés faz teste de Destreza CD 18. Falha: 45 (10d8) radiante; sucesso: metade. (Recarga 5-6)</p>",
           "chat": ""
          },
          "source": {
@@ -1794,9 +1868,9 @@
          },
          "properties": [],
          "requirements": "",
-         "identifier": "golpe-devastador-da-segunda-fase",
+         "identifier": "clarao-da-segunda-fase",
          "activities": {
-          "tFtcuA4rwkvE6oJH": {
+          "AY981cKKVC2qIvkK": {
            "type": "save",
            "name": "",
            "activation": {
@@ -1899,7 +1973,7 @@
                "formula": ""
               },
               "types": [
-               "bludgeoning"
+               "radiant"
               ],
               "modifiers": [],
               "scaling": {
@@ -1910,7 +1984,7 @@
              }
             ]
            },
-           "_id": "tFtcuA4rwkvE6oJH"
+           "_id": "AY981cKKVC2qIvkK"
           }
          },
          "advancement": {},

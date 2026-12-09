@@ -540,7 +540,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Bloodborne em Pthumeru Ihyll Root Chalice.</em></p></blockquote><p>Eye Collector costuma aparecer em Pthumeru Ihyll Root Chalice.</p><p><strong>Recompensa:</strong> Pebble , Bloodshot Eyeball 365 Blood Echoes</p><p class=\"shv-fonte\"><small>Original: Eye Collector · Jogo: BB</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Bloodborne em Pthumeru Ihyll Root Chalice.</em></p></blockquote><p>Eye Collector é uma aberração de Bloodborne, encontrada em Pthumeru Ihyll Root Chalice. Em combate, luta de perto, com golpes largos e pesados, guarda um ataque de área para quando o grupo se junta e usa dano necrótico em boa parte dos golpes. Recompensa: Pebble , Bloodshot Eyeball 365 Blood Echoes. Gancho: rastros recentes indicam que Eye Collector está se aproximando de um lugar seguro.</p><p><strong>Recompensa:</strong> Pebble , Bloodshot Eyeball 365 Blood Echoes</p><p class=\"shv-fonte\"><small>Original: Eye Collector · Jogo: BB</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -632,7 +632,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Pancada.</p>",
+     "value": "<p>Dois ataques, usando Pancada ou Projétil Mágico em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -773,7 +773,7 @@
    "img": "icons/skills/melee/unarmed-punch-fist-white.webp",
    "system": {
     "description": {
-     "value": "<p>+6, 5 pés. Acerto: 15 (3d8+2) concussão.</p>",
+     "value": "<p>+6, 5 pés. Acerto: 11 (2d8+2) concussão + 3 (1d6) necrótico.</p>",
      "chat": ""
     },
     "source": {
@@ -941,7 +941,7 @@
        "includeBase": false,
        "parts": [
         {
-         "number": 3,
+         "number": 2,
          "denomination": 8,
          "bonus": "2",
          "custom": {
@@ -950,6 +950,24 @@
          },
          "types": [
           "bludgeoning"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        },
+        {
+         "number": 1,
+         "denomination": 6,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "necrotic"
          ],
          "modifiers": [],
          "scaling": {
@@ -1005,13 +1023,189 @@
    "folder": null
   },
   {
-   "_id": "LYL8ZtEEnYiIiPgm",
-   "name": "Golpe Amplo",
+   "_id": "Y5LRUB2oNlZSS3Nr",
+   "name": "Projétil Mágico",
    "type": "feat",
-   "img": "icons/svg/book.svg",
+   "img": "icons/magic/death/skull-energy-light-purple.webp",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 15. Falha: 18 (4d8) concussão; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>Ataque mágico à distância: +6, alcance 120 pés. Acerto: 16 (3d10) necrótico.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [],
+    "requirements": "",
+    "identifier": "projetil-magico",
+    "activities": {
+     "XSgki0rGCAGIwZ8C": {
+      "type": "attack",
+      "name": "",
+      "_id": "XSgki0rGCAGIwZ8C",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "ft",
+       "special": "",
+       "value": "120"
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "6",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "ranged",
+        "classification": "spell"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 3,
+         "denomination": 10,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "necrotic"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!eqoG9xqinDHoHri6.Y5LRUB2oNlZSS3Nr",
+   "folder": null
+  },
+  {
+   "_id": "i0pkotXAumkEjdXv",
+   "name": "Onda Sombria",
+   "type": "feat",
+   "img": "icons/magic/death/skull-energy-light-purple.webp",
+   "system": {
+    "description": {
+     "value": "<p>Cada criatura a até 10 pés faz teste de Destreza CD 15. Falha: 22 (5d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
      "chat": ""
     },
     "source": {
@@ -1044,9 +1238,9 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "golpe-amplo",
+    "identifier": "onda-sombria",
     "activities": {
-     "gNaLHVhNTwjPd3pp": {
+     "F2JgkWuCWuORbJuI": {
       "type": "save",
       "name": "",
       "activation": {
@@ -1141,7 +1335,7 @@
        "onSave": "half",
        "parts": [
         {
-         "number": 4,
+         "number": 5,
          "denomination": 8,
          "bonus": "",
          "custom": {
@@ -1149,7 +1343,7 @@
           "formula": ""
          },
          "types": [
-          "bludgeoning"
+          "necrotic"
          ],
          "modifiers": [],
          "scaling": {
@@ -1160,14 +1354,14 @@
         }
        ]
       },
-      "_id": "gNaLHVhNTwjPd3pp"
+      "_id": "F2JgkWuCWuORbJuI"
      }
     },
     "advancement": {},
     "enchant": {}
    },
    "effects": [],
-   "sort": 300000,
+   "sort": 400000,
    "ownership": {
     "default": 0
    },
@@ -1183,12 +1377,12 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!eqoG9xqinDHoHri6.LYL8ZtEEnYiIiPgm",
+   "_key": "!actors.items!eqoG9xqinDHoHri6.i0pkotXAumkEjdXv",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "622AVVJ6ISBmdivQ",
+ "folder": "35KnLVxhTixu9Mo9",
  "sort": 0,
  "ownership": {
   "default": 0

@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls em Anor Londo.</em></p></blockquote><p>Darkmoon Soldier costuma aparecer em Anor Londo.</p><p><strong>Recompensa:</strong> -</p><p class=\"shv-fonte\"><small>Original: Darkmoon Soldier · Jogo: DS1</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls em Anor Londo.</em></p></blockquote><p>Darkmoon Soldier é uma monstruosidade de Dark Souls, encontrada em Anor Londo. Em combate, luta de perto, com golpes largos e pesados, guarda um ataque de área para quando o grupo se junta, esquiva com passos rápidos e usa dano necrótico em boa parte dos golpes. Recompensa: -. Gancho: rastros recentes indicam que Darkmoon Soldier está se aproximando de um lugar seguro.</p><p><strong>Recompensa:</strong> -</p><p class=\"shv-fonte\"><small>Original: Darkmoon Soldier · Jogo: DS1</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -630,7 +630,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Pancada.</p>",
+     "value": "<p>Dois ataques, usando Espadão ou Projétil Mágico em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -765,13 +765,13 @@
    "folder": null
   },
   {
-   "_id": "SrImzeRdT9j7OH3I",
-   "name": "Pancada",
+   "_id": "0oK0bjBgDeF8zH0J",
+   "name": "Espadão",
    "type": "weapon",
-   "img": "icons/skills/melee/unarmed-punch-fist-white.webp",
+   "img": "icons/magic/death/skull-energy-light-purple.webp",
    "system": {
     "description": {
-     "value": "<p>+8, 5 pés. Acerto: 22 (4d8+4) concussão + 7 (2d6) necrótico.</p>",
+     "value": "<p>+8, 5 pés. Acerto: 22 (4d8+4) cortante + 7 (2d6) necrótico.</p>",
      "chat": ""
     },
     "source": {
@@ -859,10 +859,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "lLIymo0YY0VbndMH": {
+     "JvBiPNvcrx6um31c": {
       "type": "attack",
       "name": "",
-      "_id": "lLIymo0YY0VbndMH",
+      "_id": "JvBiPNvcrx6um31c",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -947,7 +947,7 @@
           "formula": ""
          },
          "types": [
-          "bludgeoning"
+          "slashing"
          ],
          "modifiers": [],
          "scaling": {
@@ -994,7 +994,7 @@
       "behaviors": []
      }
     },
-    "identifier": "pancada",
+    "identifier": "espadao",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -1017,17 +1017,193 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!31l3dsjK0cuD4AvZ.SrImzeRdT9j7OH3I",
+   "_key": "!actors.items!31l3dsjK0cuD4AvZ.0oK0bjBgDeF8zH0J",
    "folder": null
   },
   {
-   "_id": "9pU2EcxV7PaVFJtr",
-   "name": "Onda Sombria",
+   "_id": "Hnx6aW0G5GSqBXJ0",
+   "name": "Projétil Mágico",
    "type": "feat",
    "img": "icons/magic/death/skull-energy-light-purple.webp",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 16. Falha: 31 (7d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>Ataque mágico à distância: +8, alcance 120 pés. Acerto: 27 (5d10) necrótico.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [],
+    "requirements": "",
+    "identifier": "projetil-magico",
+    "activities": {
+     "zrkRJUB6R9HMMG98": {
+      "type": "attack",
+      "name": "",
+      "_id": "zrkRJUB6R9HMMG98",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "ft",
+       "special": "",
+       "value": "120"
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "8",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "ranged",
+        "classification": "spell"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 5,
+         "denomination": 10,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "necrotic"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!31l3dsjK0cuD4AvZ.Hnx6aW0G5GSqBXJ0",
+   "folder": null
+  },
+  {
+   "_id": "VO7aV5DvbE6yKiAO",
+   "name": "Erupção",
+   "type": "feat",
+   "img": "icons/magic/death/skull-energy-light-purple.webp",
+   "system": {
+    "description": {
+     "value": "<p>Cada criatura a até 10 pés faz teste de Destreza CD 16. Falha: 40 (9d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
      "chat": ""
     },
     "source": {
@@ -1060,9 +1236,9 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "onda-sombria",
+    "identifier": "erupcao",
     "activities": {
-     "ykABo4mDYX7PT2HJ": {
+     "dDaFifzC2zED2ALG": {
       "type": "save",
       "name": "",
       "activation": {
@@ -1157,7 +1333,7 @@
        "onSave": "half",
        "parts": [
         {
-         "number": 7,
+         "number": 9,
          "denomination": 8,
          "bonus": "",
          "custom": {
@@ -1176,14 +1352,14 @@
         }
        ]
       },
-      "_id": "ykABo4mDYX7PT2HJ"
+      "_id": "dDaFifzC2zED2ALG"
      }
     },
     "advancement": {},
     "enchant": {}
    },
    "effects": [],
-   "sort": 300000,
+   "sort": 400000,
    "ownership": {
     "default": 0
    },
@@ -1199,12 +1375,153 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!31l3dsjK0cuD4AvZ.9pU2EcxV7PaVFJtr",
+   "_key": "!actors.items!31l3dsjK0cuD4AvZ.VO7aV5DvbE6yKiAO",
+   "folder": null
+  },
+  {
+   "_id": "9uh00gyYRD8DaVK1",
+   "name": "Passo Rápido",
+   "type": "feat",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": {
+     "value": "<p>Move até 15 pés sem provocar ataques de oportunidade.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [],
+    "requirements": "",
+    "identifier": "passo-rapido",
+    "activities": {
+     "XLZGeogOZjXsmd6N": {
+      "type": "utility",
+      "name": "",
+      "_id": "XLZGeogOZjXsmd6N",
+      "activation": {
+       "type": "bonus",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "sort": 100000,
+      "roll": {
+       "prompt": false,
+       "visible": false,
+       "name": "",
+       "formula": ""
+      },
+      "img": null,
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "behaviors": [],
+      "flags": {}
+     }
+    },
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 500000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!31l3dsjK0cuD4AvZ.9uh00gyYRD8DaVK1",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "brmkGHIs6xSgGJNT",
  "sort": 0,
  "ownership": {
   "default": 0

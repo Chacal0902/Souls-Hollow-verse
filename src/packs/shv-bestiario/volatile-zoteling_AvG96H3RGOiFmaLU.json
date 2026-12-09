@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Hollow Knight.</em></p></blockquote><p>Volatile Zoteling é uma criatura comum.</p><p class=\"shv-fonte\"><small>Original: Volatile Zoteling · Jogo: HK</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Hollow Knight.</em></p></blockquote><p>Volatile Zoteling é uma fera de Hollow Knight. Em combate, pressiona sem pausa, sem dar tempo para curas e guarda um ataque de área para quando o grupo se junta. Gancho: um estudioso quer um pedaço de Volatile Zoteling para pesquisa, vivo ou morto.</p><p class=\"shv-fonte\"><small>Original: Volatile Zoteling · Jogo: HK</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -624,13 +624,74 @@
  },
  "items": [
   {
+   "_id": "qD8Vu8EtdkECCkW9",
+   "name": "Explosão ao Morrer",
+   "type": "feat",
+   "img": "icons/svg/aura.svg",
+   "system": {
+    "description": {
+     "value": "<p>Ao cair a 0 PV, explode: cada criatura a até 10 pés faz teste de Destreza CD 15; falha: 21 (6d6) de fogo, sucesso: metade.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [
+     "trait"
+    ],
+    "requirements": "",
+    "identifier": "explosao-ao-morrer",
+    "activities": {},
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!AvG96H3RGOiFmaLU.qD8Vu8EtdkECCkW9",
+   "folder": null
+  },
+  {
    "_id": "DKAYCF4XVviGkuwC",
    "name": "Ataques Múltiplos",
    "type": "feat",
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Esmagar.</p>",
+     "value": "<p>Dois ataques com Golpe.</p>",
      "chat": ""
     },
     "source": {
@@ -745,7 +806,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 100000,
+   "sort": 200000,
    "ownership": {
     "default": 0
    },
@@ -765,13 +826,13 @@
    "folder": null
   },
   {
-   "_id": "IcZazYQH6W7wSG08",
-   "name": "Esmagar",
+   "_id": "0p65GBdclEbTsCaw",
+   "name": "Golpe",
    "type": "weapon",
    "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>+6, 5 pés. Acerto: 16 (3d8+3) concussão.</p>",
+     "value": "<p>+6, 5 pés. Acerto: 16 (3d8+3) perfurante.</p>",
      "chat": ""
     },
     "source": {
@@ -859,10 +920,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "olBOI4Aww9IkkZkr": {
+     "S4H6HBvr4AqhQ8rB": {
       "type": "attack",
       "name": "",
-      "_id": "olBOI4Aww9IkkZkr",
+      "_id": "S4H6HBvr4AqhQ8rB",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -947,7 +1008,7 @@
           "formula": ""
          },
          "types": [
-          "bludgeoning"
+          "piercing"
          ],
          "modifiers": [],
          "scaling": {
@@ -976,14 +1037,14 @@
       "behaviors": []
      }
     },
-    "identifier": "esmagar",
+    "identifier": "golpe",
     "mastery": "",
     "ammunition": {
      "type": ""
     }
    },
    "effects": [],
-   "sort": 200000,
+   "sort": 300000,
    "ownership": {
     "default": 0
    },
@@ -999,17 +1060,17 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!AvG96H3RGOiFmaLU.IcZazYQH6W7wSG08",
+   "_key": "!actors.items!AvG96H3RGOiFmaLU.0p65GBdclEbTsCaw",
    "folder": null
   },
   {
-   "_id": "c0GqOGvy8Z9JNTUh",
-   "name": "Golpe Amplo",
+   "_id": "MGl4XaaClyA76jwa",
+   "name": "Explosão",
    "type": "feat",
    "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 15. Falha: 18 (4d8) concussão; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>Cada criatura a até 10 pés faz teste de Destreza CD 15. Falha: 22 (5d8) concussão; sucesso: metade. (Recarga 5-6)</p>",
      "chat": ""
     },
     "source": {
@@ -1042,9 +1103,9 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "golpe-amplo",
+    "identifier": "explosao",
     "activities": {
-     "oVlnHtA6Xdl1H52n": {
+     "9ozgonbT0LlXuxhg": {
       "type": "save",
       "name": "",
       "activation": {
@@ -1139,7 +1200,7 @@
        "onSave": "half",
        "parts": [
         {
-         "number": 4,
+         "number": 5,
          "denomination": 8,
          "bonus": "",
          "custom": {
@@ -1158,14 +1219,14 @@
         }
        ]
       },
-      "_id": "oVlnHtA6Xdl1H52n"
+      "_id": "9ozgonbT0LlXuxhg"
      }
     },
     "advancement": {},
     "enchant": {}
    },
    "effects": [],
-   "sort": 300000,
+   "sort": 400000,
    "ownership": {
     "default": 0
    },
@@ -1181,12 +1242,12 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!AvG96H3RGOiFmaLU.c0GqOGvy8Z9JNTUh",
+   "_key": "!actors.items!AvG96H3RGOiFmaLU.MGl4XaaClyA76jwa",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "FZNBIBa6SqmiJT5P",
+ "folder": "WN2ngWvQDBlXayj8",
  "sort": 0,
  "ownership": {
   "default": 0

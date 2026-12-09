@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls II em The Gutter.</em></p></blockquote><p>Rotten Vermin costuma aparecer em The Gutter. Pontos fracos conhecidos: elétrico.</p><p><strong>Recompensa:</strong> Poison Moss Souls: NG: 300 NG+: 600 NG+7: 1200</p><p class=\"shv-fonte\"><small>Original: Rotten Vermin · Jogo: DS2</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls II em The Gutter.</em></p></blockquote><p>Rotten Vermin é um gigante de Dark Souls II, encontrado em The Gutter. Em combate, ataca de perto, em sequências curtas e rápidas, usa dano veneno em boa parte dos golpes e acumula veneno nas vítimas. É vulnerável a elétrico e resiste a perfurante. Recompensa: Poison Moss Souls: NG: 300 NG+: 600 NG+7: 1200. Gancho: um estudioso quer um pedaço de Rotten Vermin para pesquisa, vivo ou morto.</p><p><strong>Recompensa:</strong> Poison Moss Souls: NG: 300 NG+: 600 NG+7: 1200</p><p class=\"shv-fonte\"><small>Original: Rotten Vermin · Jogo: DS2</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -634,7 +634,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Investida.</p>",
+     "value": "<p>Dois ataques com Névoa.</p>",
      "chat": ""
     },
     "source": {
@@ -769,13 +769,13 @@
    "folder": null
   },
   {
-   "_id": "d65tQR8wQq99DXyM",
-   "name": "Investida",
+   "_id": "53q6dcu1DCBRhLDt",
+   "name": "Névoa",
    "type": "weapon",
-   "img": "icons/magic/movement/trail-streak-zigzag-yellow.webp",
+   "img": "icons/creatures/abilities/stinger-poison-green.webp",
    "system": {
     "description": {
-     "value": "<p>+10, 15 pés. Acerto: 25 (3d12+6) concussão + 7 (2d6) necrótico. Acúmulo de Veneno (1).</p>",
+     "value": "<p>+10, 15 pés. Acerto: 25 (3d12+6) concussão + 7 (2d6) veneno. Acúmulo de Veneno (1).</p>",
      "chat": ""
     },
     "source": {
@@ -863,10 +863,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "JE6jg5fgCApcyJHi": {
+     "szzoMW798LQRF2ei": {
       "type": "attack",
       "name": "",
-      "_id": "JE6jg5fgCApcyJHi",
+      "_id": "szzoMW798LQRF2ei",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -969,7 +969,7 @@
           "formula": ""
          },
          "types": [
-          "necrotic"
+          "poison"
          ],
          "modifiers": [],
          "scaling": {
@@ -1005,7 +1005,7 @@
       "behaviors": []
      }
     },
-    "identifier": "investida",
+    "identifier": "nevoa",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -1028,194 +1028,12 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!qaSMgr2ChERRqIF2.d65tQR8wQq99DXyM",
-   "folder": null
-  },
-  {
-   "_id": "74lhYuLVWqoffhMQ",
-   "name": "Onda Sombria",
-   "type": "feat",
-   "img": "icons/magic/death/skull-energy-light-purple.webp",
-   "system": {
-    "description": {
-     "value": "<p>Cada criatura num raio de 15 pés faz teste de Destreza CD 16. Falha: 31 (7d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
-     "chat": ""
-    },
-    "source": {
-     "custom": "",
-     "rules": "2024",
-     "book": "Souls Hollow Verse",
-     "page": "",
-     "license": "",
-     "revision": 1
-    },
-    "uses": {
-     "max": "1",
-     "recovery": [
-      {
-       "period": "recharge",
-       "formula": "5",
-       "type": "recoverAll"
-      }
-     ],
-     "spent": 0
-    },
-    "type": {
-     "value": "monster",
-     "subtype": ""
-    },
-    "prerequisites": {
-     "level": null,
-     "items": [],
-     "repeatable": false
-    },
-    "properties": [],
-    "requirements": "",
-    "identifier": "onda-sombria",
-    "activities": {
-     "4y5NDZMNzk05pBt5": {
-      "type": "save",
-      "name": "",
-      "activation": {
-       "type": "action",
-       "value": null,
-       "override": false,
-       "condition": ""
-      },
-      "consumption": {
-       "scaling": {
-        "allowed": false,
-        "max": ""
-       },
-       "spellSlot": true,
-       "targets": [
-        {
-         "type": "itemUses",
-         "value": "1",
-         "target": "",
-         "scaling": {}
-        }
-       ]
-      },
-      "description": {
-       "chatFlavor": ""
-      },
-      "duration": {
-       "units": "inst",
-       "concentration": false,
-       "override": false,
-       "value": "",
-       "special": ""
-      },
-      "effects": [],
-      "range": {
-       "override": false,
-       "units": "self",
-       "special": "",
-       "value": ""
-      },
-      "target": {
-       "template": {
-        "contiguous": false,
-        "units": "ft",
-        "type": "radius",
-        "stationary": false,
-        "size": "15",
-        "count": "1",
-        "width": "",
-        "height": ""
-       },
-       "affects": {
-        "choice": false,
-        "count": "",
-        "type": "",
-        "special": ""
-       },
-       "override": false,
-       "prompt": true
-      },
-      "uses": {
-       "spent": 0,
-       "recovery": [],
-       "max": ""
-      },
-      "sort": 100000,
-      "img": null,
-      "save": {
-       "ability": [
-        "dex"
-       ],
-       "dc": {
-        "calculation": "",
-        "formula": "16"
-       },
-       "bonus": "",
-       "visible": true
-      },
-      "behaviors": [],
-      "flags": {},
-      "visibility": {
-       "identifier": "",
-       "level": {
-        "min": null,
-        "max": null
-       },
-       "requireAttunement": false,
-       "requireIdentification": false,
-       "requireMagic": false
-      },
-      "damage": {
-       "onSave": "half",
-       "parts": [
-        {
-         "number": 7,
-         "denomination": 8,
-         "bonus": "",
-         "custom": {
-          "enabled": false,
-          "formula": ""
-         },
-         "types": [
-          "necrotic"
-         ],
-         "modifiers": [],
-         "scaling": {
-          "number": 1,
-          "mode": "",
-          "formula": ""
-         }
-        }
-       ]
-      },
-      "_id": "4y5NDZMNzk05pBt5"
-     }
-    },
-    "advancement": {},
-    "enchant": {}
-   },
-   "effects": [],
-   "sort": 300000,
-   "ownership": {
-    "default": 0
-   },
-   "flags": {},
-   "_stats": {
-    "duplicateSource": null,
-    "coreVersion": "14.369",
-    "systemId": "dnd5e",
-    "systemVersion": "6.1.2",
-    "createdTime": 1796083200000,
-    "modifiedTime": 1796083200000,
-    "lastModifiedBy": "shvbuilder000000",
-    "exportSource": null,
-    "compendiumSource": null
-   },
-   "_key": "!actors.items!qaSMgr2ChERRqIF2.74lhYuLVWqoffhMQ",
+   "_key": "!actors.items!qaSMgr2ChERRqIF2.53q6dcu1DCBRhLDt",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "brmkGHIs6xSgGJNT",
  "sort": 0,
  "ownership": {
   "default": 0

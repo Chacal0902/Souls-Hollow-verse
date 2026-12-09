@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls II em Sinners' Rise.</em></p></blockquote><p>Prisoned Sinner costuma aparecer em Sinners' Rise.</p><p><strong>Recompensa:</strong> NG+: 600 Souls, NG+7: 6,200 Souls</p><p class=\"shv-fonte\"><small>Original: Prisoned Sinner · Jogo: DS2</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls II em Sinners' Rise.</em></p></blockquote><p>Prisoned Sinner é uma monstruosidade de Dark Souls II, encontrada em Sinners' Rise. Em combate, luta de perto, com golpes largos e pesados, guarda um ataque de área para quando o grupo se junta e usa dano força em boa parte dos golpes. Recompensa: NG+: 600 Souls, NG+7: 6,200 Souls. Gancho: rastros recentes indicam que Prisoned Sinner está se aproximando de um lugar seguro.</p><p><strong>Recompensa:</strong> NG+: 600 Souls, NG+7: 6,200 Souls</p><p class=\"shv-fonte\"><small>Original: Prisoned Sinner · Jogo: DS2</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -630,7 +630,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Investida.</p>",
+     "value": "<p>Dois ataques, usando Garras ou Projétil Mágico em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -765,13 +765,13 @@
    "folder": null
   },
   {
-   "_id": "fHYdbbjXasNuK6fU",
-   "name": "Investida",
+   "_id": "7K7Z1pHP6A8uv4IP",
+   "name": "Garras",
    "type": "weapon",
-   "img": "icons/magic/movement/trail-streak-zigzag-yellow.webp",
+   "img": "icons/commodities/claws/claw-bear-brown-grey.webp",
    "system": {
     "description": {
-     "value": "<p>+5, 5 pés. Acerto: 7 (1d8+3) concussão + 3 (1d6) necrótico.</p>",
+     "value": "<p>+5, 5 pés. Acerto: 12 (2d8+3) concussão.</p>",
      "chat": ""
     },
     "source": {
@@ -859,10 +859,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "QMLMKees570hzUtQ": {
+     "XakXvY7IgXhd8QtY": {
       "type": "attack",
       "name": "",
-      "_id": "QMLMKees570hzUtQ",
+      "_id": "XakXvY7IgXhd8QtY",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -939,7 +939,7 @@
        "includeBase": false,
        "parts": [
         {
-         "number": 1,
+         "number": 2,
          "denomination": 8,
          "bonus": "3",
          "custom": {
@@ -948,24 +948,6 @@
          },
          "types": [
           "bludgeoning"
-         ],
-         "modifiers": [],
-         "scaling": {
-          "number": 1,
-          "mode": "",
-          "formula": ""
-         }
-        },
-        {
-         "number": 1,
-         "denomination": 6,
-         "bonus": "",
-         "custom": {
-          "enabled": false,
-          "formula": ""
-         },
-         "types": [
-          "necrotic"
          ],
          "modifiers": [],
          "scaling": {
@@ -994,7 +976,7 @@
       "behaviors": []
      }
     },
-    "identifier": "investida",
+    "identifier": "garras",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -1017,17 +999,193 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!CK7VuJMoFXRrV75V.fHYdbbjXasNuK6fU",
+   "_key": "!actors.items!CK7VuJMoFXRrV75V.7K7Z1pHP6A8uv4IP",
    "folder": null
   },
   {
-   "_id": "RXogqdLfSWp0lKmf",
-   "name": "Onda Sombria",
+   "_id": "grAVfVZyw09MDlhy",
+   "name": "Projétil Mágico",
    "type": "feat",
-   "img": "icons/magic/death/skull-energy-light-purple.webp",
+   "img": "icons/magic/light/projectile-bolts-salvo-white.webp",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 13. Falha: 9 (2d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>Ataque mágico à distância: +5, alcance 120 pés. Acerto: 11 (2d10) força.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [],
+    "requirements": "",
+    "identifier": "projetil-magico",
+    "activities": {
+     "kyqznc5NXl3Sd8Iv": {
+      "type": "attack",
+      "name": "",
+      "_id": "kyqznc5NXl3Sd8Iv",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "ft",
+       "special": "",
+       "value": "120"
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "5",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "ranged",
+        "classification": "spell"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 2,
+         "denomination": 10,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "force"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!CK7VuJMoFXRrV75V.grAVfVZyw09MDlhy",
+   "folder": null
+  },
+  {
+   "_id": "GFPxWWhJ5yIcFl9N",
+   "name": "Pancada no Chão",
+   "type": "feat",
+   "img": "icons/skills/melee/unarmed-punch-fist-white.webp",
+   "system": {
+    "description": {
+     "value": "<p>Cada criatura a até 10 pés faz teste de Destreza CD 13. Falha: 13 (3d8) concussão; sucesso: metade. (Recarga 5-6)</p>",
      "chat": ""
     },
     "source": {
@@ -1060,9 +1218,9 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "onda-sombria",
+    "identifier": "pancada-no-chao",
     "activities": {
-     "g08JftozsSp490uW": {
+     "JKRs2Tfnq92iGNCr": {
       "type": "save",
       "name": "",
       "activation": {
@@ -1157,7 +1315,7 @@
        "onSave": "half",
        "parts": [
         {
-         "number": 2,
+         "number": 3,
          "denomination": 8,
          "bonus": "",
          "custom": {
@@ -1165,7 +1323,7 @@
           "formula": ""
          },
          "types": [
-          "necrotic"
+          "bludgeoning"
          ],
          "modifiers": [],
          "scaling": {
@@ -1176,14 +1334,14 @@
         }
        ]
       },
-      "_id": "g08JftozsSp490uW"
+      "_id": "JKRs2Tfnq92iGNCr"
      }
     },
     "advancement": {},
     "enchant": {}
    },
    "effects": [],
-   "sort": 300000,
+   "sort": 400000,
    "ownership": {
     "default": 0
    },
@@ -1199,12 +1357,12 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!CK7VuJMoFXRrV75V.RXogqdLfSWp0lKmf",
+   "_key": "!actors.items!CK7VuJMoFXRrV75V.GFPxWWhJ5yIcFl9N",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "brmkGHIs6xSgGJNT",
  "sort": 0,
  "ownership": {
   "default": 0

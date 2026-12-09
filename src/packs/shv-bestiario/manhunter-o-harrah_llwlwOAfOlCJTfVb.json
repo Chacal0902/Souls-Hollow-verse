@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Personagem de Dark Souls II encontrado em Events.</em></p></blockquote><p>Manhunter O'Harrah é uma das figuras que o jogador encontra em Events. Pode ser aliado, mercador ou inimigo, conforme as escolhas do grupo. A ficha serve para quando a conversa acaba em luta.</p><p class=\"shv-fonte\"><small>Original: Manhunter O'Harrah · Jogo: DS2</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Personagem de Dark Souls II em Events.</em></p></blockquote><p>Manhunter O'Harrah é um personagem de Dark Souls II, encontrado em Events. Em combate, pressiona sem pausa, sem dar tempo para curas, guarda um ataque de área para quando o grupo se junta e usa dano fogo em boa parte dos golpes. Gancho: Manhunter O'Harrah desaparece e deixa para trás um objeto estranho.</p><p class=\"shv-fonte\"><small>Original: Manhunter O'Harrah · Jogo: DS2</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -632,7 +632,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Estocada.</p>",
+     "value": "<p>Dois ataques, usando Golpe Selvagem ou Disparo em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -767,8 +767,8 @@
    "folder": null
   },
   {
-   "_id": "EkZDhYjwXcCXstf4",
-   "name": "Estocada",
+   "_id": "YI9oNfr4GWw3AqVN",
+   "name": "Golpe Selvagem",
    "type": "weapon",
    "img": "icons/magic/fire/explosion-fireball-large-red-orange.webp",
    "system": {
@@ -861,10 +861,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "Z4cQbVIEjWoDbTZT": {
+     "js3sMxJOhL5x1fvC": {
       "type": "attack",
       "name": "",
-      "_id": "Z4cQbVIEjWoDbTZT",
+      "_id": "js3sMxJOhL5x1fvC",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -996,7 +996,7 @@
       "behaviors": []
      }
     },
-    "identifier": "estocada",
+    "identifier": "golpe-selvagem",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -1019,17 +1019,273 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!llwlwOAfOlCJTfVb.EkZDhYjwXcCXstf4",
+   "_key": "!actors.items!llwlwOAfOlCJTfVb.YI9oNfr4GWw3AqVN",
    "folder": null
   },
   {
-   "_id": "lawQ8SPbXJaduJkA",
-   "name": "Explosão de Chamas",
+   "_id": "p9InzeHbKMlBl8Hv",
+   "name": "Disparo",
+   "type": "weapon",
+   "img": "icons/magic/fire/explosion-fireball-large-red-orange.webp",
+   "system": {
+    "description": {
+     "value": "<p>+4, alcance 80/160 pés. Acerto: 6 (1d8+2) perfurante + 3 (1d6) fogo.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "identified": true,
+    "unidentified": {
+     "description": ""
+    },
+    "container": null,
+    "quantity": 1,
+    "weight": {
+     "value": 0,
+     "units": "lb"
+    },
+    "price": {
+     "value": 0,
+     "denomination": "gp"
+    },
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "equipped": true,
+    "cover": null,
+    "crewed": false,
+    "range": {
+     "value": 80,
+     "long": null,
+     "units": "ft",
+     "reach": null
+    },
+    "uses": {
+     "max": "",
+     "spent": 0,
+     "recovery": []
+    },
+    "damage": {
+     "base": {
+      "number": null,
+      "denomination": 0,
+      "types": [],
+      "custom": {
+       "enabled": false
+      },
+      "scaling": {
+       "number": 1
+      },
+      "bonus": ""
+     },
+     "versatile": {
+      "number": null,
+      "denomination": null,
+      "bonus": "",
+      "types": [],
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "scaling": {
+       "mode": "",
+       "number": null,
+       "formula": ""
+      }
+     }
+    },
+    "armor": {
+     "value": null
+    },
+    "hp": {
+     "value": null,
+     "max": null,
+     "dt": null,
+     "conditions": ""
+    },
+    "type": {
+     "value": "natural",
+     "baseItem": ""
+    },
+    "magicalBonus": null,
+    "properties": [],
+    "proficient": null,
+    "activities": {
+     "EXPaLMnx2Qeb5BMj": {
+      "type": "attack",
+      "name": "",
+      "_id": "EXPaLMnx2Qeb5BMj",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "4",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "ranged",
+        "classification": "weapon"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 1,
+         "denomination": 8,
+         "bonus": "2",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "piercing"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        },
+        {
+         "number": 1,
+         "denomination": 6,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "fire"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "identifier": "disparo",
+    "mastery": "",
+    "ammunition": {
+     "type": ""
+    }
+   },
+   "effects": [],
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!llwlwOAfOlCJTfVb.p9InzeHbKMlBl8Hv",
+   "folder": null
+  },
+  {
+   "_id": "6ECT4dyA4oILV0oj",
+   "name": "Erupção",
    "type": "feat",
    "img": "icons/magic/fire/explosion-fireball-large-red-orange.webp",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 13. Falha: 9 (2d8) fogo; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>Cada criatura a até 10 pés faz teste de Destreza CD 13. Falha: 14 (4d6) fogo; sucesso: metade. (Recarga 5-6)</p>",
      "chat": ""
     },
     "source": {
@@ -1062,9 +1318,9 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "explosao-de-chamas",
+    "identifier": "erupcao",
     "activities": {
-     "1WIoo47EZ4yVR4hw": {
+     "p2TfEZMn4FNzIrRb": {
       "type": "save",
       "name": "",
       "activation": {
@@ -1159,8 +1415,8 @@
        "onSave": "half",
        "parts": [
         {
-         "number": 2,
-         "denomination": 8,
+         "number": 4,
+         "denomination": 6,
          "bonus": "",
          "custom": {
           "enabled": false,
@@ -1178,14 +1434,14 @@
         }
        ]
       },
-      "_id": "1WIoo47EZ4yVR4hw"
+      "_id": "p2TfEZMn4FNzIrRb"
      }
     },
     "advancement": {},
     "enchant": {}
    },
    "effects": [],
-   "sort": 300000,
+   "sort": 400000,
    "ownership": {
     "default": 0
    },
@@ -1201,12 +1457,12 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!llwlwOAfOlCJTfVb.lawQ8SPbXJaduJkA",
+   "_key": "!actors.items!llwlwOAfOlCJTfVb.6ECT4dyA4oILV0oj",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "9xF0MQyXBnHo7gTt",
  "sort": 0,
  "ownership": {
   "default": 0

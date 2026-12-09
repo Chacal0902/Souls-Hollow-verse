@@ -540,7 +540,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Chefe de Dark Souls II em Earthen Peak.</em></p></blockquote><p>Covetous Demon guarda em Earthen Peak e só cai depois de uma luta longa. Pontos fracos conhecidos: fogo, força, perfurante.</p><h3>Fases</h3><p><strong>Segunda fase — Fúria.</strong> Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.</p><p><strong>Recompensa:</strong> Covetous Demon Soul</p><p class=\"shv-fonte\"><small>Original: Covetous Demon · Jogo: DS2</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Chefe de Dark Souls II em Earthen Peak.</em></p></blockquote><p>Covetous Demon é um chefe da expansão de Dark Souls II, encontrado em Earthen Peak. Em combate, pressiona sem pausa, sem dar tempo para curas e guarda um ataque de área para quando o grupo se junta. Abaixo de 50% dos PV, muda de postura e entra numa segunda fase mais agressiva. É vulnerável a fogo, força, perfurante e resiste a concussão, elétrico, veneno. Recompensa: Covetous Demon Soul. Gancho: o grupo encontra marcas de quem tentou vencer Covetous Demon antes e falhou.</p><h3>Fases</h3><p><strong>Segunda fase — Fúria.</strong> Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.</p><p><strong>Recompensa:</strong> Covetous Demon Soul</p><p class=\"shv-fonte\"><small>Original: Covetous Demon · Jogo: DS2</small></p>",
     "public": ""
    },
    "alignment": "Neutro e Mau",
@@ -790,7 +790,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Investida.</p>",
+     "value": "<p>Dois ataques, usando Garras ou Disparo em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -925,13 +925,13 @@
    "folder": null
   },
   {
-   "_id": "F6lVqPnBle5TKEys",
-   "name": "Investida",
+   "_id": "AcVla8yug2R4Kx3D",
+   "name": "Garras",
    "type": "weapon",
-   "img": "icons/magic/movement/trail-streak-zigzag-yellow.webp",
+   "img": "icons/commodities/claws/claw-bear-brown-grey.webp",
    "system": {
     "description": {
-     "value": "<p>+10, 15 pés. Acerto: 19 (2d12+6) concussão + 7 (2d6) necrótico.</p>",
+     "value": "<p>+10, 15 pés. Acerto: 32 (4d12+6) cortante.</p>",
      "chat": ""
     },
     "source": {
@@ -1019,10 +1019,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "QmkP1Y6t2xtbndSr": {
+     "INXU7HfJj3MbbjdO": {
       "type": "attack",
       "name": "",
-      "_id": "QmkP1Y6t2xtbndSr",
+      "_id": "INXU7HfJj3MbbjdO",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -1099,7 +1099,7 @@
        "includeBase": false,
        "parts": [
         {
-         "number": 2,
+         "number": 4,
          "denomination": 12,
          "bonus": "6",
          "custom": {
@@ -1107,25 +1107,7 @@
           "formula": ""
          },
          "types": [
-          "bludgeoning"
-         ],
-         "modifiers": [],
-         "scaling": {
-          "number": 1,
-          "mode": "",
-          "formula": ""
-         }
-        },
-        {
-         "number": 2,
-         "denomination": 6,
-         "bonus": "",
-         "custom": {
-          "enabled": false,
-          "formula": ""
-         },
-         "types": [
-          "necrotic"
+          "slashing"
          ],
          "modifiers": [],
          "scaling": {
@@ -1154,7 +1136,7 @@
       "behaviors": []
      }
     },
-    "identifier": "investida",
+    "identifier": "garras",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -1177,17 +1159,255 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!SRlYRHLWkxmAFKdw.F6lVqPnBle5TKEys",
+   "_key": "!actors.items!SRlYRHLWkxmAFKdw.AcVla8yug2R4Kx3D",
    "folder": null
   },
   {
-   "_id": "TTvqNmPG5fmDkGZo",
-   "name": "Onda Sombria",
-   "type": "feat",
-   "img": "icons/magic/death/skull-energy-light-purple.webp",
+   "_id": "F9g35ekBxQUcpdss",
+   "name": "Disparo",
+   "type": "weapon",
+   "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 15 pés faz teste de Destreza CD 16. Falha: 27 (6d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>+10, alcance 80/160 pés. Acerto: 25 (3d12+6) perfurante.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "identified": true,
+    "unidentified": {
+     "description": ""
+    },
+    "container": null,
+    "quantity": 1,
+    "weight": {
+     "value": 0,
+     "units": "lb"
+    },
+    "price": {
+     "value": 0,
+     "denomination": "gp"
+    },
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "equipped": true,
+    "cover": null,
+    "crewed": false,
+    "range": {
+     "value": 80,
+     "long": null,
+     "units": "ft",
+     "reach": null
+    },
+    "uses": {
+     "max": "",
+     "spent": 0,
+     "recovery": []
+    },
+    "damage": {
+     "base": {
+      "number": null,
+      "denomination": 0,
+      "types": [],
+      "custom": {
+       "enabled": false
+      },
+      "scaling": {
+       "number": 1
+      },
+      "bonus": ""
+     },
+     "versatile": {
+      "number": null,
+      "denomination": null,
+      "bonus": "",
+      "types": [],
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "scaling": {
+       "mode": "",
+       "number": null,
+       "formula": ""
+      }
+     }
+    },
+    "armor": {
+     "value": null
+    },
+    "hp": {
+     "value": null,
+     "max": null,
+     "dt": null,
+     "conditions": ""
+    },
+    "type": {
+     "value": "natural",
+     "baseItem": ""
+    },
+    "magicalBonus": null,
+    "properties": [],
+    "proficient": null,
+    "activities": {
+     "Zs34bDYSCGlaZtTJ": {
+      "type": "attack",
+      "name": "",
+      "_id": "Zs34bDYSCGlaZtTJ",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "10",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "ranged",
+        "classification": "weapon"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 3,
+         "denomination": 12,
+         "bonus": "6",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "piercing"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "identifier": "disparo",
+    "mastery": "",
+    "ammunition": {
+     "type": ""
+    }
+   },
+   "effects": [],
+   "sort": 400000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!SRlYRHLWkxmAFKdw.F9g35ekBxQUcpdss",
+   "folder": null
+  },
+  {
+   "_id": "IhL0nl9mTF3UQFwx",
+   "name": "Ataque Giratório",
+   "type": "feat",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": {
+     "value": "<p>Cada criatura a até 15 pés faz teste de Destreza CD 16. Falha: 36 (8d8) concussão; sucesso: metade. (Recarga 5-6)</p>",
      "chat": ""
     },
     "source": {
@@ -1220,9 +1440,9 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "onda-sombria",
+    "identifier": "ataque-giratorio",
     "activities": {
-     "US3ZrtvWraDLunNN": {
+     "62Lyeyfnipnkkl34": {
       "type": "save",
       "name": "",
       "activation": {
@@ -1317,7 +1537,7 @@
        "onSave": "half",
        "parts": [
         {
-         "number": 6,
+         "number": 8,
          "denomination": 8,
          "bonus": "",
          "custom": {
@@ -1325,7 +1545,7 @@
           "formula": ""
          },
          "types": [
-          "necrotic"
+          "bludgeoning"
          ],
          "modifiers": [],
          "scaling": {
@@ -1336,14 +1556,14 @@
         }
        ]
       },
-      "_id": "US3ZrtvWraDLunNN"
+      "_id": "62Lyeyfnipnkkl34"
      }
     },
     "advancement": {},
     "enchant": {}
    },
    "effects": [],
-   "sort": 400000,
+   "sort": 500000,
    "ownership": {
     "default": 0
    },
@@ -1359,7 +1579,7 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!SRlYRHLWkxmAFKdw.TTvqNmPG5fmDkGZo",
+   "_key": "!actors.items!SRlYRHLWkxmAFKdw.IhL0nl9mTF3UQFwx",
    "folder": null
   },
   {
@@ -1369,7 +1589,7 @@
    "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>Um ataque com Investida.</p>",
+     "value": "<p>Faz um ataque com Garras.</p>",
      "chat": ""
     },
     "source": {
@@ -1491,7 +1711,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 500000,
+   "sort": 600000,
    "ownership": {
     "default": 0
    },
@@ -1517,7 +1737,7 @@
    "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>Move metade do deslocamento sem provocar ataques.</p>",
+     "value": "<p>Move até metade do deslocamento sem provocar ataques de oportunidade.</p>",
      "chat": ""
     },
     "source": {
@@ -1639,7 +1859,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 600000,
+   "sort": 700000,
    "ownership": {
     "default": 0
    },
@@ -1660,7 +1880,7 @@
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "KAZo2qKUa9RZJA02",
  "sort": 0,
  "ownership": {
   "default": 0
@@ -1781,13 +2001,13 @@
       "update": {},
       "criar": [
        {
-        "_id": "KR9Cths9jDOBNtpv",
-        "name": "Onda Sombria da Segunda Fase",
+        "_id": "sEc7JvXWHXZjvRS0",
+        "name": "Golpe Devastador da Segunda Fase",
         "type": "feat",
-        "img": "icons/magic/death/skull-energy-light-purple.webp",
+        "img": "icons/svg/book.svg",
         "system": {
          "description": {
-          "value": "<p>Cada criatura a até 15 pés faz teste de Destreza CD 16. Falha: 27 (6d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
+          "value": "<p>Cada criatura a até 15 pés faz teste de Destreza CD 16. Falha: 27 (6d8) concussão; sucesso: metade. (Recarga 5-6)</p>",
           "chat": ""
          },
          "source": {
@@ -1820,9 +2040,9 @@
          },
          "properties": [],
          "requirements": "",
-         "identifier": "onda-sombria-da-segunda-fase",
+         "identifier": "golpe-devastador-da-segunda-fase",
          "activities": {
-          "RbwRG6ednTVwkR51": {
+          "ONvKO8sq60iIeMb8": {
            "type": "save",
            "name": "",
            "activation": {
@@ -1925,7 +2145,7 @@
                "formula": ""
               },
               "types": [
-               "necrotic"
+               "bludgeoning"
               ],
               "modifiers": [],
               "scaling": {
@@ -1936,7 +2156,7 @@
              }
             ]
            },
-           "_id": "RbwRG6ednTVwkR51"
+           "_id": "ONvKO8sq60iIeMb8"
           }
          },
          "advancement": {},

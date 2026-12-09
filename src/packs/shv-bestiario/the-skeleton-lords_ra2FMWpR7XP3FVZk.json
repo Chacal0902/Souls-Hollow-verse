@@ -540,7 +540,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Chefe de Dark Souls II.</em></p></blockquote><p>The Skeleton Lords guarda sua arena e só cai depois de uma luta longa. Pontos fracos conhecidos: concussão, fogo.</p><h3>Fases</h3><p><strong>Segunda fase — Fúria.</strong> Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.</p><p><strong>Recompensa:</strong> Souls Awarded: 15,000 Skeleton Lord's Soul Clear Bluestone Ring +2 (NG+) (Can also be acquired by burning a Bonfire Ascetic at the Undead Lockaway bonfire.)</p><p class=\"shv-fonte\"><small>Original: The Skeleton Lords · Jogo: DS2</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Chefe de Dark Souls II.</em></p></blockquote><p>The Skeleton Lords é um chefe de Dark Souls II. Em combate, avança com golpes pesados que derrubam quem estiver no caminho, guarda um ataque de área para quando o grupo se junta e usa dano força em boa parte dos golpes. Abaixo de 50% dos PV, muda de postura e entra numa segunda fase mais agressiva. É vulnerável a concussão, fogo e resiste a força, perfurante. Recompensa: Souls Awarded: 15,000 Skeleton Lord's Soul Clear Bluestone Ring +2. Gancho: o grupo encontra marcas de quem tentou vencer The Skeleton Lords antes e falhou.</p><h3>Fases</h3><p><strong>Segunda fase — Fúria.</strong> Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.</p><p><strong>Recompensa:</strong> Souls Awarded: 15,000 Skeleton Lord's Soul Clear Bluestone Ring +2 (NG+) (Can also be acquired by burning a Bonfire Ascetic at the Undead Lockaway bonfire.)</p><p class=\"shv-fonte\"><small>Original: The Skeleton Lords · Jogo: DS2</small></p>",
     "public": ""
    },
    "alignment": "Neutro e Mau",
@@ -640,7 +640,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Esmagar.</p>",
+     "value": "<p>Dois ataques, usando Golpe Selvagem ou Investida em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -775,13 +775,13 @@
    "folder": null
   },
   {
-   "_id": "zLuFzFgw4dSBBMBc",
-   "name": "Esmagar",
+   "_id": "guoSw5QBzxZ2PIaU",
+   "name": "Golpe Selvagem",
    "type": "weapon",
-   "img": "icons/magic/death/skull-energy-light-purple.webp",
+   "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>+5, 10 pés. Acerto: 8 (1d10+3) concussão + 3 (1d6) necrótico. Acúmulo de Maldição (1).</p>",
+     "value": "<p>+5, 10 pés. Acerto: 8 (1d10+3) concussão.</p>",
      "chat": ""
     },
     "source": {
@@ -869,10 +869,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "L89iWQZJqS2dgKn5": {
+     "SfzJVv4qVZRh1mtm": {
       "type": "attack",
       "name": "",
-      "_id": "L89iWQZJqS2dgKn5",
+      "_id": "SfzJVv4qVZRh1mtm",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -965,17 +965,237 @@
           "mode": "",
           "formula": ""
          }
-        },
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "identifier": "golpe-selvagem",
+    "mastery": "",
+    "ammunition": {
+     "type": ""
+    }
+   },
+   "effects": [],
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!ra2FMWpR7XP3FVZk.guoSw5QBzxZ2PIaU",
+   "folder": null
+  },
+  {
+   "_id": "ILJj1to1pyW73mJi",
+   "name": "Investida",
+   "type": "weapon",
+   "img": "icons/magic/movement/trail-streak-zigzag-yellow.webp",
+   "system": {
+    "description": {
+     "value": "<p>+5, 10 pés. Acerto: 8 (1d10+3) concussão, e o alvo faz teste de Força CD 13 ou fica caído.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "identified": true,
+    "unidentified": {
+     "description": ""
+    },
+    "container": null,
+    "quantity": 1,
+    "weight": {
+     "value": 0,
+     "units": "lb"
+    },
+    "price": {
+     "value": 0,
+     "denomination": "gp"
+    },
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "equipped": true,
+    "cover": null,
+    "crewed": false,
+    "range": {
+     "value": null,
+     "long": null,
+     "units": "ft",
+     "reach": 10
+    },
+    "uses": {
+     "max": "",
+     "spent": 0,
+     "recovery": []
+    },
+    "damage": {
+     "base": {
+      "number": null,
+      "denomination": 0,
+      "types": [],
+      "custom": {
+       "enabled": false
+      },
+      "scaling": {
+       "number": 1
+      },
+      "bonus": ""
+     },
+     "versatile": {
+      "number": null,
+      "denomination": null,
+      "bonus": "",
+      "types": [],
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "scaling": {
+       "mode": "",
+       "number": null,
+       "formula": ""
+      }
+     }
+    },
+    "armor": {
+     "value": null
+    },
+    "hp": {
+     "value": null,
+     "max": null,
+     "dt": null,
+     "conditions": ""
+    },
+    "type": {
+     "value": "natural",
+     "baseItem": ""
+    },
+    "magicalBonus": null,
+    "properties": [],
+    "proficient": null,
+    "activities": {
+     "npccjawagVPZRop2": {
+      "type": "attack",
+      "name": "",
+      "_id": "npccjawagVPZRop2",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "5",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "",
+        "classification": ""
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
         {
          "number": 1,
-         "denomination": 6,
-         "bonus": "",
+         "denomination": 10,
+         "bonus": "3",
          "custom": {
           "enabled": false,
           "formula": ""
          },
          "types": [
-          "necrotic"
+          "bludgeoning"
          ],
          "modifiers": [],
          "scaling": {
@@ -1000,25 +1220,166 @@
        "requireIdentification": false,
        "requireMagic": false
       },
-      "flags": {
-       "souls-hollow-verse": {
-        "acumulo": {
-         "tipo": "maldicao",
-         "valor": 1
-        }
-       }
-      },
+      "flags": {},
       "behaviors": []
+     },
+     "qhxwbYuCGAaRUQoD": {
+      "type": "save",
+      "name": "Efeito do acerto",
+      "activation": {
+       "type": "",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [
+       {
+        "_id": "MnP49mHqNYI7r7kq",
+        "onSave": false
+       }
+      ],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "sort": 200000,
+      "img": null,
+      "save": {
+       "ability": [
+        "str"
+       ],
+       "dc": {
+        "calculation": "",
+        "formula": "13"
+       },
+       "bonus": "",
+       "visible": true
+      },
+      "behaviors": [],
+      "flags": {},
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "damage": {
+       "onSave": "none",
+       "parts": []
+      },
+      "_id": "qhxwbYuCGAaRUQoD"
      }
     },
-    "identifier": "esmagar",
+    "identifier": "investida",
     "mastery": "",
     "ammunition": {
      "type": ""
     }
    },
-   "effects": [],
-   "sort": 200000,
+   "effects": [
+    {
+     "_id": "MnP49mHqNYI7r7kq",
+     "name": "Caído",
+     "img": "systems/dnd5e/icons/svg/statuses/prone.svg",
+     "type": "base",
+     "system": {
+      "changes": [],
+      "rider": {
+       "statuses": []
+      },
+      "origin": {
+       "actor": null,
+       "behavior": null,
+       "effect": null,
+       "item": null,
+       "message": null
+      },
+      "conditions": "{}",
+      "magical": false
+     },
+     "disabled": false,
+     "transfer": false,
+     "duration": {
+      "value": null,
+      "units": "seconds",
+      "expiry": null,
+      "expired": false
+     },
+     "description": "",
+     "origin": null,
+     "tint": "#ffffff",
+     "statuses": [
+      "prone"
+     ],
+     "sort": 0,
+     "flags": {},
+     "start": null,
+     "showIcon": 1,
+     "folder": null,
+     "_stats": {
+      "duplicateSource": null,
+      "coreVersion": "14.369",
+      "systemId": "dnd5e",
+      "systemVersion": "6.1.2",
+      "createdTime": 1796083200000,
+      "modifiedTime": 1796083200000,
+      "lastModifiedBy": "shvbuilder000000",
+      "exportSource": null,
+      "compendiumSource": null
+     },
+     "_key": "!actors.items.effects!ra2FMWpR7XP3FVZk.ILJj1to1pyW73mJi.MnP49mHqNYI7r7kq"
+    }
+   ],
+   "sort": 300000,
    "ownership": {
     "default": 0
    },
@@ -1034,17 +1395,17 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!ra2FMWpR7XP3FVZk.zLuFzFgw4dSBBMBc",
+   "_key": "!actors.items!ra2FMWpR7XP3FVZk.ILJj1to1pyW73mJi",
    "folder": null
   },
   {
-   "_id": "zPJfGb983XGxu1jk",
-   "name": "Onda Sombria",
+   "_id": "WtIxsAPVzPFBTZYp",
+   "name": "Ataque Giratório",
    "type": "feat",
-   "img": "icons/magic/death/skull-energy-light-purple.webp",
+   "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 13. Falha: 9 (2d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>Cada criatura a até 15 pés faz teste de Destreza CD 13. Falha: 13 (3d8) concussão; sucesso: metade. (Recarga 5-6)</p>",
      "chat": ""
     },
     "source": {
@@ -1077,9 +1438,9 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "onda-sombria",
+    "identifier": "ataque-giratorio",
     "activities": {
-     "PhZ3Z0Xhz1OQpcaq": {
+     "ULYu7kXeVgpgoQuJ": {
       "type": "save",
       "name": "",
       "activation": {
@@ -1126,7 +1487,7 @@
         "units": "ft",
         "type": "radius",
         "stationary": false,
-        "size": "10",
+        "size": "15",
         "count": "1",
         "width": "",
         "height": ""
@@ -1174,7 +1535,7 @@
        "onSave": "half",
        "parts": [
         {
-         "number": 2,
+         "number": 3,
          "denomination": 8,
          "bonus": "",
          "custom": {
@@ -1182,7 +1543,7 @@
           "formula": ""
          },
          "types": [
-          "necrotic"
+          "bludgeoning"
          ],
          "modifiers": [],
          "scaling": {
@@ -1193,14 +1554,14 @@
         }
        ]
       },
-      "_id": "PhZ3Z0Xhz1OQpcaq"
+      "_id": "ULYu7kXeVgpgoQuJ"
      }
     },
     "advancement": {},
     "enchant": {}
    },
    "effects": [],
-   "sort": 300000,
+   "sort": 400000,
    "ownership": {
     "default": 0
    },
@@ -1216,12 +1577,12 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!ra2FMWpR7XP3FVZk.zPJfGb983XGxu1jk",
+   "_key": "!actors.items!ra2FMWpR7XP3FVZk.WtIxsAPVzPFBTZYp",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "KAZo2qKUa9RZJA02",
  "sort": 0,
  "ownership": {
   "default": 0
@@ -1342,13 +1703,13 @@
       "update": {},
       "criar": [
        {
-        "_id": "AWIFje3zx4AEevQL",
-        "name": "Onda Sombria da Segunda Fase",
+        "_id": "yEmR2ckOdHA7AMuB",
+        "name": "Golpe Devastador da Segunda Fase",
         "type": "feat",
-        "img": "icons/magic/death/skull-energy-light-purple.webp",
+        "img": "icons/svg/book.svg",
         "system": {
          "description": {
-          "value": "<p>Cada criatura a até 15 pés faz teste de Destreza CD 13. Falha: 13 (3d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
+          "value": "<p>Cada criatura a até 15 pés faz teste de Destreza CD 13. Falha: 13 (3d8) concussão; sucesso: metade. (Recarga 5-6)</p>",
           "chat": ""
          },
          "source": {
@@ -1381,9 +1742,9 @@
          },
          "properties": [],
          "requirements": "",
-         "identifier": "onda-sombria-da-segunda-fase",
+         "identifier": "golpe-devastador-da-segunda-fase",
          "activities": {
-          "CMQyf0YfU2Rzj2tz": {
+          "gsMqYDVxgok4YFOP": {
            "type": "save",
            "name": "",
            "activation": {
@@ -1486,7 +1847,7 @@
                "formula": ""
               },
               "types": [
-               "necrotic"
+               "bludgeoning"
               ],
               "modifiers": [],
               "scaling": {
@@ -1497,7 +1858,7 @@
              }
             ]
            },
-           "_id": "CMQyf0YfU2Rzj2tz"
+           "_id": "gsMqYDVxgok4YFOP"
           }
          },
          "advancement": {},

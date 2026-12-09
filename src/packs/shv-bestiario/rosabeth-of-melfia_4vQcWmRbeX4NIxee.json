@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Personagem de Dark Souls II encontrado em Majula.</em></p></blockquote><p>Rosabeth of Melfia é uma das figuras que o jogador encontra em Majula. Pode ser aliado, mercador ou inimigo, conforme as escolhas do grupo. A ficha serve para quando a conversa acaba em luta.</p><p><strong>Recompensa:</strong> Fire Seed</p><p class=\"shv-fonte\"><small>Original: Rosabeth of Melfia · Jogo: DS2</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Personagem de Dark Souls II em Majula.</em></p></blockquote><p>Rosabeth of Melfia é um personagem de Dark Souls II, encontrado em Majula. Em combate, luta de perto, com golpes largos e pesados, guarda um ataque de área para quando o grupo se junta, usa dano fogo e força em boa parte dos golpes e acumula maldição nas vítimas. Recompensa: Fire Seed. Gancho: Rosabeth of Melfia sabe de um atalho e cobra caro pela informação.</p><p><strong>Recompensa:</strong> Fire Seed</p><p class=\"shv-fonte\"><small>Original: Rosabeth of Melfia · Jogo: DS2</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -632,7 +632,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Investida.</p>",
+     "value": "<p>Dois ataques, usando Pancada ou Projétil Mágico em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -767,13 +767,13 @@
    "folder": null
   },
   {
-   "_id": "30cIwkXkHeQAZPVN",
-   "name": "Investida",
+   "_id": "WXZ209pu4upu6pQ2",
+   "name": "Pancada",
    "type": "weapon",
-   "img": "icons/magic/movement/trail-streak-zigzag-yellow.webp",
+   "img": "icons/skills/melee/unarmed-punch-fist-white.webp",
    "system": {
     "description": {
-     "value": "<p>+6, 5 pés. Acerto: 12 (2d8+3) concussão + 3 (1d6) fogo. Acúmulo de Maldição (1).</p>",
+     "value": "<p>+6, 5 pés. Acerto: 16 (3d8+3) concussão. Acúmulo de Maldição (1).</p>",
      "chat": ""
     },
     "source": {
@@ -861,10 +861,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "e8hgO2L83rlyB7yN": {
+     "tOMQ9Ai5VzBG8ucH": {
       "type": "attack",
       "name": "",
-      "_id": "e8hgO2L83rlyB7yN",
+      "_id": "tOMQ9Ai5VzBG8ucH",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -941,7 +941,7 @@
        "includeBase": false,
        "parts": [
         {
-         "number": 2,
+         "number": 3,
          "denomination": 8,
          "bonus": "3",
          "custom": {
@@ -950,24 +950,6 @@
          },
          "types": [
           "bludgeoning"
-         ],
-         "modifiers": [],
-         "scaling": {
-          "number": 1,
-          "mode": "",
-          "formula": ""
-         }
-        },
-        {
-         "number": 1,
-         "denomination": 6,
-         "bonus": "",
-         "custom": {
-          "enabled": false,
-          "formula": ""
-         },
-         "types": [
-          "fire"
          ],
          "modifiers": [],
          "scaling": {
@@ -1003,7 +985,7 @@
       "behaviors": []
      }
     },
-    "identifier": "investida",
+    "identifier": "pancada",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -1026,17 +1008,193 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!4vQcWmRbeX4NIxee.30cIwkXkHeQAZPVN",
+   "_key": "!actors.items!4vQcWmRbeX4NIxee.WXZ209pu4upu6pQ2",
    "folder": null
   },
   {
-   "_id": "VIC71xOF1qFzxnP1",
-   "name": "Explosão de Chamas",
+   "_id": "4qQY53H1SWuYGzY5",
+   "name": "Projétil Mágico",
+   "type": "feat",
+   "img": "icons/magic/light/projectile-bolts-salvo-white.webp",
+   "system": {
+    "description": {
+     "value": "<p>Ataque mágico à distância: +6, alcance 120 pés. Acerto: 16 (3d10) força.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [],
+    "requirements": "",
+    "identifier": "projetil-magico",
+    "activities": {
+     "24lACLOumEyykIRz": {
+      "type": "attack",
+      "name": "",
+      "_id": "24lACLOumEyykIRz",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "ft",
+       "special": "",
+       "value": "120"
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "6",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "ranged",
+        "classification": "spell"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 3,
+         "denomination": 10,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "force"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!4vQcWmRbeX4NIxee.4qQY53H1SWuYGzY5",
+   "folder": null
+  },
+  {
+   "_id": "tS8vkCsTtWbaAhLe",
+   "name": "Erupção",
    "type": "feat",
    "img": "icons/magic/fire/explosion-fireball-large-red-orange.webp",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 15. Falha: 18 (4d8) fogo; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>Cada criatura a até 10 pés faz teste de Destreza CD 15. Falha: 21 (6d6) fogo; sucesso: metade. Acúmulo de Maldição (1). (Recarga 5-6)</p>",
      "chat": ""
     },
     "source": {
@@ -1069,9 +1227,9 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "explosao-de-chamas",
+    "identifier": "erupcao",
     "activities": {
-     "JBNe6lxrUGWAR6cq": {
+     "6qKo4EBexh0wmxE3": {
       "type": "save",
       "name": "",
       "activation": {
@@ -1151,7 +1309,14 @@
        "visible": true
       },
       "behaviors": [],
-      "flags": {},
+      "flags": {
+       "souls-hollow-verse": {
+        "acumulo": {
+         "tipo": "maldicao",
+         "valor": 1
+        }
+       }
+      },
       "visibility": {
        "identifier": "",
        "level": {
@@ -1166,8 +1331,8 @@
        "onSave": "half",
        "parts": [
         {
-         "number": 4,
-         "denomination": 8,
+         "number": 6,
+         "denomination": 6,
          "bonus": "",
          "custom": {
           "enabled": false,
@@ -1185,14 +1350,14 @@
         }
        ]
       },
-      "_id": "JBNe6lxrUGWAR6cq"
+      "_id": "6qKo4EBexh0wmxE3"
      }
     },
     "advancement": {},
     "enchant": {}
    },
    "effects": [],
-   "sort": 300000,
+   "sort": 400000,
    "ownership": {
     "default": 0
    },
@@ -1208,12 +1373,12 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!4vQcWmRbeX4NIxee.VIC71xOF1qFzxnP1",
+   "_key": "!actors.items!4vQcWmRbeX4NIxee.tS8vkCsTtWbaAhLe",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "9xF0MQyXBnHo7gTt",
  "sort": 0,
  "ownership": {
   "default": 0

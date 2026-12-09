@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Bloodborne em Hunter's Nightmare.</em></p></blockquote><p>Nightmare Huntsman costuma aparecer em Hunter's Nightmare.</p><p><strong>Recompensa:</strong> ??</p><p class=\"shv-fonte\"><small>Original: Nightmare Huntsman · Jogo: BB</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Bloodborne em Hunter's Nightmare.</em></p></blockquote><p>Nightmare Huntsman é uma monstruosidade de Bloodborne, encontrada em Hunter's Nightmare. Em combate, pressiona sem pausa, sem dar tempo para curas, guarda um ataque de área para quando o grupo se junta e usa dano fogo e psíquico em boa parte dos golpes. Recompensa: ??. Gancho: rastros recentes indicam que Nightmare Huntsman está se aproximando de um lugar seguro.</p><p><strong>Recompensa:</strong> ??</p><p class=\"shv-fonte\"><small>Original: Nightmare Huntsman · Jogo: BB</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -630,7 +630,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Corte.</p>",
+     "value": "<p>Dois ataques, usando Machado ou Arremesso em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -765,10 +765,10 @@
    "folder": null
   },
   {
-   "_id": "An8aHvRoOt1BCMWf",
-   "name": "Corte",
+   "_id": "kZcoTMaN1cUrW9Bj",
+   "name": "Machado",
    "type": "weapon",
-   "img": "icons/skills/melee/weapons-crossed-swords-white-blue.webp",
+   "img": "icons/skills/melee/strike-axe-blood-red.webp",
    "system": {
     "description": {
      "value": "<p>+4, 5 pés. Acerto: 11 (2d8+2) cortante + 3 (1d6) psíquico.</p>",
@@ -859,10 +859,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "UvP6DciZBu5SLi1F": {
+     "tQo4C0wUhhJDLRys": {
       "type": "attack",
       "name": "",
-      "_id": "UvP6DciZBu5SLi1F",
+      "_id": "tQo4C0wUhhJDLRys",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -994,7 +994,7 @@
       "behaviors": []
      }
     },
-    "identifier": "corte",
+    "identifier": "machado",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -1017,7 +1017,183 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!sMr7c6uoeRiiPJcd.An8aHvRoOt1BCMWf",
+   "_key": "!actors.items!sMr7c6uoeRiiPJcd.kZcoTMaN1cUrW9Bj",
+   "folder": null
+  },
+  {
+   "_id": "CmsWN8vS4RM0LPU2",
+   "name": "Arremesso",
+   "type": "feat",
+   "img": "icons/magic/fire/explosion-fireball-large-red-orange.webp",
+   "system": {
+    "description": {
+     "value": "<p>Ataque mágico à distância: +4, alcance 30 pés. Acerto: 11 (2d10) fogo.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [],
+    "requirements": "",
+    "identifier": "arremesso",
+    "activities": {
+     "SfYurOLB6r5Z9Lnx": {
+      "type": "attack",
+      "name": "",
+      "_id": "SfYurOLB6r5Z9Lnx",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "ft",
+       "special": "",
+       "value": "30"
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "4",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "ranged",
+        "classification": "spell"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 2,
+         "denomination": 10,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "fire"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!sMr7c6uoeRiiPJcd.CmsWN8vS4RM0LPU2",
    "folder": null
   },
   {
@@ -1027,7 +1203,7 @@
    "img": "icons/magic/control/hypnosis-mesmerism-eye-tan.webp",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 13. Falha: 9 (2d8) psíquico; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>Cada criatura a até 10 pés faz teste de Destreza CD 13. Falha: 13 (3d8) psíquico; sucesso: metade. (Recarga 5-6)</p>",
      "chat": ""
     },
     "source": {
@@ -1157,7 +1333,7 @@
        "onSave": "half",
        "parts": [
         {
-         "number": 2,
+         "number": 3,
          "denomination": 8,
          "bonus": "",
          "custom": {
@@ -1183,7 +1359,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 300000,
+   "sort": 400000,
    "ownership": {
     "default": 0
    },
@@ -1204,7 +1380,7 @@
   }
  ],
  "effects": [],
- "folder": "622AVVJ6ISBmdivQ",
+ "folder": "35KnLVxhTixu9Mo9",
  "sort": 0,
  "ownership": {
   "default": 0

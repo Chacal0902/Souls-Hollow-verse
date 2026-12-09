@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Personagem de Dark Souls encontrado em Undead Burg Firelink Shrine Sen's Fortress.</em></p></blockquote><p>Griggs of Vinheim é uma das figuras que o jogador encontra em Undead Burg Firelink Shrine Sen's Fortress. Pode ser aliado, mercador ou inimigo, conforme as escolhas do grupo. A ficha serve para quando a conversa acaba em luta.</p><p><strong>Recompensa:</strong> 1000 souls Humanity Sorcery: Hush Slumbering Dragoncrest Ring He will still drop all of these items if you kill him when he first arrives in Firelink Shrine whether or not Logan is there yet or has al</p><p class=\"shv-fonte\"><small>Original: Griggs of Vinheim · Jogo: DS1</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Personagem de Dark Souls em Undead Burg Firelink Shrine Sen's Fortress.</em></p></blockquote><p>Griggs of Vinheim é um personagem de Dark Souls, encontrado em Undead Burg Firelink Shrine Sen's Fortress. Em combate, luta de perto, com golpes largos e pesados, guarda um ataque de área para quando o grupo se junta, esquiva com passos rápidos e usa dano fogo e força em boa parte dos golpes. Também vende itens a quem chega em paz. Recompensa: 1000 souls Humanity Sorcery: Hush Slumbering Dragoncrest Ring He will still drop all of these items if you kill him when. Gancho: Griggs of Vinheim sabe de um atalho e cobra caro pela informação.</p><p><strong>Recompensa:</strong> 1000 souls Humanity Sorcery: Hush Slumbering Dragoncrest Ring He will still drop all of these items if you kill him when he first arrives in Firelink Shrine whether or not Logan is there yet or has al</p><p class=\"shv-fonte\"><small>Original: Griggs of Vinheim · Jogo: DS1</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -632,7 +632,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Investida.</p>",
+     "value": "<p>Dois ataques, usando Mordida ou Projétil Mágico em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -767,13 +767,13 @@
    "folder": null
   },
   {
-   "_id": "HRhOfIkstMgeuTA7",
-   "name": "Investida",
+   "_id": "icRC68MngebNIY1K",
+   "name": "Mordida",
    "type": "weapon",
-   "img": "icons/magic/movement/trail-streak-zigzag-yellow.webp",
+   "img": "icons/creatures/abilities/fangs-teeth-bite.webp",
    "system": {
     "description": {
-     "value": "<p>+7, 5 pés. Acerto: 13 (2d8+4) concussão + 3 (1d6) fogo.</p>",
+     "value": "<p>+7, 5 pés. Acerto: 13 (2d8+4) perfurante + 3 (1d6) fogo.</p>",
      "chat": ""
     },
     "source": {
@@ -861,10 +861,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "80xgpmdTiJmUNscM": {
+     "axDKfx91tdWpxTbZ": {
       "type": "attack",
       "name": "",
-      "_id": "80xgpmdTiJmUNscM",
+      "_id": "axDKfx91tdWpxTbZ",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -949,7 +949,7 @@
           "formula": ""
          },
          "types": [
-          "bludgeoning"
+          "piercing"
          ],
          "modifiers": [],
          "scaling": {
@@ -996,7 +996,7 @@
       "behaviors": []
      }
     },
-    "identifier": "investida",
+    "identifier": "mordida",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -1019,17 +1019,193 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!x985ZbM7OywaWYVS.HRhOfIkstMgeuTA7",
+   "_key": "!actors.items!x985ZbM7OywaWYVS.icRC68MngebNIY1K",
    "folder": null
   },
   {
-   "_id": "EhSmnXkIVRwR4Mkf",
-   "name": "Explosão de Chamas",
+   "_id": "wyOReWdR1xGLBW0Q",
+   "name": "Projétil Mágico",
    "type": "feat",
-   "img": "icons/magic/fire/explosion-fireball-large-red-orange.webp",
+   "img": "icons/magic/light/projectile-bolts-salvo-white.webp",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 15. Falha: 18 (4d8) fogo; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>Ataque mágico à distância: +7, alcance 120 pés. Acerto: 16 (3d10) força.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [],
+    "requirements": "",
+    "identifier": "projetil-magico",
+    "activities": {
+     "tPCCnbkZ3bX2fhmv": {
+      "type": "attack",
+      "name": "",
+      "_id": "tPCCnbkZ3bX2fhmv",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "ft",
+       "special": "",
+       "value": "120"
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "7",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "ranged",
+        "classification": "spell"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 3,
+         "denomination": 10,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "force"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!x985ZbM7OywaWYVS.wyOReWdR1xGLBW0Q",
+   "folder": null
+  },
+  {
+   "_id": "F8Mxr9BG0vBtaagl",
+   "name": "Sopro",
+   "type": "feat",
+   "img": "icons/creatures/abilities/dragon-fire-breath-orange.webp",
+   "system": {
+    "description": {
+     "value": "<p>Cone de 30 pés. Cada criatura na área faz teste de Destreza CD 15. Falha: 24 (7d6) fogo; sucesso: metade. (Recarga 5-6)</p>",
      "chat": ""
     },
     "source": {
@@ -1062,9 +1238,9 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "explosao-de-chamas",
+    "identifier": "sopro",
     "activities": {
-     "w4dRnsn0pcMrp0fW": {
+     "FHLmA3s2l0jCG5PJ": {
       "type": "save",
       "name": "",
       "activation": {
@@ -1109,9 +1285,9 @@
        "template": {
         "contiguous": false,
         "units": "ft",
-        "type": "radius",
+        "type": "cone",
         "stationary": false,
-        "size": "10",
+        "size": "30",
         "count": "1",
         "width": "",
         "height": ""
@@ -1159,8 +1335,8 @@
        "onSave": "half",
        "parts": [
         {
-         "number": 4,
-         "denomination": 8,
+         "number": 7,
+         "denomination": 6,
          "bonus": "",
          "custom": {
           "enabled": false,
@@ -1178,14 +1354,14 @@
         }
        ]
       },
-      "_id": "w4dRnsn0pcMrp0fW"
+      "_id": "FHLmA3s2l0jCG5PJ"
      }
     },
     "advancement": {},
     "enchant": {}
    },
    "effects": [],
-   "sort": 300000,
+   "sort": 400000,
    "ownership": {
     "default": 0
    },
@@ -1201,12 +1377,153 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!x985ZbM7OywaWYVS.EhSmnXkIVRwR4Mkf",
+   "_key": "!actors.items!x985ZbM7OywaWYVS.F8Mxr9BG0vBtaagl",
+   "folder": null
+  },
+  {
+   "_id": "CT9MlaqW6a4hpYeW",
+   "name": "Passo Rápido",
+   "type": "feat",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": {
+     "value": "<p>Move até 15 pés sem provocar ataques de oportunidade.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [],
+    "requirements": "",
+    "identifier": "passo-rapido",
+    "activities": {
+     "XR2DgDdkEZfZ439b": {
+      "type": "utility",
+      "name": "",
+      "_id": "XR2DgDdkEZfZ439b",
+      "activation": {
+       "type": "bonus",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "sort": 100000,
+      "roll": {
+       "prompt": false,
+       "visible": false,
+       "name": "",
+       "formula": ""
+      },
+      "img": null,
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "behaviors": [],
+      "flags": {}
+     }
+    },
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 500000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!x985ZbM7OywaWYVS.CT9MlaqW6a4hpYeW",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "9xF0MQyXBnHo7gTt",
  "sort": 0,
  "ownership": {
   "default": 0

@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls II em Forest of Fallen Giants, Heide's Tower of Flame, Drangleic Castle.</em></p></blockquote><p>Syan Soldier costuma aparecer em Forest of Fallen Giants, Heide's Tower of Flame, Drangleic Castle. Pontos fracos conhecidos: concussão.</p><p><strong>Recompensa:</strong> Syan's armor Syan's Halberd Greatsword Green Blossom Monastery Charm NG: 900 Souls,NG+ 1,800 Souls, NG+7: 3,600 Souls</p><p class=\"shv-fonte\"><small>Original: Syan Soldier · Jogo: DS2</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls II em Forest of Fallen Giants, Heide's Tower of Flame, Drangleic Castle.</em></p></blockquote><p>Syan Soldier é uma monstruosidade de Dark Souls II, encontrada em Forest of Fallen Giants, Heide's Tower of Flame, Drangleic Castle. Em combate, luta de perto, com golpes largos e pesados, guarda um ataque de área para quando o grupo se junta, esquiva com passos rápidos e usa dano relâmpago em boa parte dos golpes. É vulnerável a concussão e resiste a cortante. Recompensa: Syan's armor Syan's Halberd Greatsword Green Blossom Monastery Charm NG: 900 Souls,NG+ 1,800 Souls, NG+7: 3,600 Souls. Gancho: um sobrevivente jura ter visto Syan Soldier carregando algo que não lhe pertence.</p><p><strong>Recompensa:</strong> Syan's armor Syan's Halberd Greatsword Green Blossom Monastery Charm NG: 900 Souls,NG+ 1,800 Souls, NG+7: 3,600 Souls</p><p class=\"shv-fonte\"><small>Original: Syan Soldier · Jogo: DS2</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -628,13 +628,74 @@
  },
  "items": [
   {
+   "_id": "5q90JONl0yvUtPmn",
+   "name": "Guarda Aberta",
+   "type": "feat",
+   "img": "icons/svg/aura.svg",
+   "system": {
+    "description": {
+     "value": "<p>Um ataque aparado ou um acerto crítico deixa a criatura Exposta até o início do próximo turno dela.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [
+     "trait"
+    ],
+    "requirements": "",
+    "identifier": "guarda-aberta",
+    "activities": {},
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!zLyAhrDvZZz7543F.5q90JONl0yvUtPmn",
+   "folder": null
+  },
+  {
    "_id": "fqlmQ3zG4h7Th9qZ",
    "name": "Ataques Múltiplos",
    "type": "feat",
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Garras.</p>",
+     "value": "<p>Dois ataques, usando Espadão ou Disparo em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -749,7 +810,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 100000,
+   "sort": 200000,
    "ownership": {
     "default": 0
    },
@@ -769,13 +830,13 @@
    "folder": null
   },
   {
-   "_id": "nNWCU8jGIPrBS3Cj",
-   "name": "Garras",
+   "_id": "uFs5ywgqCUhsLJu5",
+   "name": "Espadão",
    "type": "weapon",
-   "img": "icons/commodities/claws/claw-bear-brown-grey.webp",
+   "img": "icons/magic/lightning/bolt-strike-blue.webp",
    "system": {
     "description": {
-     "value": "<p>+7, 5 pés. Acerto: 13 (2d8+4) cortante + 3 (1d6) elétrico.</p>",
+     "value": "<p>+7, 5 pés. Acerto: 13 (2d8+4) cortante + 3 (1d6) relâmpago.</p>",
      "chat": ""
     },
     "source": {
@@ -863,10 +924,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "tl5G17DbMpjq54lJ": {
+     "sFgTEQIepyaXgUZt": {
       "type": "attack",
       "name": "",
-      "_id": "tl5G17DbMpjq54lJ",
+      "_id": "sFgTEQIepyaXgUZt",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -998,14 +1059,14 @@
       "behaviors": []
      }
     },
-    "identifier": "garras",
+    "identifier": "espadao",
     "mastery": "",
     "ammunition": {
      "type": ""
     }
    },
    "effects": [],
-   "sort": 200000,
+   "sort": 300000,
    "ownership": {
     "default": 0
    },
@@ -1021,17 +1082,255 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!zLyAhrDvZZz7543F.nNWCU8jGIPrBS3Cj",
+   "_key": "!actors.items!zLyAhrDvZZz7543F.uFs5ywgqCUhsLJu5",
    "folder": null
   },
   {
-   "_id": "hMj3nRwNevJb38qi",
-   "name": "Descarga",
+   "_id": "AGPponZXDrViEVfd",
+   "name": "Disparo",
+   "type": "weapon",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": {
+     "value": "<p>+7, alcance 80/160 pés. Acerto: 17 (3d8+4) cortante.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "identified": true,
+    "unidentified": {
+     "description": ""
+    },
+    "container": null,
+    "quantity": 1,
+    "weight": {
+     "value": 0,
+     "units": "lb"
+    },
+    "price": {
+     "value": 0,
+     "denomination": "gp"
+    },
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "equipped": true,
+    "cover": null,
+    "crewed": false,
+    "range": {
+     "value": 80,
+     "long": null,
+     "units": "ft",
+     "reach": null
+    },
+    "uses": {
+     "max": "",
+     "spent": 0,
+     "recovery": []
+    },
+    "damage": {
+     "base": {
+      "number": null,
+      "denomination": 0,
+      "types": [],
+      "custom": {
+       "enabled": false
+      },
+      "scaling": {
+       "number": 1
+      },
+      "bonus": ""
+     },
+     "versatile": {
+      "number": null,
+      "denomination": null,
+      "bonus": "",
+      "types": [],
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "scaling": {
+       "mode": "",
+       "number": null,
+       "formula": ""
+      }
+     }
+    },
+    "armor": {
+     "value": null
+    },
+    "hp": {
+     "value": null,
+     "max": null,
+     "dt": null,
+     "conditions": ""
+    },
+    "type": {
+     "value": "natural",
+     "baseItem": ""
+    },
+    "magicalBonus": null,
+    "properties": [],
+    "proficient": null,
+    "activities": {
+     "WdsXiT0dSTeBvSTY": {
+      "type": "attack",
+      "name": "",
+      "_id": "WdsXiT0dSTeBvSTY",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "7",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "ranged",
+        "classification": "weapon"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 3,
+         "denomination": 8,
+         "bonus": "4",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "slashing"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "identifier": "disparo",
+    "mastery": "",
+    "ammunition": {
+     "type": ""
+    }
+   },
+   "effects": [],
+   "sort": 400000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!zLyAhrDvZZz7543F.AGPponZXDrViEVfd",
+   "folder": null
+  },
+  {
+   "_id": "2fG2gsjhLbH4ePfq",
+   "name": "Erupção",
    "type": "feat",
    "img": "icons/magic/lightning/bolt-strike-blue.webp",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 15. Falha: 18 (4d8) elétrico; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>Cada criatura a até 10 pés faz teste de Destreza CD 15. Falha: 24 (7d6) relâmpago; sucesso: metade. (Recarga 5-6)</p>",
      "chat": ""
     },
     "source": {
@@ -1064,9 +1363,9 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "descarga",
+    "identifier": "erupcao",
     "activities": {
-     "PiJQGLr5pZQKaTYB": {
+     "n5TCzuUgbvxxNHRP": {
       "type": "save",
       "name": "",
       "activation": {
@@ -1161,8 +1460,8 @@
        "onSave": "half",
        "parts": [
         {
-         "number": 4,
-         "denomination": 8,
+         "number": 7,
+         "denomination": 6,
          "bonus": "",
          "custom": {
           "enabled": false,
@@ -1180,14 +1479,14 @@
         }
        ]
       },
-      "_id": "PiJQGLr5pZQKaTYB"
+      "_id": "n5TCzuUgbvxxNHRP"
      }
     },
     "advancement": {},
     "enchant": {}
    },
    "effects": [],
-   "sort": 300000,
+   "sort": 500000,
    "ownership": {
     "default": 0
    },
@@ -1203,12 +1502,153 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!zLyAhrDvZZz7543F.hMj3nRwNevJb38qi",
+   "_key": "!actors.items!zLyAhrDvZZz7543F.2fG2gsjhLbH4ePfq",
+   "folder": null
+  },
+  {
+   "_id": "jwPp1HzkBqk001nM",
+   "name": "Passo Rápido",
+   "type": "feat",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": {
+     "value": "<p>Move até 15 pés sem provocar ataques de oportunidade.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [],
+    "requirements": "",
+    "identifier": "passo-rapido",
+    "activities": {
+     "YQ4T3KdB6u8V1slq": {
+      "type": "utility",
+      "name": "",
+      "_id": "YQ4T3KdB6u8V1slq",
+      "activation": {
+       "type": "bonus",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "sort": 100000,
+      "roll": {
+       "prompt": false,
+       "visible": false,
+       "name": "",
+       "formula": ""
+      },
+      "img": null,
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "behaviors": [],
+      "flags": {}
+     }
+    },
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 600000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!zLyAhrDvZZz7543F.jwPp1HzkBqk001nM",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "brmkGHIs6xSgGJNT",
  "sort": 0,
  "ownership": {
   "default": 0

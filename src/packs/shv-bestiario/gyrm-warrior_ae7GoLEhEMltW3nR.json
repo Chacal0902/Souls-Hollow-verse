@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls II em Doors of Pharros.</em></p></blockquote><p>Gyrm Warrior costuma aparecer em Doors of Pharros.</p><p><strong>Recompensa:</strong> Gyrm Warrior Set Gyrm Warrior Greathelm Gyrm Great Hammer Gyrm Greatshield Gyrm Greataxe - twin Greataxe Gyrm Warrior Titanite Chunk Magic Stone Old Mundane Stone Souls: NG: 300 NG+: 600 NG+7: 1,200</p><p class=\"shv-fonte\"><small>Original: Gyrm Warrior · Jogo: DS2</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls II em Doors of Pharros.</em></p></blockquote><p>Gyrm Warrior é uma monstruosidade de Dark Souls II, encontrada em Doors of Pharros. Em combate, pressiona sem pausa, sem dar tempo para curas, guarda um ataque de área para quando o grupo se junta e usa dano força em boa parte dos golpes. Também vende itens a quem chega em paz. Recompensa: Gyrm Warrior Set Gyrm Warrior Greathelm Gyrm Great Hammer Gyrm Greatshield Gyrm Greataxe - twin Greataxe Gyrm Warrior Ti. Gancho: um estudioso quer um pedaço de Gyrm Warrior para pesquisa, vivo ou morto.</p><p><strong>Recompensa:</strong> Gyrm Warrior Set Gyrm Warrior Greathelm Gyrm Great Hammer Gyrm Greatshield Gyrm Greataxe - twin Greataxe Gyrm Warrior Titanite Chunk Magic Stone Old Mundane Stone Souls: NG: 300 NG+: 600 NG+7: 1,200</p><p class=\"shv-fonte\"><small>Original: Gyrm Warrior · Jogo: DS2</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -630,7 +630,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Esmagar.</p>",
+     "value": "<p>Dois ataques, usando Machado ou Projétil Mágico em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -765,13 +765,13 @@
    "folder": null
   },
   {
-   "_id": "nTkOZLwj6WtwFtmO",
-   "name": "Esmagar",
+   "_id": "cOGewcwY40WMwIDO",
+   "name": "Machado",
    "type": "weapon",
-   "img": "icons/magic/death/skull-energy-light-purple.webp",
+   "img": "icons/skills/melee/strike-axe-blood-red.webp",
    "system": {
     "description": {
-     "value": "<p>+5, 15 pés. Acerto: 9 (1d12+3) concussão + 3 (1d6) necrótico.</p>",
+     "value": "<p>+5, 15 pés. Acerto: 16 (2d12+3) cortante.</p>",
      "chat": ""
     },
     "source": {
@@ -859,10 +859,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "ZJZWeUCOYQN9Q8d0": {
+     "GNHdU8dAE03aNFQJ": {
       "type": "attack",
       "name": "",
-      "_id": "ZJZWeUCOYQN9Q8d0",
+      "_id": "GNHdU8dAE03aNFQJ",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -939,7 +939,7 @@
        "includeBase": false,
        "parts": [
         {
-         "number": 1,
+         "number": 2,
          "denomination": 12,
          "bonus": "3",
          "custom": {
@@ -947,25 +947,7 @@
           "formula": ""
          },
          "types": [
-          "bludgeoning"
-         ],
-         "modifiers": [],
-         "scaling": {
-          "number": 1,
-          "mode": "",
-          "formula": ""
-         }
-        },
-        {
-         "number": 1,
-         "denomination": 6,
-         "bonus": "",
-         "custom": {
-          "enabled": false,
-          "formula": ""
-         },
-         "types": [
-          "necrotic"
+          "slashing"
          ],
          "modifiers": [],
          "scaling": {
@@ -994,7 +976,7 @@
       "behaviors": []
      }
     },
-    "identifier": "esmagar",
+    "identifier": "machado",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -1017,17 +999,193 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!ae7GoLEhEMltW3nR.nTkOZLwj6WtwFtmO",
+   "_key": "!actors.items!ae7GoLEhEMltW3nR.cOGewcwY40WMwIDO",
    "folder": null
   },
   {
-   "_id": "qbiVOMO9ZkvkTYTW",
-   "name": "Onda Sombria",
+   "_id": "5h03RVjAWHFsuvuY",
+   "name": "Projétil Mágico",
    "type": "feat",
-   "img": "icons/magic/death/skull-energy-light-purple.webp",
+   "img": "icons/magic/light/projectile-bolts-salvo-white.webp",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 15 pés faz teste de Destreza CD 14. Falha: 13 (3d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>Ataque mágico à distância: +5, alcance 120 pés. Acerto: 11 (2d10) força.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [],
+    "requirements": "",
+    "identifier": "projetil-magico",
+    "activities": {
+     "8Ow008sFl01r91hq": {
+      "type": "attack",
+      "name": "",
+      "_id": "8Ow008sFl01r91hq",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "ft",
+       "special": "",
+       "value": "120"
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "5",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "ranged",
+        "classification": "spell"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 2,
+         "denomination": 10,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "force"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!ae7GoLEhEMltW3nR.5h03RVjAWHFsuvuY",
+   "folder": null
+  },
+  {
+   "_id": "OpSj9pWN8HwJBthJ",
+   "name": "Nuvem Tóxica",
+   "type": "feat",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": {
+     "value": "<p>Cada criatura a até 15 pés faz teste de Constituição CD 14. Falha: 18 (4d8) concussão e fica envenenada até o fim do próximo turno; sucesso: metade. (Recarga 5-6)</p>",
      "chat": ""
     },
     "source": {
@@ -1060,9 +1218,9 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "onda-sombria",
+    "identifier": "nuvem-toxica",
     "activities": {
-     "pAtybZzhWoWfKauE": {
+     "hpwGQms6hTKqhvSG": {
       "type": "save",
       "name": "",
       "activation": {
@@ -1096,7 +1254,12 @@
        "value": "",
        "special": ""
       },
-      "effects": [],
+      "effects": [
+       {
+        "_id": "FPYU1SCtM4s7eYQQ",
+        "onSave": false
+       }
+      ],
       "range": {
        "override": false,
        "units": "self",
@@ -1132,7 +1295,7 @@
       "img": null,
       "save": {
        "ability": [
-        "dex"
+        "con"
        ],
        "dc": {
         "calculation": "",
@@ -1157,7 +1320,7 @@
        "onSave": "half",
        "parts": [
         {
-         "number": 3,
+         "number": 4,
          "denomination": 8,
          "bonus": "",
          "custom": {
@@ -1165,7 +1328,7 @@
           "formula": ""
          },
          "types": [
-          "necrotic"
+          "bludgeoning"
          ],
          "modifiers": [],
          "scaling": {
@@ -1176,14 +1339,67 @@
         }
        ]
       },
-      "_id": "pAtybZzhWoWfKauE"
+      "_id": "hpwGQms6hTKqhvSG"
      }
     },
     "advancement": {},
     "enchant": {}
    },
-   "effects": [],
-   "sort": 300000,
+   "effects": [
+    {
+     "_id": "FPYU1SCtM4s7eYQQ",
+     "name": "Envenenado",
+     "img": "systems/dnd5e/icons/svg/statuses/poisoned.svg",
+     "type": "base",
+     "system": {
+      "changes": [],
+      "rider": {
+       "statuses": []
+      },
+      "origin": {
+       "actor": null,
+       "behavior": null,
+       "effect": null,
+       "item": null,
+       "message": null
+      },
+      "conditions": "{}",
+      "magical": false
+     },
+     "disabled": false,
+     "transfer": false,
+     "duration": {
+      "value": null,
+      "units": "seconds",
+      "expiry": null,
+      "expired": false
+     },
+     "description": "",
+     "origin": null,
+     "tint": "#ffffff",
+     "statuses": [
+      "poisoned"
+     ],
+     "sort": 0,
+     "flags": {},
+     "start": null,
+     "showIcon": 1,
+     "folder": null,
+     "_stats": {
+      "duplicateSource": null,
+      "coreVersion": "14.369",
+      "systemId": "dnd5e",
+      "systemVersion": "6.1.2",
+      "createdTime": 1796083200000,
+      "modifiedTime": 1796083200000,
+      "lastModifiedBy": "shvbuilder000000",
+      "exportSource": null,
+      "compendiumSource": null
+     },
+     "_key": "!actors.items.effects!ae7GoLEhEMltW3nR.OpSj9pWN8HwJBthJ.FPYU1SCtM4s7eYQQ"
+    }
+   ],
+   "sort": 400000,
    "ownership": {
     "default": 0
    },
@@ -1199,12 +1415,12 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!ae7GoLEhEMltW3nR.qbiVOMO9ZkvkTYTW",
+   "_key": "!actors.items!ae7GoLEhEMltW3nR.OpSj9pWN8HwJBthJ",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "brmkGHIs6xSgGJNT",
  "sort": 0,
  "ownership": {
   "default": 0

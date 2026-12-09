@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls II em Dragon's Sanctum.</em></p></blockquote><p>Sanctum Knight costuma aparecer em Dragon's Sanctum. Pontos fracos conhecidos: fogo, força.</p><p><strong>Recompensa:</strong> Sanctum Knight Set Sanctum Crossbow Sanctum Repeating Crossbow Repair Powder</p><p class=\"shv-fonte\"><small>Original: Sanctum Knight · Jogo: DS2</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls II em Dragon's Sanctum.</em></p></blockquote><p>Sanctum Knight é uma monstruosidade de Dark Souls II, encontrada em Dragon's Sanctum. Em combate, ataca de perto, em sequências curtas e rápidas e guarda um ataque de área para quando o grupo se junta. O ponto fraco é fogo, força. Recompensa: Sanctum Knight Set Sanctum Crossbow Sanctum Repeating Crossbow Repair Powder. Gancho: alguém da região paga para saber o que Sanctum Knight protege em Dragon's Sanctum.</p><p><strong>Recompensa:</strong> Sanctum Knight Set Sanctum Crossbow Sanctum Repeating Crossbow Repair Powder</p><p class=\"shv-fonte\"><small>Original: Sanctum Knight · Jogo: DS2</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -627,13 +627,74 @@
  },
  "items": [
   {
+   "_id": "xGspKAE81Kufx8R2",
+   "name": "Quase Invisível",
+   "type": "feat",
+   "img": "icons/svg/aura.svg",
+   "system": {
+    "description": {
+     "value": "<p>Fica invisível enquanto não se move nem ataca. Revela-se ao atacar, até o início do próximo turno.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [
+     "trait"
+    ],
+    "requirements": "",
+    "identifier": "quase-invisivel",
+    "activities": {},
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!GQ78KtcGPUXVWk3Y.xGspKAE81Kufx8R2",
+   "folder": null
+  },
+  {
    "_id": "k2rZOvZrKRmntDk0",
    "name": "Ataques Múltiplos",
    "type": "feat",
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Golpe Cortante.</p>",
+     "value": "<p>Dois ataques, usando Espada ou Disparo em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -748,7 +809,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 100000,
+   "sort": 200000,
    "ownership": {
     "default": 0
    },
@@ -768,13 +829,13 @@
    "folder": null
   },
   {
-   "_id": "3P4iPIO3h0suwhEm",
-   "name": "Golpe Cortante",
+   "_id": "qZvXguJShRJkPztV",
+   "name": "Espada",
    "type": "weapon",
-   "img": "icons/magic/death/skull-energy-light-purple.webp",
+   "img": "icons/skills/melee/weapons-crossed-swords-white-blue.webp",
    "system": {
     "description": {
-     "value": "<p>+7, 10 pés. Acerto: 15 (2d10+4) cortante + 3 (1d6) necrótico.</p>",
+     "value": "<p>+7, 10 pés. Acerto: 20 (3d10+4) cortante.</p>",
      "chat": ""
     },
     "source": {
@@ -862,10 +923,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "Afe0rh9978VBGEKb": {
+     "yxMnygYign50ri2M": {
       "type": "attack",
       "name": "",
-      "_id": "Afe0rh9978VBGEKb",
+      "_id": "yxMnygYign50ri2M",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -942,7 +1003,7 @@
        "includeBase": false,
        "parts": [
         {
-         "number": 2,
+         "number": 3,
          "denomination": 10,
          "bonus": "4",
          "custom": {
@@ -951,24 +1012,6 @@
          },
          "types": [
           "slashing"
-         ],
-         "modifiers": [],
-         "scaling": {
-          "number": 1,
-          "mode": "",
-          "formula": ""
-         }
-        },
-        {
-         "number": 1,
-         "denomination": 6,
-         "bonus": "",
-         "custom": {
-          "enabled": false,
-          "formula": ""
-         },
-         "types": [
-          "necrotic"
          ],
          "modifiers": [],
          "scaling": {
@@ -997,14 +1040,14 @@
       "behaviors": []
      }
     },
-    "identifier": "golpe-cortante",
+    "identifier": "espada",
     "mastery": "",
     "ammunition": {
      "type": ""
     }
    },
    "effects": [],
-   "sort": 200000,
+   "sort": 300000,
    "ownership": {
     "default": 0
    },
@@ -1020,17 +1063,255 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!GQ78KtcGPUXVWk3Y.3P4iPIO3h0suwhEm",
+   "_key": "!actors.items!GQ78KtcGPUXVWk3Y.qZvXguJShRJkPztV",
    "folder": null
   },
   {
-   "_id": "tHrLz3R1AHcthp6p",
-   "name": "Onda Sombria",
-   "type": "feat",
-   "img": "icons/magic/death/skull-energy-light-purple.webp",
+   "_id": "EGkl7xmFtf9PUwUh",
+   "name": "Disparo",
+   "type": "weapon",
+   "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 15. Falha: 18 (4d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>+7, alcance 80/160 pés. Acerto: 20 (3d10+4) cortante.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "identified": true,
+    "unidentified": {
+     "description": ""
+    },
+    "container": null,
+    "quantity": 1,
+    "weight": {
+     "value": 0,
+     "units": "lb"
+    },
+    "price": {
+     "value": 0,
+     "denomination": "gp"
+    },
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "equipped": true,
+    "cover": null,
+    "crewed": false,
+    "range": {
+     "value": 80,
+     "long": null,
+     "units": "ft",
+     "reach": null
+    },
+    "uses": {
+     "max": "",
+     "spent": 0,
+     "recovery": []
+    },
+    "damage": {
+     "base": {
+      "number": null,
+      "denomination": 0,
+      "types": [],
+      "custom": {
+       "enabled": false
+      },
+      "scaling": {
+       "number": 1
+      },
+      "bonus": ""
+     },
+     "versatile": {
+      "number": null,
+      "denomination": null,
+      "bonus": "",
+      "types": [],
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "scaling": {
+       "mode": "",
+       "number": null,
+       "formula": ""
+      }
+     }
+    },
+    "armor": {
+     "value": null
+    },
+    "hp": {
+     "value": null,
+     "max": null,
+     "dt": null,
+     "conditions": ""
+    },
+    "type": {
+     "value": "natural",
+     "baseItem": ""
+    },
+    "magicalBonus": null,
+    "properties": [],
+    "proficient": null,
+    "activities": {
+     "vRQdHrpBJkV65jJa": {
+      "type": "attack",
+      "name": "",
+      "_id": "vRQdHrpBJkV65jJa",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "7",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "ranged",
+        "classification": "weapon"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 3,
+         "denomination": 10,
+         "bonus": "4",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "slashing"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "identifier": "disparo",
+    "mastery": "",
+    "ammunition": {
+     "type": ""
+    }
+   },
+   "effects": [],
+   "sort": 400000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!GQ78KtcGPUXVWk3Y.EGkl7xmFtf9PUwUh",
+   "folder": null
+  },
+  {
+   "_id": "nheIN7Cjsyw780gS",
+   "name": "Sopro",
+   "type": "feat",
+   "img": "icons/creatures/abilities/dragon-fire-breath-orange.webp",
+   "system": {
+    "description": {
+     "value": "<p>Cone de 30 pés. Cada criatura na área faz teste de Destreza CD 15. Falha: 27 (6d8) cortante; sucesso: metade. (Recarga 5-6)</p>",
      "chat": ""
     },
     "source": {
@@ -1063,9 +1344,9 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "onda-sombria",
+    "identifier": "sopro",
     "activities": {
-     "tzDWaaTRyfNdrBnK": {
+     "iA4N5toYA2bkWLLO": {
       "type": "save",
       "name": "",
       "activation": {
@@ -1110,9 +1391,9 @@
        "template": {
         "contiguous": false,
         "units": "ft",
-        "type": "radius",
+        "type": "cone",
         "stationary": false,
-        "size": "10",
+        "size": "30",
         "count": "1",
         "width": "",
         "height": ""
@@ -1160,7 +1441,7 @@
        "onSave": "half",
        "parts": [
         {
-         "number": 4,
+         "number": 6,
          "denomination": 8,
          "bonus": "",
          "custom": {
@@ -1168,7 +1449,7 @@
           "formula": ""
          },
          "types": [
-          "necrotic"
+          "slashing"
          ],
          "modifiers": [],
          "scaling": {
@@ -1179,14 +1460,14 @@
         }
        ]
       },
-      "_id": "tzDWaaTRyfNdrBnK"
+      "_id": "iA4N5toYA2bkWLLO"
      }
     },
     "advancement": {},
     "enchant": {}
    },
    "effects": [],
-   "sort": 300000,
+   "sort": 500000,
    "ownership": {
     "default": 0
    },
@@ -1202,12 +1483,12 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!GQ78KtcGPUXVWk3Y.tHrLz3R1AHcthp6p",
+   "_key": "!actors.items!GQ78KtcGPUXVWk3Y.nheIN7Cjsyw780gS",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "brmkGHIs6xSgGJNT",
  "sort": 0,
  "ownership": {
   "default": 0

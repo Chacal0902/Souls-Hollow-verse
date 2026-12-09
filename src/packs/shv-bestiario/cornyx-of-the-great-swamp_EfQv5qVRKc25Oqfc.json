@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Personagem de Dark Souls III encontrado em Undead Settlement.</em></p></blockquote><p>Cornyx of the Great Swamp é uma das figuras que o jogador encontra em Undead Settlement. Pode ser aliado, mercador ou inimigo, conforme as escolhas do grupo. A ficha serve para quando a conversa acaba em luta.</p><p><strong>Recompensa:</strong> Cornyx's Ashes Cornyx's Set</p><p class=\"shv-fonte\"><small>Original: Cornyx of the Great Swamp · Jogo: DS3</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Personagem de Dark Souls III em Undead Settlement.</em></p></blockquote><p>Cornyx of the Great Swamp é um personagem de Dark Souls III, encontrado em Undead Settlement. Em combate, luta de perto, com golpes largos e pesados, guarda um ataque de área para quando o grupo se junta e usa dano fogo em boa parte dos golpes. Também vende itens a quem chega em paz. Recompensa: Cornyx's Ashes Cornyx's Set. Gancho: Cornyx of the Great Swamp sabe de um atalho e cobra caro pela informação.</p><p><strong>Recompensa:</strong> Cornyx's Ashes Cornyx's Set</p><p class=\"shv-fonte\"><small>Original: Cornyx of the Great Swamp · Jogo: DS3</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -632,7 +632,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Investida.</p>",
+     "value": "<p>Dois ataques, usando Pancada ou Arremesso em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -767,10 +767,10 @@
    "folder": null
   },
   {
-   "_id": "AxpZBPawLwc4FvvE",
-   "name": "Investida",
+   "_id": "vys0tkRPGnptMTmA",
+   "name": "Pancada",
    "type": "weapon",
-   "img": "icons/magic/movement/trail-streak-zigzag-yellow.webp",
+   "img": "icons/skills/melee/unarmed-punch-fist-white.webp",
    "system": {
     "description": {
      "value": "<p>+6, 5 pés. Acerto: 12 (2d8+3) concussão + 3 (1d6) fogo.</p>",
@@ -861,10 +861,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "SBlmJw3vYqKCM1D2": {
+     "kTTvUuJreTDFtoCA": {
       "type": "attack",
       "name": "",
-      "_id": "SBlmJw3vYqKCM1D2",
+      "_id": "kTTvUuJreTDFtoCA",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -996,7 +996,7 @@
       "behaviors": []
      }
     },
-    "identifier": "investida",
+    "identifier": "pancada",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -1019,17 +1019,193 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!EfQv5qVRKc25Oqfc.AxpZBPawLwc4FvvE",
+   "_key": "!actors.items!EfQv5qVRKc25Oqfc.vys0tkRPGnptMTmA",
    "folder": null
   },
   {
-   "_id": "cA9bmxGmWLgeMFTa",
-   "name": "Explosão de Chamas",
+   "_id": "2zB1RDUQKYawqKXe",
+   "name": "Arremesso",
    "type": "feat",
    "img": "icons/magic/fire/explosion-fireball-large-red-orange.webp",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 15. Falha: 18 (4d8) fogo; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>Ataque mágico à distância: +6, alcance 30 pés. Acerto: 16 (3d10) fogo.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [],
+    "requirements": "",
+    "identifier": "arremesso",
+    "activities": {
+     "Lis1gggKyrPJE1E3": {
+      "type": "attack",
+      "name": "",
+      "_id": "Lis1gggKyrPJE1E3",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "ft",
+       "special": "",
+       "value": "30"
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "6",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "ranged",
+        "classification": "spell"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 3,
+         "denomination": 10,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "fire"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!EfQv5qVRKc25Oqfc.2zB1RDUQKYawqKXe",
+   "folder": null
+  },
+  {
+   "_id": "raVZzhg6RWrwpVQz",
+   "name": "Erupção",
+   "type": "feat",
+   "img": "icons/magic/fire/explosion-fireball-large-red-orange.webp",
+   "system": {
+    "description": {
+     "value": "<p>Cada criatura a até 10 pés faz teste de Destreza CD 15. Falha: 21 (6d6) fogo; sucesso: metade. (Recarga 5-6)</p>",
      "chat": ""
     },
     "source": {
@@ -1062,9 +1238,9 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "explosao-de-chamas",
+    "identifier": "erupcao",
     "activities": {
-     "hOUyrpGWnhA4Bo5j": {
+     "8DJTPcqCF77Etdyl": {
       "type": "save",
       "name": "",
       "activation": {
@@ -1159,8 +1335,8 @@
        "onSave": "half",
        "parts": [
         {
-         "number": 4,
-         "denomination": 8,
+         "number": 6,
+         "denomination": 6,
          "bonus": "",
          "custom": {
           "enabled": false,
@@ -1178,14 +1354,14 @@
         }
        ]
       },
-      "_id": "hOUyrpGWnhA4Bo5j"
+      "_id": "8DJTPcqCF77Etdyl"
      }
     },
     "advancement": {},
     "enchant": {}
    },
    "effects": [],
-   "sort": 300000,
+   "sort": 400000,
    "ownership": {
     "default": 0
    },
@@ -1201,12 +1377,12 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!EfQv5qVRKc25Oqfc.cA9bmxGmWLgeMFTa",
+   "_key": "!actors.items!EfQv5qVRKc25Oqfc.raVZzhg6RWrwpVQz",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "9xF0MQyXBnHo7gTt",
  "sort": 0,
  "ownership": {
   "default": 0

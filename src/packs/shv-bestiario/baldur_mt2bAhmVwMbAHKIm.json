@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Hollow Knight em Ancestral Mound.</em></p></blockquote><p>Baldur é uma criatura comum em Ancestral Mound.</p><p class=\"shv-fonte\"><small>Original: Baldur · Jogo: HK</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Hollow Knight em Ancestral Mound.</em></p></blockquote><p>Baldur é uma fera de Hollow Knight, encontrada em Ancestral Mound. Em combate, ataca de perto, em sequências curtas e rápidas e esquiva com passos rápidos. Gancho: um sobrevivente jura ter visto Baldur carregando algo que não lhe pertence.</p><p class=\"shv-fonte\"><small>Original: Baldur · Jogo: HK</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -624,10 +624,10 @@
  },
  "items": [
   {
-   "_id": "yfV8BEQrmnsCSSAk",
-   "name": "Investida",
+   "_id": "cg6p9EDBZ47lzVeX",
+   "name": "Mordida",
    "type": "weapon",
-   "img": "icons/magic/movement/trail-streak-zigzag-yellow.webp",
+   "img": "icons/creatures/abilities/fangs-teeth-bite.webp",
    "system": {
     "description": {
      "value": "<p>+4, 5 pés. Acerto: 11 (2d8+2) concussão.</p>",
@@ -718,10 +718,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "ASsYizxVeRjzDw4h": {
+     "wXj3ugzjpqiBc2HW": {
       "type": "attack",
       "name": "",
-      "_id": "ASsYizxVeRjzDw4h",
+      "_id": "wXj3ugzjpqiBc2HW",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -835,7 +835,7 @@
       "behaviors": []
      }
     },
-    "identifier": "investida",
+    "identifier": "mordida",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -858,12 +858,153 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!mt2bAhmVwMbAHKIm.yfV8BEQrmnsCSSAk",
+   "_key": "!actors.items!mt2bAhmVwMbAHKIm.cg6p9EDBZ47lzVeX",
+   "folder": null
+  },
+  {
+   "_id": "pdP4zAKjCRMM06nB",
+   "name": "Passo Rápido",
+   "type": "feat",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": {
+     "value": "<p>Move até 15 pés sem provocar ataques de oportunidade.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [],
+    "requirements": "",
+    "identifier": "passo-rapido",
+    "activities": {
+     "sGUoYqwPLfhL9jdN": {
+      "type": "utility",
+      "name": "",
+      "_id": "sGUoYqwPLfhL9jdN",
+      "activation": {
+       "type": "bonus",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "sort": 100000,
+      "roll": {
+       "prompt": false,
+       "visible": false,
+       "name": "",
+       "formula": ""
+      },
+      "img": null,
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "behaviors": [],
+      "flags": {}
+     }
+    },
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!mt2bAhmVwMbAHKIm.pdP4zAKjCRMM06nB",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "FZNBIBa6SqmiJT5P",
+ "folder": "WN2ngWvQDBlXayj8",
  "sort": 0,
  "ownership": {
   "default": 0

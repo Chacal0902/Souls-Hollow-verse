@@ -540,7 +540,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls em Tomb of Giants.</em></p></blockquote><p>Pinwheel Servant costuma aparecer em Tomb of Giants.</p><p><strong>Recompensa:</strong> 1000 Souls (NG+ 2000) Mask of the Father Mask of the Mother Mask of the Child White Titanite Chunk White Titanite Slab</p><p class=\"shv-fonte\"><small>Original: Pinwheel Servant · Jogo: DS1</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls em Tomb of Giants.</em></p></blockquote><p>Pinwheel Servant é um morto-vivo de Dark Souls, encontrado em Tomb of Giants. Em combate, ataca de perto, em sequências curtas e rápidas, guarda um ataque de área para quando o grupo se junta e usa dano força em boa parte dos golpes. Recompensa: 1000 Souls. Gancho: rastros recentes indicam que Pinwheel Servant está se aproximando de um lugar seguro.</p><p><strong>Recompensa:</strong> 1000 Souls (NG+ 2000) Mask of the Father Mask of the Mother Mask of the Child White Titanite Chunk White Titanite Slab</p><p class=\"shv-fonte\"><small>Original: Pinwheel Servant · Jogo: DS1</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -632,7 +632,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Pancada.</p>",
+     "value": "<p>Dois ataques com Disparo.</p>",
      "chat": ""
     },
     "source": {
@@ -767,13 +767,13 @@
    "folder": null
   },
   {
-   "_id": "viJn7Oq5TjzUqCNK",
-   "name": "Pancada",
-   "type": "weapon",
-   "img": "icons/skills/melee/unarmed-punch-fist-white.webp",
+   "_id": "tdQ0Hsdb2oOwyqWH",
+   "name": "Disparo",
+   "type": "feat",
+   "img": "icons/magic/light/projectile-bolts-salvo-white.webp",
    "system": {
     "description": {
-     "value": "<p>+7, 5 pés. Acerto: 21 (4d8+3) concussão + 7 (2d6) necrótico.</p>",
+     "value": "<p>Ataque mágico à distância: +7, alcance 120 pés. Acerto: 22 (4d10) força.</p>",
      "chat": ""
     },
     "source": {
@@ -784,87 +784,28 @@
      "license": "",
      "revision": 1
     },
-    "identified": true,
-    "unidentified": {
-     "description": ""
-    },
-    "container": null,
-    "quantity": 1,
-    "weight": {
-     "value": 0,
-     "units": "lb"
-    },
-    "price": {
-     "value": 0,
-     "denomination": "gp"
-    },
-    "rarity": "",
-    "attunement": "",
-    "attuned": false,
-    "equipped": true,
-    "cover": null,
-    "crewed": false,
-    "range": {
-     "value": null,
-     "long": null,
-     "units": "ft",
-     "reach": null
-    },
     "uses": {
-     "max": "",
      "spent": 0,
-     "recovery": []
-    },
-    "damage": {
-     "base": {
-      "number": null,
-      "denomination": 0,
-      "types": [],
-      "custom": {
-       "enabled": false
-      },
-      "scaling": {
-       "number": 1
-      },
-      "bonus": ""
-     },
-     "versatile": {
-      "number": null,
-      "denomination": null,
-      "bonus": "",
-      "types": [],
-      "custom": {
-       "enabled": false,
-       "formula": ""
-      },
-      "scaling": {
-       "mode": "",
-       "number": null,
-       "formula": ""
-      }
-     }
-    },
-    "armor": {
-     "value": null
-    },
-    "hp": {
-     "value": null,
-     "max": null,
-     "dt": null,
-     "conditions": ""
+     "recovery": [],
+     "max": ""
     },
     "type": {
-     "value": "natural",
-     "baseItem": ""
+     "value": "monster",
+     "subtype": ""
     },
-    "magicalBonus": null,
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
     "properties": [],
-    "proficient": null,
+    "requirements": "",
+    "identifier": "disparo",
     "activities": {
-     "bp4wOwdYs4qcAQSo": {
+     "G39SsP5gYKk3Cnsu": {
       "type": "attack",
       "name": "",
-      "_id": "bp4wOwdYs4qcAQSo",
+      "_id": "G39SsP5gYKk3Cnsu",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -893,9 +834,9 @@
       "effects": [],
       "range": {
        "override": false,
-       "units": "self",
+       "units": "ft",
        "special": "",
-       "value": ""
+       "value": "120"
       },
       "target": {
        "template": {
@@ -911,7 +852,7 @@
        "affects": {
         "choice": false,
         "count": "",
-        "type": "self",
+        "type": "",
         "special": ""
        },
        "override": false,
@@ -930,8 +871,8 @@
        },
        "flat": true,
        "type": {
-        "value": "",
-        "classification": ""
+        "value": "ranged",
+        "classification": "spell"
        }
       },
       "damage": {
@@ -942,32 +883,14 @@
        "parts": [
         {
          "number": 4,
-         "denomination": 8,
-         "bonus": "3",
-         "custom": {
-          "enabled": false,
-          "formula": ""
-         },
-         "types": [
-          "bludgeoning"
-         ],
-         "modifiers": [],
-         "scaling": {
-          "number": 1,
-          "mode": "",
-          "formula": ""
-         }
-        },
-        {
-         "number": 2,
-         "denomination": 6,
+         "denomination": 10,
          "bonus": "",
          "custom": {
           "enabled": false,
           "formula": ""
          },
          "types": [
-          "necrotic"
+          "force"
          ],
          "modifiers": [],
          "scaling": {
@@ -996,11 +919,8 @@
       "behaviors": []
      }
     },
-    "identifier": "pancada",
-    "mastery": "",
-    "ammunition": {
-     "type": ""
-    }
+    "advancement": {},
+    "enchant": {}
    },
    "effects": [],
    "sort": 200000,
@@ -1019,17 +939,17 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!tYeRR0J70U4vzxUM.viJn7Oq5TjzUqCNK",
+   "_key": "!actors.items!tYeRR0J70U4vzxUM.tdQ0Hsdb2oOwyqWH",
    "folder": null
   },
   {
-   "_id": "luJCDqyBWgQcr3G7",
-   "name": "Onda Sombria",
+   "_id": "8AY1KbVcfsldOebr",
+   "name": "Sopro Grande",
    "type": "feat",
-   "img": "icons/magic/death/skull-energy-light-purple.webp",
+   "img": "icons/creatures/abilities/dragon-fire-breath-orange.webp",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 16. Falha: 27 (6d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>Cone de 30 pés. Cada criatura na área faz teste de Destreza CD 16. Falha: 36 (8d8) concussão; sucesso: metade. (Recarga 5-6)</p>",
      "chat": ""
     },
     "source": {
@@ -1062,9 +982,9 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "onda-sombria",
+    "identifier": "sopro-grande",
     "activities": {
-     "70jvvnWbj5vzA2Ww": {
+     "AuckZBujs4cfyp5g": {
       "type": "save",
       "name": "",
       "activation": {
@@ -1109,9 +1029,9 @@
        "template": {
         "contiguous": false,
         "units": "ft",
-        "type": "radius",
+        "type": "cone",
         "stationary": false,
-        "size": "10",
+        "size": "30",
         "count": "1",
         "width": "",
         "height": ""
@@ -1159,7 +1079,7 @@
        "onSave": "half",
        "parts": [
         {
-         "number": 6,
+         "number": 8,
          "denomination": 8,
          "bonus": "",
          "custom": {
@@ -1167,7 +1087,7 @@
           "formula": ""
          },
          "types": [
-          "necrotic"
+          "bludgeoning"
          ],
          "modifiers": [],
          "scaling": {
@@ -1178,7 +1098,7 @@
         }
        ]
       },
-      "_id": "70jvvnWbj5vzA2Ww"
+      "_id": "AuckZBujs4cfyp5g"
      }
     },
     "advancement": {},
@@ -1201,12 +1121,12 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!tYeRR0J70U4vzxUM.luJCDqyBWgQcr3G7",
+   "_key": "!actors.items!tYeRR0J70U4vzxUM.8AY1KbVcfsldOebr",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "brmkGHIs6xSgGJNT",
  "sort": 0,
  "ownership": {
   "default": 0

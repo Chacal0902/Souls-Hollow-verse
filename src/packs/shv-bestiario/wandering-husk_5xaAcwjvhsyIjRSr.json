@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Hollow Knight em Ancestral Mound.</em></p></blockquote><p>Wandering Husk é uma criatura comum em Ancestral Mound.</p><p class=\"shv-fonte\"><small>Original: Wandering Husk · Jogo: HK</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Hollow Knight em Ancestral Mound.</em></p></blockquote><p>Wandering Husk é uma fera de Hollow Knight, encontrada em Ancestral Mound. Em combate, luta de perto, com golpes largos e pesados, esquiva com passos rápidos e usa dano necrótico em boa parte dos golpes. Gancho: um sobrevivente jura ter visto Wandering Husk carregando algo que não lhe pertence.</p><p class=\"shv-fonte\"><small>Original: Wandering Husk · Jogo: HK</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -624,13 +624,13 @@
  },
  "items": [
   {
-   "_id": "dlkbOkWRBJ9ZmGem",
-   "name": "Esmagar",
+   "_id": "ssvUgeud5PGvKEi8",
+   "name": "Garras",
    "type": "weapon",
-   "img": "icons/svg/book.svg",
+   "img": "icons/commodities/claws/claw-bear-brown-grey.webp",
    "system": {
     "description": {
-     "value": "<p>+4, 5 pés. Acerto: 12 (3d6+2) concussão.</p>",
+     "value": "<p>+4, 5 pés. Acerto: 9 (2d6+2) concussão + 3 (1d6) necrótico.</p>",
      "chat": ""
     },
     "source": {
@@ -718,10 +718,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "WA5tPqI7PXYWUigH": {
+     "Lkhp5IAccFzCS5Dh": {
       "type": "attack",
       "name": "",
-      "_id": "WA5tPqI7PXYWUigH",
+      "_id": "Lkhp5IAccFzCS5Dh",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -798,7 +798,7 @@
        "includeBase": false,
        "parts": [
         {
-         "number": 3,
+         "number": 2,
          "denomination": 6,
          "bonus": "2",
          "custom": {
@@ -807,6 +807,24 @@
          },
          "types": [
           "bludgeoning"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        },
+        {
+         "number": 1,
+         "denomination": 6,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "necrotic"
          ],
          "modifiers": [],
          "scaling": {
@@ -835,7 +853,7 @@
       "behaviors": []
      }
     },
-    "identifier": "esmagar",
+    "identifier": "garras",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -858,12 +876,153 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!5xaAcwjvhsyIjRSr.dlkbOkWRBJ9ZmGem",
+   "_key": "!actors.items!5xaAcwjvhsyIjRSr.ssvUgeud5PGvKEi8",
+   "folder": null
+  },
+  {
+   "_id": "aUG8SYAxLf1zwXqA",
+   "name": "Passo Rápido",
+   "type": "feat",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": {
+     "value": "<p>Move até 15 pés sem provocar ataques de oportunidade.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [],
+    "requirements": "",
+    "identifier": "passo-rapido",
+    "activities": {
+     "aNueDhrI1Bi7gw8A": {
+      "type": "utility",
+      "name": "",
+      "_id": "aNueDhrI1Bi7gw8A",
+      "activation": {
+       "type": "bonus",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "sort": 100000,
+      "roll": {
+       "prompt": false,
+       "visible": false,
+       "name": "",
+       "formula": ""
+      },
+      "img": null,
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "behaviors": [],
+      "flags": {}
+     }
+    },
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!5xaAcwjvhsyIjRSr.aUG8SYAxLf1zwXqA",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "FZNBIBa6SqmiJT5P",
+ "folder": "WN2ngWvQDBlXayj8",
  "sort": 0,
  "ownership": {
   "default": 0

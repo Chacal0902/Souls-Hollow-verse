@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls em Northern Undead Asylum.</em></p></blockquote><p>Torch Hollows costuma aparecer em Northern Undead Asylum.</p><p><strong>Recompensa:</strong> 20-300 Souls (NG+ 100-600) Broken Straight Sword Short Bow</p><p class=\"shv-fonte\"><small>Original: Torch Hollows · Jogo: DS1</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls em Northern Undead Asylum.</em></p></blockquote><p>Torch Hollows é uma monstruosidade de Dark Souls, encontrada em Northern Undead Asylum. Em combate, ataca de perto, em sequências curtas e rápidas e usa dano necrótico em boa parte dos golpes. Recompensa: 20-300 Souls. Gancho: um estudioso quer um pedaço de Torch Hollows para pesquisa, vivo ou morto.</p><p><strong>Recompensa:</strong> 20-300 Souls (NG+ 100-600) Broken Straight Sword Short Bow</p><p class=\"shv-fonte\"><small>Original: Torch Hollows · Jogo: DS1</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -624,13 +624,74 @@
  },
  "items": [
   {
-   "_id": "ACkFQ9JAA73DMBJh",
-   "name": "Pancada",
-   "type": "weapon",
-   "img": "icons/skills/melee/unarmed-punch-fist-white.webp",
+   "_id": "pl4m2v4ffsFABr2W",
+   "name": "Guarda Aberta",
+   "type": "feat",
+   "img": "icons/svg/aura.svg",
    "system": {
     "description": {
-     "value": "<p>+3, 5 pés. Acerto: 5 (1d8+1) concussão + 3 (1d6) necrótico.</p>",
+     "value": "<p>Um ataque aparado ou um acerto crítico deixa a criatura Exposta até o início do próximo turno dela.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [
+     "trait"
+    ],
+    "requirements": "",
+    "identifier": "guarda-aberta",
+    "activities": {},
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!fcUhXxq2V94vSfvz.pl4m2v4ffsFABr2W",
+   "folder": null
+  },
+  {
+   "_id": "4tVNooGtOad669W5",
+   "name": "Espada",
+   "type": "weapon",
+   "img": "icons/skills/melee/weapons-crossed-swords-white-blue.webp",
+   "system": {
+    "description": {
+     "value": "<p>+3, 5 pés. Acerto: 5 (1d8+1) cortante + 3 (1d6) necrótico.</p>",
      "chat": ""
     },
     "source": {
@@ -718,10 +779,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "h4N4ZZt3kzDQsehd": {
+     "PjiGyuZ1VfbFmjHi": {
       "type": "attack",
       "name": "",
-      "_id": "h4N4ZZt3kzDQsehd",
+      "_id": "PjiGyuZ1VfbFmjHi",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -806,7 +867,7 @@
           "formula": ""
          },
          "types": [
-          "bludgeoning"
+          "slashing"
          ],
          "modifiers": [],
          "scaling": {
@@ -853,14 +914,14 @@
       "behaviors": []
      }
     },
-    "identifier": "pancada",
+    "identifier": "espada",
     "mastery": "",
     "ammunition": {
      "type": ""
     }
    },
    "effects": [],
-   "sort": 100000,
+   "sort": 200000,
    "ownership": {
     "default": 0
    },
@@ -876,12 +937,268 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!fcUhXxq2V94vSfvz.ACkFQ9JAA73DMBJh",
+   "_key": "!actors.items!fcUhXxq2V94vSfvz.4tVNooGtOad669W5",
+   "folder": null
+  },
+  {
+   "_id": "uC2VM8XMKKmb7X1q",
+   "name": "Disparo",
+   "type": "weapon",
+   "img": "icons/magic/death/skull-energy-light-purple.webp",
+   "system": {
+    "description": {
+     "value": "<p>+3, alcance 80/160 pés. Acerto: 5 (1d8+1) perfurante + 3 (1d6) necrótico.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "identified": true,
+    "unidentified": {
+     "description": ""
+    },
+    "container": null,
+    "quantity": 1,
+    "weight": {
+     "value": 0,
+     "units": "lb"
+    },
+    "price": {
+     "value": 0,
+     "denomination": "gp"
+    },
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "equipped": true,
+    "cover": null,
+    "crewed": false,
+    "range": {
+     "value": 80,
+     "long": null,
+     "units": "ft",
+     "reach": null
+    },
+    "uses": {
+     "max": "",
+     "spent": 0,
+     "recovery": []
+    },
+    "damage": {
+     "base": {
+      "number": null,
+      "denomination": 0,
+      "types": [],
+      "custom": {
+       "enabled": false
+      },
+      "scaling": {
+       "number": 1
+      },
+      "bonus": ""
+     },
+     "versatile": {
+      "number": null,
+      "denomination": null,
+      "bonus": "",
+      "types": [],
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "scaling": {
+       "mode": "",
+       "number": null,
+       "formula": ""
+      }
+     }
+    },
+    "armor": {
+     "value": null
+    },
+    "hp": {
+     "value": null,
+     "max": null,
+     "dt": null,
+     "conditions": ""
+    },
+    "type": {
+     "value": "natural",
+     "baseItem": ""
+    },
+    "magicalBonus": null,
+    "properties": [],
+    "proficient": null,
+    "activities": {
+     "skSt6LgihKYfx3ER": {
+      "type": "attack",
+      "name": "",
+      "_id": "skSt6LgihKYfx3ER",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "3",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "ranged",
+        "classification": "weapon"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 1,
+         "denomination": 8,
+         "bonus": "1",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "piercing"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        },
+        {
+         "number": 1,
+         "denomination": 6,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "necrotic"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "identifier": "disparo",
+    "mastery": "",
+    "ammunition": {
+     "type": ""
+    }
+   },
+   "effects": [],
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!fcUhXxq2V94vSfvz.uC2VM8XMKKmb7X1q",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "brmkGHIs6xSgGJNT",
  "sort": 0,
  "ownership": {
   "default": 0

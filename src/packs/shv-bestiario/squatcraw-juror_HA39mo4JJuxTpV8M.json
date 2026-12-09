@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Silksong em Greymoor.</em></p></blockquote><p>Squatcraw Juror é uma criatura comum em Greymoor.</p><p class=\"shv-fonte\"><small>Original: Squatcraw Juror · Jogo: HKS</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Hollow Knight: Silksong em Greymoor.</em></p></blockquote><p>Squatcraw Juror é uma fera de Hollow Knight: Silksong, encontrada em Greymoor. Em combate, ataca de perto, em sequências curtas e rápidas. Gancho: um estudioso quer um pedaço de Squatcraw Juror para pesquisa, vivo ou morto.</p><p class=\"shv-fonte\"><small>Original: Squatcraw Juror · Jogo: HKS</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -630,7 +630,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Investida.</p>",
+     "value": "<p>Dois ataques, usando Contato ou Disparo em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -765,10 +765,10 @@
    "folder": null
   },
   {
-   "_id": "NuPSZx7wfW6hZNzj",
-   "name": "Investida",
+   "_id": "c8S6lRT0SHdYBuYg",
+   "name": "Contato",
    "type": "weapon",
-   "img": "icons/magic/movement/trail-streak-zigzag-yellow.webp",
+   "img": "icons/svg/book.svg",
    "system": {
     "description": {
      "value": "<p>+9, 5 pés. Acerto: 27 (5d8+5) concussão.</p>",
@@ -859,10 +859,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "gduameNbzFdUaI53": {
+     "y2VjvQgR82EvxdHJ": {
       "type": "attack",
       "name": "",
-      "_id": "gduameNbzFdUaI53",
+      "_id": "y2VjvQgR82EvxdHJ",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -976,7 +976,7 @@
       "behaviors": []
      }
     },
-    "identifier": "investida",
+    "identifier": "contato",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -999,17 +999,17 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!HA39mo4JJuxTpV8M.NuPSZx7wfW6hZNzj",
+   "_key": "!actors.items!HA39mo4JJuxTpV8M.c8S6lRT0SHdYBuYg",
    "folder": null
   },
   {
-   "_id": "ME5lHrDnjr1MbJKK",
-   "name": "Ataque Giratório",
-   "type": "feat",
+   "_id": "Jrkv8fhWXabgJ7et",
+   "name": "Disparo",
+   "type": "weapon",
    "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 16. Falha: 27 (6d8) concussão; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>+9, alcance 60/120 pés. Acerto: 27 (5d8+5) concussão.</p>",
      "chat": ""
     },
     "source": {
@@ -1020,33 +1020,88 @@
      "license": "",
      "revision": 1
     },
+    "identified": true,
+    "unidentified": {
+     "description": ""
+    },
+    "container": null,
+    "quantity": 1,
+    "weight": {
+     "value": 0,
+     "units": "lb"
+    },
+    "price": {
+     "value": 0,
+     "denomination": "gp"
+    },
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "equipped": true,
+    "cover": null,
+    "crewed": false,
+    "range": {
+     "value": 60,
+     "long": null,
+     "units": "ft",
+     "reach": null
+    },
     "uses": {
-     "max": "1",
-     "recovery": [
-      {
-       "period": "recharge",
-       "formula": "5",
-       "type": "recoverAll"
+     "max": "",
+     "spent": 0,
+     "recovery": []
+    },
+    "damage": {
+     "base": {
+      "number": null,
+      "denomination": 0,
+      "types": [],
+      "custom": {
+       "enabled": false
+      },
+      "scaling": {
+       "number": 1
+      },
+      "bonus": ""
+     },
+     "versatile": {
+      "number": null,
+      "denomination": null,
+      "bonus": "",
+      "types": [],
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "scaling": {
+       "mode": "",
+       "number": null,
+       "formula": ""
       }
-     ],
-     "spent": 0
+     }
+    },
+    "armor": {
+     "value": null
+    },
+    "hp": {
+     "value": null,
+     "max": null,
+     "dt": null,
+     "conditions": ""
     },
     "type": {
-     "value": "monster",
-     "subtype": ""
+     "value": "natural",
+     "baseItem": ""
     },
-    "prerequisites": {
-     "level": null,
-     "items": [],
-     "repeatable": false
-    },
+    "magicalBonus": null,
     "properties": [],
-    "requirements": "",
-    "identifier": "ataque-giratorio",
+    "proficient": null,
     "activities": {
-     "S0bfIjt4Ac1YU21s": {
-      "type": "save",
+     "Saw8VL5vwbXz4H7I": {
+      "type": "attack",
       "name": "",
+      "_id": "Saw8VL5vwbXz4H7I",
+      "sort": 100000,
       "activation": {
        "type": "action",
        "value": null,
@@ -1059,14 +1114,7 @@
         "max": ""
        },
        "spellSlot": true,
-       "targets": [
-        {
-         "type": "itemUses",
-         "value": "1",
-         "target": "",
-         "scaling": {}
-        }
-       ]
+       "targets": []
       },
       "description": {
        "chatFlavor": ""
@@ -1089,10 +1137,10 @@
        "template": {
         "contiguous": false,
         "units": "ft",
-        "type": "radius",
+        "type": "",
         "stationary": false,
-        "size": "10",
-        "count": "1",
+        "size": "",
+        "count": "",
         "width": "",
         "height": ""
        },
@@ -1110,38 +1158,28 @@
        "recovery": [],
        "max": ""
       },
-      "sort": 100000,
-      "img": null,
-      "save": {
-       "ability": [
-        "dex"
-       ],
-       "dc": {
-        "calculation": "",
-        "formula": "16"
+      "attack": {
+       "ability": "",
+       "bonus": "9",
+       "critical": {
+        "threshold": null
        },
-       "bonus": "",
-       "visible": true
-      },
-      "behaviors": [],
-      "flags": {},
-      "visibility": {
-       "identifier": "",
-       "level": {
-        "min": null,
-        "max": null
-       },
-       "requireAttunement": false,
-       "requireIdentification": false,
-       "requireMagic": false
+       "flat": true,
+       "type": {
+        "value": "ranged",
+        "classification": "weapon"
+       }
       },
       "damage": {
-       "onSave": "half",
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
        "parts": [
         {
-         "number": 6,
+         "number": 5,
          "denomination": 8,
-         "bonus": "",
+         "bonus": "5",
          "custom": {
           "enabled": false,
           "formula": ""
@@ -1158,11 +1196,29 @@
         }
        ]
       },
-      "_id": "S0bfIjt4Ac1YU21s"
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
      }
     },
-    "advancement": {},
-    "enchant": {}
+    "identifier": "disparo",
+    "mastery": "",
+    "ammunition": {
+     "type": ""
+    }
    },
    "effects": [],
    "sort": 300000,
@@ -1181,12 +1237,12 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!HA39mo4JJuxTpV8M.ME5lHrDnjr1MbJKK",
+   "_key": "!actors.items!HA39mo4JJuxTpV8M.Jrkv8fhWXabgJ7et",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "FZNBIBa6SqmiJT5P",
+ "folder": "WN2ngWvQDBlXayj8",
  "sort": 0,
  "ownership": {
   "default": 0

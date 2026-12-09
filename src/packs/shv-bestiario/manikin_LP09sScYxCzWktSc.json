@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls II.</em></p></blockquote><p>Manikin costuma aparecer pelo mundo.</p><p class=\"shv-fonte\"><small>Original: Manikin · Jogo: DS2</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls II.</em></p></blockquote><p>Manikin é uma monstruosidade de Dark Souls II. Em combate, ataca de perto, em sequências curtas e rápidas, esquiva com passos rápidos, usa dano veneno em boa parte dos golpes e acumula veneno nas vítimas. Gancho: alguém da região paga para saber o que Manikin protege.</p><p class=\"shv-fonte\"><small>Original: Manikin · Jogo: DS2</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -630,7 +630,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Golpe Cortante.</p>",
+     "value": "<p>Dois ataques com Golpe de Punho.</p>",
      "chat": ""
     },
     "source": {
@@ -765,13 +765,13 @@
    "folder": null
   },
   {
-   "_id": "Xd70n0BSsIqT0jd8",
-   "name": "Golpe Cortante",
+   "_id": "3bs85yyx545BiO8G",
+   "name": "Golpe de Punho",
    "type": "weapon",
-   "img": "icons/magic/death/skull-energy-light-purple.webp",
+   "img": "icons/skills/melee/unarmed-punch-fist-white.webp",
    "system": {
     "description": {
-     "value": "<p>+4, 5 pés. Acerto: 11 (2d8+2) cortante + 3 (1d6) necrótico. Acúmulo de Veneno (1).</p>",
+     "value": "<p>+4, 5 pés. Acerto: 11 (2d8+2) cortante + 3 (1d6) veneno. Acúmulo de Veneno (1).</p>",
      "chat": ""
     },
     "source": {
@@ -859,10 +859,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "4Foo0hGWad9PPzQE": {
+     "jQB3yKBcpn9M2ilS": {
       "type": "attack",
       "name": "",
-      "_id": "4Foo0hGWad9PPzQE",
+      "_id": "jQB3yKBcpn9M2ilS",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -965,7 +965,7 @@
           "formula": ""
          },
          "types": [
-          "necrotic"
+          "poison"
          ],
          "modifiers": [],
          "scaling": {
@@ -1001,7 +1001,7 @@
       "behaviors": []
      }
     },
-    "identifier": "golpe-cortante",
+    "identifier": "golpe-de-punho",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -1024,17 +1024,17 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!LP09sScYxCzWktSc.Xd70n0BSsIqT0jd8",
+   "_key": "!actors.items!LP09sScYxCzWktSc.3bs85yyx545BiO8G",
    "folder": null
   },
   {
-   "_id": "C8zxCuqFtmv9hZw2",
-   "name": "Onda Sombria",
+   "_id": "FsL8Alf9bwM1X3Dr",
+   "name": "Passo Rápido",
    "type": "feat",
-   "img": "icons/magic/death/skull-energy-light-purple.webp",
+   "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 13. Falha: 9 (2d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>Move até 15 pés sem provocar ataques de oportunidade.</p>",
      "chat": ""
     },
     "source": {
@@ -1046,15 +1046,9 @@
      "revision": 1
     },
     "uses": {
-     "max": "1",
-     "recovery": [
-      {
-       "period": "recharge",
-       "formula": "5",
-       "type": "recoverAll"
-      }
-     ],
-     "spent": 0
+     "spent": 0,
+     "recovery": [],
+     "max": ""
     },
     "type": {
      "value": "monster",
@@ -1067,13 +1061,14 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "onda-sombria",
+    "identifier": "passo-rapido",
     "activities": {
-     "BGdekRQnMyYXTOxq": {
-      "type": "save",
+     "mit1xkLrIQL915Qe": {
+      "type": "utility",
       "name": "",
+      "_id": "mit1xkLrIQL915Qe",
       "activation": {
-       "type": "action",
+       "type": "bonus",
        "value": null,
        "override": false,
        "condition": ""
@@ -1084,14 +1079,7 @@
         "max": ""
        },
        "spellSlot": true,
-       "targets": [
-        {
-         "type": "itemUses",
-         "value": "1",
-         "target": "",
-         "scaling": {}
-        }
-       ]
+       "targets": []
       },
       "description": {
        "chatFlavor": ""
@@ -1114,17 +1102,17 @@
        "template": {
         "contiguous": false,
         "units": "ft",
-        "type": "radius",
+        "type": "",
         "stationary": false,
-        "size": "10",
-        "count": "1",
+        "size": "",
+        "count": "",
         "width": "",
         "height": ""
        },
        "affects": {
         "choice": false,
         "count": "",
-        "type": "",
+        "type": "self",
         "special": ""
        },
        "override": false,
@@ -1136,20 +1124,13 @@
        "max": ""
       },
       "sort": 100000,
-      "img": null,
-      "save": {
-       "ability": [
-        "dex"
-       ],
-       "dc": {
-        "calculation": "",
-        "formula": "13"
-       },
-       "bonus": "",
-       "visible": true
+      "roll": {
+       "prompt": false,
+       "visible": false,
+       "name": "",
+       "formula": ""
       },
-      "behaviors": [],
-      "flags": {},
+      "img": null,
       "visibility": {
        "identifier": "",
        "level": {
@@ -1160,30 +1141,8 @@
        "requireIdentification": false,
        "requireMagic": false
       },
-      "damage": {
-       "onSave": "half",
-       "parts": [
-        {
-         "number": 2,
-         "denomination": 8,
-         "bonus": "",
-         "custom": {
-          "enabled": false,
-          "formula": ""
-         },
-         "types": [
-          "necrotic"
-         ],
-         "modifiers": [],
-         "scaling": {
-          "number": 1,
-          "mode": "",
-          "formula": ""
-         }
-        }
-       ]
-      },
-      "_id": "BGdekRQnMyYXTOxq"
+      "behaviors": [],
+      "flags": {}
      }
     },
     "advancement": {},
@@ -1206,12 +1165,12 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!LP09sScYxCzWktSc.C8zxCuqFtmv9hZw2",
+   "_key": "!actors.items!LP09sScYxCzWktSc.FsL8Alf9bwM1X3Dr",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "brmkGHIs6xSgGJNT",
  "sort": 0,
  "ownership": {
   "default": 0

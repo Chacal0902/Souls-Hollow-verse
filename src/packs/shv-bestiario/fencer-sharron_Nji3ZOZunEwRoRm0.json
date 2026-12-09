@@ -540,7 +540,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls II em Dragon Aerie, Iron Keep.</em></p></blockquote><p>Fencer Sharron costuma aparecer em Dragon Aerie, Iron Keep.</p><p><strong>Recompensa:</strong> Sanctum Priestess Tiara Clear Bluestone Ring +2 Souls: NG: 3300 NG+: ? NG+7: ?</p><p class=\"shv-fonte\"><small>Original: Fencer Sharron · Jogo: DS2</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls II em Dragon Aerie, Iron Keep.</em></p></blockquote><p>Fencer Sharron é um dragão de Dark Souls II, encontrado em Dragon Aerie, Iron Keep. Em combate, luta de perto, com golpes largos e pesados, guarda um ataque de área para quando o grupo se junta e usa dano força em boa parte dos golpes. Recompensa: Sanctum Priestess Tiara Clear Bluestone Ring +2 Souls: NG: 3300 NG+: ? NG+7: ?. Gancho: rastros recentes indicam que Fencer Sharron está se aproximando de um lugar seguro.</p><p><strong>Recompensa:</strong> Sanctum Priestess Tiara Clear Bluestone Ring +2 Souls: NG: 3300 NG+: ? NG+7: ?</p><p class=\"shv-fonte\"><small>Original: Fencer Sharron · Jogo: DS2</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -632,7 +632,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Corte.</p>",
+     "value": "<p>Dois ataques, usando Espada ou Projétil Mágico em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -767,13 +767,13 @@
    "folder": null
   },
   {
-   "_id": "EZfJM4IkdiRaH04r",
-   "name": "Corte",
+   "_id": "NipeWP3gvGjEgMFE",
+   "name": "Espada",
    "type": "weapon",
    "img": "icons/skills/melee/weapons-crossed-swords-white-blue.webp",
    "system": {
     "description": {
-     "value": "<p>+5, 15 pés. Acerto: 9 (1d12+3) cortante + 3 (1d6) necrótico.</p>",
+     "value": "<p>+5, 15 pés. Acerto: 9 (1d12+3) cortante.</p>",
      "chat": ""
     },
     "source": {
@@ -861,10 +861,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "47XCCQrVVVtzUnu4": {
+     "QuOZV82yQBPTZl3y": {
       "type": "attack",
       "name": "",
-      "_id": "47XCCQrVVVtzUnu4",
+      "_id": "QuOZV82yQBPTZl3y",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -957,17 +957,178 @@
           "mode": "",
           "formula": ""
          }
-        },
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "identifier": "espada",
+    "mastery": "",
+    "ammunition": {
+     "type": ""
+    }
+   },
+   "effects": [],
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!Nji3ZOZunEwRoRm0.NipeWP3gvGjEgMFE",
+   "folder": null
+  },
+  {
+   "_id": "vlVS4Zbba4mpEVjE",
+   "name": "Projétil Mágico",
+   "type": "feat",
+   "img": "icons/magic/light/projectile-bolts-salvo-white.webp",
+   "system": {
+    "description": {
+     "value": "<p>Ataque mágico à distância: +5, alcance 120 pés. Acerto: 11 (2d10) força.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [],
+    "requirements": "",
+    "identifier": "projetil-magico",
+    "activities": {
+     "YkK2d5pBJDeup0VC": {
+      "type": "attack",
+      "name": "",
+      "_id": "YkK2d5pBJDeup0VC",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "ft",
+       "special": "",
+       "value": "120"
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "5",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "ranged",
+        "classification": "spell"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
         {
-         "number": 1,
-         "denomination": 6,
+         "number": 2,
+         "denomination": 10,
          "bonus": "",
          "custom": {
           "enabled": false,
           "formula": ""
          },
          "types": [
-          "necrotic"
+          "force"
          ],
          "modifiers": [],
          "scaling": {
@@ -996,14 +1157,11 @@
       "behaviors": []
      }
     },
-    "identifier": "corte",
-    "mastery": "",
-    "ammunition": {
-     "type": ""
-    }
+    "advancement": {},
+    "enchant": {}
    },
    "effects": [],
-   "sort": 200000,
+   "sort": 300000,
    "ownership": {
     "default": 0
    },
@@ -1019,17 +1177,17 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!Nji3ZOZunEwRoRm0.EZfJM4IkdiRaH04r",
+   "_key": "!actors.items!Nji3ZOZunEwRoRm0.vlVS4Zbba4mpEVjE",
    "folder": null
   },
   {
-   "_id": "pTHISGRHnYZ8t5KL",
-   "name": "Onda Sombria",
+   "_id": "bqfhFTCMXmopLbPR",
+   "name": "Sopro",
    "type": "feat",
-   "img": "icons/magic/death/skull-energy-light-purple.webp",
+   "img": "icons/creatures/abilities/dragon-fire-breath-orange.webp",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 15 pés faz teste de Destreza CD 13. Falha: 9 (2d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>Cone de 30 pés. Cada criatura na área faz teste de Destreza CD 13. Falha: 13 (3d8) cortante; sucesso: metade. (Recarga 5-6)</p>",
      "chat": ""
     },
     "source": {
@@ -1062,9 +1220,9 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "onda-sombria",
+    "identifier": "sopro",
     "activities": {
-     "okjye7UxjQNA3PtI": {
+     "8ExdUnCYwmiIcuo2": {
       "type": "save",
       "name": "",
       "activation": {
@@ -1109,9 +1267,9 @@
        "template": {
         "contiguous": false,
         "units": "ft",
-        "type": "radius",
+        "type": "cone",
         "stationary": false,
-        "size": "15",
+        "size": "30",
         "count": "1",
         "width": "",
         "height": ""
@@ -1159,7 +1317,7 @@
        "onSave": "half",
        "parts": [
         {
-         "number": 2,
+         "number": 3,
          "denomination": 8,
          "bonus": "",
          "custom": {
@@ -1167,7 +1325,7 @@
           "formula": ""
          },
          "types": [
-          "necrotic"
+          "slashing"
          ],
          "modifiers": [],
          "scaling": {
@@ -1178,14 +1336,14 @@
         }
        ]
       },
-      "_id": "okjye7UxjQNA3PtI"
+      "_id": "8ExdUnCYwmiIcuo2"
      }
     },
     "advancement": {},
     "enchant": {}
    },
    "effects": [],
-   "sort": 300000,
+   "sort": 400000,
    "ownership": {
     "default": 0
    },
@@ -1201,12 +1359,12 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!Nji3ZOZunEwRoRm0.pTHISGRHnYZ8t5KL",
+   "_key": "!actors.items!Nji3ZOZunEwRoRm0.bqfhFTCMXmopLbPR",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "brmkGHIs6xSgGJNT",
  "sort": 0,
  "ownership": {
   "default": 0

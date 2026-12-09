@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Silksong em High Halls.</em></p></blockquote><p>Clawmaiden é uma criatura comum em High Halls.</p><p class=\"shv-fonte\"><small>Original: Clawmaiden · Jogo: HKS</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Hollow Knight: Silksong em High Halls.</em></p></blockquote><p>Clawmaiden é uma fera de Hollow Knight: Silksong, encontrada em High Halls. Em combate, ataca de perto, em sequências curtas e rápidas e guarda um ataque de área para quando o grupo se junta. Gancho: um sobrevivente jura ter visto Clawmaiden carregando algo que não lhe pertence.</p><p class=\"shv-fonte\"><small>Original: Clawmaiden · Jogo: HKS</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -630,7 +630,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Corte.</p>",
+     "value": "<p>Dois ataques, usando Contato ou Explosão de Lança em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -765,10 +765,10 @@
    "folder": null
   },
   {
-   "_id": "AbzuoRoop53611N3",
-   "name": "Corte",
+   "_id": "Qu4ie82jVJozIQdr",
+   "name": "Contato",
    "type": "weapon",
-   "img": "icons/skills/melee/weapons-crossed-swords-white-blue.webp",
+   "img": "icons/svg/book.svg",
    "system": {
     "description": {
      "value": "<p>+7, 5 pés. Acerto: 25 (5d8+3) cortante.</p>",
@@ -859,10 +859,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "OIoNJBAkgEs9RVh7": {
+     "oxefjXgxL3qypdKZ": {
       "type": "attack",
       "name": "",
-      "_id": "OIoNJBAkgEs9RVh7",
+      "_id": "oxefjXgxL3qypdKZ",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -976,7 +976,7 @@
       "behaviors": []
      }
     },
-    "identifier": "corte",
+    "identifier": "contato",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -999,17 +999,255 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!KrBDOpb54AsEnI47.AbzuoRoop53611N3",
+   "_key": "!actors.items!KrBDOpb54AsEnI47.Qu4ie82jVJozIQdr",
    "folder": null
   },
   {
-   "_id": "Msz1gydhsXmdcmFC",
-   "name": "Golpe Amplo",
-   "type": "feat",
-   "img": "icons/svg/book.svg",
+   "_id": "bwIMyJhcO2RMJnSD",
+   "name": "Explosão de Lança",
+   "type": "weapon",
+   "img": "icons/skills/melee/spear-tips-quintuple-orange.webp",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 16. Falha: 27 (6d8) cortante; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>+7, 5 pés. Acerto: 25 (5d8+3) perfurante.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "identified": true,
+    "unidentified": {
+     "description": ""
+    },
+    "container": null,
+    "quantity": 1,
+    "weight": {
+     "value": 0,
+     "units": "lb"
+    },
+    "price": {
+     "value": 0,
+     "denomination": "gp"
+    },
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "equipped": true,
+    "cover": null,
+    "crewed": false,
+    "range": {
+     "value": null,
+     "long": null,
+     "units": "ft",
+     "reach": null
+    },
+    "uses": {
+     "max": "",
+     "spent": 0,
+     "recovery": []
+    },
+    "damage": {
+     "base": {
+      "number": null,
+      "denomination": 0,
+      "types": [],
+      "custom": {
+       "enabled": false
+      },
+      "scaling": {
+       "number": 1
+      },
+      "bonus": ""
+     },
+     "versatile": {
+      "number": null,
+      "denomination": null,
+      "bonus": "",
+      "types": [],
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "scaling": {
+       "mode": "",
+       "number": null,
+       "formula": ""
+      }
+     }
+    },
+    "armor": {
+     "value": null
+    },
+    "hp": {
+     "value": null,
+     "max": null,
+     "dt": null,
+     "conditions": ""
+    },
+    "type": {
+     "value": "natural",
+     "baseItem": ""
+    },
+    "magicalBonus": null,
+    "properties": [],
+    "proficient": null,
+    "activities": {
+     "KA9KiJJSfjJmF39T": {
+      "type": "attack",
+      "name": "",
+      "_id": "KA9KiJJSfjJmF39T",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "7",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "",
+        "classification": ""
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 5,
+         "denomination": 8,
+         "bonus": "3",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "piercing"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "identifier": "explosao-de-lanca",
+    "mastery": "",
+    "ammunition": {
+     "type": ""
+    }
+   },
+   "effects": [],
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!KrBDOpb54AsEnI47.bwIMyJhcO2RMJnSD",
+   "folder": null
+  },
+  {
+   "_id": "IoA8LwIOxSmUqQtO",
+   "name": "Explosão de Lança e Seda",
+   "type": "feat",
+   "img": "icons/skills/melee/spear-tips-quintuple-orange.webp",
+   "system": {
+    "description": {
+     "value": "<p>Cada criatura a até 10 pés faz teste de Destreza CD 16. Falha: 31 (7d8) perfurante; sucesso: metade. (Recarga 5-6)</p>",
      "chat": ""
     },
     "source": {
@@ -1042,9 +1280,9 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "golpe-amplo",
+    "identifier": "explosao-de-lanca-e-seda",
     "activities": {
-     "LBmcI6LXEeBqXpqI": {
+     "XbJ8Xary2sZFQLb1": {
       "type": "save",
       "name": "",
       "activation": {
@@ -1139,7 +1377,7 @@
        "onSave": "half",
        "parts": [
         {
-         "number": 6,
+         "number": 7,
          "denomination": 8,
          "bonus": "",
          "custom": {
@@ -1147,7 +1385,7 @@
           "formula": ""
          },
          "types": [
-          "slashing"
+          "piercing"
          ],
          "modifiers": [],
          "scaling": {
@@ -1158,14 +1396,14 @@
         }
        ]
       },
-      "_id": "LBmcI6LXEeBqXpqI"
+      "_id": "XbJ8Xary2sZFQLb1"
      }
     },
     "advancement": {},
     "enchant": {}
    },
    "effects": [],
-   "sort": 300000,
+   "sort": 400000,
    "ownership": {
     "default": 0
    },
@@ -1181,12 +1419,12 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!KrBDOpb54AsEnI47.Msz1gydhsXmdcmFC",
+   "_key": "!actors.items!KrBDOpb54AsEnI47.IoA8LwIOxSmUqQtO",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "FZNBIBa6SqmiJT5P",
+ "folder": "WN2ngWvQDBlXayj8",
  "sort": 0,
  "ownership": {
   "default": 0

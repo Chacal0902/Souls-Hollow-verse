@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Hollow Knight em Fog Canyon.</em></p></blockquote><p>Ooma é uma criatura comum em Fog Canyon.</p><p class=\"shv-fonte\"><small>Original: Ooma · Jogo: HK</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Hollow Knight em Fog Canyon.</em></p></blockquote><p>Ooma é uma fera de Hollow Knight, encontrada em Fog Canyon. Em combate, ataca de perto, em sequências curtas e rápidas e guarda um ataque de área para quando o grupo se junta. Gancho: um estudioso quer um pedaço de Ooma para pesquisa, vivo ou morto.</p><p class=\"shv-fonte\"><small>Original: Ooma · Jogo: HK</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -624,10 +624,10 @@
  },
  "items": [
   {
-   "_id": "Rvb7qOBZULcbz56Z",
-   "name": "Investida",
+   "_id": "7B3oVrfzBa9Nq6RN",
+   "name": "Golpe",
    "type": "weapon",
-   "img": "icons/magic/movement/trail-streak-zigzag-yellow.webp",
+   "img": "icons/svg/book.svg",
    "system": {
     "description": {
      "value": "<p>+4, 5 pés. Acerto: 6 (1d8+2) concussão.</p>",
@@ -718,10 +718,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "jTESpTdJJi1cA88j": {
+     "qeKfntYPrSnC8XdO": {
       "type": "attack",
       "name": "",
-      "_id": "jTESpTdJJi1cA88j",
+      "_id": "qeKfntYPrSnC8XdO",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -835,7 +835,7 @@
       "behaviors": []
      }
     },
-    "identifier": "investida",
+    "identifier": "golpe",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -858,12 +858,194 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!2Q26MopCGLFTwnBt.Rvb7qOBZULcbz56Z",
+   "_key": "!actors.items!2Q26MopCGLFTwnBt.7B3oVrfzBa9Nq6RN",
+   "folder": null
+  },
+  {
+   "_id": "4T0dhJwCzlPtulDw",
+   "name": "Explosão",
+   "type": "feat",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": {
+     "value": "<p>Cada criatura a até 10 pés faz teste de Destreza CD 13. Falha: 4 (1d8) concussão; sucesso: metade. (Recarga 5-6)</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "max": "1",
+     "recovery": [
+      {
+       "period": "recharge",
+       "formula": "5",
+       "type": "recoverAll"
+      }
+     ],
+     "spent": 0
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [],
+    "requirements": "",
+    "identifier": "explosao",
+    "activities": {
+     "NtCbFDbt9dwXplBe": {
+      "type": "save",
+      "name": "",
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": [
+        {
+         "type": "itemUses",
+         "value": "1",
+         "target": "",
+         "scaling": {}
+        }
+       ]
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "radius",
+        "stationary": false,
+        "size": "10",
+        "count": "1",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "sort": 100000,
+      "img": null,
+      "save": {
+       "ability": [
+        "dex"
+       ],
+       "dc": {
+        "calculation": "",
+        "formula": "13"
+       },
+       "bonus": "",
+       "visible": true
+      },
+      "behaviors": [],
+      "flags": {},
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "damage": {
+       "onSave": "half",
+       "parts": [
+        {
+         "number": 1,
+         "denomination": 8,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "bludgeoning"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "_id": "NtCbFDbt9dwXplBe"
+     }
+    },
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!2Q26MopCGLFTwnBt.4T0dhJwCzlPtulDw",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "FZNBIBa6SqmiJT5P",
+ "folder": "WN2ngWvQDBlXayj8",
  "sort": 0,
  "ownership": {
   "default": 0

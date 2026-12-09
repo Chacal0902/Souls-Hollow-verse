@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Bloodborne em Chalice Dungeons.</em></p></blockquote><p>Madman costuma aparecer em Chalice Dungeons.</p><p><strong>Recompensa:</strong> Blood Vials , Blood Gems , Quicksilver Bullets , Sage's Wrist , Sage's Hair , 1855~??? Blood Echoes</p><p class=\"shv-fonte\"><small>Original: Madman · Jogo: BB</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Bloodborne em Chalice Dungeons.</em></p></blockquote><p>Madman é uma monstruosidade de Bloodborne, encontrada em Chalice Dungeons. Em combate, ataca de perto, em sequências curtas e rápidas, usa dano veneno em boa parte dos golpes e acumula veneno nas vítimas. Recompensa: Blood Vials , Blood Gems , Quicksilver Bullets , Sage's Wrist , Sage's Hair , 1855~??? Blood Echoes. Gancho: alguém da região paga para saber o que Madman protege em Chalice Dungeons.</p><p><strong>Recompensa:</strong> Blood Vials , Blood Gems , Quicksilver Bullets , Sage's Wrist , Sage's Hair , 1855~??? Blood Echoes</p><p class=\"shv-fonte\"><small>Original: Madman · Jogo: BB</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -624,13 +624,135 @@
  },
  "items": [
   {
-   "_id": "VcSS6p5h2dmmtTW0",
-   "name": "Pancada",
-   "type": "weapon",
-   "img": "icons/skills/melee/unarmed-punch-fist-white.webp",
+   "_id": "2faAghCPkwNydyWR",
+   "name": "Guarda Aberta",
+   "type": "feat",
+   "img": "icons/svg/aura.svg",
    "system": {
     "description": {
-     "value": "<p>+5, 5 pés. Acerto: 7 (1d8+3) concussão + 3 (1d6) psíquico.</p>",
+     "value": "<p>Um ataque aparado ou um acerto crítico deixa a criatura Exposta até o início do próximo turno dela.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [
+     "trait"
+    ],
+    "requirements": "",
+    "identifier": "guarda-aberta",
+    "activities": {},
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!FrIXGOv4l1DlkoZy.2faAghCPkwNydyWR",
+   "folder": null
+  },
+  {
+   "_id": "yiMkgWSHLzJKlavg",
+   "name": "Postura Firme",
+   "type": "feat",
+   "img": "icons/svg/aura.svg",
+   "system": {
+    "description": {
+     "value": "<p>Não pode ser empurrada nem derrubada contra a vontade por criaturas do seu tamanho ou menores.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [
+     "trait"
+    ],
+    "requirements": "",
+    "identifier": "postura-firme",
+    "activities": {},
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!FrIXGOv4l1DlkoZy.yiMkgWSHLzJKlavg",
+   "folder": null
+  },
+  {
+   "_id": "HmEJVyKS30wZG4jI",
+   "name": "Foice",
+   "type": "weapon",
+   "img": "icons/skills/melee/weapons-crossed-swords-white-blue.webp",
+   "system": {
+    "description": {
+     "value": "<p>+5, 5 pés. Acerto: 7 (1d8+3) cortante + 3 (1d6) veneno. Acúmulo de Veneno (1).</p>",
      "chat": ""
     },
     "source": {
@@ -718,10 +840,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "0l1w7vPOWQLKXz0Y": {
+     "jJLPpSsLFK8F4HA8": {
       "type": "attack",
       "name": "",
-      "_id": "0l1w7vPOWQLKXz0Y",
+      "_id": "jJLPpSsLFK8F4HA8",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -806,7 +928,7 @@
           "formula": ""
          },
          "types": [
-          "bludgeoning"
+          "slashing"
          ],
          "modifiers": [],
          "scaling": {
@@ -824,7 +946,7 @@
           "formula": ""
          },
          "types": [
-          "psychic"
+          "poison"
          ],
          "modifiers": [],
          "scaling": {
@@ -849,18 +971,25 @@
        "requireIdentification": false,
        "requireMagic": false
       },
-      "flags": {},
+      "flags": {
+       "souls-hollow-verse": {
+        "acumulo": {
+         "tipo": "veneno",
+         "valor": 1
+        }
+       }
+      },
       "behaviors": []
      }
     },
-    "identifier": "pancada",
+    "identifier": "foice",
     "mastery": "",
     "ammunition": {
      "type": ""
     }
    },
    "effects": [],
-   "sort": 100000,
+   "sort": 300000,
    "ownership": {
     "default": 0
    },
@@ -876,12 +1005,12 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!FrIXGOv4l1DlkoZy.VcSS6p5h2dmmtTW0",
+   "_key": "!actors.items!FrIXGOv4l1DlkoZy.HmEJVyKS30wZG4jI",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "622AVVJ6ISBmdivQ",
+ "folder": "35KnLVxhTixu9Mo9",
  "sort": 0,
  "ownership": {
   "default": 0

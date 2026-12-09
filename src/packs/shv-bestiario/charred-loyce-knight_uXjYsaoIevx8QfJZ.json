@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls II em Old Chaos.</em></p></blockquote><p>Charred Loyce Knight costuma aparecer em Old Chaos. Pontos fracos conhecidos: elétrico.</p><p><strong>Recompensa:</strong> Loyce Soul Charred Loyce Greatsword Charred Loyce Shield Charred Loyce Helm Charred Loyce Armor Charred Loyce Gauntlets Charred Loyce Leggings Souls: 2400</p><p class=\"shv-fonte\"><small>Original: Charred Loyce Knight · Jogo: DS2</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls II em Old Chaos.</em></p></blockquote><p>Charred Loyce Knight é uma monstruosidade de Dark Souls II, encontrada em Old Chaos. Em combate, pressiona sem pausa, sem dar tempo para curas, guarda um ataque de área para quando o grupo se junta e usa dano força em boa parte dos golpes. É vulnerável a elétrico e resiste a fogo. Raramente aparece sozinha. Recompensa: Loyce Soul Charred Loyce Greatsword Charred Loyce Shield Charred Loyce Helm Charred Loyce Armor Charred Loyce Gauntlets . Gancho: rastros recentes indicam que Charred Loyce Knight está se aproximando de um lugar seguro.</p><p><strong>Recompensa:</strong> Loyce Soul Charred Loyce Greatsword Charred Loyce Shield Charred Loyce Helm Charred Loyce Armor Charred Loyce Gauntlets Charred Loyce Leggings Souls: 2400</p><p class=\"shv-fonte\"><small>Original: Charred Loyce Knight · Jogo: DS2</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -628,13 +628,74 @@
  },
  "items": [
   {
+   "_id": "TIZSek5eQsHTs4Sv",
+   "name": "Táticas de Bando",
+   "type": "feat",
+   "img": "icons/svg/aura.svg",
+   "system": {
+    "description": {
+     "value": "<p>Tem vantagem nas jogadas de ataque contra uma criatura se ao menos um aliado não incapacitado estiver a até 5 pés dela.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [
+     "trait"
+    ],
+    "requirements": "",
+    "identifier": "taticas-de-bando",
+    "activities": {},
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!uXjYsaoIevx8QfJZ.TIZSek5eQsHTs4Sv",
+   "folder": null
+  },
+  {
    "_id": "lU6ixK8lhftVVHqc",
    "name": "Ataques Múltiplos",
    "type": "feat",
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Esmagar.</p>",
+     "value": "<p>Dois ataques, usando Investida ou Projétil Mágico em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -749,7 +810,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 100000,
+   "sort": 200000,
    "ownership": {
     "default": 0
    },
@@ -769,13 +830,13 @@
    "folder": null
   },
   {
-   "_id": "ZCplNTDvMWeJ7SeR",
-   "name": "Esmagar",
+   "_id": "5LrxrUnHMnaxcik4",
+   "name": "Investida",
    "type": "weapon",
-   "img": "icons/magic/death/skull-energy-light-purple.webp",
+   "img": "icons/magic/movement/trail-streak-zigzag-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>+9, 10 pés. Acerto: 21 (3d10+5) concussão + 7 (2d6) necrótico.</p>",
+     "value": "<p>+9, 10 pés. Acerto: 27 (4d10+5) concussão.</p>",
      "chat": ""
     },
     "source": {
@@ -863,10 +924,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "FJKp9j5IBLfselPe": {
+     "N2NwuDUvVXHlwZwR": {
       "type": "attack",
       "name": "",
-      "_id": "FJKp9j5IBLfselPe",
+      "_id": "N2NwuDUvVXHlwZwR",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -943,7 +1004,7 @@
        "includeBase": false,
        "parts": [
         {
-         "number": 3,
+         "number": 4,
          "denomination": 10,
          "bonus": "5",
          "custom": {
@@ -952,24 +1013,6 @@
          },
          "types": [
           "bludgeoning"
-         ],
-         "modifiers": [],
-         "scaling": {
-          "number": 1,
-          "mode": "",
-          "formula": ""
-         }
-        },
-        {
-         "number": 2,
-         "denomination": 6,
-         "bonus": "",
-         "custom": {
-          "enabled": false,
-          "formula": ""
-         },
-         "types": [
-          "necrotic"
          ],
          "modifiers": [],
          "scaling": {
@@ -998,14 +1041,14 @@
       "behaviors": []
      }
     },
-    "identifier": "esmagar",
+    "identifier": "investida",
     "mastery": "",
     "ammunition": {
      "type": ""
     }
    },
    "effects": [],
-   "sort": 200000,
+   "sort": 300000,
    "ownership": {
     "default": 0
    },
@@ -1021,17 +1064,193 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!uXjYsaoIevx8QfJZ.ZCplNTDvMWeJ7SeR",
+   "_key": "!actors.items!uXjYsaoIevx8QfJZ.5LrxrUnHMnaxcik4",
    "folder": null
   },
   {
-   "_id": "Hy7xnn9gk4WyyniT",
-   "name": "Onda Sombria",
+   "_id": "IQhnddg5tVLW5axK",
+   "name": "Projétil Mágico",
    "type": "feat",
-   "img": "icons/magic/death/skull-energy-light-purple.webp",
+   "img": "icons/magic/light/projectile-bolts-salvo-white.webp",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 16. Falha: 27 (6d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>Ataque mágico à distância: +9, alcance 120 pés. Acerto: 27 (5d10) força.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [],
+    "requirements": "",
+    "identifier": "projetil-magico",
+    "activities": {
+     "PxpMUup4OcbCk1xl": {
+      "type": "attack",
+      "name": "",
+      "_id": "PxpMUup4OcbCk1xl",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "ft",
+       "special": "",
+       "value": "120"
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "9",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "ranged",
+        "classification": "spell"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 5,
+         "denomination": 10,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "force"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 400000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!uXjYsaoIevx8QfJZ.IQhnddg5tVLW5axK",
+   "folder": null
+  },
+  {
+   "_id": "W9vRxYEusv2HwY5v",
+   "name": "Erupção",
+   "type": "feat",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": {
+     "value": "<p>Cada criatura a até 15 pés faz teste de Destreza CD 16. Falha: 36 (8d8) concussão; sucesso: metade. (Recarga 5-6)</p>",
      "chat": ""
     },
     "source": {
@@ -1064,9 +1283,9 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "onda-sombria",
+    "identifier": "erupcao",
     "activities": {
-     "8jI3HvnQOdYSyYeC": {
+     "zpVMHu1GGtai7Xom": {
       "type": "save",
       "name": "",
       "activation": {
@@ -1113,7 +1332,7 @@
         "units": "ft",
         "type": "radius",
         "stationary": false,
-        "size": "10",
+        "size": "15",
         "count": "1",
         "width": "",
         "height": ""
@@ -1161,7 +1380,7 @@
        "onSave": "half",
        "parts": [
         {
-         "number": 6,
+         "number": 8,
          "denomination": 8,
          "bonus": "",
          "custom": {
@@ -1169,7 +1388,7 @@
           "formula": ""
          },
          "types": [
-          "necrotic"
+          "bludgeoning"
          ],
          "modifiers": [],
          "scaling": {
@@ -1180,14 +1399,14 @@
         }
        ]
       },
-      "_id": "8jI3HvnQOdYSyYeC"
+      "_id": "zpVMHu1GGtai7Xom"
      }
     },
     "advancement": {},
     "enchant": {}
    },
    "effects": [],
-   "sort": 300000,
+   "sort": 500000,
    "ownership": {
     "default": 0
    },
@@ -1203,12 +1422,12 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!uXjYsaoIevx8QfJZ.Hy7xnn9gk4WyyniT",
+   "_key": "!actors.items!uXjYsaoIevx8QfJZ.W9vRxYEusv2HwY5v",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "brmkGHIs6xSgGJNT",
  "sort": 0,
  "ownership": {
   "default": 0

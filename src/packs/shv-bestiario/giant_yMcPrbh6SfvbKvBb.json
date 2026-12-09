@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls em Sen's Fortress.</em></p></blockquote><p>Giant costuma aparecer em Sen's Fortress.</p><p><strong>Recompensa:</strong> 1000 ~ 3000 Souls (NG+ 3000 ~ 9000 ) Titanite Chunk</p><p class=\"shv-fonte\"><small>Original: Giant · Jogo: DS1</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls em Sen's Fortress.</em></p></blockquote><p>Giant é um gigante de Dark Souls, encontrado em Sen's Fortress. Em combate, ataca de perto, em sequências curtas e rápidas, guarda um ataque de área para quando o grupo se junta, esquiva com passos rápidos e usa dano necrótico em boa parte dos golpes. Recompensa: 1000 ~ 3000 Souls. Gancho: alguém da região paga para saber o que Giant protege em Sen's Fortress.</p><p><strong>Recompensa:</strong> 1000 ~ 3000 Souls (NG+ 3000 ~ 9000 ) Titanite Chunk</p><p class=\"shv-fonte\"><small>Original: Giant · Jogo: DS1</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -630,7 +630,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Três ataques com Pancada.</p>",
+     "value": "<p>Três ataques com Ataque.</p>",
      "chat": ""
     },
     "source": {
@@ -765,13 +765,13 @@
    "folder": null
   },
   {
-   "_id": "A7lBWvegsPYopRAE",
-   "name": "Pancada",
+   "_id": "I60X5tSvjBOgi5dv",
+   "name": "Ataque",
    "type": "weapon",
-   "img": "icons/skills/melee/unarmed-punch-fist-white.webp",
+   "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>+10, 15 pés. Acerto: 19 (2d12+6) concussão + 7 (2d6) necrótico.</p>",
+     "value": "<p>+10, 15 pés. Acerto: 25 (3d12+6) concussão.</p>",
      "chat": ""
     },
     "source": {
@@ -859,10 +859,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "2C7JP97T1gLmxOgL": {
+     "BC9C9xEKEJinh82x": {
       "type": "attack",
       "name": "",
-      "_id": "2C7JP97T1gLmxOgL",
+      "_id": "BC9C9xEKEJinh82x",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -939,7 +939,7 @@
        "includeBase": false,
        "parts": [
         {
-         "number": 2,
+         "number": 3,
          "denomination": 12,
          "bonus": "6",
          "custom": {
@@ -948,24 +948,6 @@
          },
          "types": [
           "bludgeoning"
-         ],
-         "modifiers": [],
-         "scaling": {
-          "number": 1,
-          "mode": "",
-          "formula": ""
-         }
-        },
-        {
-         "number": 2,
-         "denomination": 6,
-         "bonus": "",
-         "custom": {
-          "enabled": false,
-          "formula": ""
-         },
-         "types": [
-          "necrotic"
          ],
          "modifiers": [],
          "scaling": {
@@ -994,7 +976,7 @@
       "behaviors": []
      }
     },
-    "identifier": "pancada",
+    "identifier": "ataque",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -1017,17 +999,17 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!yMcPrbh6SfvbKvBb.A7lBWvegsPYopRAE",
+   "_key": "!actors.items!yMcPrbh6SfvbKvBb.I60X5tSvjBOgi5dv",
    "folder": null
   },
   {
-   "_id": "mQmX0739p2XZtS7V",
-   "name": "Onda Sombria",
+   "_id": "MtwM06MbI6dgRyQd",
+   "name": "Varrida no Chão",
    "type": "feat",
    "img": "icons/magic/death/skull-energy-light-purple.webp",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 15 pés faz teste de Destreza CD 17. Falha: 36 (8d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>Cone de 60 pés. Cada criatura na área faz teste de Destreza CD 17. Falha: 54 (12d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
      "chat": ""
     },
     "source": {
@@ -1060,9 +1042,9 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "onda-sombria",
+    "identifier": "varrida-no-chao",
     "activities": {
-     "EvhjUNsAYc6BPxXn": {
+     "vrkUaTiPyFjtbZpv": {
       "type": "save",
       "name": "",
       "activation": {
@@ -1107,9 +1089,9 @@
        "template": {
         "contiguous": false,
         "units": "ft",
-        "type": "radius",
+        "type": "cone",
         "stationary": false,
-        "size": "15",
+        "size": "60",
         "count": "1",
         "width": "",
         "height": ""
@@ -1157,7 +1139,7 @@
        "onSave": "half",
        "parts": [
         {
-         "number": 8,
+         "number": 12,
          "denomination": 8,
          "bonus": "",
          "custom": {
@@ -1176,7 +1158,7 @@
         }
        ]
       },
-      "_id": "EvhjUNsAYc6BPxXn"
+      "_id": "vrkUaTiPyFjtbZpv"
      }
     },
     "advancement": {},
@@ -1199,12 +1181,153 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!yMcPrbh6SfvbKvBb.mQmX0739p2XZtS7V",
+   "_key": "!actors.items!yMcPrbh6SfvbKvBb.MtwM06MbI6dgRyQd",
+   "folder": null
+  },
+  {
+   "_id": "GqeejrAp2eq5dGpW",
+   "name": "Passo Rápido",
+   "type": "feat",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": {
+     "value": "<p>Move até 15 pés sem provocar ataques de oportunidade.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [],
+    "requirements": "",
+    "identifier": "passo-rapido",
+    "activities": {
+     "DlpIHzg0XfHDxlgD": {
+      "type": "utility",
+      "name": "",
+      "_id": "DlpIHzg0XfHDxlgD",
+      "activation": {
+       "type": "bonus",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "sort": 100000,
+      "roll": {
+       "prompt": false,
+       "visible": false,
+       "name": "",
+       "formula": ""
+      },
+      "img": null,
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "behaviors": [],
+      "flags": {}
+     }
+    },
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 400000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!yMcPrbh6SfvbKvBb.GqeejrAp2eq5dGpW",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "brmkGHIs6xSgGJNT",
  "sort": 0,
  "ownership": {
   "default": 0

@@ -474,7 +474,8 @@
     "special": "",
     "bonus": "",
     "speeds": {
-     "walk": "30"
+     "walk": "30",
+     "fly": "40"
     }
    },
    "attunement": {
@@ -538,7 +539,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Silksong em Greymoor.</em></p></blockquote><p>Fluttermite é uma criatura comum em Greymoor.</p><p class=\"shv-fonte\"><small>Original: Fluttermite · Jogo: HKS</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Hollow Knight: Silksong em Greymoor.</em></p></blockquote><p>Fluttermite é uma fera de Hollow Knight: Silksong, encontrada em Greymoor. Em combate, pressiona sem pausa, sem dar tempo para curas e esquiva com passos rápidos. Gancho: rastros recentes indicam que Fluttermite está se aproximando de um lugar seguro.</p><p class=\"shv-fonte\"><small>Original: Fluttermite · Jogo: HKS</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -624,10 +625,10 @@
  },
  "items": [
   {
-   "_id": "f9pYUNrXsvXcqoQ4",
-   "name": "Estocada",
+   "_id": "mOyCw4wqWJTAMxps",
+   "name": "Mordida",
    "type": "weapon",
-   "img": "icons/svg/book.svg",
+   "img": "icons/creatures/abilities/fangs-teeth-bite.webp",
    "system": {
     "description": {
      "value": "<p>+5, 5 pés. Acerto: 12 (2d8+3) perfurante.</p>",
@@ -718,10 +719,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "LKQcV3GeRVKkU1YA": {
+     "S488UAy92WRqYMZs": {
       "type": "attack",
       "name": "",
-      "_id": "LKQcV3GeRVKkU1YA",
+      "_id": "S488UAy92WRqYMZs",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -835,7 +836,7 @@
       "behaviors": []
      }
     },
-    "identifier": "estocada",
+    "identifier": "mordida",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -858,12 +859,153 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!uJPH57QUCIJwaxFQ.f9pYUNrXsvXcqoQ4",
+   "_key": "!actors.items!uJPH57QUCIJwaxFQ.mOyCw4wqWJTAMxps",
+   "folder": null
+  },
+  {
+   "_id": "3bceEBe92apxBIXA",
+   "name": "Passo Rápido",
+   "type": "feat",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": {
+     "value": "<p>Move até 15 pés sem provocar ataques de oportunidade.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [],
+    "requirements": "",
+    "identifier": "passo-rapido",
+    "activities": {
+     "EWqGJL3Wo1knWv4f": {
+      "type": "utility",
+      "name": "",
+      "_id": "EWqGJL3Wo1knWv4f",
+      "activation": {
+       "type": "bonus",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "sort": 100000,
+      "roll": {
+       "prompt": false,
+       "visible": false,
+       "name": "",
+       "formula": ""
+      },
+      "img": null,
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "behaviors": [],
+      "flags": {}
+     }
+    },
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!uJPH57QUCIJwaxFQ.3bceEBe92apxBIXA",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "FZNBIBa6SqmiJT5P",
+ "folder": "WN2ngWvQDBlXayj8",
  "sort": 0,
  "ownership": {
   "default": 0

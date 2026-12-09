@@ -539,7 +539,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Hollow Knight em City of Tears.</em></p></blockquote><p>Winged Sentry é uma criatura comum em City of Tears.</p><p class=\"shv-fonte\"><small>Original: Winged Sentry · Jogo: HK</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Hollow Knight em City of Tears.</em></p></blockquote><p>Winged Sentry é uma fera de Hollow Knight, encontrada em City of Tears. Em combate, pressiona sem pausa, sem dar tempo para curas e esquiva com passos rápidos. Patrulha a área em rotas fixas. Gancho: um sobrevivente jura ter visto Winged Sentry carregando algo que não lhe pertence.</p><p class=\"shv-fonte\"><small>Original: Winged Sentry · Jogo: HK</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -631,7 +631,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Esmagar.</p>",
+     "value": "<p>Dois ataques com Contato.</p>",
      "chat": ""
     },
     "source": {
@@ -766,8 +766,8 @@
    "folder": null
   },
   {
-   "_id": "TVK44BD7bMcd8lar",
-   "name": "Esmagar",
+   "_id": "mX2gUwLezO3ak2Uq",
+   "name": "Contato",
    "type": "weapon",
    "img": "icons/svg/book.svg",
    "system": {
@@ -860,10 +860,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "iKQUsjDAOCmHuSfe": {
+     "Vhd9rxp5XdOOqBOt": {
       "type": "attack",
       "name": "",
-      "_id": "iKQUsjDAOCmHuSfe",
+      "_id": "Vhd9rxp5XdOOqBOt",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -977,7 +977,7 @@
       "behaviors": []
      }
     },
-    "identifier": "esmagar",
+    "identifier": "contato",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -1000,17 +1000,17 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!TY4jTEWzFn7BxnFZ.TVK44BD7bMcd8lar",
+   "_key": "!actors.items!TY4jTEWzFn7BxnFZ.mX2gUwLezO3ak2Uq",
    "folder": null
   },
   {
-   "_id": "3LTOlQE8TbFNWpfn",
-   "name": "Fúria",
+   "_id": "zN3Z4HG4pagNSHkL",
+   "name": "Passo Rápido",
    "type": "feat",
    "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 14. Falha: 13 (3d8) concussão; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>Move até 15 pés sem provocar ataques de oportunidade.</p>",
      "chat": ""
     },
     "source": {
@@ -1022,15 +1022,9 @@
      "revision": 1
     },
     "uses": {
-     "max": "1",
-     "recovery": [
-      {
-       "period": "recharge",
-       "formula": "5",
-       "type": "recoverAll"
-      }
-     ],
-     "spent": 0
+     "spent": 0,
+     "recovery": [],
+     "max": ""
     },
     "type": {
      "value": "monster",
@@ -1043,13 +1037,14 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "furia",
+    "identifier": "passo-rapido",
     "activities": {
-     "tLFY0se7jDxWP8Dz": {
-      "type": "save",
+     "kyfU5MvnvcJqjMkQ": {
+      "type": "utility",
       "name": "",
+      "_id": "kyfU5MvnvcJqjMkQ",
       "activation": {
-       "type": "action",
+       "type": "bonus",
        "value": null,
        "override": false,
        "condition": ""
@@ -1060,14 +1055,7 @@
         "max": ""
        },
        "spellSlot": true,
-       "targets": [
-        {
-         "type": "itemUses",
-         "value": "1",
-         "target": "",
-         "scaling": {}
-        }
-       ]
+       "targets": []
       },
       "description": {
        "chatFlavor": ""
@@ -1090,17 +1078,17 @@
        "template": {
         "contiguous": false,
         "units": "ft",
-        "type": "radius",
+        "type": "",
         "stationary": false,
-        "size": "10",
-        "count": "1",
+        "size": "",
+        "count": "",
         "width": "",
         "height": ""
        },
        "affects": {
         "choice": false,
         "count": "",
-        "type": "",
+        "type": "self",
         "special": ""
        },
        "override": false,
@@ -1112,20 +1100,13 @@
        "max": ""
       },
       "sort": 100000,
-      "img": null,
-      "save": {
-       "ability": [
-        "dex"
-       ],
-       "dc": {
-        "calculation": "",
-        "formula": "14"
-       },
-       "bonus": "",
-       "visible": true
+      "roll": {
+       "prompt": false,
+       "visible": false,
+       "name": "",
+       "formula": ""
       },
-      "behaviors": [],
-      "flags": {},
+      "img": null,
       "visibility": {
        "identifier": "",
        "level": {
@@ -1136,30 +1117,8 @@
        "requireIdentification": false,
        "requireMagic": false
       },
-      "damage": {
-       "onSave": "half",
-       "parts": [
-        {
-         "number": 3,
-         "denomination": 8,
-         "bonus": "",
-         "custom": {
-          "enabled": false,
-          "formula": ""
-         },
-         "types": [
-          "bludgeoning"
-         ],
-         "modifiers": [],
-         "scaling": {
-          "number": 1,
-          "mode": "",
-          "formula": ""
-         }
-        }
-       ]
-      },
-      "_id": "tLFY0se7jDxWP8Dz"
+      "behaviors": [],
+      "flags": {}
      }
     },
     "advancement": {},
@@ -1182,12 +1141,12 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!TY4jTEWzFn7BxnFZ.3LTOlQE8TbFNWpfn",
+   "_key": "!actors.items!TY4jTEWzFn7BxnFZ.zN3Z4HG4pagNSHkL",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "FZNBIBa6SqmiJT5P",
+ "folder": "WN2ngWvQDBlXayj8",
  "sort": 0,
  "ownership": {
   "default": 0

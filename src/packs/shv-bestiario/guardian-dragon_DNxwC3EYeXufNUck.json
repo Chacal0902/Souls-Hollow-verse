@@ -541,7 +541,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Chefe de Dark Souls II em Aldia's Keep.</em></p></blockquote><p>Guardian Dragon guarda em Aldia's Keep e só cai depois de uma luta longa. Pontos fracos conhecidos: força, necrótico.</p><h3>Fases</h3><p><strong>Segunda fase — Fúria.</strong> Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.</p><p><strong>Recompensa:</strong> Guardian Dragon Soul , Fire Tempest (non-boss wyverns) Souls Awarded : 37,000 (Standard Game) 74,000 (NG+) 120,250 (NG+6) 129,500 (NG+7)</p><p class=\"shv-fonte\"><small>Original: Guardian Dragon · Jogo: DS2</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Chefe de Dark Souls II em Aldia's Keep.</em></p></blockquote><p>Guardian Dragon é um chefe de Dark Souls II, encontrado em Aldia's Keep. Em combate, luta de perto, com golpes largos e pesados, guarda um ataque de área para quando o grupo se junta e esquiva com passos rápidos. Abaixo de 50% dos PV, muda de postura e entra numa segunda fase mais agressiva. É vulnerável a força, necrótico e resiste a fogo. Também vende itens a quem chega em paz. Recompensa: Guardian Dragon Soul , Fire Tempest (non-boss wyverns) Souls Awarded : 37,000 (Standard Game) 74,000. Gancho: rumores dizem que Guardian Dragon guarda uma lembrança que interessa a alguém poderoso.</p><h3>Fases</h3><p><strong>Segunda fase — Fúria.</strong> Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.</p><p><strong>Recompensa:</strong> Guardian Dragon Soul , Fire Tempest (non-boss wyverns) Souls Awarded : 37,000 (Standard Game) 74,000 (NG+) 120,250 (NG+6) 129,500 (NG+7)</p><p class=\"shv-fonte\"><small>Original: Guardian Dragon · Jogo: DS2</small></p>",
     "public": ""
    },
    "alignment": "Neutro e Mau",
@@ -788,7 +788,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Pancada.</p>",
+     "value": "<p>Dois ataques, usando Chicote ou Disparo em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -923,13 +923,13 @@
    "folder": null
   },
   {
-   "_id": "lE50IPc5VzhEGN4X",
-   "name": "Pancada",
+   "_id": "BEyvx7TjyAKv1AOv",
+   "name": "Chicote",
    "type": "weapon",
-   "img": "icons/skills/melee/unarmed-punch-fist-white.webp",
+   "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>+9, 15 pés. Acerto: 24 (3d12+5) concussão + 7 (2d6) necrótico.</p>",
+     "value": "<p>+9, 15 pés. Acerto: 31 (4d12+5) cortante.</p>",
      "chat": ""
     },
     "source": {
@@ -1017,10 +1017,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "nOJy8ENYJGFNsdP9": {
+     "ZADUMvySsvo23hUq": {
       "type": "attack",
       "name": "",
-      "_id": "nOJy8ENYJGFNsdP9",
+      "_id": "ZADUMvySsvo23hUq",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -1097,7 +1097,7 @@
        "includeBase": false,
        "parts": [
         {
-         "number": 3,
+         "number": 4,
          "denomination": 12,
          "bonus": "5",
          "custom": {
@@ -1105,25 +1105,7 @@
           "formula": ""
          },
          "types": [
-          "bludgeoning"
-         ],
-         "modifiers": [],
-         "scaling": {
-          "number": 1,
-          "mode": "",
-          "formula": ""
-         }
-        },
-        {
-         "number": 2,
-         "denomination": 6,
-         "bonus": "",
-         "custom": {
-          "enabled": false,
-          "formula": ""
-         },
-         "types": [
-          "necrotic"
+          "slashing"
          ],
          "modifiers": [],
          "scaling": {
@@ -1152,7 +1134,7 @@
       "behaviors": []
      }
     },
-    "identifier": "pancada",
+    "identifier": "chicote",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -1175,17 +1157,255 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!DNxwC3EYeXufNUck.lE50IPc5VzhEGN4X",
+   "_key": "!actors.items!DNxwC3EYeXufNUck.BEyvx7TjyAKv1AOv",
    "folder": null
   },
   {
-   "_id": "Cn08uYs0C6Uoubz8",
-   "name": "Onda Sombria",
-   "type": "feat",
-   "img": "icons/magic/death/skull-energy-light-purple.webp",
+   "_id": "uQO4YsGK9O488K0h",
+   "name": "Disparo",
+   "type": "weapon",
+   "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 15 pés faz teste de Destreza CD 16. Falha: 31 (7d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>+9, alcance 80/160 pés. Acerto: 31 (4d12+5) perfurante.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "identified": true,
+    "unidentified": {
+     "description": ""
+    },
+    "container": null,
+    "quantity": 1,
+    "weight": {
+     "value": 0,
+     "units": "lb"
+    },
+    "price": {
+     "value": 0,
+     "denomination": "gp"
+    },
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "equipped": true,
+    "cover": null,
+    "crewed": false,
+    "range": {
+     "value": 80,
+     "long": null,
+     "units": "ft",
+     "reach": null
+    },
+    "uses": {
+     "max": "",
+     "spent": 0,
+     "recovery": []
+    },
+    "damage": {
+     "base": {
+      "number": null,
+      "denomination": 0,
+      "types": [],
+      "custom": {
+       "enabled": false
+      },
+      "scaling": {
+       "number": 1
+      },
+      "bonus": ""
+     },
+     "versatile": {
+      "number": null,
+      "denomination": null,
+      "bonus": "",
+      "types": [],
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "scaling": {
+       "mode": "",
+       "number": null,
+       "formula": ""
+      }
+     }
+    },
+    "armor": {
+     "value": null
+    },
+    "hp": {
+     "value": null,
+     "max": null,
+     "dt": null,
+     "conditions": ""
+    },
+    "type": {
+     "value": "natural",
+     "baseItem": ""
+    },
+    "magicalBonus": null,
+    "properties": [],
+    "proficient": null,
+    "activities": {
+     "RldREJHNfgxPBYha": {
+      "type": "attack",
+      "name": "",
+      "_id": "RldREJHNfgxPBYha",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "9",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "ranged",
+        "classification": "weapon"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 4,
+         "denomination": 12,
+         "bonus": "5",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "piercing"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "identifier": "disparo",
+    "mastery": "",
+    "ammunition": {
+     "type": ""
+    }
+   },
+   "effects": [],
+   "sort": 400000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!DNxwC3EYeXufNUck.uQO4YsGK9O488K0h",
+   "folder": null
+  },
+  {
+   "_id": "MLZ5Hw3h60UL5bUP",
+   "name": "Sopro",
+   "type": "feat",
+   "img": "icons/creatures/abilities/dragon-fire-breath-orange.webp",
+   "system": {
+    "description": {
+     "value": "<p>Cone de 60 pés. Cada criatura na área faz teste de Destreza CD 16. Falha: 45 (10d8) cortante; sucesso: metade. (Recarga 5-6)</p>",
      "chat": ""
     },
     "source": {
@@ -1218,9 +1438,9 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "onda-sombria",
+    "identifier": "sopro",
     "activities": {
-     "QBe7qN10oa9UJPeW": {
+     "mdw2hMuHGl3FgbyM": {
       "type": "save",
       "name": "",
       "activation": {
@@ -1265,9 +1485,9 @@
        "template": {
         "contiguous": false,
         "units": "ft",
-        "type": "radius",
+        "type": "cone",
         "stationary": false,
-        "size": "15",
+        "size": "60",
         "count": "1",
         "width": "",
         "height": ""
@@ -1315,7 +1535,7 @@
        "onSave": "half",
        "parts": [
         {
-         "number": 7,
+         "number": 10,
          "denomination": 8,
          "bonus": "",
          "custom": {
@@ -1323,7 +1543,7 @@
           "formula": ""
          },
          "types": [
-          "necrotic"
+          "slashing"
          ],
          "modifiers": [],
          "scaling": {
@@ -1334,14 +1554,14 @@
         }
        ]
       },
-      "_id": "QBe7qN10oa9UJPeW"
+      "_id": "mdw2hMuHGl3FgbyM"
      }
     },
     "advancement": {},
     "enchant": {}
    },
    "effects": [],
-   "sort": 400000,
+   "sort": 500000,
    "ownership": {
     "default": 0
    },
@@ -1357,7 +1577,148 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!DNxwC3EYeXufNUck.Cn08uYs0C6Uoubz8",
+   "_key": "!actors.items!DNxwC3EYeXufNUck.MLZ5Hw3h60UL5bUP",
+   "folder": null
+  },
+  {
+   "_id": "4HtWCySH1yNzZQBD",
+   "name": "Passo Rápido",
+   "type": "feat",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": {
+     "value": "<p>Move até 15 pés sem provocar ataques de oportunidade.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [],
+    "requirements": "",
+    "identifier": "passo-rapido",
+    "activities": {
+     "unffBKIFV66E5g9j": {
+      "type": "utility",
+      "name": "",
+      "_id": "unffBKIFV66E5g9j",
+      "activation": {
+       "type": "bonus",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "sort": 100000,
+      "roll": {
+       "prompt": false,
+       "visible": false,
+       "name": "",
+       "formula": ""
+      },
+      "img": null,
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "behaviors": [],
+      "flags": {}
+     }
+    },
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 600000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!DNxwC3EYeXufNUck.4HtWCySH1yNzZQBD",
    "folder": null
   },
   {
@@ -1367,7 +1728,7 @@
    "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>Um ataque com Pancada.</p>",
+     "value": "<p>Faz um ataque com Chicote.</p>",
      "chat": ""
     },
     "source": {
@@ -1489,7 +1850,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 500000,
+   "sort": 700000,
    "ownership": {
     "default": 0
    },
@@ -1515,7 +1876,7 @@
    "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>Move metade do deslocamento sem provocar ataques.</p>",
+     "value": "<p>Move até metade do deslocamento sem provocar ataques de oportunidade.</p>",
      "chat": ""
     },
     "source": {
@@ -1637,7 +1998,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 600000,
+   "sort": 800000,
    "ownership": {
     "default": 0
    },
@@ -1658,7 +2019,7 @@
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "KAZo2qKUa9RZJA02",
  "sort": 0,
  "ownership": {
   "default": 0
@@ -1779,13 +2140,13 @@
       "update": {},
       "criar": [
        {
-        "_id": "T4URSdXp6TVADUxN",
-        "name": "Onda Sombria da Segunda Fase",
+        "_id": "bhCHqx1AGsdrka7z",
+        "name": "Golpe Devastador da Segunda Fase",
         "type": "feat",
-        "img": "icons/magic/death/skull-energy-light-purple.webp",
+        "img": "icons/svg/book.svg",
         "system": {
          "description": {
-          "value": "<p>Cada criatura a até 15 pés faz teste de Destreza CD 16. Falha: 31 (7d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
+          "value": "<p>Cada criatura a até 15 pés faz teste de Destreza CD 16. Falha: 31 (7d8) concussão; sucesso: metade. (Recarga 5-6)</p>",
           "chat": ""
          },
          "source": {
@@ -1818,9 +2179,9 @@
          },
          "properties": [],
          "requirements": "",
-         "identifier": "onda-sombria-da-segunda-fase",
+         "identifier": "golpe-devastador-da-segunda-fase",
          "activities": {
-          "pIgrHPvB20okXQzF": {
+          "Ur4jImd1VWYgyFRh": {
            "type": "save",
            "name": "",
            "activation": {
@@ -1923,7 +2284,7 @@
                "formula": ""
               },
               "types": [
-               "necrotic"
+               "bludgeoning"
               ],
               "modifiers": [],
               "scaling": {
@@ -1934,7 +2295,7 @@
              }
             ]
            },
-           "_id": "pIgrHPvB20okXQzF"
+           "_id": "Ur4jImd1VWYgyFRh"
           }
          },
          "advancement": {},

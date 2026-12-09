@@ -474,7 +474,8 @@
     "special": "",
     "bonus": "",
     "speeds": {
-     "walk": "30"
+     "walk": "30",
+     "swim": "30"
     }
    },
    "attunement": {
@@ -538,7 +539,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Silksong em Far Fields.</em></p></blockquote><p>Brushflit é uma criatura comum em Far Fields.</p><p class=\"shv-fonte\"><small>Original: Brushflit · Jogo: HKS</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Hollow Knight: Silksong em Far Fields.</em></p></blockquote><p>Brushflit é uma fera de Hollow Knight: Silksong, encontrada em Far Fields. Em combate, luta de perto, com golpes largos e pesados. Gosta de emboscar quem passa distraído. Gancho: um estudioso quer um pedaço de Brushflit para pesquisa, vivo ou morto.</p><p class=\"shv-fonte\"><small>Original: Brushflit · Jogo: HKS</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -624,13 +625,74 @@
  },
  "items": [
   {
-   "_id": "f5hJxm9apMjp3CNN",
-   "name": "Pancada",
-   "type": "weapon",
-   "img": "icons/skills/melee/unarmed-punch-fist-white.webp",
+   "_id": "V3slpou3Y4XVEe8O",
+   "name": "Emboscador",
+   "type": "feat",
+   "img": "icons/svg/aura.svg",
    "system": {
     "description": {
-     "value": "<p>+6, 5 pés. Acerto: 8 (1d8+4) concussão.</p>",
+     "value": "<p>Tem vantagem em testes de Destreza (Furtividade). Na primeira rodada de combate, tem vantagem nas jogadas de ataque contra criaturas que ainda não agiram.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [
+     "trait"
+    ],
+    "requirements": "",
+    "identifier": "emboscador",
+    "activities": {},
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!UPymqWw62sDMBrfp.V3slpou3Y4XVEe8O",
+   "folder": null
+  },
+  {
+   "_id": "qJjUMYVcvjBdV74l",
+   "name": "Chifrada",
+   "type": "weapon",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": {
+     "value": "<p>+6, 5 pés. Acerto: 8 (1d8+4) perfurante.</p>",
      "chat": ""
     },
     "source": {
@@ -718,10 +780,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "OEN3n6XiWwkrj6Xl": {
+     "S6k77pADpNFczQ4W": {
       "type": "attack",
       "name": "",
-      "_id": "OEN3n6XiWwkrj6Xl",
+      "_id": "S6k77pADpNFczQ4W",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -806,7 +868,7 @@
           "formula": ""
          },
          "types": [
-          "bludgeoning"
+          "piercing"
          ],
          "modifiers": [],
          "scaling": {
@@ -835,14 +897,14 @@
       "behaviors": []
      }
     },
-    "identifier": "pancada",
+    "identifier": "chifrada",
     "mastery": "",
     "ammunition": {
      "type": ""
     }
    },
    "effects": [],
-   "sort": 100000,
+   "sort": 200000,
    "ownership": {
     "default": 0
    },
@@ -858,12 +920,12 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!UPymqWw62sDMBrfp.f5hJxm9apMjp3CNN",
+   "_key": "!actors.items!UPymqWw62sDMBrfp.qJjUMYVcvjBdV74l",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "FZNBIBa6SqmiJT5P",
+ "folder": "WN2ngWvQDBlXayj8",
  "sort": 0,
  "ownership": {
   "default": 0

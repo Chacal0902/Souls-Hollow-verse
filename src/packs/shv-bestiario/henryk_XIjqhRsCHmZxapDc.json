@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Personagem de Bloodborne encontrado.</em></p></blockquote><p>Henryk é uma das figuras que o jogador encontra. Pode ser aliado, mercador ou inimigo, conforme as escolhas do grupo. A ficha serve para quando a conversa acaba em luta.</p><p class=\"shv-fonte\"><small>Original: Henryk · Jogo: BB</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Personagem de Bloodborne em luta.</em></p></blockquote><p>Henryk é um personagem de Bloodborne, encontrado em luta. Em combate, ataca de perto, em sequências curtas e rápidas e guarda um ataque de área para quando o grupo se junta. Também vende itens a quem chega em paz. Tem uma história própria que avança conforme as escolhas do grupo. Pode ser chamado como aliado contra um chefe próximo. Gancho: Henryk pede ajuda com um problema que pode virar armadilha.</p><p class=\"shv-fonte\"><small>Original: Henryk · Jogo: BB</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -632,7 +632,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Investida.</p>",
+     "value": "<p>Dois ataques, usando Golpe ou Disparo em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -767,10 +767,10 @@
    "folder": null
   },
   {
-   "_id": "11mEtazJM47gEpeW",
-   "name": "Investida",
+   "_id": "SvqaaudloB9OqVYd",
+   "name": "Golpe",
    "type": "weapon",
-   "img": "icons/magic/movement/trail-streak-zigzag-yellow.webp",
+   "img": "icons/svg/book.svg",
    "system": {
     "description": {
      "value": "<p>+7, 5 pés. Acerto: 26 (5d8+4) concussão.</p>",
@@ -861,10 +861,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "oHmH6ka1OkR6aDbI": {
+     "GFItCPAcXS4UxXFY": {
       "type": "attack",
       "name": "",
-      "_id": "oHmH6ka1OkR6aDbI",
+      "_id": "GFItCPAcXS4UxXFY",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -978,7 +978,7 @@
       "behaviors": []
      }
     },
-    "identifier": "investida",
+    "identifier": "golpe",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -1001,17 +1001,255 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!XIjqhRsCHmZxapDc.11mEtazJM47gEpeW",
+   "_key": "!actors.items!XIjqhRsCHmZxapDc.SvqaaudloB9OqVYd",
    "folder": null
   },
   {
-   "_id": "fTmehKbcoT82aKBJ",
-   "name": "Ataque Giratório",
+   "_id": "7nGCLGzGcGNueUSK",
+   "name": "Disparo",
+   "type": "weapon",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": {
+     "value": "<p>+7, alcance 80/160 pés. Acerto: 22 (4d8+4) perfurante.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "identified": true,
+    "unidentified": {
+     "description": ""
+    },
+    "container": null,
+    "quantity": 1,
+    "weight": {
+     "value": 0,
+     "units": "lb"
+    },
+    "price": {
+     "value": 0,
+     "denomination": "gp"
+    },
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "equipped": true,
+    "cover": null,
+    "crewed": false,
+    "range": {
+     "value": 80,
+     "long": null,
+     "units": "ft",
+     "reach": null
+    },
+    "uses": {
+     "max": "",
+     "spent": 0,
+     "recovery": []
+    },
+    "damage": {
+     "base": {
+      "number": null,
+      "denomination": 0,
+      "types": [],
+      "custom": {
+       "enabled": false
+      },
+      "scaling": {
+       "number": 1
+      },
+      "bonus": ""
+     },
+     "versatile": {
+      "number": null,
+      "denomination": null,
+      "bonus": "",
+      "types": [],
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "scaling": {
+       "mode": "",
+       "number": null,
+       "formula": ""
+      }
+     }
+    },
+    "armor": {
+     "value": null
+    },
+    "hp": {
+     "value": null,
+     "max": null,
+     "dt": null,
+     "conditions": ""
+    },
+    "type": {
+     "value": "natural",
+     "baseItem": ""
+    },
+    "magicalBonus": null,
+    "properties": [],
+    "proficient": null,
+    "activities": {
+     "r1IR0cVeBkdaul85": {
+      "type": "attack",
+      "name": "",
+      "_id": "r1IR0cVeBkdaul85",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "7",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "ranged",
+        "classification": "weapon"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 4,
+         "denomination": 8,
+         "bonus": "4",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "piercing"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "identifier": "disparo",
+    "mastery": "",
+    "ammunition": {
+     "type": ""
+    }
+   },
+   "effects": [],
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!XIjqhRsCHmZxapDc.7nGCLGzGcGNueUSK",
+   "folder": null
+  },
+  {
+   "_id": "IfFB7e2f92gEfkWG",
+   "name": "Onda Sombria",
    "type": "feat",
    "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 16. Falha: 27 (6d8) concussão; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>Cada criatura a até 10 pés faz teste de Destreza CD 16. Falha: 31 (7d8) concussão; sucesso: metade. (Recarga 5-6)</p>",
      "chat": ""
     },
     "source": {
@@ -1044,9 +1282,9 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "ataque-giratorio",
+    "identifier": "onda-sombria",
     "activities": {
-     "EXY924Lq23qZxUOq": {
+     "zCRUv9ZxgiRlU8q6": {
       "type": "save",
       "name": "",
       "activation": {
@@ -1141,7 +1379,7 @@
        "onSave": "half",
        "parts": [
         {
-         "number": 6,
+         "number": 7,
          "denomination": 8,
          "bonus": "",
          "custom": {
@@ -1160,14 +1398,14 @@
         }
        ]
       },
-      "_id": "EXY924Lq23qZxUOq"
+      "_id": "zCRUv9ZxgiRlU8q6"
      }
     },
     "advancement": {},
     "enchant": {}
    },
    "effects": [],
-   "sort": 300000,
+   "sort": 400000,
    "ownership": {
     "default": 0
    },
@@ -1183,12 +1421,12 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!XIjqhRsCHmZxapDc.fTmehKbcoT82aKBJ",
+   "_key": "!actors.items!XIjqhRsCHmZxapDc.IfFB7e2f92gEfkWG",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "622AVVJ6ISBmdivQ",
+ "folder": "TVxMgXpYi8Byj2Ma",
  "sort": 0,
  "ownership": {
   "default": 0

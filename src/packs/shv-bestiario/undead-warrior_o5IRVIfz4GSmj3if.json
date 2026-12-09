@@ -540,7 +540,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls em Undead Burg.</em></p></blockquote><p>Undead Warrior costuma aparecer em Undead Burg.</p><p><strong>Recompensa:</strong> 50 ~ 150 Souls (NG+ 400 ~ 600) Longsword Spear Light Crossbow Hollow Soldier Shield Hollow Soldier Helm Hollow Soldier Armor Hollow Soldier Waistcloth Titanite Shard</p><p class=\"shv-fonte\"><small>Original: Undead Warrior · Jogo: DS1</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls em Undead Burg.</em></p></blockquote><p>Undead Warrior é um morto-vivo de Dark Souls, encontrado em Undead Burg. Em combate, pressiona sem pausa, sem dar tempo para curas e usa dano força em boa parte dos golpes. Recompensa: 50 ~ 150 Souls. Gancho: alguém da região paga para saber o que Undead Warrior protege em Undead Burg.</p><p><strong>Recompensa:</strong> 50 ~ 150 Souls (NG+ 400 ~ 600) Longsword Spear Light Crossbow Hollow Soldier Shield Hollow Soldier Helm Hollow Soldier Armor Hollow Soldier Waistcloth Titanite Shard</p><p class=\"shv-fonte\"><small>Original: Undead Warrior · Jogo: DS1</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -626,13 +626,74 @@
  },
  "items": [
   {
-   "_id": "H64p5Kuxloq1wBuo",
-   "name": "Pancada",
-   "type": "weapon",
-   "img": "icons/skills/melee/unarmed-punch-fist-white.webp",
+   "_id": "1mo16z2wSi3GpfG7",
+   "name": "Guarda Aberta",
+   "type": "feat",
+   "img": "icons/svg/aura.svg",
    "system": {
     "description": {
-     "value": "<p>+3, 5 pés. Acerto: 5 (1d8+1) concussão.</p>",
+     "value": "<p>Um ataque aparado ou um acerto crítico deixa a criatura Exposta até o início do próximo turno dela.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [
+     "trait"
+    ],
+    "requirements": "",
+    "identifier": "guarda-aberta",
+    "activities": {},
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!o5IRVIfz4GSmj3if.1mo16z2wSi3GpfG7",
+   "folder": null
+  },
+  {
+   "_id": "G2F7XyWrB1HQFwYa",
+   "name": "Golpe Selvagem",
+   "type": "weapon",
+   "img": "icons/magic/light/projectile-bolts-salvo-white.webp",
+   "system": {
+    "description": {
+     "value": "<p>+3, 5 pés. Acerto: 5 (1d8+1) cortante + 3 (1d6) força.</p>",
      "chat": ""
     },
     "source": {
@@ -720,10 +781,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "5zlEeHwBNElmgBWA": {
+     "BN0i94MlqDR6L7z2": {
       "type": "attack",
       "name": "",
-      "_id": "5zlEeHwBNElmgBWA",
+      "_id": "BN0i94MlqDR6L7z2",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -808,7 +869,25 @@
           "formula": ""
          },
          "types": [
-          "bludgeoning"
+          "slashing"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        },
+        {
+         "number": 1,
+         "denomination": 6,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "force"
          ],
          "modifiers": [],
          "scaling": {
@@ -837,14 +916,14 @@
       "behaviors": []
      }
     },
-    "identifier": "pancada",
+    "identifier": "golpe-selvagem",
     "mastery": "",
     "ammunition": {
      "type": ""
     }
    },
    "effects": [],
-   "sort": 100000,
+   "sort": 200000,
    "ownership": {
     "default": 0
    },
@@ -860,12 +939,12 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!o5IRVIfz4GSmj3if.H64p5Kuxloq1wBuo",
+   "_key": "!actors.items!o5IRVIfz4GSmj3if.G2F7XyWrB1HQFwYa",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "brmkGHIs6xSgGJNT",
  "sort": 0,
  "ownership": {
   "default": 0

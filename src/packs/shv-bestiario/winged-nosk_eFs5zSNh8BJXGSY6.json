@@ -541,7 +541,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Chefe de Hollow Knight em Godhome.</em></p></blockquote><p>Winged Nosk é um dos chefes de Hollow Knight em Godhome. Recompensa ao vencer: None beyond Hall of Gods progress.</p><h3>Fases</h3><p><strong>Segunda fase — Fúria.</strong> Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.</p><p><strong>Recompensa:</strong> None beyond Hall of Gods progress</p><p class=\"shv-fonte\"><small>Original: Winged Nosk · Jogo: HK</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Chefe de Hollow Knight em Godhome.</em></p></blockquote><p>Winged Nosk é um chefe da expansão de Hollow Knight, encontrado em Godhome. Em combate, pressiona sem pausa, sem dar tempo para curas e guarda um ataque de área para quando o grupo se junta. Abaixo de 50% dos PV, muda de postura e entra numa segunda fase mais agressiva. Recompensa: None beyond Hall of Gods progress. Gancho: o grupo encontra marcas de quem tentou vencer Winged Nosk antes e falhou.</p><h3>Fases</h3><p><strong>Segunda fase — Fúria.</strong> Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.</p><p><strong>Recompensa:</strong> None beyond Hall of Gods progress</p><p class=\"shv-fonte\"><small>Original: Winged Nosk · Jogo: HK</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -783,7 +783,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Três ataques com Perfuração.</p>",
+     "value": "<p>Três ataques, usando Contato ou Golpe em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -918,13 +918,13 @@
    "folder": null
   },
   {
-   "_id": "YWFFKk2E5pu5aHM3",
-   "name": "Perfuração",
+   "_id": "LQnGwQkcElzaoMBh",
+   "name": "Contato",
    "type": "weapon",
    "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>+12, 10 pés. Acerto: 29 (4d10+7) perfurante.</p>",
+     "value": "<p>+12, 10 pés. Acerto: 29 (4d10+7) concussão.</p>",
      "chat": ""
     },
     "source": {
@@ -1012,10 +1012,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "zsKHkRChCghUwMvS": {
+     "ht6uZHPM0tiMfVXC": {
       "type": "attack",
       "name": "",
-      "_id": "zsKHkRChCghUwMvS",
+      "_id": "ht6uZHPM0tiMfVXC",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -1100,7 +1100,7 @@
           "formula": ""
          },
          "types": [
-          "piercing"
+          "bludgeoning"
          ],
          "modifiers": [],
          "scaling": {
@@ -1129,7 +1129,7 @@
       "behaviors": []
      }
     },
-    "identifier": "perfuracao",
+    "identifier": "contato",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -1152,17 +1152,255 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!eFs5zSNh8BJXGSY6.YWFFKk2E5pu5aHM3",
+   "_key": "!actors.items!eFs5zSNh8BJXGSY6.LQnGwQkcElzaoMBh",
    "folder": null
   },
   {
-   "_id": "EwnMk9W9O98MueTy",
-   "name": "Onda de Choque",
-   "type": "feat",
+   "_id": "O9Oman1Qlx9bAs8w",
+   "name": "Golpe",
+   "type": "weapon",
    "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 18. Falha: 40 (9d8) perfurante; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>+12, 10 pés. Acerto: 29 (4d10+7) concussão.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "identified": true,
+    "unidentified": {
+     "description": ""
+    },
+    "container": null,
+    "quantity": 1,
+    "weight": {
+     "value": 0,
+     "units": "lb"
+    },
+    "price": {
+     "value": 0,
+     "denomination": "gp"
+    },
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "equipped": true,
+    "cover": null,
+    "crewed": false,
+    "range": {
+     "value": null,
+     "long": null,
+     "units": "ft",
+     "reach": 10
+    },
+    "uses": {
+     "max": "",
+     "spent": 0,
+     "recovery": []
+    },
+    "damage": {
+     "base": {
+      "number": null,
+      "denomination": 0,
+      "types": [],
+      "custom": {
+       "enabled": false
+      },
+      "scaling": {
+       "number": 1
+      },
+      "bonus": ""
+     },
+     "versatile": {
+      "number": null,
+      "denomination": null,
+      "bonus": "",
+      "types": [],
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "scaling": {
+       "mode": "",
+       "number": null,
+       "formula": ""
+      }
+     }
+    },
+    "armor": {
+     "value": null
+    },
+    "hp": {
+     "value": null,
+     "max": null,
+     "dt": null,
+     "conditions": ""
+    },
+    "type": {
+     "value": "natural",
+     "baseItem": ""
+    },
+    "magicalBonus": null,
+    "properties": [],
+    "proficient": null,
+    "activities": {
+     "cfuldOYCEVuV0Qp9": {
+      "type": "attack",
+      "name": "",
+      "_id": "cfuldOYCEVuV0Qp9",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "12",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "",
+        "classification": ""
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 4,
+         "denomination": 10,
+         "bonus": "7",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "bludgeoning"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "identifier": "golpe",
+    "mastery": "",
+    "ammunition": {
+     "type": ""
+    }
+   },
+   "effects": [],
+   "sort": 400000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!eFs5zSNh8BJXGSY6.O9Oman1Qlx9bAs8w",
+   "folder": null
+  },
+  {
+   "_id": "PNeSmfLccPKorkxz",
+   "name": "Vômito",
+   "type": "feat",
+   "img": "icons/creatures/abilities/dragon-fire-breath-orange.webp",
+   "system": {
+    "description": {
+     "value": "<p>Cone de 60 pés. Cada criatura na área faz teste de Destreza CD 18. Falha: 58 (13d8) concussão; sucesso: metade. (Recarga 5-6)</p>",
      "chat": ""
     },
     "source": {
@@ -1195,9 +1433,9 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "onda-de-choque",
+    "identifier": "vomito",
     "activities": {
-     "Agnx5lG4cjPfqbYu": {
+     "yZ3wTwH2pLAhKC8J": {
       "type": "save",
       "name": "",
       "activation": {
@@ -1242,9 +1480,9 @@
        "template": {
         "contiguous": false,
         "units": "ft",
-        "type": "radius",
+        "type": "cone",
         "stationary": false,
-        "size": "10",
+        "size": "60",
         "count": "1",
         "width": "",
         "height": ""
@@ -1292,7 +1530,7 @@
        "onSave": "half",
        "parts": [
         {
-         "number": 9,
+         "number": 13,
          "denomination": 8,
          "bonus": "",
          "custom": {
@@ -1300,7 +1538,7 @@
           "formula": ""
          },
          "types": [
-          "piercing"
+          "bludgeoning"
          ],
          "modifiers": [],
          "scaling": {
@@ -1311,14 +1549,14 @@
         }
        ]
       },
-      "_id": "Agnx5lG4cjPfqbYu"
+      "_id": "yZ3wTwH2pLAhKC8J"
      }
     },
     "advancement": {},
     "enchant": {}
    },
    "effects": [],
-   "sort": 400000,
+   "sort": 500000,
    "ownership": {
     "default": 0
    },
@@ -1334,7 +1572,7 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!eFs5zSNh8BJXGSY6.EwnMk9W9O98MueTy",
+   "_key": "!actors.items!eFs5zSNh8BJXGSY6.PNeSmfLccPKorkxz",
    "folder": null
   },
   {
@@ -1344,7 +1582,7 @@
    "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>Um ataque com Perfuração.</p>",
+     "value": "<p>Faz um ataque com Contato.</p>",
      "chat": ""
     },
     "source": {
@@ -1466,7 +1704,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 500000,
+   "sort": 600000,
    "ownership": {
     "default": 0
    },
@@ -1492,7 +1730,7 @@
    "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>Move metade do deslocamento sem provocar ataques.</p>",
+     "value": "<p>Move até metade do deslocamento sem provocar ataques de oportunidade.</p>",
      "chat": ""
     },
     "source": {
@@ -1614,7 +1852,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 600000,
+   "sort": 700000,
    "ownership": {
     "default": 0
    },
@@ -1635,7 +1873,7 @@
   }
  ],
  "effects": [],
- "folder": "FZNBIBa6SqmiJT5P",
+ "folder": "rsvvPZhZLOtH7977",
  "sort": 0,
  "ownership": {
   "default": 0

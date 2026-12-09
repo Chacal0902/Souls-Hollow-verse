@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Personagem de Bloodborne encontrado em Hypogean Gaol.</em></p></blockquote><p>Iosefka é uma das figuras que o jogador encontra em Hypogean Gaol. Pode ser aliado, mercador ou inimigo, conforme as escolhas do grupo. A ficha serve para quando a conversa acaba em luta.</p><p><strong>Recompensa:</strong> Oedon Writhe</p><p class=\"shv-fonte\"><small>Original: Iosefka · Jogo: BB</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Personagem de Bloodborne em Hypogean Gaol.</em></p></blockquote><p>Iosefka é um personagem de Bloodborne, encontrado em Hypogean Gaol. Em combate, pressiona sem pausa, sem dar tempo para curas e usa dano fogo em boa parte dos golpes. Tem uma história própria que avança conforme as escolhas do grupo. Recompensa: Oedon Writhe. Gancho: Iosefka desaparece e deixa para trás um objeto estranho.</p><p><strong>Recompensa:</strong> Oedon Writhe</p><p class=\"shv-fonte\"><small>Original: Iosefka · Jogo: BB</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -632,7 +632,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Esmagar.</p>",
+     "value": "<p>Dois ataques com Golpe.</p>",
      "chat": ""
     },
     "source": {
@@ -767,13 +767,13 @@
    "folder": null
   },
   {
-   "_id": "NOLMT5KVT8S0I1gg",
-   "name": "Esmagar",
+   "_id": "qh2wMZ63mCeM4EUl",
+   "name": "Golpe",
    "type": "weapon",
-   "img": "icons/svg/book.svg",
+   "img": "icons/magic/fire/explosion-fireball-large-red-orange.webp",
    "system": {
     "description": {
-     "value": "<p>+5, 5 pés. Acerto: 15 (3d8+2) concussão.</p>",
+     "value": "<p>+5, 5 pés. Acerto: 11 (2d8+2) concussão + 3 (1d6) fogo.</p>",
      "chat": ""
     },
     "source": {
@@ -861,10 +861,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "OGXz8wLzq9C9TUZq": {
+     "aghd3qqHjyjKBzj0": {
       "type": "attack",
       "name": "",
-      "_id": "OGXz8wLzq9C9TUZq",
+      "_id": "aghd3qqHjyjKBzj0",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -941,7 +941,7 @@
        "includeBase": false,
        "parts": [
         {
-         "number": 3,
+         "number": 2,
          "denomination": 8,
          "bonus": "2",
          "custom": {
@@ -950,6 +950,24 @@
          },
          "types": [
           "bludgeoning"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        },
+        {
+         "number": 1,
+         "denomination": 6,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "fire"
          ],
          "modifiers": [],
          "scaling": {
@@ -978,7 +996,7 @@
       "behaviors": []
      }
     },
-    "identifier": "esmagar",
+    "identifier": "golpe",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -1001,194 +1019,12 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!hjcDoLFHpGhVYYP3.NOLMT5KVT8S0I1gg",
-   "folder": null
-  },
-  {
-   "_id": "BIVKFZmKVwAxDmrQ",
-   "name": "Fúria",
-   "type": "feat",
-   "img": "icons/svg/book.svg",
-   "system": {
-    "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 14. Falha: 13 (3d8) concussão; sucesso: metade. (Recarga 5-6)</p>",
-     "chat": ""
-    },
-    "source": {
-     "custom": "",
-     "rules": "2024",
-     "book": "Souls Hollow Verse",
-     "page": "",
-     "license": "",
-     "revision": 1
-    },
-    "uses": {
-     "max": "1",
-     "recovery": [
-      {
-       "period": "recharge",
-       "formula": "5",
-       "type": "recoverAll"
-      }
-     ],
-     "spent": 0
-    },
-    "type": {
-     "value": "monster",
-     "subtype": ""
-    },
-    "prerequisites": {
-     "level": null,
-     "items": [],
-     "repeatable": false
-    },
-    "properties": [],
-    "requirements": "",
-    "identifier": "furia",
-    "activities": {
-     "1jmxudLKKOas3eNF": {
-      "type": "save",
-      "name": "",
-      "activation": {
-       "type": "action",
-       "value": null,
-       "override": false,
-       "condition": ""
-      },
-      "consumption": {
-       "scaling": {
-        "allowed": false,
-        "max": ""
-       },
-       "spellSlot": true,
-       "targets": [
-        {
-         "type": "itemUses",
-         "value": "1",
-         "target": "",
-         "scaling": {}
-        }
-       ]
-      },
-      "description": {
-       "chatFlavor": ""
-      },
-      "duration": {
-       "units": "inst",
-       "concentration": false,
-       "override": false,
-       "value": "",
-       "special": ""
-      },
-      "effects": [],
-      "range": {
-       "override": false,
-       "units": "self",
-       "special": "",
-       "value": ""
-      },
-      "target": {
-       "template": {
-        "contiguous": false,
-        "units": "ft",
-        "type": "radius",
-        "stationary": false,
-        "size": "10",
-        "count": "1",
-        "width": "",
-        "height": ""
-       },
-       "affects": {
-        "choice": false,
-        "count": "",
-        "type": "",
-        "special": ""
-       },
-       "override": false,
-       "prompt": true
-      },
-      "uses": {
-       "spent": 0,
-       "recovery": [],
-       "max": ""
-      },
-      "sort": 100000,
-      "img": null,
-      "save": {
-       "ability": [
-        "dex"
-       ],
-       "dc": {
-        "calculation": "",
-        "formula": "14"
-       },
-       "bonus": "",
-       "visible": true
-      },
-      "behaviors": [],
-      "flags": {},
-      "visibility": {
-       "identifier": "",
-       "level": {
-        "min": null,
-        "max": null
-       },
-       "requireAttunement": false,
-       "requireIdentification": false,
-       "requireMagic": false
-      },
-      "damage": {
-       "onSave": "half",
-       "parts": [
-        {
-         "number": 3,
-         "denomination": 8,
-         "bonus": "",
-         "custom": {
-          "enabled": false,
-          "formula": ""
-         },
-         "types": [
-          "bludgeoning"
-         ],
-         "modifiers": [],
-         "scaling": {
-          "number": 1,
-          "mode": "",
-          "formula": ""
-         }
-        }
-       ]
-      },
-      "_id": "1jmxudLKKOas3eNF"
-     }
-    },
-    "advancement": {},
-    "enchant": {}
-   },
-   "effects": [],
-   "sort": 300000,
-   "ownership": {
-    "default": 0
-   },
-   "flags": {},
-   "_stats": {
-    "duplicateSource": null,
-    "coreVersion": "14.369",
-    "systemId": "dnd5e",
-    "systemVersion": "6.1.2",
-    "createdTime": 1796083200000,
-    "modifiedTime": 1796083200000,
-    "lastModifiedBy": "shvbuilder000000",
-    "exportSource": null,
-    "compendiumSource": null
-   },
-   "_key": "!actors.items!hjcDoLFHpGhVYYP3.BIVKFZmKVwAxDmrQ",
+   "_key": "!actors.items!hjcDoLFHpGhVYYP3.qh2wMZ63mCeM4EUl",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "622AVVJ6ISBmdivQ",
+ "folder": "TVxMgXpYi8Byj2Ma",
  "sort": 0,
  "ownership": {
   "default": 0

@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Hollow Knight em Colosseum of Fools.</em></p></blockquote><p>Mantis Traitor é uma criatura comum em Colosseum of Fools.</p><p class=\"shv-fonte\"><small>Original: Mantis Traitor · Jogo: HK</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Hollow Knight em Colosseum of Fools.</em></p></blockquote><p>Mantis Traitor é uma fera de Hollow Knight, encontrada em Colosseum of Fools. Em combate, ataca de perto, em sequências curtas e rápidas. Gancho: rastros recentes indicam que Mantis Traitor está se aproximando de um lugar seguro.</p><p class=\"shv-fonte\"><small>Original: Mantis Traitor · Jogo: HK</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -630,7 +630,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Esmagar.</p>",
+     "value": "<p>Dois ataques, usando Contato ou Corte Frontal em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -765,8 +765,8 @@
    "folder": null
   },
   {
-   "_id": "LFgOCiUnvufN4MUI",
-   "name": "Esmagar",
+   "_id": "yKI0IiiSuxwu3SUw",
+   "name": "Contato",
    "type": "weapon",
    "img": "icons/svg/book.svg",
    "system": {
@@ -859,10 +859,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "OLPlyCDQTkGyQ2I3": {
+     "QXaDPptMA4eolF8c": {
       "type": "attack",
       "name": "",
-      "_id": "OLPlyCDQTkGyQ2I3",
+      "_id": "QXaDPptMA4eolF8c",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -976,7 +976,7 @@
       "behaviors": []
      }
     },
-    "identifier": "esmagar",
+    "identifier": "contato",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -999,17 +999,17 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!aAsoh4JH1C1a0t72.LFgOCiUnvufN4MUI",
+   "_key": "!actors.items!aAsoh4JH1C1a0t72.yKI0IiiSuxwu3SUw",
    "folder": null
   },
   {
-   "_id": "FAyV1upxsNycrNch",
-   "name": "Ataque Giratório",
-   "type": "feat",
-   "img": "icons/svg/book.svg",
+   "_id": "gB7xhd39UsgdSNtg",
+   "name": "Corte Frontal",
+   "type": "weapon",
+   "img": "icons/skills/melee/weapons-crossed-swords-white-blue.webp",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 16. Falha: 31 (7d8) concussão; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>+10, 10 pés. Acerto: 33 (5d10+6) cortante.</p>",
      "chat": ""
     },
     "source": {
@@ -1020,33 +1020,88 @@
      "license": "",
      "revision": 1
     },
+    "identified": true,
+    "unidentified": {
+     "description": ""
+    },
+    "container": null,
+    "quantity": 1,
+    "weight": {
+     "value": 0,
+     "units": "lb"
+    },
+    "price": {
+     "value": 0,
+     "denomination": "gp"
+    },
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "equipped": true,
+    "cover": null,
+    "crewed": false,
+    "range": {
+     "value": null,
+     "long": null,
+     "units": "ft",
+     "reach": 10
+    },
     "uses": {
-     "max": "1",
-     "recovery": [
-      {
-       "period": "recharge",
-       "formula": "5",
-       "type": "recoverAll"
+     "max": "",
+     "spent": 0,
+     "recovery": []
+    },
+    "damage": {
+     "base": {
+      "number": null,
+      "denomination": 0,
+      "types": [],
+      "custom": {
+       "enabled": false
+      },
+      "scaling": {
+       "number": 1
+      },
+      "bonus": ""
+     },
+     "versatile": {
+      "number": null,
+      "denomination": null,
+      "bonus": "",
+      "types": [],
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "scaling": {
+       "mode": "",
+       "number": null,
+       "formula": ""
       }
-     ],
-     "spent": 0
+     }
+    },
+    "armor": {
+     "value": null
+    },
+    "hp": {
+     "value": null,
+     "max": null,
+     "dt": null,
+     "conditions": ""
     },
     "type": {
-     "value": "monster",
-     "subtype": ""
+     "value": "natural",
+     "baseItem": ""
     },
-    "prerequisites": {
-     "level": null,
-     "items": [],
-     "repeatable": false
-    },
+    "magicalBonus": null,
     "properties": [],
-    "requirements": "",
-    "identifier": "ataque-giratorio",
+    "proficient": null,
     "activities": {
-     "cJBPTna2pu9alSkt": {
-      "type": "save",
+     "ypg5bzhX33TOmN2G": {
+      "type": "attack",
       "name": "",
+      "_id": "ypg5bzhX33TOmN2G",
+      "sort": 100000,
       "activation": {
        "type": "action",
        "value": null,
@@ -1059,14 +1114,7 @@
         "max": ""
        },
        "spellSlot": true,
-       "targets": [
-        {
-         "type": "itemUses",
-         "value": "1",
-         "target": "",
-         "scaling": {}
-        }
-       ]
+       "targets": []
       },
       "description": {
        "chatFlavor": ""
@@ -1089,17 +1137,17 @@
        "template": {
         "contiguous": false,
         "units": "ft",
-        "type": "radius",
+        "type": "",
         "stationary": false,
-        "size": "10",
-        "count": "1",
+        "size": "",
+        "count": "",
         "width": "",
         "height": ""
        },
        "affects": {
         "choice": false,
         "count": "",
-        "type": "",
+        "type": "self",
         "special": ""
        },
        "override": false,
@@ -1110,44 +1158,34 @@
        "recovery": [],
        "max": ""
       },
-      "sort": 100000,
-      "img": null,
-      "save": {
-       "ability": [
-        "dex"
-       ],
-       "dc": {
-        "calculation": "",
-        "formula": "16"
+      "attack": {
+       "ability": "",
+       "bonus": "10",
+       "critical": {
+        "threshold": null
        },
-       "bonus": "",
-       "visible": true
-      },
-      "behaviors": [],
-      "flags": {},
-      "visibility": {
-       "identifier": "",
-       "level": {
-        "min": null,
-        "max": null
-       },
-       "requireAttunement": false,
-       "requireIdentification": false,
-       "requireMagic": false
+       "flat": true,
+       "type": {
+        "value": "",
+        "classification": ""
+       }
       },
       "damage": {
-       "onSave": "half",
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
        "parts": [
         {
-         "number": 7,
-         "denomination": 8,
-         "bonus": "",
+         "number": 5,
+         "denomination": 10,
+         "bonus": "6",
          "custom": {
           "enabled": false,
           "formula": ""
          },
          "types": [
-          "bludgeoning"
+          "slashing"
          ],
          "modifiers": [],
          "scaling": {
@@ -1158,11 +1196,29 @@
         }
        ]
       },
-      "_id": "cJBPTna2pu9alSkt"
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
      }
     },
-    "advancement": {},
-    "enchant": {}
+    "identifier": "corte-frontal",
+    "mastery": "",
+    "ammunition": {
+     "type": ""
+    }
    },
    "effects": [],
    "sort": 300000,
@@ -1181,12 +1237,12 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!aAsoh4JH1C1a0t72.FAyV1upxsNycrNch",
+   "_key": "!actors.items!aAsoh4JH1C1a0t72.gB7xhd39UsgdSNtg",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "FZNBIBa6SqmiJT5P",
+ "folder": "WN2ngWvQDBlXayj8",
  "sort": 0,
  "ownership": {
   "default": 0

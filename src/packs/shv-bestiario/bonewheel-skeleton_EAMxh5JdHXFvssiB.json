@@ -540,7 +540,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls II em Majula.</em></p></blockquote><p>Bonewheel Skeleton costuma aparecer em Majula. Pontos fracos conhecidos: fogo.</p><p><strong>Recompensa:</strong> Alluring Skull NG: 380 Souls, NG+ 760 Souls, NG+7: 1,520 Souls</p><p class=\"shv-fonte\"><small>Original: Bonewheel Skeleton · Jogo: DS2</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls II em Majula.</em></p></blockquote><p>Bonewheel Skeleton é um morto-vivo de Dark Souls II, encontrado em Majula. Em combate, pressiona sem pausa, sem dar tempo para curas e esquiva com passos rápidos. O ponto fraco é fogo. Recompensa: Alluring Skull NG: 380 Souls, NG+ 760 Souls, NG+7: 1,520 Souls. Gancho: um sobrevivente jura ter visto Bonewheel Skeleton carregando algo que não lhe pertence.</p><p><strong>Recompensa:</strong> Alluring Skull NG: 380 Souls, NG+ 760 Souls, NG+7: 1,520 Souls</p><p class=\"shv-fonte\"><small>Original: Bonewheel Skeleton · Jogo: DS2</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -628,13 +628,13 @@
  },
  "items": [
   {
-   "_id": "RBogva1dSaObuNYa",
-   "name": "Pancada",
+   "_id": "xX4z1OpMdMFhSLny",
+   "name": "Golpe Selvagem",
    "type": "weapon",
-   "img": "icons/skills/melee/unarmed-punch-fist-white.webp",
+   "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>+5, 5 pés. Acerto: 7 (1d8+3) concussão + 3 (1d6) necrótico.</p>",
+     "value": "<p>+5, 5 pés. Acerto: 12 (2d8+3) concussão.</p>",
      "chat": ""
     },
     "source": {
@@ -722,10 +722,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "1ruqe3Q6oaIbbGlK": {
+     "dEZuSjcFWHvbsxwp": {
       "type": "attack",
       "name": "",
-      "_id": "1ruqe3Q6oaIbbGlK",
+      "_id": "dEZuSjcFWHvbsxwp",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -802,7 +802,7 @@
        "includeBase": false,
        "parts": [
         {
-         "number": 1,
+         "number": 2,
          "denomination": 8,
          "bonus": "3",
          "custom": {
@@ -811,24 +811,6 @@
          },
          "types": [
           "bludgeoning"
-         ],
-         "modifiers": [],
-         "scaling": {
-          "number": 1,
-          "mode": "",
-          "formula": ""
-         }
-        },
-        {
-         "number": 1,
-         "denomination": 6,
-         "bonus": "",
-         "custom": {
-          "enabled": false,
-          "formula": ""
-         },
-         "types": [
-          "necrotic"
          ],
          "modifiers": [],
          "scaling": {
@@ -857,7 +839,7 @@
       "behaviors": []
      }
     },
-    "identifier": "pancada",
+    "identifier": "golpe-selvagem",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -880,12 +862,153 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!EAMxh5JdHXFvssiB.RBogva1dSaObuNYa",
+   "_key": "!actors.items!EAMxh5JdHXFvssiB.xX4z1OpMdMFhSLny",
+   "folder": null
+  },
+  {
+   "_id": "DB6ED5N1HBBzFijM",
+   "name": "Passo Rápido",
+   "type": "feat",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": {
+     "value": "<p>Move até 15 pés sem provocar ataques de oportunidade.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [],
+    "requirements": "",
+    "identifier": "passo-rapido",
+    "activities": {
+     "sjRO7DwOrfDrYMlF": {
+      "type": "utility",
+      "name": "",
+      "_id": "sjRO7DwOrfDrYMlF",
+      "activation": {
+       "type": "bonus",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "sort": 100000,
+      "roll": {
+       "prompt": false,
+       "visible": false,
+       "name": "",
+       "formula": ""
+      },
+      "img": null,
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "behaviors": [],
+      "flags": {}
+     }
+    },
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!EAMxh5JdHXFvssiB.DB6ED5N1HBBzFijM",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "brmkGHIs6xSgGJNT",
  "sort": 0,
  "ownership": {
   "default": 0

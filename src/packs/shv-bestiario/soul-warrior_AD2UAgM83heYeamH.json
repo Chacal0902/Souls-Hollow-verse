@@ -540,7 +540,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Chefe de Hollow Knight em Soul Sanctum.</em></p></blockquote><p>Soul Warrior é um dos chefes de Hollow Knight em Soul Sanctum. Recompensa ao vencer: Shade Soul (the one guarding it).</p><h3>Fases</h3><p><strong>Segunda fase — Fúria.</strong> Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.</p><p><strong>Recompensa:</strong> Shade Soul (the one guarding it)</p><p class=\"shv-fonte\"><small>Original: Soul Warrior · Jogo: HK</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Chefe de Hollow Knight em Soul Sanctum.</em></p></blockquote><p>Soul Warrior é um chefe de Hollow Knight, encontrado em Soul Sanctum. Em combate, ataca de perto, em sequências curtas e rápidas e usa dano força em boa parte dos golpes. Abaixo de 50% dos PV, muda de postura e entra numa segunda fase mais agressiva. Recompensa: Shade Soul (the one guarding it). Gancho: a passagem adiante só abre com Soul Warrior derrotado.</p><h3>Fases</h3><p><strong>Segunda fase — Fúria.</strong> Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.</p><p><strong>Recompensa:</strong> Shade Soul (the one guarding it)</p><p class=\"shv-fonte\"><small>Original: Soul Warrior · Jogo: HK</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -632,7 +632,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Corte.</p>",
+     "value": "<p>Dois ataques, usando Contato ou Orbe em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -767,13 +767,13 @@
    "folder": null
   },
   {
-   "_id": "PcM694yWaCiZf1vC",
-   "name": "Corte",
+   "_id": "UkehohYZvywFpRKb",
+   "name": "Contato",
    "type": "weapon",
-   "img": "icons/skills/melee/weapons-crossed-swords-white-blue.webp",
+   "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>+5, 5 pés. Acerto: 12 (3d6+2) cortante.</p>",
+     "value": "<p>+5, 5 pés. Acerto: 12 (3d6+2) concussão.</p>",
      "chat": ""
     },
     "source": {
@@ -861,10 +861,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "hK6dgF8pWLxGUMeh": {
+     "0dgwaDwwqo50iSAb": {
       "type": "attack",
       "name": "",
-      "_id": "hK6dgF8pWLxGUMeh",
+      "_id": "0dgwaDwwqo50iSAb",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -949,7 +949,7 @@
           "formula": ""
          },
          "types": [
-          "slashing"
+          "bludgeoning"
          ],
          "modifiers": [],
          "scaling": {
@@ -978,7 +978,7 @@
       "behaviors": []
      }
     },
-    "identifier": "corte",
+    "identifier": "contato",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -1001,17 +1001,17 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!AD2UAgM83heYeamH.PcM694yWaCiZf1vC",
+   "_key": "!actors.items!AD2UAgM83heYeamH.UkehohYZvywFpRKb",
    "folder": null
   },
   {
-   "_id": "timoTz6DpOe0GyNJ",
-   "name": "Ataque Giratório",
+   "_id": "I5vtpRweaB4tkn1j",
+   "name": "Orbe",
    "type": "feat",
-   "img": "icons/svg/book.svg",
+   "img": "icons/magic/light/projectile-bolts-salvo-white.webp",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 15 pés faz teste de Destreza CD 14. Falha: 13 (3d8) cortante; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>Ataque mágico à distância: +5, alcance 120 pés. Acerto: 11 (2d10) força.</p>",
      "chat": ""
     },
     "source": {
@@ -1023,15 +1023,9 @@
      "revision": 1
     },
     "uses": {
-     "max": "1",
-     "recovery": [
-      {
-       "period": "recharge",
-       "formula": "5",
-       "type": "recoverAll"
-      }
-     ],
-     "spent": 0
+     "spent": 0,
+     "recovery": [],
+     "max": ""
     },
     "type": {
      "value": "monster",
@@ -1044,11 +1038,13 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "ataque-giratorio",
+    "identifier": "orbe",
     "activities": {
-     "Jn9ZWZToNWw93Y0D": {
-      "type": "save",
+     "BytCEJcaxjqzPakK": {
+      "type": "attack",
       "name": "",
+      "_id": "BytCEJcaxjqzPakK",
+      "sort": 100000,
       "activation": {
        "type": "action",
        "value": null,
@@ -1061,14 +1057,7 @@
         "max": ""
        },
        "spellSlot": true,
-       "targets": [
-        {
-         "type": "itemUses",
-         "value": "1",
-         "target": "",
-         "scaling": {}
-        }
-       ]
+       "targets": []
       },
       "description": {
        "chatFlavor": ""
@@ -1083,18 +1072,18 @@
       "effects": [],
       "range": {
        "override": false,
-       "units": "self",
+       "units": "ft",
        "special": "",
-       "value": ""
+       "value": "120"
       },
       "target": {
        "template": {
         "contiguous": false,
         "units": "ft",
-        "type": "radius",
+        "type": "",
         "stationary": false,
-        "size": "15",
-        "count": "1",
+        "size": "",
+        "count": "",
         "width": "",
         "height": ""
        },
@@ -1112,44 +1101,34 @@
        "recovery": [],
        "max": ""
       },
-      "sort": 100000,
-      "img": null,
-      "save": {
-       "ability": [
-        "dex"
-       ],
-       "dc": {
-        "calculation": "",
-        "formula": "14"
+      "attack": {
+       "ability": "",
+       "bonus": "5",
+       "critical": {
+        "threshold": null
        },
-       "bonus": "",
-       "visible": true
-      },
-      "behaviors": [],
-      "flags": {},
-      "visibility": {
-       "identifier": "",
-       "level": {
-        "min": null,
-        "max": null
-       },
-       "requireAttunement": false,
-       "requireIdentification": false,
-       "requireMagic": false
+       "flat": true,
+       "type": {
+        "value": "ranged",
+        "classification": "spell"
+       }
       },
       "damage": {
-       "onSave": "half",
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
        "parts": [
         {
-         "number": 3,
-         "denomination": 8,
+         "number": 2,
+         "denomination": 10,
          "bonus": "",
          "custom": {
           "enabled": false,
           "formula": ""
          },
          "types": [
-          "slashing"
+          "force"
          ],
          "modifiers": [],
          "scaling": {
@@ -1160,7 +1139,22 @@
         }
        ]
       },
-      "_id": "Jn9ZWZToNWw93Y0D"
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
      }
     },
     "advancement": {},
@@ -1183,12 +1177,12 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!AD2UAgM83heYeamH.timoTz6DpOe0GyNJ",
+   "_key": "!actors.items!AD2UAgM83heYeamH.I5vtpRweaB4tkn1j",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "FZNBIBa6SqmiJT5P",
+ "folder": "rsvvPZhZLOtH7977",
  "sort": 0,
  "ownership": {
   "default": 0
@@ -1309,13 +1303,13 @@
       "update": {},
       "criar": [
        {
-        "_id": "6XImdsQZeH2mMCpq",
-        "name": "Golpe Devastador da Segunda Fase",
+        "_id": "36CJ2gGs6Kf6j3Pz",
+        "name": "Onda de Choque da Segunda Fase",
         "type": "feat",
-        "img": "icons/svg/book.svg",
+        "img": "icons/magic/light/projectile-bolts-salvo-white.webp",
         "system": {
          "description": {
-          "value": "<p>Cada criatura a até 15 pés faz teste de Destreza CD 14. Falha: 18 (4d8) concussão; sucesso: metade. (Recarga 5-6)</p>",
+          "value": "<p>Cada criatura a até 15 pés faz teste de Destreza CD 12. Falha: 18 (4d8) força; sucesso: metade. (Recarga 5-6)</p>",
           "chat": ""
          },
          "source": {
@@ -1348,9 +1342,9 @@
          },
          "properties": [],
          "requirements": "",
-         "identifier": "golpe-devastador-da-segunda-fase",
+         "identifier": "onda-de-choque-da-segunda-fase",
          "activities": {
-          "GCsOhbl6NgsiihO4": {
+          "E6o1NkcUtgpWQGWK": {
            "type": "save",
            "name": "",
            "activation": {
@@ -1424,7 +1418,7 @@
             ],
             "dc": {
              "calculation": "",
-             "formula": "14"
+             "formula": "12"
             },
             "bonus": "",
             "visible": true
@@ -1453,7 +1447,7 @@
                "formula": ""
               },
               "types": [
-               "bludgeoning"
+               "force"
               ],
               "modifiers": [],
               "scaling": {
@@ -1464,7 +1458,7 @@
              }
             ]
            },
-           "_id": "GCsOhbl6NgsiihO4"
+           "_id": "E6o1NkcUtgpWQGWK"
           }
          },
          "advancement": {},

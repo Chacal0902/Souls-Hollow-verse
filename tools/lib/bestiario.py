@@ -517,7 +517,7 @@ PERICIA_ATR = {"acr": "dex", "ani": "wis", "arc": "int", "ath": "str", "dec": "c
                "rel": "int", "slt": "dex", "ste": "dex", "sur": "wis"}
 
 
-def npc_doc(e, folder_id, img_por_tipo=None, extra_html=""):
+def npc_doc(e, folder_id, img_por_tipo=None, extra_html="", magias_db=None):
     key = e["id"]
     aid = make_id("actor", key)
     base = copy.deepcopy(NPC_BASE)
@@ -632,6 +632,34 @@ def npc_doc(e, folder_id, img_por_tipo=None, extra_html=""):
         items.append(_item_acao(key, aid, "lendaria", ordem, a, "acao", legendary=True))
         ordem += 100000
 
+    # magias (conjuração inata): {"atr", "nivel", "listas": [{"uso": "vontade"|"N/dia", "ids": [...]}]}
+    mg = e.get("magias")
+    if mg and magias_db:
+        s["attributes"]["spellcasting"] = ABREV.get(mg.get("atr", "int"), mg.get("atr", "int"))
+        s["attributes"]["spell"]["level"] = int(mg.get("nivel") or max(1, int(nd or 1)))
+        for lista in mg.get("listas", []):
+            uso = str(lista.get("uso", "vontade"))
+            m_uso = re.match(r"(\d+)\s*/\s*dia", uso)
+            for sid in lista.get("ids", []):
+                fonte = magias_db.get(sid)
+                if not fonte:
+                    continue
+                sp = copy.deepcopy(fonte)
+                sp["_id"] = make_id("item", f"npc:{key}:magia:{sid}")
+                sp["sort"] = ordem
+                ordem += 100000
+                sp["system"]["method"] = "innate" if m_uso else "atwill"
+                sp["system"]["prepared"] = 1
+                if m_uso:
+                    sp["system"]["uses"] = {"max": m_uso.group(1), "spent": 0,
+                                            "recovery": [{"period": "day", "type": "recoverAll"}]}
+                sp["effects"] = [dict(ef, _id=make_id("effect", sp["_id"], ef["_id"])) for ef in sp.get("effects", [])]
+                for act in (sp["system"].get("activities") or {}).values():
+                    act["effects"] = [dict(x, _id=make_id("effect", sp["_id"], x["_id"])) for x in act.get("effects", [])]
+                sp.pop("_stats", None)
+                sp["_stats"] = core.stats()
+                items.append(_embed(aid, sp))
+
     tok = copy.deepcopy(base["prototypeToken"])
     w = TOKEN.get(tam, 1)
     tok.update({"name": e["nome"], "width": w, "height": w})
@@ -648,6 +676,8 @@ def npc_doc(e, folder_id, img_por_tipo=None, extra_html=""):
     }
     if e.get("fases"):
         doc["flags"][core.MODULE_ID]["fases"] = fases_flag(e, aid, s)
+    if e.get("imune_acumulos"):
+        doc["flags"][core.MODULE_ID]["imuneAcumulos"] = list(e["imune_acumulos"])
     return doc
 
 

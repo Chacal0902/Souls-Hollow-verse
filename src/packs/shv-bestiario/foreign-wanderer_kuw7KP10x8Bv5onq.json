@@ -540,7 +540,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls II em Things Betwixt.</em></p></blockquote><p>Foreign Wanderer costuma aparecer em Things Betwixt. Pontos fracos conhecidos: força.</p><p><strong>Recompensa:</strong> Souls: NG: 30 NG+: 60 NG+7: 120</p><p class=\"shv-fonte\"><small>Original: Foreign Wanderer · Jogo: DS2</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls II em Things Betwixt.</em></p></blockquote><p>Foreign Wanderer é um morto-vivo de Dark Souls II, encontrado em Things Betwixt. Em combate, luta de perto, com golpes largos e pesados, usa dano necrótico em boa parte dos golpes e acumula maldição nas vítimas. O ponto fraco é força. Recompensa: Souls: NG: 30 NG+: 60 NG+7: 120. Gancho: alguém da região paga para saber o que Foreign Wanderer protege em Things Betwixt.</p><p><strong>Recompensa:</strong> Souls: NG: 30 NG+: 60 NG+7: 120</p><p class=\"shv-fonte\"><small>Original: Foreign Wanderer · Jogo: DS2</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -628,13 +628,13 @@
  },
  "items": [
   {
-   "_id": "ZA17We7wf0rhiFyF",
-   "name": "Esmagar",
+   "_id": "2Dj00BcoIJqJ3gZd",
+   "name": "Adaga",
    "type": "weapon",
-   "img": "icons/magic/death/skull-energy-light-purple.webp",
+   "img": "icons/skills/melee/weapons-crossed-swords-white-blue.webp",
    "system": {
     "description": {
-     "value": "<p>+3, 5 pés. Acerto: 5 (1d8+1) concussão + 3 (1d6) necrótico.</p>",
+     "value": "<p>+3, 5 pés. Acerto: 5 (1d8+1) concussão + 3 (1d6) necrótico. Acúmulo de Maldição (1).</p>",
      "chat": ""
     },
     "source": {
@@ -722,10 +722,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "KeJqrWCtHj47bRat": {
+     "35S30h7hzvZMeupo": {
       "type": "attack",
       "name": "",
-      "_id": "KeJqrWCtHj47bRat",
+      "_id": "35S30h7hzvZMeupo",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -853,11 +853,18 @@
        "requireIdentification": false,
        "requireMagic": false
       },
-      "flags": {},
+      "flags": {
+       "souls-hollow-verse": {
+        "acumulo": {
+         "tipo": "maldicao",
+         "valor": 1
+        }
+       }
+      },
       "behaviors": []
      }
     },
-    "identifier": "esmagar",
+    "identifier": "adaga",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -880,12 +887,275 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!kuw7KP10x8Bv5onq.ZA17We7wf0rhiFyF",
+   "_key": "!actors.items!kuw7KP10x8Bv5onq.2Dj00BcoIJqJ3gZd",
+   "folder": null
+  },
+  {
+   "_id": "xxIQk9KjvqTzNFcD",
+   "name": "Disparo",
+   "type": "weapon",
+   "img": "icons/magic/death/skull-energy-light-purple.webp",
+   "system": {
+    "description": {
+     "value": "<p>+3, alcance 80/160 pés. Acerto: 5 (1d8+1) perfurante + 3 (1d6) necrótico. Acúmulo de Maldição (1).</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "identified": true,
+    "unidentified": {
+     "description": ""
+    },
+    "container": null,
+    "quantity": 1,
+    "weight": {
+     "value": 0,
+     "units": "lb"
+    },
+    "price": {
+     "value": 0,
+     "denomination": "gp"
+    },
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "equipped": true,
+    "cover": null,
+    "crewed": false,
+    "range": {
+     "value": 80,
+     "long": null,
+     "units": "ft",
+     "reach": null
+    },
+    "uses": {
+     "max": "",
+     "spent": 0,
+     "recovery": []
+    },
+    "damage": {
+     "base": {
+      "number": null,
+      "denomination": 0,
+      "types": [],
+      "custom": {
+       "enabled": false
+      },
+      "scaling": {
+       "number": 1
+      },
+      "bonus": ""
+     },
+     "versatile": {
+      "number": null,
+      "denomination": null,
+      "bonus": "",
+      "types": [],
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "scaling": {
+       "mode": "",
+       "number": null,
+       "formula": ""
+      }
+     }
+    },
+    "armor": {
+     "value": null
+    },
+    "hp": {
+     "value": null,
+     "max": null,
+     "dt": null,
+     "conditions": ""
+    },
+    "type": {
+     "value": "natural",
+     "baseItem": ""
+    },
+    "magicalBonus": null,
+    "properties": [],
+    "proficient": null,
+    "activities": {
+     "9H9nvr64jz6MoC2g": {
+      "type": "attack",
+      "name": "",
+      "_id": "9H9nvr64jz6MoC2g",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "3",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "ranged",
+        "classification": "weapon"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 1,
+         "denomination": 8,
+         "bonus": "1",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "piercing"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        },
+        {
+         "number": 1,
+         "denomination": 6,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "necrotic"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {
+       "souls-hollow-verse": {
+        "acumulo": {
+         "tipo": "maldicao",
+         "valor": 1
+        }
+       }
+      },
+      "behaviors": []
+     }
+    },
+    "identifier": "disparo",
+    "mastery": "",
+    "ammunition": {
+     "type": ""
+    }
+   },
+   "effects": [],
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!kuw7KP10x8Bv5onq.xxIQk9KjvqTzNFcD",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "brmkGHIs6xSgGJNT",
  "sort": 0,
  "ownership": {
   "default": 0

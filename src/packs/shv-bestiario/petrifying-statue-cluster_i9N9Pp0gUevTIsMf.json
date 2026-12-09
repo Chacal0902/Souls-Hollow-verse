@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls II em Cave of the Dead.</em></p></blockquote><p>Petrifying Statue Cluster costuma aparecer em Cave of the Dead.</p><p><strong>Recompensa:</strong> Twinkling Titanite (uncommon) Promised Walk of Peace (very rare) Lightning Clutch Ring (very rare) Human Effigy (very rare) Triclops Snake Troches</p><p class=\"shv-fonte\"><small>Original: Petrifying Statue Cluster · Jogo: DS2</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls II em Cave of the Dead.</em></p></blockquote><p>Petrifying Statue Cluster é um constructo de Dark Souls II, encontrado em Cave of the Dead. Em combate, ataca de perto, em sequências curtas e rápidas, guarda um ataque de área para quando o grupo se junta e acumula maldição nas vítimas. Recompensa: Twinkling Titanite (uncommon) Promised Walk of Peace (very rare) Lightning Clutch Ring (very rare) Human Effigy (very ra. Gancho: rastros recentes indicam que Petrifying Statue Cluster está se aproximando de um lugar seguro.</p><p><strong>Recompensa:</strong> Twinkling Titanite (uncommon) Promised Walk of Peace (very rare) Lightning Clutch Ring (very rare) Human Effigy (very rare) Triclops Snake Troches</p><p class=\"shv-fonte\"><small>Original: Petrifying Statue Cluster · Jogo: DS2</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -630,7 +630,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Estocada.</p>",
+     "value": "<p>Dois ataques, usando Golpe ou Disparo em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -765,13 +765,13 @@
    "folder": null
   },
   {
-   "_id": "VQnTqFQBtNd42STZ",
-   "name": "Estocada",
+   "_id": "3opo5fGmJkqDSI8s",
+   "name": "Golpe",
    "type": "weapon",
-   "img": "icons/magic/death/skull-energy-light-purple.webp",
+   "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>+4, 5 pés. Acerto: 11 (2d8+2) perfurante + 3 (1d6) necrótico. Acúmulo de Maldição (1).</p>",
+     "value": "<p>+4, 5 pés. Acerto: 11 (2d8+2) perfurante. Acúmulo de Maldição (1).</p>",
      "chat": ""
     },
     "source": {
@@ -859,10 +859,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "DCzWfxKvv132bEvU": {
+     "RMuZ0f4AL2yLsuu2": {
       "type": "attack",
       "name": "",
-      "_id": "DCzWfxKvv132bEvU",
+      "_id": "RMuZ0f4AL2yLsuu2",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -955,17 +955,244 @@
           "mode": "",
           "formula": ""
          }
-        },
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {
+       "souls-hollow-verse": {
+        "acumulo": {
+         "tipo": "maldicao",
+         "valor": 1
+        }
+       }
+      },
+      "behaviors": []
+     }
+    },
+    "identifier": "golpe",
+    "mastery": "",
+    "ammunition": {
+     "type": ""
+    }
+   },
+   "effects": [],
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!i9N9Pp0gUevTIsMf.3opo5fGmJkqDSI8s",
+   "folder": null
+  },
+  {
+   "_id": "ev0OnOEpnXi89xch",
+   "name": "Disparo",
+   "type": "weapon",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": {
+     "value": "<p>+4, alcance 80/160 pés. Acerto: 11 (2d8+2) perfurante. Acúmulo de Maldição (1).</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "identified": true,
+    "unidentified": {
+     "description": ""
+    },
+    "container": null,
+    "quantity": 1,
+    "weight": {
+     "value": 0,
+     "units": "lb"
+    },
+    "price": {
+     "value": 0,
+     "denomination": "gp"
+    },
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "equipped": true,
+    "cover": null,
+    "crewed": false,
+    "range": {
+     "value": 80,
+     "long": null,
+     "units": "ft",
+     "reach": null
+    },
+    "uses": {
+     "max": "",
+     "spent": 0,
+     "recovery": []
+    },
+    "damage": {
+     "base": {
+      "number": null,
+      "denomination": 0,
+      "types": [],
+      "custom": {
+       "enabled": false
+      },
+      "scaling": {
+       "number": 1
+      },
+      "bonus": ""
+     },
+     "versatile": {
+      "number": null,
+      "denomination": null,
+      "bonus": "",
+      "types": [],
+      "custom": {
+       "enabled": false,
+       "formula": ""
+      },
+      "scaling": {
+       "mode": "",
+       "number": null,
+       "formula": ""
+      }
+     }
+    },
+    "armor": {
+     "value": null
+    },
+    "hp": {
+     "value": null,
+     "max": null,
+     "dt": null,
+     "conditions": ""
+    },
+    "type": {
+     "value": "natural",
+     "baseItem": ""
+    },
+    "magicalBonus": null,
+    "properties": [],
+    "proficient": null,
+    "activities": {
+     "dM4J1cwkrc0vYM4N": {
+      "type": "attack",
+      "name": "",
+      "_id": "dM4J1cwkrc0vYM4N",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "4",
+       "critical": {
+        "threshold": null
+       },
+       "flat": true,
+       "type": {
+        "value": "ranged",
+        "classification": "weapon"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
         {
-         "number": 1,
-         "denomination": 6,
-         "bonus": "",
+         "number": 2,
+         "denomination": 8,
+         "bonus": "2",
          "custom": {
           "enabled": false,
           "formula": ""
          },
          "types": [
-          "necrotic"
+          "piercing"
          ],
          "modifiers": [],
          "scaling": {
@@ -1001,14 +1228,14 @@
       "behaviors": []
      }
     },
-    "identifier": "estocada",
+    "identifier": "disparo",
     "mastery": "",
     "ammunition": {
      "type": ""
     }
    },
    "effects": [],
-   "sort": 200000,
+   "sort": 300000,
    "ownership": {
     "default": 0
    },
@@ -1024,17 +1251,17 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!i9N9Pp0gUevTIsMf.VQnTqFQBtNd42STZ",
+   "_key": "!actors.items!i9N9Pp0gUevTIsMf.ev0OnOEpnXi89xch",
    "folder": null
   },
   {
-   "_id": "s1UJkqNmwEfjaXwh",
-   "name": "Onda Sombria",
+   "_id": "SNRIWlJkKGpIZwdX",
+   "name": "Erupção",
    "type": "feat",
-   "img": "icons/magic/death/skull-energy-light-purple.webp",
+   "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 13. Falha: 9 (2d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>Cada criatura a até 10 pés faz teste de Destreza CD 13. Falha: 13 (3d8) perfurante; sucesso: metade. Acúmulo de Maldição (1). (Recarga 5-6)</p>",
      "chat": ""
     },
     "source": {
@@ -1067,9 +1294,9 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "onda-sombria",
+    "identifier": "erupcao",
     "activities": {
-     "FdgSxwVHvdostp3R": {
+     "m4Qpt2goEYeUs4HU": {
       "type": "save",
       "name": "",
       "activation": {
@@ -1149,7 +1376,14 @@
        "visible": true
       },
       "behaviors": [],
-      "flags": {},
+      "flags": {
+       "souls-hollow-verse": {
+        "acumulo": {
+         "tipo": "maldicao",
+         "valor": 1
+        }
+       }
+      },
       "visibility": {
        "identifier": "",
        "level": {
@@ -1164,7 +1398,7 @@
        "onSave": "half",
        "parts": [
         {
-         "number": 2,
+         "number": 3,
          "denomination": 8,
          "bonus": "",
          "custom": {
@@ -1172,7 +1406,7 @@
           "formula": ""
          },
          "types": [
-          "necrotic"
+          "piercing"
          ],
          "modifiers": [],
          "scaling": {
@@ -1183,14 +1417,14 @@
         }
        ]
       },
-      "_id": "FdgSxwVHvdostp3R"
+      "_id": "m4Qpt2goEYeUs4HU"
      }
     },
     "advancement": {},
     "enchant": {}
    },
    "effects": [],
-   "sort": 300000,
+   "sort": 400000,
    "ownership": {
     "default": 0
    },
@@ -1206,12 +1440,12 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!i9N9Pp0gUevTIsMf.s1UJkqNmwEfjaXwh",
+   "_key": "!actors.items!i9N9Pp0gUevTIsMf.SNRIWlJkKGpIZwdX",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "brmkGHIs6xSgGJNT",
  "sort": 0,
  "ownership": {
   "default": 0

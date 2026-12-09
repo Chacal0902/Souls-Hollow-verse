@@ -540,7 +540,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Chefe de Dark Souls II em Drangleic Castle.</em></p></blockquote><p>DragonRider(Second Encounter) guarda em Drangleic Castle e só cai depois de uma luta longa. Pontos fracos conhecidos: concussão, elétrico, fogo, necrótico, veneno.</p><h3>Fases</h3><p><strong>Segunda fase — Fúria.</strong> Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.</p><p><strong>Recompensa:</strong> Dragonrider Soul Souls: 26,000 (Standard Game) 52,000 (NG+)</p><p class=\"shv-fonte\"><small>Original: DragonRider(Second Encounter) · Jogo: DS2</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Chefe de Dark Souls II em Drangleic Castle.</em></p></blockquote><p>DragonRider(Second Encounter) é um chefe de Dark Souls II, encontrado em Drangleic Castle. Em combate, pressiona sem pausa, sem dar tempo para curas e guarda um ataque de área para quando o grupo se junta. Abaixo de 50% dos PV, muda de postura e entra numa segunda fase mais agressiva. O ponto fraco é concussão, elétrico, fogo, necrótico, veneno. Recompensa: Dragonrider Soul Souls: 26,000 (Standard Game) 52,000. Gancho: o grupo encontra marcas de quem tentou vencer DragonRider(Second Encounter) antes e falhou.</p><h3>Fases</h3><p><strong>Segunda fase — Fúria.</strong> Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.</p><p><strong>Recompensa:</strong> Dragonrider Soul Souls: 26,000 (Standard Game) 52,000 (NG+)</p><p class=\"shv-fonte\"><small>Original: DragonRider(Second Encounter) · Jogo: DS2</small></p>",
     "public": ""
    },
    "alignment": "Neutro e Mau",
@@ -638,7 +638,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Pancada.</p>",
+     "value": "<p>Dois ataques com Investida.</p>",
      "chat": ""
     },
     "source": {
@@ -773,13 +773,13 @@
    "folder": null
   },
   {
-   "_id": "SRtHT5YdjjOyeu5d",
-   "name": "Pancada",
+   "_id": "1PGB9EZtsdG05niG",
+   "name": "Investida",
    "type": "weapon",
-   "img": "icons/skills/melee/unarmed-punch-fist-white.webp",
+   "img": "icons/magic/movement/trail-streak-zigzag-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>+5, 15 pés. Acerto: 9 (1d12+3) concussão + 3 (1d6) necrótico.</p>",
+     "value": "<p>+5, 15 pés. Acerto: 16 (2d12+3) concussão.</p>",
      "chat": ""
     },
     "source": {
@@ -867,10 +867,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "lthwnYSkTmbvWRyM": {
+     "eYMapGtZhXftQaFa": {
       "type": "attack",
       "name": "",
-      "_id": "lthwnYSkTmbvWRyM",
+      "_id": "eYMapGtZhXftQaFa",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -947,7 +947,7 @@
        "includeBase": false,
        "parts": [
         {
-         "number": 1,
+         "number": 2,
          "denomination": 12,
          "bonus": "3",
          "custom": {
@@ -956,24 +956,6 @@
          },
          "types": [
           "bludgeoning"
-         ],
-         "modifiers": [],
-         "scaling": {
-          "number": 1,
-          "mode": "",
-          "formula": ""
-         }
-        },
-        {
-         "number": 1,
-         "denomination": 6,
-         "bonus": "",
-         "custom": {
-          "enabled": false,
-          "formula": ""
-         },
-         "types": [
-          "necrotic"
          ],
          "modifiers": [],
          "scaling": {
@@ -1002,7 +984,7 @@
       "behaviors": []
      }
     },
-    "identifier": "pancada",
+    "identifier": "investida",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -1025,17 +1007,17 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!H4b1j3idAdOvZ9Ay.SRtHT5YdjjOyeu5d",
+   "_key": "!actors.items!H4b1j3idAdOvZ9Ay.1PGB9EZtsdG05niG",
    "folder": null
   },
   {
-   "_id": "Wy7G8TCoaxje4VQR",
-   "name": "Onda Sombria",
+   "_id": "DJolB5RaCOWL6qW9",
+   "name": "Ataque Giratório",
    "type": "feat",
-   "img": "icons/magic/death/skull-energy-light-purple.webp",
+   "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 15 pés faz teste de Destreza CD 14. Falha: 13 (3d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>Cada criatura a até 15 pés faz teste de Destreza CD 14. Falha: 18 (4d8) concussão; sucesso: metade. (Recarga 5-6)</p>",
      "chat": ""
     },
     "source": {
@@ -1068,9 +1050,9 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "onda-sombria",
+    "identifier": "ataque-giratorio",
     "activities": {
-     "7tMhikPD9fGP3X7r": {
+     "HWoww70dbopLPiPC": {
       "type": "save",
       "name": "",
       "activation": {
@@ -1165,7 +1147,7 @@
        "onSave": "half",
        "parts": [
         {
-         "number": 3,
+         "number": 4,
          "denomination": 8,
          "bonus": "",
          "custom": {
@@ -1173,7 +1155,7 @@
           "formula": ""
          },
          "types": [
-          "necrotic"
+          "bludgeoning"
          ],
          "modifiers": [],
          "scaling": {
@@ -1184,7 +1166,7 @@
         }
        ]
       },
-      "_id": "7tMhikPD9fGP3X7r"
+      "_id": "HWoww70dbopLPiPC"
      }
     },
     "advancement": {},
@@ -1207,12 +1189,12 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!H4b1j3idAdOvZ9Ay.Wy7G8TCoaxje4VQR",
+   "_key": "!actors.items!H4b1j3idAdOvZ9Ay.DJolB5RaCOWL6qW9",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "KAZo2qKUa9RZJA02",
  "sort": 0,
  "ownership": {
   "default": 0
@@ -1333,13 +1315,13 @@
       "update": {},
       "criar": [
        {
-        "_id": "2SfweUDHzXEJ9Vl8",
-        "name": "Onda Sombria da Segunda Fase",
+        "_id": "rfmUNPo4KIeUPCPM",
+        "name": "Golpe Devastador da Segunda Fase",
         "type": "feat",
-        "img": "icons/magic/death/skull-energy-light-purple.webp",
+        "img": "icons/svg/book.svg",
         "system": {
          "description": {
-          "value": "<p>Cada criatura a até 15 pés faz teste de Destreza CD 14. Falha: 18 (4d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
+          "value": "<p>Cada criatura a até 15 pés faz teste de Destreza CD 14. Falha: 18 (4d8) concussão; sucesso: metade. (Recarga 5-6)</p>",
           "chat": ""
          },
          "source": {
@@ -1372,9 +1354,9 @@
          },
          "properties": [],
          "requirements": "",
-         "identifier": "onda-sombria-da-segunda-fase",
+         "identifier": "golpe-devastador-da-segunda-fase",
          "activities": {
-          "rGpFS0hIYUouKxEC": {
+          "mb1H9tjxyevTjZD8": {
            "type": "save",
            "name": "",
            "activation": {
@@ -1477,7 +1459,7 @@
                "formula": ""
               },
               "types": [
-               "necrotic"
+               "bludgeoning"
               ],
               "modifiers": [],
               "scaling": {
@@ -1488,7 +1470,7 @@
              }
             ]
            },
-           "_id": "rGpFS0hIYUouKxEC"
+           "_id": "mb1H9tjxyevTjZD8"
           }
          },
          "advancement": {},

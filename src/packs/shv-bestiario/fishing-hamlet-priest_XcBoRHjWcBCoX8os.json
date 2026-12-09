@@ -485,7 +485,7 @@
     "special": "",
     "ranges": {}
    },
-   "spellcasting": "str",
+   "spellcasting": "wis",
    "exhaustion": 0,
    "concentration": {
     "ability": "",
@@ -526,7 +526,7 @@
     }
    },
    "spell": {
-    "level": 0
+    "level": 5
    },
    "loyalty": {
     "value": null
@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Personagem de Bloodborne encontrado em Fishing Hamlet.</em></p></blockquote><p>Fishing Hamlet Priest é uma das figuras que o jogador encontra em Fishing Hamlet. Pode ser aliado, mercador ou inimigo, conforme as escolhas do grupo. A ficha serve para quando a conversa acaba em luta.</p><p class=\"shv-fonte\"><small>Original: Fishing Hamlet Priest · Jogo: BB</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Personagem de Bloodborne em Fishing Hamlet.</em></p></blockquote><p>Fishing Hamlet Priest é um personagem de Bloodborne, encontrado em Fishing Hamlet. Em combate, luta como conjurador, mantendo distância e trocando de feitiço conforme o alvo e usa dano força em boa parte dos golpes. Gancho: Fishing Hamlet Priest pede ajuda com um problema que pode virar armadilha.</p><p class=\"shv-fonte\"><small>Original: Fishing Hamlet Priest · Jogo: BB</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -632,7 +632,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Investida.</p>",
+     "value": "<p>Dois ataques, usando Golpe ou Projétil Mágico em qualquer combinação.</p>",
      "chat": ""
     },
     "source": {
@@ -767,10 +767,10 @@
    "folder": null
   },
   {
-   "_id": "JsgT6MbUhdwvFx3a",
-   "name": "Investida",
+   "_id": "c0efrbY0sI8bJuRD",
+   "name": "Golpe",
    "type": "weapon",
-   "img": "icons/magic/movement/trail-streak-zigzag-yellow.webp",
+   "img": "icons/svg/book.svg",
    "system": {
     "description": {
      "value": "<p>+6, 5 pés. Acerto: 16 (3d8+3) concussão.</p>",
@@ -861,10 +861,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "GdgyNZ0c9D5JyHqR": {
+     "Qg4A3K9BKZ5IjnqX": {
       "type": "attack",
       "name": "",
-      "_id": "GdgyNZ0c9D5JyHqR",
+      "_id": "Qg4A3K9BKZ5IjnqX",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -978,7 +978,7 @@
       "behaviors": []
      }
     },
-    "identifier": "investida",
+    "identifier": "golpe",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -1001,17 +1001,17 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!XcBoRHjWcBCoX8os.JsgT6MbUhdwvFx3a",
+   "_key": "!actors.items!XcBoRHjWcBCoX8os.c0efrbY0sI8bJuRD",
    "folder": null
   },
   {
-   "_id": "zy2BNVA7lMWeKIoo",
-   "name": "Onda de Choque",
+   "_id": "OUmugv4akqyfTGus",
+   "name": "Projétil Mágico",
    "type": "feat",
-   "img": "icons/svg/book.svg",
+   "img": "icons/magic/light/projectile-bolts-salvo-white.webp",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 15. Falha: 18 (4d8) concussão; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>Ataque mágico à distância: +6, alcance 120 pés. Acerto: 16 (3d10) força.</p>",
      "chat": ""
     },
     "source": {
@@ -1023,15 +1023,9 @@
      "revision": 1
     },
     "uses": {
-     "max": "1",
-     "recovery": [
-      {
-       "period": "recharge",
-       "formula": "5",
-       "type": "recoverAll"
-      }
-     ],
-     "spent": 0
+     "spent": 0,
+     "recovery": [],
+     "max": ""
     },
     "type": {
      "value": "monster",
@@ -1044,11 +1038,13 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "onda-de-choque",
+    "identifier": "projetil-magico",
     "activities": {
-     "hveLnLUn3mxuVmUJ": {
-      "type": "save",
+     "mT9k9WiYsHeFQKAZ": {
+      "type": "attack",
       "name": "",
+      "_id": "mT9k9WiYsHeFQKAZ",
+      "sort": 100000,
       "activation": {
        "type": "action",
        "value": null,
@@ -1061,14 +1057,7 @@
         "max": ""
        },
        "spellSlot": true,
-       "targets": [
-        {
-         "type": "itemUses",
-         "value": "1",
-         "target": "",
-         "scaling": {}
-        }
-       ]
+       "targets": []
       },
       "description": {
        "chatFlavor": ""
@@ -1083,18 +1072,18 @@
       "effects": [],
       "range": {
        "override": false,
-       "units": "self",
+       "units": "ft",
        "special": "",
-       "value": ""
+       "value": "120"
       },
       "target": {
        "template": {
         "contiguous": false,
         "units": "ft",
-        "type": "radius",
+        "type": "",
         "stationary": false,
-        "size": "10",
-        "count": "1",
+        "size": "",
+        "count": "",
         "width": "",
         "height": ""
        },
@@ -1112,44 +1101,34 @@
        "recovery": [],
        "max": ""
       },
-      "sort": 100000,
-      "img": null,
-      "save": {
-       "ability": [
-        "dex"
-       ],
-       "dc": {
-        "calculation": "",
-        "formula": "15"
+      "attack": {
+       "ability": "",
+       "bonus": "6",
+       "critical": {
+        "threshold": null
        },
-       "bonus": "",
-       "visible": true
-      },
-      "behaviors": [],
-      "flags": {},
-      "visibility": {
-       "identifier": "",
-       "level": {
-        "min": null,
-        "max": null
-       },
-       "requireAttunement": false,
-       "requireIdentification": false,
-       "requireMagic": false
+       "flat": true,
+       "type": {
+        "value": "ranged",
+        "classification": "spell"
+       }
       },
       "damage": {
-       "onSave": "half",
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
        "parts": [
         {
-         "number": 4,
-         "denomination": 8,
+         "number": 3,
+         "denomination": 10,
          "bonus": "",
          "custom": {
           "enabled": false,
           "formula": ""
          },
          "types": [
-          "bludgeoning"
+          "force"
          ],
          "modifiers": [],
          "scaling": {
@@ -1160,7 +1139,22 @@
         }
        ]
       },
-      "_id": "hveLnLUn3mxuVmUJ"
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
      }
     },
     "advancement": {},
@@ -1183,12 +1177,538 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!XcBoRHjWcBCoX8os.zy2BNVA7lMWeKIoo",
+   "_key": "!actors.items!XcBoRHjWcBCoX8os.OUmugv4akqyfTGus",
+   "folder": null
+  },
+  {
+   "_id": "RhINVlvYYrwgX9kK",
+   "name": "Concha Fantasma Vazia",
+   "type": "spell",
+   "img": "icons/magic/light/hand-sparks-smoke-green.webp",
+   "system": {
+    "description": {
+     "value": "<p>Concha de um fantasma do Coro que cobre a arma de energia arcana.</p><p>A arma tocada causa +1d6 de força e conta como mágica.</p><p><strong><em>Usando um Espaço de Magia de Nível Superior.</em></strong> +1d6 nos níveis 3, 5 e 7.</p><p><strong>Tradição:</strong> Instrumento de Caçador. <strong>Listas:</strong> Bruxo, Mago, Paladino.</p><p class=\"shv-fonte\"><small>Original: Empty Phantasm Shell · Jogo: BB</small></p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "activation": {
+     "type": "bonus",
+     "value": null,
+     "condition": ""
+    },
+    "duration": {
+     "value": "1",
+     "units": "minute",
+     "special": ""
+    },
+    "target": {
+     "affects": {
+      "choice": false,
+      "count": "1",
+      "type": "creature",
+      "special": ""
+     },
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     }
+    },
+    "range": {
+     "value": "",
+     "units": "touch",
+     "special": ""
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "level": 1,
+    "school": "trs",
+    "properties": [
+     "vocal",
+     "material",
+     "concentration"
+    ],
+    "materials": {
+     "value": "concha",
+     "consumed": false,
+     "cost": 0,
+     "supply": 0
+    },
+    "method": "atwill",
+    "prepared": 1,
+    "identifier": "concha-fantasma-vazia",
+    "activities": {
+     "gBIvMpzUHXa8bbNy": {
+      "type": "enchant",
+      "name": "Encantar Arma",
+      "_id": "gBIvMpzUHXa8bbNy",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [
+       {
+        "_id": "JUJkNGtoChX51UYc",
+        "level": {
+         "min": null,
+         "max": null
+        },
+        "riders": {
+         "activity": [],
+         "effect": [],
+         "item": []
+        }
+       }
+      ],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "enchant": {
+       "self": false,
+       "identifier": ""
+      },
+      "restrictions": {
+       "allowMagical": true,
+       "categories": [],
+       "properties": [],
+       "type": "weapon"
+      },
+      "img": null,
+      "appliedEffects": [
+       "4GIkMFeZQHZnfjvq",
+       "70bFeuTndNorjLBe",
+       "o4aDyFCK0ekd9w8j",
+       "AvExH8PizzJN0jSM",
+       "VRMET3XgPTjBG91L",
+       "ku2JX8rDga8GUBul",
+       "ZssaQ07jWS7jFiej",
+       "3JnW3nSByOVKu1LW",
+       "ulADMO3yope7gn5R",
+       "MKSR9zEe2s3qVILa",
+       "cFNisqoGRSTHYDI4",
+       "3mSYXVx987sezjuS",
+       "BsXM9mDyGJ1R754S",
+       "4NXhqKrNtDQjBcc8"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "sourceClass": ""
+   },
+   "effects": [
+    {
+     "_id": "JUJkNGtoChX51UYc",
+     "name": "Arma Fantasma",
+     "img": "icons/svg/aura.svg",
+     "type": "enchantment",
+     "system": {
+      "changes": [
+       {
+        "key": "system.damage.parts",
+        "value": [
+         [
+          "1d6",
+          "force"
+         ]
+        ],
+        "type": "add",
+        "phase": "initial",
+        "priority": null,
+        "_id": "LmpOgoCWecJqo0g2",
+        "conditions": "{}",
+        "replacement": ""
+       },
+       {
+        "key": "system.properties",
+        "value": "mgc",
+        "type": "add",
+        "phase": "initial",
+        "priority": null,
+        "_id": "Jg4W2tASnRoHs498",
+        "conditions": "{}",
+        "replacement": ""
+       }
+      ],
+      "rider": {
+       "activities": [],
+       "effects": [],
+       "items": []
+      },
+      "origin": {
+       "actor": null,
+       "behavior": null,
+       "effect": null,
+       "item": null,
+       "message": null
+      },
+      "conditions": "{}",
+      "magical": true
+     },
+     "disabled": false,
+     "transfer": false,
+     "duration": {
+      "value": 60,
+      "units": "seconds",
+      "expiry": "turnStart",
+      "expired": false
+     },
+     "description": "",
+     "origin": null,
+     "tint": "#ffffff",
+     "statuses": [],
+     "sort": 0,
+     "flags": {},
+     "start": null,
+     "showIcon": 1,
+     "folder": null,
+     "_stats": {
+      "duplicateSource": null,
+      "coreVersion": "14.369",
+      "systemId": "dnd5e",
+      "systemVersion": "6.1.2",
+      "createdTime": 1796083200000,
+      "modifiedTime": 1796083200000,
+      "lastModifiedBy": "shvbuilder000000",
+      "exportSource": null,
+      "compendiumSource": null
+     },
+     "_key": "!actors.items.effects!XcBoRHjWcBCoX8os.RhINVlvYYrwgX9kK.JUJkNGtoChX51UYc"
+    }
+   ],
+   "sort": 400000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "souls-hollow-verse": {
+     "dbId": "bb-mag-concha-fantasma",
+     "classes": [
+      "warlock",
+      "wizard",
+      "paladin"
+     ],
+     "tradicao": "Instrumento de Caçador"
+    }
+   },
+   "_key": "!actors.items!XcBoRHjWcBCoX8os.RhINVlvYYrwgX9kK",
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "folder": null
+  },
+  {
+   "_id": "lXa1bxArKFx6X5Ro",
+   "name": "Accursed Brew",
+   "type": "spell",
+   "img": "icons/magic/light/projectiles-salvo-blue.webp",
+   "system": {
+    "description": {
+     "value": "<p>Ferramenta de caçador de Bloodborne.</p><p>Um projétil mágico: ataque mágico à distância, 6d10 de danoforça. Onde aprender: Fishing Hamlet.</p><p><strong><em>Usando um Espaço de Magia de Nível Superior.</em></strong> +1 dado por nível acima do 5º.</p><p><strong>Tradição:</strong> Ferramenta de caçador (Bloodborne). <strong>Listas:</strong> Bruxo, Mago, Patrulheiro.</p><p class=\"shv-fonte\"><small>Original: Accursed Brew · Jogo: BB</small></p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "activation": {
+     "type": "action",
+     "value": null,
+     "condition": ""
+    },
+    "duration": {
+     "value": "",
+     "units": "inst",
+     "special": ""
+    },
+    "target": {
+     "affects": {
+      "choice": false,
+      "count": "1",
+      "type": "creature",
+      "special": ""
+     },
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     }
+    },
+    "range": {
+     "value": "120",
+     "units": "ft",
+     "special": ""
+    },
+    "uses": {
+     "max": "1",
+     "spent": 0,
+     "recovery": [
+      {
+       "period": "day",
+       "type": "recoverAll"
+      }
+     ]
+    },
+    "level": 5,
+    "school": "evo",
+    "properties": [
+     "vocal",
+     "somatic",
+     "material"
+    ],
+    "materials": {
+     "value": "catalisador",
+     "consumed": false,
+     "cost": 0,
+     "supply": 0
+    },
+    "method": "innate",
+    "prepared": 1,
+    "identifier": "accursed-brew",
+    "activities": {
+     "aYI01q3yJYmrNDXP": {
+      "type": "attack",
+      "name": "Accursed Brew",
+      "_id": "aYI01q3yJYmrNDXP",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": []
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "attack": {
+       "ability": "",
+       "bonus": "",
+       "critical": {
+        "threshold": null
+       },
+       "flat": false,
+       "type": {
+        "value": "ranged",
+        "classification": "spell"
+       }
+      },
+      "damage": {
+       "critical": {
+        "bonus": ""
+       },
+       "includeBase": false,
+       "parts": [
+        {
+         "number": 6,
+         "denomination": 10,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [
+          "force"
+         ],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "whole",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "appliedEffects": [
+       "4awBYMh85YMXFJDS"
+      ],
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "flags": {},
+      "behaviors": []
+     }
+    },
+    "sourceClass": ""
+   },
+   "effects": [],
+   "sort": 500000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "souls-hollow-verse": {
+     "dbId": "bb-mag-accursed-brew",
+     "classes": [
+      "warlock",
+      "wizard",
+      "ranger"
+     ],
+     "tradicao": "Ferramenta de caçador (Bloodborne)"
+    }
+   },
+   "_key": "!actors.items!XcBoRHjWcBCoX8os.lXa1bxArKFx6X5Ro",
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
    "folder": null
   }
  ],
  "effects": [],
- "folder": "622AVVJ6ISBmdivQ",
+ "folder": "TVxMgXpYi8Byj2Ma",
  "sort": 0,
  "ownership": {
   "default": 0

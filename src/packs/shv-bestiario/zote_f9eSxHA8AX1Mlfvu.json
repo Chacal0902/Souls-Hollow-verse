@@ -540,7 +540,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Chefe de Hollow Knight em Colosseum of Fools.</em></p></blockquote><p>Zote é um dos chefes de Hollow Knight em Colosseum of Fools. Recompensa ao vencer: Trial of the Warrior rewards.</p><h3>Fases</h3><p><strong>Segunda fase — Fúria.</strong> Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.</p><p><strong>Recompensa:</strong> Trial of the Warrior rewards</p><p class=\"shv-fonte\"><small>Original: Zote · Jogo: HK</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Chefe de Hollow Knight em Colosseum of Fools.</em></p></blockquote><p>Zote é um chefe de Hollow Knight, encontrado em Colosseum of Fools. Em combate, pressiona sem pausa, sem dar tempo para curas e guarda um ataque de área para quando o grupo se junta. Abaixo de 50% dos PV, muda de postura e entra numa segunda fase mais agressiva. Recompensa: Trial of the Warrior rewards. Gancho: o grupo encontra marcas de quem tentou vencer Zote antes e falhou.</p><h3>Fases</h3><p><strong>Segunda fase — Fúria.</strong> Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.</p><p><strong>Recompensa:</strong> Trial of the Warrior rewards</p><p class=\"shv-fonte\"><small>Original: Zote · Jogo: HK</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -632,7 +632,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Garras.</p>",
+     "value": "<p>Dois ataques com Contato.</p>",
      "chat": ""
     },
     "source": {
@@ -767,13 +767,13 @@
    "folder": null
   },
   {
-   "_id": "6xgMHGlmvTg2qjvI",
-   "name": "Garras",
+   "_id": "BDy5g6yHtCFrEIKT",
+   "name": "Contato",
    "type": "weapon",
-   "img": "icons/commodities/claws/claw-bear-brown-grey.webp",
+   "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>+6, 10 pés. Acerto: 15 (2d10+4) cortante.</p>",
+     "value": "<p>+6, 10 pés. Acerto: 15 (2d10+4) concussão.</p>",
      "chat": ""
     },
     "source": {
@@ -861,10 +861,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "3Ss0NXeh9kudGVqL": {
+     "FBJzHaB0bpx3qD8y": {
       "type": "attack",
       "name": "",
-      "_id": "3Ss0NXeh9kudGVqL",
+      "_id": "FBJzHaB0bpx3qD8y",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -949,7 +949,7 @@
           "formula": ""
          },
          "types": [
-          "slashing"
+          "bludgeoning"
          ],
          "modifiers": [],
          "scaling": {
@@ -978,7 +978,7 @@
       "behaviors": []
      }
     },
-    "identifier": "garras",
+    "identifier": "contato",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -1001,17 +1001,17 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!f9eSxHA8AX1Mlfvu.6xgMHGlmvTg2qjvI",
+   "_key": "!actors.items!f9eSxHA8AX1Mlfvu.BDy5g6yHtCFrEIKT",
    "folder": null
   },
   {
-   "_id": "ypJexMNuql9kCFRK",
-   "name": "Golpe Amplo",
+   "_id": "kGaLc6UlAuPEYVjd",
+   "name": "Onda de Choque",
    "type": "feat",
    "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 14. Falha: 13 (3d8) cortante; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>Chama 1d4 aliados menores (Mestre escolhe criaturas da mesma área com ND até um quarto do seu). Eles chegam no fim do turno e agem logo depois dele na iniciativa. (Recarga 6)</p>",
      "chat": ""
     },
     "source": {
@@ -1027,7 +1027,7 @@
      "recovery": [
       {
        "period": "recharge",
-       "formula": "5",
+       "formula": "6",
        "type": "recoverAll"
       }
      ],
@@ -1044,11 +1044,13 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "golpe-amplo",
+    "identifier": "onda-de-choque",
     "activities": {
-     "GWoWPtNN03oCyLqx": {
-      "type": "save",
+     "5a8Z4dli7Fk1Pj5k": {
+      "type": "damage",
       "name": "",
+      "_id": "5a8Z4dli7Fk1Pj5k",
+      "sort": 100000,
       "activation": {
        "type": "action",
        "value": null,
@@ -1091,17 +1093,17 @@
        "template": {
         "contiguous": false,
         "units": "ft",
-        "type": "radius",
+        "type": "",
         "stationary": false,
-        "size": "10",
-        "count": "1",
+        "size": "",
+        "count": "",
         "width": "",
         "height": ""
        },
        "affects": {
         "choice": false,
         "count": "",
-        "type": "",
+        "type": "self",
         "special": ""
        },
        "override": false,
@@ -1112,21 +1114,31 @@
        "recovery": [],
        "max": ""
       },
-      "sort": 100000,
-      "img": null,
-      "save": {
-       "ability": [
-        "dex"
-       ],
-       "dc": {
-        "calculation": "",
-        "formula": "14"
+      "damage": {
+       "critical": {
+        "allow": false,
+        "bonus": ""
        },
-       "bonus": "",
-       "visible": true
+       "parts": [
+        {
+         "number": 1,
+         "denomination": 4,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
       },
-      "behaviors": [],
-      "flags": {},
+      "img": null,
       "visibility": {
        "identifier": "",
        "level": {
@@ -1137,30 +1149,8 @@
        "requireIdentification": false,
        "requireMagic": false
       },
-      "damage": {
-       "onSave": "half",
-       "parts": [
-        {
-         "number": 3,
-         "denomination": 8,
-         "bonus": "",
-         "custom": {
-          "enabled": false,
-          "formula": ""
-         },
-         "types": [
-          "slashing"
-         ],
-         "modifiers": [],
-         "scaling": {
-          "number": 1,
-          "mode": "",
-          "formula": ""
-         }
-        }
-       ]
-      },
-      "_id": "GWoWPtNN03oCyLqx"
+      "behaviors": [],
+      "flags": {}
      }
     },
     "advancement": {},
@@ -1183,12 +1173,356 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!f9eSxHA8AX1Mlfvu.ypJexMNuql9kCFRK",
+   "_key": "!actors.items!f9eSxHA8AX1Mlfvu.kGaLc6UlAuPEYVjd",
+   "folder": null
+  },
+  {
+   "_id": "oo5izY5zc6xHVbGc",
+   "name": "Onda de Choque II",
+   "type": "feat",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": {
+     "value": "<p>Chama 1d4 aliados menores (Mestre escolhe criaturas da mesma área com ND até um quarto do seu). Eles chegam no fim do turno e agem logo depois dele na iniciativa. (Recarga 6)</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "max": "1",
+     "recovery": [
+      {
+       "period": "recharge",
+       "formula": "6",
+       "type": "recoverAll"
+      }
+     ],
+     "spent": 0
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [],
+    "requirements": "",
+    "identifier": "onda-de-choque-ii",
+    "activities": {
+     "tbOQvkuliZ87gmiY": {
+      "type": "damage",
+      "name": "",
+      "_id": "tbOQvkuliZ87gmiY",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": [
+        {
+         "type": "itemUses",
+         "value": "1",
+         "target": "",
+         "scaling": {}
+        }
+       ]
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "damage": {
+       "critical": {
+        "allow": false,
+        "bonus": ""
+       },
+       "parts": [
+        {
+         "number": 1,
+         "denomination": 4,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "behaviors": [],
+      "flags": {}
+     }
+    },
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 400000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!f9eSxHA8AX1Mlfvu.oo5izY5zc6xHVbGc",
+   "folder": null
+  },
+  {
+   "_id": "5AOCL1kRWcGpfmRG",
+   "name": "Onda de Choque III",
+   "type": "feat",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": {
+     "value": "<p>Chama 1d4 aliados menores (Mestre escolhe criaturas da mesma área com ND até um quarto do seu). Eles chegam no fim do turno e agem logo depois dele na iniciativa. (Recarga 6)</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "max": "1",
+     "recovery": [
+      {
+       "period": "recharge",
+       "formula": "6",
+       "type": "recoverAll"
+      }
+     ],
+     "spent": 0
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [],
+    "requirements": "",
+    "identifier": "onda-de-choque-iii",
+    "activities": {
+     "P7OCSE2zSdNBtnGI": {
+      "type": "damage",
+      "name": "",
+      "_id": "P7OCSE2zSdNBtnGI",
+      "sort": 100000,
+      "activation": {
+       "type": "action",
+       "value": null,
+       "override": false,
+       "condition": ""
+      },
+      "consumption": {
+       "scaling": {
+        "allowed": false,
+        "max": ""
+       },
+       "spellSlot": true,
+       "targets": [
+        {
+         "type": "itemUses",
+         "value": "1",
+         "target": "",
+         "scaling": {}
+        }
+       ]
+      },
+      "description": {
+       "chatFlavor": ""
+      },
+      "duration": {
+       "units": "inst",
+       "concentration": false,
+       "override": false,
+       "value": "",
+       "special": ""
+      },
+      "effects": [],
+      "range": {
+       "override": false,
+       "units": "self",
+       "special": "",
+       "value": ""
+      },
+      "target": {
+       "template": {
+        "contiguous": false,
+        "units": "ft",
+        "type": "",
+        "stationary": false,
+        "size": "",
+        "count": "",
+        "width": "",
+        "height": ""
+       },
+       "affects": {
+        "choice": false,
+        "count": "",
+        "type": "self",
+        "special": ""
+       },
+       "override": false,
+       "prompt": true
+      },
+      "uses": {
+       "spent": 0,
+       "recovery": [],
+       "max": ""
+      },
+      "damage": {
+       "critical": {
+        "allow": false,
+        "bonus": ""
+       },
+       "parts": [
+        {
+         "number": 1,
+         "denomination": 4,
+         "bonus": "",
+         "custom": {
+          "enabled": false,
+          "formula": ""
+         },
+         "types": [],
+         "modifiers": [],
+         "scaling": {
+          "number": 1,
+          "mode": "",
+          "formula": ""
+         }
+        }
+       ]
+      },
+      "img": null,
+      "visibility": {
+       "identifier": "",
+       "level": {
+        "min": null,
+        "max": null
+       },
+       "requireAttunement": false,
+       "requireIdentification": false,
+       "requireMagic": false
+      },
+      "behaviors": [],
+      "flags": {}
+     }
+    },
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 500000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!f9eSxHA8AX1Mlfvu.5AOCL1kRWcGpfmRG",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "FZNBIBa6SqmiJT5P",
+ "folder": "rsvvPZhZLOtH7977",
  "sort": 0,
  "ownership": {
   "default": 0
@@ -1315,7 +1649,7 @@
         "img": "icons/svg/book.svg",
         "system": {
          "description": {
-          "value": "<p>Cada criatura a até 15 pés faz teste de Destreza CD 14. Falha: 18 (4d8) concussão; sucesso: metade. (Recarga 5-6)</p>",
+          "value": "<p>Cada criatura a até 15 pés faz teste de Destreza CD 12. Falha: 18 (4d8) concussão; sucesso: metade. (Recarga 5-6)</p>",
           "chat": ""
          },
          "source": {
@@ -1424,7 +1758,7 @@
             ],
             "dc": {
              "calculation": "",
-             "formula": "14"
+             "formula": "12"
             },
             "bonus": "",
             "visible": true

@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Hollow Knight em The Abyss.</em></p></blockquote><p>Sibling é uma criatura comum em The Abyss.</p><p class=\"shv-fonte\"><small>Original: Sibling · Jogo: HK</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Hollow Knight em The Abyss.</em></p></blockquote><p>Sibling é uma fera de Hollow Knight, encontrada em The Abyss. Em combate, pressiona sem pausa, sem dar tempo para curas e esquiva com passos rápidos. Gancho: alguém da região paga para saber o que Sibling protege em The Abyss.</p><p class=\"shv-fonte\"><small>Original: Sibling · Jogo: HK</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -630,7 +630,7 @@
    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
    "system": {
     "description": {
-     "value": "<p>Dois ataques com Pancada.</p>",
+     "value": "<p>Dois ataques com Contato.</p>",
      "chat": ""
     },
     "source": {
@@ -765,10 +765,10 @@
    "folder": null
   },
   {
-   "_id": "QeZ4Q7SWMzUMQUsG",
-   "name": "Pancada",
+   "_id": "SiiT1pNpGbaWNyDM",
+   "name": "Contato",
    "type": "weapon",
-   "img": "icons/skills/melee/unarmed-punch-fist-white.webp",
+   "img": "icons/svg/book.svg",
    "system": {
     "description": {
      "value": "<p>+5, 5 pés. Acerto: 12 (2d8+3) concussão.</p>",
@@ -859,10 +859,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "DLLd7a1AFRO219A0": {
+     "N3u5zjAZYFep8Ag8": {
       "type": "attack",
       "name": "",
-      "_id": "DLLd7a1AFRO219A0",
+      "_id": "N3u5zjAZYFep8Ag8",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -976,7 +976,7 @@
       "behaviors": []
      }
     },
-    "identifier": "pancada",
+    "identifier": "contato",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -999,17 +999,17 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!vFwq55BXZfP99Y5G.QeZ4Q7SWMzUMQUsG",
+   "_key": "!actors.items!vFwq55BXZfP99Y5G.SiiT1pNpGbaWNyDM",
    "folder": null
   },
   {
-   "_id": "OVnriHeQhy8RZ407",
-   "name": "Onda de Choque",
+   "_id": "NUpD6Cp82aS1cQzk",
+   "name": "Passo Rápido",
    "type": "feat",
    "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>Cada criatura num raio de 10 pés faz teste de Destreza CD 14. Falha: 13 (3d8) concussão; sucesso: metade. (Recarga 5-6)</p>",
+     "value": "<p>Move até 15 pés sem provocar ataques de oportunidade.</p>",
      "chat": ""
     },
     "source": {
@@ -1021,15 +1021,9 @@
      "revision": 1
     },
     "uses": {
-     "max": "1",
-     "recovery": [
-      {
-       "period": "recharge",
-       "formula": "5",
-       "type": "recoverAll"
-      }
-     ],
-     "spent": 0
+     "spent": 0,
+     "recovery": [],
+     "max": ""
     },
     "type": {
      "value": "monster",
@@ -1042,13 +1036,14 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "onda-de-choque",
+    "identifier": "passo-rapido",
     "activities": {
-     "h1N2EKG4tVSFZDkL": {
-      "type": "save",
+     "S2M23L071n3LQ7gi": {
+      "type": "utility",
       "name": "",
+      "_id": "S2M23L071n3LQ7gi",
       "activation": {
-       "type": "action",
+       "type": "bonus",
        "value": null,
        "override": false,
        "condition": ""
@@ -1059,14 +1054,7 @@
         "max": ""
        },
        "spellSlot": true,
-       "targets": [
-        {
-         "type": "itemUses",
-         "value": "1",
-         "target": "",
-         "scaling": {}
-        }
-       ]
+       "targets": []
       },
       "description": {
        "chatFlavor": ""
@@ -1089,17 +1077,17 @@
        "template": {
         "contiguous": false,
         "units": "ft",
-        "type": "radius",
+        "type": "",
         "stationary": false,
-        "size": "10",
-        "count": "1",
+        "size": "",
+        "count": "",
         "width": "",
         "height": ""
        },
        "affects": {
         "choice": false,
         "count": "",
-        "type": "",
+        "type": "self",
         "special": ""
        },
        "override": false,
@@ -1111,20 +1099,13 @@
        "max": ""
       },
       "sort": 100000,
-      "img": null,
-      "save": {
-       "ability": [
-        "dex"
-       ],
-       "dc": {
-        "calculation": "",
-        "formula": "14"
-       },
-       "bonus": "",
-       "visible": true
+      "roll": {
+       "prompt": false,
+       "visible": false,
+       "name": "",
+       "formula": ""
       },
-      "behaviors": [],
-      "flags": {},
+      "img": null,
       "visibility": {
        "identifier": "",
        "level": {
@@ -1135,30 +1116,8 @@
        "requireIdentification": false,
        "requireMagic": false
       },
-      "damage": {
-       "onSave": "half",
-       "parts": [
-        {
-         "number": 3,
-         "denomination": 8,
-         "bonus": "",
-         "custom": {
-          "enabled": false,
-          "formula": ""
-         },
-         "types": [
-          "bludgeoning"
-         ],
-         "modifiers": [],
-         "scaling": {
-          "number": 1,
-          "mode": "",
-          "formula": ""
-         }
-        }
-       ]
-      },
-      "_id": "h1N2EKG4tVSFZDkL"
+      "behaviors": [],
+      "flags": {}
      }
     },
     "advancement": {},
@@ -1181,12 +1140,12 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!vFwq55BXZfP99Y5G.OVnriHeQhy8RZ407",
+   "_key": "!actors.items!vFwq55BXZfP99Y5G.NUpD6Cp82aS1cQzk",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "FZNBIBa6SqmiJT5P",
+ "folder": "WN2ngWvQDBlXayj8",
  "sort": 0,
  "ownership": {
   "default": 0

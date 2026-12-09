@@ -1127,12 +1127,18 @@ def build_bestiario():
     pack = "shv-bestiario"
     folders = uni_folders(pack, "Actor")
     used = set()
+    magias_db = {(d.get("flags", {}).get(core.MODULE_ID) or {}).get("dbId"): d for d in PACKS.get("shv-magias", [])
+                 if d["_key"].startswith("!items")}
     for u in UNIVERSOS:
         for e in load(u, "bestiario"):
             used.add(u)
             rel = [x for x in (link_db(r) for r in e.get("relacoes", []) or []) if x]
             extra = ("<p><strong>Veja também:</strong> " + ", ".join(rel) + "</p>") if rel else ""
-            doc = bestiario.npc_doc(e, folders[u]["_id"], IMG_TIPO, extra)
+            tags = set(e.get("tags", []))
+            grupo = ("Chefes" if "chefe" in tags else "Espíritos invocáveis" if "espírito" in tags
+                     else "Personagens" if tags & {"pdm", "npc", "personagem"} else "Inimigos e criaturas")
+            pasta = subpasta(pack, folders[u], grupo, "Actor")
+            doc = bestiario.npc_doc(e, pasta["_id"], IMG_TIPO, extra, magias_db)
             add(pack, doc, e["id"], kind="Actor")
     flush_folders(pack, folders, used)
 

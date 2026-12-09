@@ -474,7 +474,8 @@
     "special": "",
     "bonus": "",
     "speeds": {
-     "walk": "30"
+     "walk": "30",
+     "fly": "40"
     }
    },
    "attunement": {
@@ -538,7 +539,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Hollow Knight em Ancient Basin.</em></p></blockquote><p>Belfly é uma criatura comum em Ancient Basin.</p><p class=\"shv-fonte\"><small>Original: Belfly · Jogo: HK</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Hollow Knight em Ancient Basin.</em></p></blockquote><p>Belfly é uma fera de Hollow Knight, encontrada em Ancient Basin. Em combate, ataca de perto, em sequências curtas e rápidas. Gancho: alguém da região paga para saber o que Belfly protege em Ancient Basin.</p><p class=\"shv-fonte\"><small>Original: Belfly · Jogo: HK</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -624,10 +625,71 @@
  },
  "items": [
   {
-   "_id": "4FNeT6VmACOPguVV",
-   "name": "Pancada",
+   "_id": "9p538j45l8NASCuF",
+   "name": "Emboscador",
+   "type": "feat",
+   "img": "icons/svg/aura.svg",
+   "system": {
+    "description": {
+     "value": "<p>Tem vantagem em testes de Destreza (Furtividade). Na primeira rodada de combate, tem vantagem nas jogadas de ataque contra criaturas que ainda não agiram.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "",
+     "rules": "2024",
+     "book": "Souls Hollow Verse",
+     "page": "",
+     "license": "",
+     "revision": 1
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "type": {
+     "value": "monster",
+     "subtype": ""
+    },
+    "prerequisites": {
+     "level": null,
+     "items": [],
+     "repeatable": false
+    },
+    "properties": [
+     "trait"
+    ],
+    "requirements": "",
+    "identifier": "emboscador",
+    "activities": {},
+    "advancement": {},
+    "enchant": {}
+   },
+   "effects": [],
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!actors.items!1uCi3p5XVMmUMdZQ.9p538j45l8NASCuF",
+   "folder": null
+  },
+  {
+   "_id": "QXXxfnHln0mqKeHq",
+   "name": "Mordida",
    "type": "weapon",
-   "img": "icons/skills/melee/unarmed-punch-fist-white.webp",
+   "img": "icons/creatures/abilities/fangs-teeth-bite.webp",
    "system": {
     "description": {
      "value": "<p>+3, 5 pés. Acerto: 5 (1d8+1) concussão.</p>",
@@ -718,10 +780,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "EcbqIySxnRJHDgz9": {
+     "53JIt0zNKdZtOg39": {
       "type": "attack",
       "name": "",
-      "_id": "EcbqIySxnRJHDgz9",
+      "_id": "53JIt0zNKdZtOg39",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -835,14 +897,14 @@
       "behaviors": []
      }
     },
-    "identifier": "pancada",
+    "identifier": "mordida",
     "mastery": "",
     "ammunition": {
      "type": ""
     }
    },
    "effects": [],
-   "sort": 100000,
+   "sort": 200000,
    "ownership": {
     "default": 0
    },
@@ -858,12 +920,12 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!1uCi3p5XVMmUMdZQ.4FNeT6VmACOPguVV",
+   "_key": "!actors.items!1uCi3p5XVMmUMdZQ.QXXxfnHln0mqKeHq",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "FZNBIBa6SqmiJT5P",
+ "folder": "WN2ngWvQDBlXayj8",
  "sort": 0,
  "ownership": {
   "default": 0

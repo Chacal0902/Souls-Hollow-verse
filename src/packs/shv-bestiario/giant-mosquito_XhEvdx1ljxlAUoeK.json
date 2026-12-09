@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls em Blighttown.</em></p></blockquote><p>Giant Mosquito costuma aparecer em Blighttown.</p><p><strong>Recompensa:</strong> 30 Souls (NG+ 90 )</p><p class=\"shv-fonte\"><small>Original: Giant Mosquito · Jogo: DS1</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Inimigo de Dark Souls em Blighttown.</em></p></blockquote><p>Giant Mosquito é um gigante de Dark Souls, encontrado em Blighttown. Em combate, ataca de perto, em sequências curtas e rápidas, usa dano veneno em boa parte dos golpes e acumula veneno nas vítimas. Recompensa: 30 Souls. Gancho: um estudioso quer um pedaço de Giant Mosquito para pesquisa, vivo ou morto.</p><p><strong>Recompensa:</strong> 30 Souls (NG+ 90 )</p><p class=\"shv-fonte\"><small>Original: Giant Mosquito · Jogo: DS1</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -624,13 +624,13 @@
  },
  "items": [
   {
-   "_id": "6jVrdZRbW2GIgKjK",
-   "name": "Investida",
+   "_id": "hw4ruarMKTkXLcLB",
+   "name": "Ferroada",
    "type": "weapon",
-   "img": "icons/magic/movement/trail-streak-zigzag-yellow.webp",
+   "img": "icons/creatures/abilities/stinger-poison-green.webp",
    "system": {
     "description": {
-     "value": "<p>+5, 15 pés. Acerto: 9 (1d12+3) concussão + 3 (1d6) necrótico.</p>",
+     "value": "<p>+5, alcance 60/120 pés. Acerto: 9 (1d12+3) perfurante + 3 (1d6) veneno. Acúmulo de Veneno (1).</p>",
      "chat": ""
     },
     "source": {
@@ -662,10 +662,10 @@
     "cover": null,
     "crewed": false,
     "range": {
-     "value": null,
+     "value": 60,
      "long": null,
      "units": "ft",
-     "reach": 15
+     "reach": null
     },
     "uses": {
      "max": "",
@@ -718,10 +718,10 @@
     "properties": [],
     "proficient": null,
     "activities": {
-     "1cpCWOZNt5hK7vvP": {
+     "CtthNXBmICIEHvHp": {
       "type": "attack",
       "name": "",
-      "_id": "1cpCWOZNt5hK7vvP",
+      "_id": "CtthNXBmICIEHvHp",
       "sort": 100000,
       "activation": {
        "type": "action",
@@ -768,7 +768,7 @@
        "affects": {
         "choice": false,
         "count": "",
-        "type": "self",
+        "type": "",
         "special": ""
        },
        "override": false,
@@ -787,8 +787,8 @@
        },
        "flat": true,
        "type": {
-        "value": "",
-        "classification": ""
+        "value": "ranged",
+        "classification": "weapon"
        }
       },
       "damage": {
@@ -806,7 +806,7 @@
           "formula": ""
          },
          "types": [
-          "bludgeoning"
+          "piercing"
          ],
          "modifiers": [],
          "scaling": {
@@ -824,7 +824,7 @@
           "formula": ""
          },
          "types": [
-          "necrotic"
+          "poison"
          ],
          "modifiers": [],
          "scaling": {
@@ -849,11 +849,18 @@
        "requireIdentification": false,
        "requireMagic": false
       },
-      "flags": {},
+      "flags": {
+       "souls-hollow-verse": {
+        "acumulo": {
+         "tipo": "veneno",
+         "valor": 1
+        }
+       }
+      },
       "behaviors": []
      }
     },
-    "identifier": "investida",
+    "identifier": "ferroada",
     "mastery": "",
     "ammunition": {
      "type": ""
@@ -876,12 +883,12 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!XhEvdx1ljxlAUoeK.6jVrdZRbW2GIgKjK",
+   "_key": "!actors.items!XhEvdx1ljxlAUoeK.hw4ruarMKTkXLcLB",
    "folder": null
   }
  ],
  "effects": [],
- "folder": "d8Cr5aY1beMC0qvz",
+ "folder": "brmkGHIs6xSgGJNT",
  "sort": 0,
  "ownership": {
   "default": 0
