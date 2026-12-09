@@ -87,6 +87,68 @@ def uni_folders(pack, kind="Item"):
     return out
 
 
+SUBPASTAS = {}
+
+
+def subpasta(pack, pai, nome, kind="Item"):
+    """Pasta filha (criada uma vez, ordenada pelo nome)."""
+    chave = (pack, pai["_id"], nome)
+    if chave not in SUBPASTAS:
+        f = folder(f"{pack}:{pai['_id']}:{nome}", nome, kind, parent=pai["_id"], color=pai.get("color"))
+        SUBPASTAS[chave] = f
+        PACKS.setdefault(pack, []).insert(0, f)
+    return SUBPASTAS[chave]
+
+
+GRUPO_ARMA = {
+    "dagger": "Adagas", "shortsword": "Espadas retas", "longsword": "Espadas retas", "rapier": "Estoques",
+    "scimitar": "Espadas curvas", "greatsword": "Espadas grandes", "glaive": "Armas de haste", "halberd": "Armas de haste",
+    "pike": "Lanças", "spear": "Lanças", "trident": "Lanças", "lance": "Lanças", "maul": "Martelos e maças",
+    "warhammer": "Martelos e maças", "club": "Martelos e maças", "mace": "Martelos e maças", "flail": "Martelos e maças",
+    "morningstar": "Martelos e maças", "greatclub": "Martelos e maças", "light-hammer": "Martelos e maças",
+    "war-pick": "Martelos e maças", "quarterstaff": "Bastões", "battleaxe": "Machados", "greataxe": "Machados",
+    "handaxe": "Machados", "whip": "Chicotes", "longbow": "Arcos e bestas", "shortbow": "Arcos e bestas",
+    "heavy-crossbow": "Arcos e bestas", "light-crossbow": "Arcos e bestas", "hand-crossbow": "Arcos e bestas",
+    "musket": "Armas de fogo", "pistol": "Armas de fogo", "sling": "Arremesso", "dart": "Arremesso",
+    "javelin": "Lanças", "sickle": "Foices", "blowgun": "Arremesso", "shield": "Escudos",
+}
+GRUPO_ITEM = [
+    (("arma de truque",), "Armas de truque"), (("arma de fogo",), "Armas de fogo"),
+    (("ferrão", "agulha"), "Ferrões e agulhas"), (("foco", "catalisador", "cajado", "selo", "sino sagrado"), "Catalisadores"),
+    (("munição",), "Munição"), (("escudo",), "Escudos"),
+    (("talismã",), "Talismãs"), (("anel",), "Anéis"), (("amuleto",), "Amuletos"), (("brasão",), "Brasões"),
+    (("traje", "armadura", "elmo", "manopla", "grevas"), "Armaduras e trajes"),
+    (("cinza de guerra",), "Cinzas de guerra"), (("cinza espiritual", "cinzas espirituais"), "Cinzas espirituais"),
+    (("grande runa",), "Grandes runas"),
+    (("gema de sangue",), "Gemas de sangue"), (("runa de caryll",), "Runas de Caryll"),
+    (("arremessável",), "Arremessáveis"), (("graxa",), "Graxas"),
+    (("pote", "aromático", "comida", "bolo", "pedra mágica", "frasco", "consumível", "lágrima"), "Consumíveis"),
+    (("material", "ingrediente"), "Materiais"), (("moeda", "alma"), "Almas e moedas"),
+    (("chave", "item especial", "item-chave"), "Itens-chave"),
+    (("ferramenta", "instrumento de caçador"), "Ferramentas"), (("livro de receitas", "receita"), "Livros de receitas"),
+    (("lembrança", "relíquia", "tesouro"), "Relíquias e lembranças"),
+    (("fragmento", "melhoria", "sino"), "Melhorias"),
+]
+PACK_ARMAS = {"Armas de truque", "Armas de fogo", "Ferrões e agulhas", "Catalisadores", "Munição", "Escudos"}
+
+
+def grupo_item(e, sp):
+    """(pack, pasta) de um item: armas, escudos e catalisadores vão para shv-armas, o resto para shv-itens."""
+    cat = (e.get("categoria_item") or "").lower()
+    base = sp.get("base")
+    for chaves, nome in GRUPO_ITEM:
+        if any(cat.startswith(c) or f" {c}" in f" {cat}" for c in chaves) and nome in PACK_ARMAS:
+            return "shv-armas", nome
+    if base in GRUPO_ARMA:
+        return "shv-armas", GRUPO_ARMA[base]
+    if cat.startswith("arma"):
+        return "shv-armas", "Outras armas"
+    for chaves, nome in GRUPO_ITEM:
+        if any(cat.startswith(c) for c in chaves):
+            return "shv-itens", nome
+    return "shv-itens", "Itens maravilhosos" if "maravilhoso" in cat or not cat else cat.split(" (")[0].capitalize()
+
+
 def flush_folders(pack, folders, used=None):
     for u, f in folders.items():
         if used is None or u in used:
@@ -491,6 +553,55 @@ def spell_doc(key, e, sp, folder_id):
                 effects=effs, folder=folder_id, flags=flags)
 
 
+ESCOLA_ER = {"carian": "cariana", "lua cariana": "cariana", "gravidade": "gravitacional", "noite": "noturna",
+             "sangue": "chama de sangue", "gigantes do fogo": "gigantes de Fogo", "gigantes de fogo": "gigantes de Fogo",
+             "ordem dourada": "Ordem Dourada", "chama frenética": "Chama Frenética", "chama negra de godwyn": "chama negra de Godwyn",
+             "pele divina": "Pele Divina", "facas negras": "Facas Negras", "dragões antigos": "Dragões Antigos",
+             "haima": "Haima", "comunhão": "comunhão dracônica"}
+
+
+def grupo_magia(u, e):
+    """Caminho de pastas de uma magia dentro do universo: Elden Ring e Dark Souls separam feitiços e encantamentos."""
+    t = (e.get("tradicao") or "").strip()
+    tags = set(e.get("tags", []))
+    tl = t.lower()
+    if u == "elden-ring":
+        if tl.startswith("feitiç") or "feitiço" in tags or "feitiçaria" in tags and not tl.startswith("encant"):
+            escola = re.sub(r"^feitiçaria\s*(?:dos|das|de|da|do)?\s*|[()]", "", t, flags=re.I).strip().lower()
+            escola = escola if escola == "sangue" else ESCOLA_ER.get(escola, escola)
+            return ["Feitiços", (escola[:1].upper() + escola[1:]) if escola else "Outros feitiços"]
+        escola = re.sub(r"^(?:encantamento|comunhão)\s*(?:dos|das|de|da|do)?\s*|[()]", "", t, flags=re.I).strip().lower()
+        if tl.startswith("comunhão") or "dragão" in escola:
+            escola = "comunhão dracônica"
+        escola = ESCOLA_ER.get(escola, escola)
+        return ["Encantamentos", (escola[:1].upper() + escola[1:]) if escola else "Outros encantamentos"]
+    if u == "dark-souls":
+        jogo = re.search(r"\((Dark Souls(?: II| III)?)\)", t)
+        jogo = jogo.group(1) if jogo else {"DS1": "Dark Souls", "DS2": "Dark Souls II", "DS3": "Dark Souls III"}.get(
+            (e.get("jogo") or "").split("/")[0], "Vários jogos")
+        for chave, nome in (("feitiç", "Feitiçarias"), ("milagre", "Milagres"), ("piromancia", "Piromancias"),
+                            ("malefic", "Maleficências")):
+            if tl.startswith(chave) or chave in " ".join(tags):
+                return [nome, jogo]
+        return ["Feitiçarias", jogo]
+    if u == "bloodborne":
+        return ["Ferramentas de caçador" if "caçador" in tl or "ferramenta de caçador" in tags else "Ritos e hemomancia"]
+    if u == "hollow-knight":
+        if "seda" in tl or "needolin" in tl or "silksong" in tags:
+            return ["Artes de Seda e canções"]
+        if "alma" in tl or "sonho" in tl or "pesadelo" in tl:
+            return ["Feitiços de Alma e sonhos"]
+        return ["Habilidades"]
+    return []
+
+
+def pasta_magia(pack, raiz, u, e):
+    pasta = raiz
+    for nome in grupo_magia(u, e):
+        pasta = subpasta(pack, pasta, nome)
+    return pasta
+
+
 @step
 def build_magias():
     pack = "shv-magias"
@@ -504,7 +615,7 @@ def build_magias():
             sp = spec.get(e["id"])
             if sp is None:
                 WARN.append(f"{e['id']}: magia sem automação")
-            doc = spell_doc(e["id"], e, sp, folders[u]["_id"])
+            doc = spell_doc(e["id"], e, sp, pasta_magia(pack, folders[u], u, e)["_id"])
             add(pack, doc, e["id"])
             SPELL_DB[e["nome"].lower()] = uuid(pack, doc["_id"])
             short = re.sub(r"\s*\(.*\)$", "", e["nome"]).lower()
@@ -516,7 +627,7 @@ def build_magias():
                      "desc": x["desc"], "niveis_superiores": x.get("niveis_superiores"), "citacao": None,
                      "nome_original": None})
         u = uni_of(key)
-        doc = spell_doc(key, base, x, folders[u]["_id"])
+        doc = spell_doc(key, base, x, pasta_magia(pack, folders[u], u, base)["_id"])
         add(pack, doc, key)
         SPELL_DB[x["nome"].lower()] = uuid(pack, doc["_id"])
     flush_folders(pack, folders, used)
@@ -861,16 +972,17 @@ def build_itens():
     import copy
     over_all = load_yaml(os.path.join(AUTO, "itens.yaml")) or {}
     base_db = json.load(open(os.path.join(ROOT, "tools", "lib", "equip_base.json"), encoding="utf-8"))
-    pack = "shv-itens"
-    folders = uni_folders(pack)
-    used = set()
+    pastas = {"shv-itens": uni_folders("shv-itens"), "shv-armas": uni_folders("shv-armas")}
+    usados = {"shv-itens": set(), "shv-armas": set()}
     for u in UNIVERSOS:
         for e in load(u, "itens"):
             key = e["id"]
             sp = dict(over_all.get(key) or {})
             if not over_all.get(key):
                 WARN.append(f"{key}: item sem automação em itens.yaml")
-            used.add(u)
+            pack, grupo = grupo_item(e, sp)
+            usados[pack].add(u)
+            pasta = subpasta(pack, pastas[pack][u], grupo)
             owner = f"item:{key}"
             effs, eff_ids = build_effects(owner, sp.get("efeitos"))
             links = []
@@ -983,9 +1095,10 @@ def build_itens():
                     s["quantity"] = sp.get("quantidade", 1)
                     s["uses"] = core.uses(usos_sp)
                     s["activities"] = {a["_id"]: a for a in acts}
-            doc = item(key, e["nome"], kind, s, img=img, effects=effs, folder=folders[u]["_id"], flags=flags)
+            doc = item(key, e["nome"], kind, s, img=img, effects=effs, folder=pasta["_id"], flags=flags)
             add(pack, doc, key)
-    flush_folders(pack, folders, used)
+    for pk in pastas:
+        flush_folders(pk, pastas[pk], usados[pk])
 
 
 
@@ -1210,6 +1323,7 @@ def main():
     # qualquer documento consiga linkar qualquer outro na segunda
     build_all()
     PACKS.clear()
+    SUBPASTAS.clear()
     WARN.clear()
     build_all()
     write_packs()
