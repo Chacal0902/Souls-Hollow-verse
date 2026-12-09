@@ -2,7 +2,7 @@
  "_id": "e2652Td4BjJmwMb1",
  "name": "Elana, Squalid Queen",
  "type": "npc",
- "img": "icons/svg/mystery-man.svg",
+ "img": "icons/creatures/unholy/demon-fire-horned-winged-roar.webp",
  "system": {
   "identifier": "elana-squalid-queen",
   "currency": {
@@ -540,7 +540,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Chefe de Dark Souls II em Dragon's Rest.</em></p></blockquote><p>Elana, Squalid Queen é um chefe da expansão de Dark Souls II, encontrada em Dragon's Rest. Em combate, prefere atacar de longe e recuar quando alguém se aproxima, guarda um ataque de área para quando o grupo se junta, usa dano fogo e veneno em boa parte dos golpes e acumula veneno nas vítimas. Abaixo de 50% dos PV, muda de postura e entra numa segunda fase mais agressiva. É vulnerável a força e resiste a necrótico. Recompensa: Soul of Elana, the Squalid Queen Souls: 72,000 (Standard Game) 144,000. Gancho: a passagem adiante só abre com Elana, Squalid Queen derrotada.</p><h3>Fases</h3><p><strong>Segunda fase — Fúria.</strong> Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.</p><p><strong>Recompensa:</strong> Soul of Elana, the Squalid Queen Souls: 72,000 (Standard Game) 144,000 (NG+)</p><p class=\"shv-fonte\"><small>Original: Elana, Squalid Queen · Jogo: DS2</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Chefe de Dark Souls II em Dragon's Rest.</em></p></blockquote><p>Elana, Squalid Queen é um chefe da expansão de Dark Souls II, encontrada em Dragon's Rest. Em combate, prefere atacar de longe e recuar quando alguém se aproxima, guarda um ataque de área para quando o grupo se junta, causa dano de fogo e de veneno em boa parte dos golpes e acumula veneno nas vítimas. Abaixo de 50% dos PV, muda de postura e entra numa segunda fase mais agressiva. É vulnerável a força e resiste a necrótico. Recompensa: Soul of Elana, the Squalid Queen Souls: 72,000 (Standard Game) 144,000. Gancho: a passagem adiante só abre com Elana, Squalid Queen derrotada.</p><h3>Fases</h3><p><strong>Segunda fase — Fúria.</strong> Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.</p><p><strong>Recompensa:</strong> Soul of Elana, the Squalid Queen Souls: 72,000 (Standard Game) 144,000 (NG+)</p><p class=\"shv-fonte\"><small>Original: Elana, Squalid Queen · Jogo: DS2</small></p>",
     "public": ""
    },
    "alignment": "Neutro e Mau",
@@ -549,10 +549,10 @@
    "flaw": "",
    "race": null,
    "type": {
-    "value": "custom",
+    "value": "fiend",
     "subtype": "",
     "swarm": "",
-    "custom": "ínfero"
+    "custom": ""
    },
    "cr": 18,
    "habitat": {
@@ -2550,13 +2550,13 @@
    "folder": null
   },
   {
-   "_id": "I39AFGWf5L3cent1",
-   "name": "Invocação II",
+   "_id": "BFj6fj7Mbi0o1Ren",
+   "name": "Teletransporte",
    "type": "feat",
-   "img": "icons/magic/death/undead-ghost-scream-teal.webp",
+   "img": "icons/svg/book.svg",
    "system": {
     "description": {
-     "value": "<p>Chama 1d4 aliados menores (Mestre escolhe criaturas da mesma área com ND até um quarto do seu). Eles chegam no fim do turno e agem logo depois dele na iniciativa. (Recarga 6)</p>",
+     "value": "<p>Teleporta-se até 30 pés para um espaço desocupado que possa ver. (Recarga 5-6)</p>",
      "chat": ""
     },
     "source": {
@@ -2572,7 +2572,7 @@
      "recovery": [
       {
        "period": "recharge",
-       "formula": "6",
+       "formula": "5",
        "type": "recoverAll"
       }
      ],
@@ -2589,15 +2589,14 @@
     },
     "properties": [],
     "requirements": "",
-    "identifier": "invocacao-ii",
+    "identifier": "teletransporte",
     "activities": {
-     "kYYz9YKwGr6PHd4m": {
-      "type": "damage",
+     "Z4vFZpn9FInUWXLe": {
+      "type": "utility",
       "name": "",
-      "_id": "kYYz9YKwGr6PHd4m",
-      "sort": 100000,
+      "_id": "Z4vFZpn9FInUWXLe",
       "activation": {
-       "type": "action",
+       "type": "bonus",
        "value": null,
        "override": false,
        "condition": ""
@@ -2659,29 +2658,12 @@
        "recovery": [],
        "max": ""
       },
-      "damage": {
-       "critical": {
-        "allow": false,
-        "bonus": ""
-       },
-       "parts": [
-        {
-         "number": 1,
-         "denomination": 4,
-         "bonus": "",
-         "custom": {
-          "enabled": false,
-          "formula": ""
-         },
-         "types": [],
-         "modifiers": [],
-         "scaling": {
-          "number": 1,
-          "mode": "",
-          "formula": ""
-         }
-        }
-       ]
+      "sort": 100000,
+      "roll": {
+       "prompt": false,
+       "visible": false,
+       "name": "",
+       "formula": ""
       },
       "img": null,
       "visibility": {
@@ -2718,7 +2700,7 @@
     "exportSource": null,
     "compendiumSource": null
    },
-   "_key": "!actors.items!e2652Td4BjJmwMb1.I39AFGWf5L3cent1",
+   "_key": "!actors.items!e2652Td4BjJmwMb1.BFj6fj7Mbi0o1Ren",
    "folder": null
   },
   {
@@ -3209,7 +3191,7 @@
   "width": 2,
   "height": 2,
   "texture": {
-   "src": "icons/svg/mystery-man.svg",
+   "src": "icons/creatures/unholy/demon-fire-horned-winged-roar.webp",
    "anchorX": 0.5,
    "anchorY": 0.5,
    "fit": "contain",

@@ -229,6 +229,17 @@ def build_activities(owner_key, specs, eff_ids, links_out, classe=""):
             linked.append((eff_ids[nm], on_save))
         sp["_effects"] = linked
         kind = sp.get("tipo", "utility")
+        if kind == "summon":
+            perfis = []
+            for pf in sp.get("perfis", []):
+                alvo = INDEX.get(pf.get("ator", ""))
+                if alvo:
+                    perfis.append(dict(pf, uuid=uuid(alvo[0], alvo[1], "Actor")))
+                elif INDEX:
+                    WARN.append(f"{owner_key}: ator '{pf.get('ator')}' não encontrado para invocar")
+            sp["perfis"] = perfis
+            if not perfis:
+                kind = "utility"
         if kind == "cast" and isinstance(sp.get("magia"), str):
             ref = resolve_spell_ref(sp["magia"])
             if not ref:
