@@ -1,0 +1,215 @@
+{
+ "_id": "iAM3w30v4BtKYQUu",
+ "name": "Dádiva de Sangue",
+ "type": "spell",
+ "img": "icons/magic/fire/projectile-fireball-smoke-orange.webp",
+ "system": {
+  "description": {
+   "value": "<p>Dádiva da Mãe Informe, paga em sangue.</p><p>Você enfia o braço no corpo distante da Mãe Informe e espalha chama de sangue num cone de 15 pés: teste de Constituição ou 4d6 de fogo. As chamas ficam no chão até o fim do seu próximo turno.</p><p><strong><em>Usando um Espaço de Magia de Nível Superior.</em></strong> +1d6 por nível acima do 2º.</p><p><strong>Tradição:</strong> Encantamento da chama de sangue. <strong>Listas:</strong> Artífice, Bardo, Clérigo, Druida.</p><p class=\"shv-fonte\"><small>Original: Bloodboon · Jogo: ER</small></p>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "activation": {
+   "type": "action",
+   "value": null,
+   "condition": ""
+  },
+  "duration": {
+   "value": "",
+   "units": "inst",
+   "special": ""
+  },
+  "target": {
+   "affects": {
+    "choice": false,
+    "count": "",
+    "type": "",
+    "special": ""
+   },
+   "template": {
+    "contiguous": false,
+    "units": "ft",
+    "type": "cone",
+    "stationary": false,
+    "size": "15",
+    "count": "1",
+    "width": "",
+    "height": ""
+   }
+  },
+  "range": {
+   "value": "",
+   "units": "self",
+   "special": ""
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [],
+   "max": ""
+  },
+  "level": 2,
+  "school": "con",
+  "properties": [
+   "vocal",
+   "material"
+  ],
+  "materials": {
+   "value": "",
+   "consumed": false,
+   "cost": 0,
+   "supply": 0
+  },
+  "method": "spell",
+  "prepared": 0,
+  "identifier": "dadiva-de-sangue",
+  "activities": {
+   "Br1CWotZM45gyWIX": {
+    "type": "save",
+    "name": "Dádiva de Sangue",
+    "activation": {
+     "type": "action",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": []
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "self",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 100000,
+    "img": null,
+    "save": {
+     "ability": [
+      "con"
+     ],
+     "dc": {
+      "calculation": "spellcasting",
+      "formula": ""
+     },
+     "bonus": "",
+     "visible": true
+    },
+    "behaviors": [],
+    "flags": {},
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "damage": {
+     "onSave": "half",
+     "parts": [
+      {
+       "number": 4,
+       "denomination": 6,
+       "bonus": "",
+       "custom": {
+        "enabled": false,
+        "formula": ""
+       },
+       "types": [
+        "fire"
+       ],
+       "modifiers": [],
+       "scaling": {
+        "number": 1,
+        "mode": "whole",
+        "formula": ""
+       }
+      }
+     ]
+    },
+    "_id": "Br1CWotZM45gyWIX"
+   }
+  },
+  "sourceClass": ""
+ },
+ "effects": [],
+ "folder": "ZGudlRMVgD017rTJ",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "er-mag-dadiva-sangue",
+   "classes": [
+    "artificer",
+    "bard",
+    "cleric",
+    "druid"
+   ],
+   "tradicao": "Encantamento da chama de sangue"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!iAM3w30v4BtKYQUu"
+}

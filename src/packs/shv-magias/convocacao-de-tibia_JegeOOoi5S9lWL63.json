@@ -1,0 +1,222 @@
+{
+ "_id": "JegeOOoi5S9lWL63",
+ "name": "Convocação de Tibia",
+ "type": "spell",
+ "img": "icons/magic/light/beams-strike-blue.webp",
+ "system": {
+  "description": {
+   "value": "<p>Magia dos rancores, espíritos e da morte que se recusa a ficar quieta.</p><p>Esqueletos espectrais surgem num raio de 10 pés: um ataque mágico corpo a corpo contra cada criatura que você escolher, 4d6 + modificador de corte. Contam como ataques de mortos-vivos sob seu controle.</p><p><strong><em>Usando um Espaço de Magia de Nível Superior.</em></strong> +1d6 por nível acima do 4º.</p><p><strong>Tradição:</strong> Feitiçaria da morte. <strong>Listas:</strong> Clérigo, Feiticeiro, Bruxo, Mago.</p><p class=\"shv-fonte\"><small>Original: Tibia's Summons · Jogo: ER</small></p>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "activation": {
+   "type": "action",
+   "value": null,
+   "condition": ""
+  },
+  "duration": {
+   "value": "",
+   "units": "inst",
+   "special": ""
+  },
+  "target": {
+   "affects": {
+    "choice": false,
+    "count": "",
+    "type": "",
+    "special": ""
+   },
+   "template": {
+    "contiguous": false,
+    "units": "ft",
+    "type": "sphere",
+    "stationary": false,
+    "size": "10",
+    "count": "1",
+    "width": "",
+    "height": ""
+   }
+  },
+  "range": {
+   "value": "30",
+   "units": "ft",
+   "special": ""
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [],
+   "max": ""
+  },
+  "level": 4,
+  "school": "nec",
+  "properties": [
+   "somatic",
+   "material"
+  ],
+  "materials": {
+   "value": "",
+   "consumed": false,
+   "cost": 0,
+   "supply": 0
+  },
+  "method": "spell",
+  "prepared": 0,
+  "identifier": "convocacao-de-tibia",
+  "activities": {
+   "Rmw0LRmmHaxyRIAX": {
+    "type": "attack",
+    "name": "Convocação de Tibia",
+    "_id": "Rmw0LRmmHaxyRIAX",
+    "sort": 100000,
+    "activation": {
+     "type": "action",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": []
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "self",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "attack": {
+     "ability": "",
+     "bonus": "",
+     "critical": {
+      "threshold": null
+     },
+     "flat": false,
+     "type": {
+      "value": "melee",
+      "classification": "spell"
+     }
+    },
+    "damage": {
+     "critical": {
+      "bonus": ""
+     },
+     "includeBase": false,
+     "parts": [
+      {
+       "number": 4,
+       "denomination": 6,
+       "bonus": "@mod",
+       "custom": {
+        "enabled": false,
+        "formula": ""
+       },
+       "types": [
+        "slashing"
+       ],
+       "modifiers": [],
+       "scaling": {
+        "number": 1,
+        "mode": "whole",
+        "formula": ""
+       }
+      }
+     ]
+    },
+    "img": null,
+    "appliedEffects": [
+     "4awBYMh85YMXFJDS"
+    ],
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "flags": {},
+    "behaviors": []
+   }
+  },
+  "sourceClass": ""
+ },
+ "effects": [],
+ "folder": "ZGudlRMVgD017rTJ",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "er-mag-convocacao-tibia",
+   "classes": [
+    "cleric",
+    "sorcerer",
+    "warlock",
+    "wizard"
+   ],
+   "tradicao": "Feitiçaria da morte"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!JegeOOoi5S9lWL63"
+}

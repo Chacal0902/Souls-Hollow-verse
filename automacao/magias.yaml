@@ -598,3 +598,915 @@ hk-mag-unhas-palidas:
     nome: Unha Pálida
     ataque: {tipo: ranged, classe: spell}
     dano: [2d6 force]
+
+# --- conteúdo 0.2.0 ---
+er-mag-luz-estelar:
+  img: icons/magic/symbols/runes-star-orange-purple.webp
+  area: {esfera: 20}
+  atividades:
+  - {tipo: utility, nome: Luz Estelar}
+er-mag-armamento-congelado:
+  img: icons/magic/water/projectile-ice-snowball.webp
+  atividades:
+  - tipo: save
+    nome: Armamento Congelado
+    save: {atr: con}
+    dano: [1d4 cold]
+er-mag-arco-pedra-brilhante:
+  img: icons/magic/light/projectiles-salvo-blue.webp
+  area: {cone: 15}
+  atividades:
+  - tipo: save
+    nome: Arco de Pedra-Brilhante
+    save: {atr: des}
+    dano: [3d6 force ^]
+er-mag-penhasco-gelo-brilhante:
+  img: icons/magic/water/projectile-ice-snowball.webp
+  atividades:
+  - tipo: attack
+    nome: Rocha de Gelo Brilhante
+    ataque: {tipo: ranged, classe: spell}
+    dano: [2d8 cold ^]
+  - tipo: save
+    nome: Teste de resistência
+    save: {atr: con}
+er-mag-poco-gravidade:
+  img: icons/magic/light/projectiles-salvo-blue.webp
+  atividades:
+  - tipo: attack
+    nome: Poço de Gravidade
+    ataque: {tipo: ranged, classe: spell}
+    dano: [2d8 force]
+er-mag-aguaceiro-magico:
+  img: icons/magic/light/projectiles-salvo-blue.webp
+  area: {cone: 90}
+  atividades:
+  - tipo: save
+    nome: Aguaceiro Mágico
+    save: {atr: des}
+    dano: [3d4 force ^]
+er-mag-lamina-brilhante-magica:
+  img: icons/magic/light/projectiles-salvo-blue.webp
+  atividades:
+  - tipo: attack
+    nome: Lâmina Brilhante Mágica
+    ataque: {tipo: ranged, classe: spell}
+    dano: [4d6 force ^]
+er-mag-nevoa-donzela-noturna:
+  img: icons/magic/unholy/projectile-missile-green.webp
+  area: {esfera: 10}
+  atividades:
+  - tipo: damage
+    nome: Névoa da Donzela Noturna
+    dano: [2d4 necrotic ^]
+er-mag-armamento-erudito:
+  img: icons/magic/symbols/runes-star-orange-purple.webp
+  atividades:
+  - {tipo: utility, nome: Armamento do Erudito}
+er-mag-escudo-erudito:
+  img: icons/magic/symbols/runes-star-orange-purple.webp
+  atividades:
+  - {tipo: utility, nome: Escudo do Erudito}
+er-mag-abalo-terra:
+  img: icons/magic/sonic/explosion-shock-wave-teal.webp
+  area: {esfera: 10}
+  atividades:
+  - tipo: save
+    nome: Abalo da Terra
+    save: {atr: for}
+    dano: [2d8 thunder ^]
+er-mag-fragmento-rapido:
+  img: icons/magic/light/projectiles-salvo-blue.webp
+  atividades:
+  - tipo: attack
+    nome: Fragmento Rápido de Pedra-Brilhante
+    ataque: {tipo: ranged, classe: spell}
+    dano: [2d4 force]
+er-mag-lamina-invisivel:
+  img: icons/magic/symbols/runes-star-orange-purple.webp
+  atividades:
+  - {tipo: utility, nome: Lâmina Invisível}
+er-mag-espinhos-punicao:
+  img: icons/magic/earth/projectiles-fire-stone-salvo.webp
+  atividades:
+  - tipo: save
+    nome: Espinhos da Punição
+    save: {atr: des}
+    dano: [1d8 piercing ^]
+er-mag-retaliacao-cariana:
+  img: icons/magic/light/projectiles-salvo-blue.webp
+  atividades:
+  - tipo: attack
+    nome: Retaliação Cariana
+    ataque: {tipo: ranged, classe: spell}
+    dano: [1d6 + @mod force]
+er-mag-explosao-cristal:
+  img: icons/magic/light/projectiles-salvo-blue.webp
+  area: {cone: 15}
+  atividades:
+  - tipo: damage
+    nome: Explosão de Cristal
+    dano: [4d4 force ^]
+er-mag-nevoa-congelante:
+  img: icons/magic/water/projectile-ice-snowball.webp
+  area: {esfera: 10}
+  atividades:
+  - tipo: save
+    nome: Névoa Congelante
+    save: {atr: con}
+    dano: [4d6 cold ^]
+er-mag-falange-laminas:
+  img: icons/magic/light/projectiles-salvo-blue.webp
+  atividades:
+  - tipo: attack
+    nome: Falange de Lâminas
+    ataque: {tipo: ranged, classe: spell}
+    dano: [1d6 + @mod force ^]
+er-mag-lucidez:
+  img: icons/magic/symbols/runes-star-orange-purple.webp
+  atividades:
+  - {tipo: utility, nome: Lucidez}
+er-mag-tiro-magma:
+  img: icons/magic/fire/projectile-fireball-smoke-orange.webp
+  area: {esfera: 5}
+  atividades:
+  - tipo: save
+    nome: Tiro de Magma
+    save: {atr: des}
+    dano: [5d6 fire ^]
+er-mag-fragmento-noturno:
+  img: icons/magic/light/projectiles-salvo-blue.webp
+  atividades:
+  - tipo: attack
+    nome: Fragmento Noturno
+    ataque: {tipo: ranged, classe: spell}
+    dano: [4d4 force ^]
+er-mag-bolhas-oraculo:
+  img: icons/magic/sonic/explosion-shock-wave-teal.webp
+  area: {cone: 30}
+  atividades:
+  - tipo: damage
+    nome: Bolhas do Oráculo
+    dano: [2d4 thunder ^]
+er-mag-chamado-rancor:
+  img: icons/magic/unholy/projectile-missile-green.webp
+  atividades:
+  - tipo: attack
+    nome: Chamado do Rancor
+    ataque: {tipo: ranged, classe: spell}
+    dano: [1d8 necrotic]
+er-mag-broca-rocha:
+  img: icons/magic/earth/projectiles-fire-stone-salvo.webp
+  area: {esfera: 10}
+  atividades:
+  - tipo: attack
+    nome: Broca de Rocha
+    ataque: {tipo: melee, classe: spell}
+    dano: [2d10 piercing ^]
+er-mag-barreira-thops:
+  img: icons/magic/symbols/runes-star-orange-purple.webp
+  atividades:
+  - {tipo: utility, nome: Barreira de Thops}
+er-mag-forma-invisivel:
+  img: icons/magic/symbols/runes-star-orange-purple.webp
+  atividades:
+  - {tipo: utility, nome: Forma Invisível}
+er-mag-fragmento-emboscada:
+  img: icons/magic/light/projectiles-salvo-blue.webp
+  atividades:
+  - tipo: attack
+    nome: Fragmento de Emboscada
+    ataque: {tipo: ranged, classe: spell}
+    dano: [8d4 force ^]
+er-mag-canhao-haima:
+  img: icons/magic/light/projectiles-salvo-blue.webp
+  area: {esfera: 15}
+  atividades:
+  - tipo: save
+    nome: Canhão de Haima
+    save: {atr: des}
+    dano: [7d6 force ^]
+er-mag-grande-espada-cariana:
+  img: icons/magic/light/beams-strike-blue.webp
+  atividades:
+  - tipo: attack
+    nome: Grande Espada Cariana
+    ataque: {tipo: melee, classe: spell}
+    dano: [2d10 + @mod slashing]
+er-mag-perfurador-cariano:
+  img: icons/magic/earth/projectiles-fire-stone-salvo.webp
+  atividades:
+  - tipo: attack
+    nome: Perfurador Cariano
+    ataque: {tipo: melee, classe: spell}
+    dano: [4d10 + @mod piercing ^]
+er-mag-barragem-cristal:
+  img: icons/magic/light/projectiles-salvo-blue.webp
+  area: {linha: 60}
+  atividades:
+  - tipo: damage
+    nome: Barragem de Cristal
+    dano: [6d4 force ^]
+er-mag-nevoa-fia:
+  img: icons/magic/symbols/runes-star-orange-purple.webp
+  area: {esfera: 10}
+  atividades:
+  - tipo: save
+    nome: Névoa de Fia
+    save: {atr: con}
+er-mag-martelo-haima:
+  img: icons/magic/light/projectiles-salvo-blue.webp
+  atividades:
+  - tipo: attack
+    nome: Martelo de Haima
+    ataque: {tipo: melee, classe: spell}
+    dano: [4d12 force]
+  - tipo: save
+    nome: Teste de resistência
+    save: {atr: des}
+er-mag-grande-bolha-oraculo:
+  img: icons/magic/sonic/explosion-shock-wave-teal.webp
+  atividades:
+  - tipo: damage
+    nome: Grande Bolha do Oráculo
+    dano: [12d4 thunder ^]
+er-mag-falange-grandes-laminas:
+  img: icons/magic/light/projectiles-salvo-blue.webp
+  atividades:
+  - tipo: attack
+    nome: Falange de Grandes Lâminas
+    ataque: {tipo: ranged, classe: spell}
+    dano: [2d12 + @mod force]
+er-mag-magma-fervente:
+  img: icons/magic/fire/projectile-fireball-smoke-orange.webp
+  area: {esfera: 20}
+  atividades:
+  - tipo: save
+    nome: Magma Fervente
+    save: {atr: des}
+    dano: [6d6 fire ^]
+er-mag-espiral-fragmentos:
+  img: icons/magic/light/projectiles-salvo-blue.webp
+  area: {linha: 60}
+  atividades:
+  - tipo: save
+    nome: Espiral de Fragmentos
+    save: {atr: des}
+    dano: [4d6 force ^]
+er-mag-chuva-estrelas:
+  img: icons/magic/light/projectiles-salvo-blue.webp
+  atividades:
+  - tipo: attack
+    nome: Chuva de Estrelas
+    ataque: {tipo: ranged, classe: spell}
+    dano: [1d8 force]
+er-mag-lamina-lunar-adula:
+  img: icons/magic/light/beams-strike-blue.webp
+  atividades:
+  - tipo: attack
+    nome: Lâmina Lunar de Adula
+    ataque: {tipo: melee, classe: spell}
+    dano: [2d10 + @mod slashing]
+  - tipo: save
+    nome: Teste de resistência
+    save: {atr: con}
+er-mag-falange-cariana:
+  img: icons/magic/light/projectiles-salvo-blue.webp
+  atividades:
+  - tipo: attack
+    nome: Falange Cariana
+    ataque: {tipo: ranged, classe: spell}
+    dano: [1d6 + @mod force]
+er-mag-estrelas-colapso:
+  img: icons/magic/light/projectiles-salvo-blue.webp
+  atividades:
+  - tipo: save
+    nome: Estrelas em Colapso
+    save: {atr: des}
+    dano: [6d8 force ^]
+er-mag-escuridao-eterna:
+  img: icons/magic/symbols/runes-star-orange-purple.webp
+  area: {esfera: 30}
+  atividades:
+  - {tipo: utility, nome: Escuridão Eterna}
+er-mag-furia-gelmir:
+  img: icons/magic/fire/projectile-fireball-smoke-orange.webp
+  area: {esfera: 20}
+  atividades:
+  - tipo: save
+    nome: Fúria de Gelmir
+    save: {atr: des}
+    dano: [4d6 fire]
+er-mag-fragmento-cometa:
+  img: icons/magic/light/projectiles-salvo-blue.webp
+  area: {linha: 60}
+  atividades:
+  - tipo: save
+    nome: Fragmento de Cometa
+    save: {atr: des}
+    dano: [8d6 force ^]
+er-mag-meteorito:
+  img: icons/magic/earth/projectile-boulder-debris.webp
+  area: {cone: 30}
+  atividades:
+  - tipo: save
+    nome: Meteorito
+    save: {atr: des}
+    dano: [4d6 bludgeoning]
+er-mag-convocacao-tibia:
+  img: icons/magic/light/beams-strike-blue.webp
+  area: {esfera: 10}
+  atividades:
+  - tipo: attack
+    nome: Convocação de Tibia
+    ataque: {tipo: melee, classe: spell}
+    dano: [4d6 + @mod slashing ^]
+er-mag-tempestade-zamor:
+  img: icons/magic/water/projectile-ice-snowball.webp
+  area: {esfera: 20}
+  atividades:
+  - tipo: save
+    nome: Tempestade de Gelo de Zamor
+    save: {atr: con}
+    dano: [6d6 cold ^]
+er-mag-rancor-morte-antiga:
+  img: icons/magic/unholy/projectile-missile-green.webp
+  atividades:
+  - tipo: save
+    nome: Rancor da Morte Antiga
+    save: {atr: des}
+    dano: [10d8 necrotic ^]
+er-mag-liberacao-cristal:
+  img: icons/magic/light/projectiles-salvo-blue.webp
+  area: {esfera: 30}
+  atividades:
+  - tipo: damage
+    nome: Liberação de Cristal
+    dano: [10d4 force ^]
+er-mag-cristal-estilhacado:
+  img: icons/magic/light/projectiles-salvo-blue.webp
+  area: {cone: 30}
+  atividades:
+  - tipo: damage
+    nome: Cristal Estilhaçado
+    dano: [10d4 force ^]
+er-mag-estrelas-ruina:
+  img: icons/magic/light/projectiles-salvo-blue.webp
+  atividades:
+  - tipo: save
+    nome: Estrelas da Ruína
+    save: {atr: des}
+    dano: [10d8 force ^]
+er-mag-torrente-cristal:
+  img: icons/magic/light/projectiles-salvo-blue.webp
+  area: {linha: 100}
+  atividades:
+  - tipo: damage
+    nome: Torrente de Cristal
+    dano: [10d4 force ^]
+er-mag-explosao-chama-fantasma:
+  img: icons/magic/unholy/projectile-missile-green.webp
+  area: {esfera: 60}
+  atividades:
+  - tipo: save
+    nome: Explosão de Chama-Fantasma
+    save: {atr: des}
+    dano: [12d8 necrotic ^]
+er-mag-maestria-loretta:
+  img: icons/magic/light/projectiles-salvo-blue.webp
+  atividades:
+  - tipo: attack
+    nome: Maestria de Loretta
+    ataque: {tipo: ranged, classe: spell}
+    dano: [6d6 force]
+er-mag-rancor-rykard:
+  img: icons/magic/fire/projectile-fireball-smoke-orange.webp
+  area: {linha: 60}
+  atividades:
+  - tipo: save
+    nome: Rancor de Rykard
+    save: {atr: des}
+    dano: [10d6 fire ^]
+er-mag-cometa:
+  img: icons/magic/light/projectiles-salvo-blue.webp
+  area: {linha: 100}
+  atividades:
+  - tipo: save
+    nome: Cometa
+    save: {atr: des}
+    dano: [12d6 force ^]
+er-mag-chuva-estrelas-fundadora:
+  img: icons/magic/light/projectiles-salvo-blue.webp
+  area: {esfera: 40}
+  atividades:
+  - tipo: save
+    nome: Chuva de Estrelas Fundadora
+    save: {atr: des}
+    dano: [10d6 force ^]
+
+# --- conteúdo 0.2.0 ---
+er-mag-garra-fera:
+  img: icons/magic/light/beams-strike-blue.webp
+  area: {cone: 30}
+  atividades:
+  - tipo: save
+    nome: Garra da Fera
+    save: {atr: des}
+    dano: [1d4 slashing ^]
+er-mag-constituicao-bestial:
+  img: icons/magic/symbols/runes-star-orange-purple.webp
+  atividades:
+  - {tipo: utility, nome: Constituição Bestial}
+er-mag-funda-bestial:
+  img: icons/magic/earth/projectiles-fire-stone-salvo.webp
+  atividades:
+  - tipo: attack
+    nome: Funda Bestial
+    ataque: {tipo: ranged, classe: spell}
+    dano: [1d8 piercing ^]
+er-mag-aproximacao-assassino:
+  img: icons/magic/symbols/runes-star-orange-purple.webp
+  atividades:
+  - {tipo: utility, nome: Aproximação do Assassino}
+er-mag-vitalidade-bestial:
+  img: icons/magic/symbols/runes-star-orange-purple.webp
+  atividades:
+  - {tipo: utility, nome: Vitalidade Bestial}
+er-mag-garras-chama-sangue:
+  img: icons/magic/fire/projectile-fireball-smoke-orange.webp
+  atividades:
+  - tipo: save
+    nome: Garras de Chama de Sangue
+    save: {atr: con}
+    dano: [3d4 fire ^]
+er-mag-curar-veneno:
+  img: icons/magic/symbols/runes-star-orange-purple.webp
+  atividades:
+  - {tipo: utility, nome: Curar Veneno}
+er-mag-disco-luz:
+  img: icons/magic/light/beam-rays-yellow.webp
+  area: {linha: 30}
+  atividades:
+  - tipo: save
+    nome: Disco de Luz
+    save: {atr: des}
+    dano: [2d8 radiant ^]
+er-mag-fortificacao-divina:
+  img: icons/magic/symbols/runes-star-orange-purple.webp
+  atividades:
+  - {tipo: utility, nome: Fortificação Divina}
+er-mag-armamento-eletrico:
+  img: icons/magic/symbols/runes-star-orange-purple.webp
+  atividades:
+  - {tipo: utility, nome: Armamento Elétrico}
+er-mag-fortificacao-chama:
+  img: icons/magic/symbols/runes-star-orange-purple.webp
+  atividades:
+  - {tipo: utility, nome: Fortificação contra Chama}
+er-mag-funda-chama:
+  img: icons/magic/fire/projectile-fireball-smoke-orange.webp
+  atividades:
+  - tipo: attack
+    nome: Funda de Chama
+    ataque: {tipo: ranged, classe: spell}
+    dano: [2d8 fire]
+er-mag-chama-purifique:
+  img: icons/magic/fire/projectile-fireball-smoke-orange.webp
+  atividades:
+  - tipo: damage
+    nome: Chama, Purifique-me
+    dano: [1d8 fire]
+er-mag-fortificacao-relampago:
+  img: icons/magic/symbols/runes-star-orange-purple.webp
+  atividades:
+  - {tipo: utility, nome: Fortificação contra Relâmpago}
+er-mag-ajuda-lorde:
+  img: icons/magic/symbols/runes-star-orange-purple.webp
+  area: {esfera: 10}
+  atividades:
+  - {tipo: utility, nome: Ajuda do Lorde}
+er-mag-fortificacao-magica:
+  img: icons/magic/symbols/runes-star-orange-purple.webp
+  atividades:
+  - {tipo: utility, nome: Fortificação Mágica}
+er-mag-cura-ordem:
+  img: icons/magic/symbols/runes-star-orange-purple.webp
+  atividades:
+  - {tipo: utility, nome: Cura da Ordem}
+er-mag-fios-peste:
+  img: icons/magic/earth/projectiles-fire-stone-salvo.webp
+  atividades:
+  - tipo: save
+    nome: Fios da Peste
+    save: {atr: des}
+    dano: [4d6 piercing ^]
+er-mag-nevoa-venenosa:
+  img: icons/magic/acid/projectile-faceted-glob.webp
+  area: {esfera: 10}
+  atividades:
+  - tipo: save
+    nome: Névoa Venenosa
+    save: {atr: con}
+    dano: [1d4 poison ^]
+er-mag-rejeicao:
+  img: icons/magic/symbols/runes-star-orange-purple.webp
+  area: {esfera: 10}
+  atividades:
+  - tipo: save
+    nome: Rejeição
+    save: {atr: for}
+er-mag-isca-sombria:
+  img: icons/magic/symbols/runes-star-orange-purple.webp
+  area: {esfera: 30}
+  atividades:
+  - tipo: save
+    nome: Isca Sombria
+    save: {atr: int}
+er-mag-pedra-gurranq:
+  img: icons/magic/earth/projectile-boulder-debris.webp
+  atividades:
+  - tipo: attack
+    nome: Pedra de Gurranq
+    ataque: {tipo: ranged, classe: spell}
+    dano: [3d6 bludgeoning ^]
+  - tipo: save
+    nome: Teste de resistência
+    save: {atr: for}
+er-mag-surja-chama:
+  img: icons/magic/fire/projectile-fireball-smoke-orange.webp
+  area: {linha: 10}
+  atividades:
+  - tipo: damage
+    nome: Surja, ó Chama
+    dano: [2d4 fire ^]
+er-mag-cura-urgente:
+  img: icons/magic/symbols/runes-star-orange-purple.webp
+  atividades:
+  - {tipo: utility, nome: Cura Urgente}
+er-mag-lamina-chama-negra:
+  img: icons/magic/symbols/runes-star-orange-purple.webp
+  atividades:
+  - {tipo: utility, nome: Lâmina de Chama Negra}
+er-mag-dadiva-sangue:
+  img: icons/magic/fire/projectile-fireball-smoke-orange.webp
+  area: {cone: 15}
+  atividades:
+  - tipo: save
+    nome: Dádiva de Sangue
+    save: {atr: con}
+    dano: [4d6 fire ^]
+er-mag-bencao-raio-dragao:
+  img: icons/magic/symbols/runes-star-orange-purple.webp
+  atividades:
+  - {tipo: utility, nome: Bênção do Raio Dracônico}
+er-mag-garra-dragao:
+  img: icons/magic/light/beams-strike-blue.webp
+  atividades:
+  - tipo: attack
+    nome: Garra de Dragão
+    ataque: {tipo: melee, classe: spell}
+    dano: [4d8 slashing ^]
+  - tipo: save
+    nome: Teste de resistência
+    save: {atr: for}
+er-mag-gelo-dragao:
+  img: icons/magic/water/projectile-ice-snowball.webp
+  area: {cone: 30}
+  atividades:
+  - tipo: save
+    nome: Gelo de Dragão
+    save: {atr: con}
+    dano: [3d6 cold ^]
+er-mag-pecado-mortal-fogo:
+  img: icons/magic/fire/projectile-fireball-smoke-orange.webp
+  atividades:
+  - tipo: damage
+    nome: Pecado Mortal do Fogo
+    dano: [2d8 fire ^]
+er-mag-halito-pedra-brilhante:
+  img: icons/magic/light/projectiles-salvo-blue.webp
+  area: {cone: 30}
+  atividades:
+  - tipo: save
+    nome: Hálito de Pedra-Brilhante
+    save: {atr: des}
+    dano: [4d6 force ^]
+er-mag-garra-fera-gurranq:
+  img: icons/magic/light/beams-strike-blue.webp
+  area: {esfera: 20}
+  atividades:
+  - tipo: save
+    nome: Garra da Fera de Gurranq
+    save: {atr: des}
+    dano: [4d6 slashing ^]
+er-mag-escudo-imutavel:
+  img: icons/magic/symbols/runes-star-orange-purple.webp
+  atividades:
+  - {tipo: utility, nome: Escudo Imutável}
+er-mag-litania-morte-correta:
+  img: icons/magic/light/beam-rays-yellow.webp
+  area: {cubo: 20}
+  atividades:
+  - tipo: save
+    nome: Litania da Morte Correta
+    save: {atr: sab}
+    dano: [3d6 radiant ^]
+er-mag-halito-magma:
+  img: icons/magic/fire/projectile-fireball-smoke-orange.webp
+  area: {esfera: 15}
+  atividades:
+  - tipo: attack
+    nome: Hálito de Magma
+    ataque: {tipo: melee, classe: spell}
+    dano: [3d6 fire ^]
+er-mag-chama-frenesi:
+  img: icons/magic/fire/projectile-fireball-smoke-orange.webp
+  area: {linha: 30}
+  atividades:
+  - tipo: save
+    nome: A Chama do Frenesi
+    save: {atr: sab}
+    dano: [4d6 fire ^]
+er-mag-relampago-dragoes-antigos:
+  img: icons/magic/lightning/bolt-strike-blue.webp
+  area: {esfera: 30}
+  atividades:
+  - tipo: attack
+    nome: Relâmpago dos Dragões Antigos
+    ataque: {tipo: melee, classe: spell}
+    dano: [6d6 lightning ^]
+er-mag-dadiva-bencao:
+  img: icons/magic/fire/projectile-fireball-smoke-orange.webp
+  area: {esfera: 10}
+  atividades:
+  - tipo: save
+    nome: Dádiva da Bênção
+    save: {atr: des}
+    dano: [7d6 fire ^]
+er-mag-mandibula-dragao:
+  img: icons/magic/earth/projectiles-fire-stone-salvo.webp
+  atividades:
+  - tipo: attack
+    nome: Mandíbula de Dragão
+    ataque: {tipo: melee, classe: spell}
+    dano: [6d8 piercing ^]
+er-mag-chama-proteja:
+  img: icons/magic/symbols/runes-star-orange-purple.webp
+  atividades:
+  - {tipo: utility, nome: 'Chama, Proteja-me'}
+er-mag-grande-cura:
+  img: icons/magic/symbols/runes-star-orange-purple.webp
+  area: {esfera: 15}
+  atividades:
+  - {tipo: heal, nome: Grande Cura, cura: 2d6 + @mod}
+er-mag-raio-afiado:
+  img: icons/magic/lightning/bolt-strike-blue.webp
+  atividades:
+  - tipo: save
+    nome: Raio Afiado
+    save: {atr: des}
+    dano: [4d10 lightning ^]
+er-mag-frenesi-inescapavel:
+  img: icons/magic/fire/projectile-fireball-smoke-orange.webp
+  atividades:
+  - tipo: attack
+    nome: Frenesi Inescapável
+    ataque: {tipo: melee, classe: spell}
+    dano: [4d6 fire ^]
+  - tipo: save
+    nome: Teste de resistência
+    save: {atr: sab}
+er-mag-presenca-nobre:
+  img: icons/magic/symbols/runes-star-orange-purple.webp
+  area: {esfera: 10}
+  atividades:
+  - tipo: save
+    nome: Presença Nobre
+    save: {atr: for}
+er-mag-tres-aneis-luz:
+  img: icons/magic/light/beam-rays-yellow.webp
+  atividades:
+  - tipo: save
+    nome: Três Anéis de Luz
+    save: {atr: des}
+    dano: [4d8 radiant ^]
+er-mag-raio-dragao-vyke:
+  img: icons/magic/lightning/bolt-strike-blue.webp
+  atividades:
+  - tipo: damage
+    nome: Raio Dracônico de Vyke
+    dano: [1d4 + @mod lightning]
+er-mag-chama-agheel:
+  img: icons/magic/fire/projectile-fireball-smoke-orange.webp
+  area: {cone: 30}
+  atividades:
+  - tipo: save
+    nome: Chama de Agheel
+    save: {atr: des}
+    dano: [5d6 fire ^]
+er-mag-protecao-chama-negra:
+  img: icons/magic/symbols/runes-star-orange-purple.webp
+  atividades:
+  - {tipo: utility, nome: Proteção da Chama Negra}
+er-mag-nevoa-borealis:
+  img: icons/magic/water/projectile-ice-snowball.webp
+  area: {cone: 30}
+  atividades:
+  - tipo: save
+    nome: Névoa de Borealis
+    save: {atr: con}
+    dano: [3d6 cold ^]
+er-mag-decadencia-ekzykes:
+  img: icons/magic/unholy/projectile-missile-green.webp
+  area: {cone: 30}
+  atividades:
+  - tipo: save
+    nome: Decadência de Ekzykes
+    save: {atr: con}
+    dano: [2d6 necrotic ^]
+er-mag-chama-caia-sobre-eles:
+  img: icons/magic/fire/projectile-fireball-smoke-orange.webp
+  area: {cone: 40}
+  atividades:
+  - tipo: save
+    nome: Chama, Caia sobre Eles
+    save: {atr: des}
+    dano: [6d8 fire ^]
+er-mag-chama-gigantes:
+  img: icons/magic/fire/projectile-fireball-smoke-orange.webp
+  area: {esfera: 20}
+  atividades:
+  - tipo: save
+    nome: Chama dos Gigantes, Leve-os
+    save: {atr: des}
+    dano: [8d6 fire ^]
+er-mag-rugido-greyoll:
+  img: icons/magic/sonic/explosion-shock-wave-teal.webp
+  area: {esfera: 30}
+  atividades:
+  - tipo: save
+    nome: Rugido de Greyoll
+    save: {atr: con}
+    dano: [6d8 thunder ^]
+er-mag-lei-causalidade:
+  img: icons/magic/light/beam-rays-yellow.webp
+  area: {esfera: 10}
+  atividades:
+  - tipo: save
+    nome: Lei da Causalidade
+    save: {atr: des}
+    dano: [12d6 radiant ^]
+er-mag-golpe-relampago:
+  img: icons/magic/lightning/bolt-strike-blue.webp
+  area: {linha: 60}
+  atividades:
+  - tipo: save
+    nome: Golpe de Relâmpago
+    save: {atr: des}
+    dano: [5d10 lightning ^]
+er-mag-chama-negra-flageladora:
+  img: icons/magic/fire/projectile-fireball-smoke-orange.webp
+  area: {cone: 15}
+  atividades:
+  - tipo: save
+    nome: Chama Negra Flageladora
+    save: {atr: des}
+    dano: [3d8 fire ^]
+er-mag-magma-theodorix:
+  img: icons/magic/fire/projectile-fireball-smoke-orange.webp
+  area: {esfera: 15}
+  atividades:
+  - tipo: save
+    nome: Magma de Theodorix
+    save: {atr: des}
+    dano: [5d6 fire ^]
+er-mag-bencao-arvore:
+  img: icons/magic/symbols/runes-star-orange-purple.webp
+  area: {esfera: 15}
+  atividades:
+  - {tipo: utility, nome: Bênção da Térvore}
+er-mag-barreira-ouro:
+  img: icons/magic/symbols/runes-star-orange-purple.webp
+  area: {esfera: 10}
+  atividades:
+  - {tipo: utility, nome: Barreira de Ouro}
+er-mag-lanca-relampago-congelado:
+  img: icons/magic/lightning/bolt-strike-blue.webp
+  area: {cone: 30}
+  atividades:
+  - tipo: attack
+    nome: Lança de Relâmpago Congelado
+    ataque: {tipo: melee, classe: spell}
+    dano: [2d12 lightning]
+er-mag-uivo-shabriri:
+  img: icons/magic/control/hypnosis-mesmerism-swirl.webp
+  area: {esfera: 30}
+  atividades:
+  - tipo: save
+    nome: Uivo de Shabriri
+    save: {atr: sab}
+    dano: [6d8 psychic ^]
+er-mag-lei-regressao:
+  img: icons/magic/symbols/runes-star-orange-purple.webp
+  area: {esfera: 10}
+  atividades:
+  - {tipo: utility, nome: Lei da Regressão}
+er-mag-cura-lorde:
+  img: icons/magic/symbols/runes-star-orange-purple.webp
+  area: {esfera: 20}
+  atividades:
+  - {tipo: heal, nome: Cura do Lorde, cura: 4d8 + @mod}
+er-mag-aneis-luz-radagon:
+  img: icons/magic/light/beam-rays-yellow.webp
+  area: {esfera: 15}
+  atividades:
+  - tipo: save
+    nome: Anéis de Luz de Radagon
+    save: {atr: car}
+    dano: [8d8 radiant ^]
+er-mag-frenesi-insuportavel:
+  img: icons/magic/fire/projectile-fireball-smoke-orange.webp
+  area: {cone: 60}
+  atividades:
+  - tipo: save
+    nome: Frenesi Insuportável
+    save: {atr: sab}
+    dano: [6d6 fire ^]
+er-mag-ira-ouro:
+  img: icons/magic/light/beam-rays-yellow.webp
+  area: {esfera: 10}
+  atividades:
+  - tipo: save
+    nome: Ira do Ouro
+    save: {atr: for}
+    dano: [2d8 radiant ^]
+er-mag-ritual-chama-negra:
+  img: icons/magic/fire/projectile-fireball-smoke-orange.webp
+  area: {esfera: 10}
+  atividades:
+  - tipo: damage
+    nome: Ritual da Chama Negra
+    dano: [4d6 fire ^]
+er-mag-chama-deus-maldito:
+  img: icons/magic/fire/projectile-fireball-smoke-orange.webp
+  area: {esfera: 15}
+  atividades:
+  - tipo: save
+    nome: Chama do Deus Maldito
+    save: {atr: des}
+    dano: [4d6 fire]
+er-mag-glaive-lansseax:
+  img: icons/magic/lightning/bolt-strike-blue.webp
+  area: {cone: 60}
+  atividades:
+  - tipo: save
+    nome: Glaive de Lansseax
+    save: {atr: des}
+    dano: [6d8 lightning ^]
+er-mag-relampago-morte:
+  img: icons/magic/lightning/bolt-strike-blue.webp
+  area: {esfera: 30}
+  atividades:
+  - tipo: save
+    nome: Relâmpago da Morte
+    save: {atr: des}
+    dano: [8d6 lightning ^]
+er-mag-cura-arvore:
+  img: icons/magic/lightning/bolt-strike-blue.webp
+  area: {esfera: 30}
+  atividades:
+  - tipo: attack
+    nome: Cura da Térvore
+    ataque: {tipo: melee, classe: spell}
+    dano: [4d12 lightning ^]
+er-mag-lamina-negra:
+  img: icons/magic/unholy/projectile-missile-green.webp
+  atividades:
+  - tipo: attack
+    nome: Lâmina Negra
+    ataque: {tipo: melee, classe: spell}
+    dano: [6d10 necrotic]
+  - tipo: save
+    nome: Teste de resistência
+    save: {atr: des}
+er-mag-ruina-placidusax:
+  img: icons/magic/lightning/bolt-strike-blue.webp
+  atividades:
+  - tipo: save
+    nome: Ruína de Placidusax
+    save: {atr: des}
+    dano: [6d6 lightning]
+er-mag-aeonia-escarlate:
+  img: icons/magic/unholy/projectile-missile-green.webp
+  area: {esfera: 20}
+  atividades:
+  - tipo: save
+    nome: Aeonia Escarlate
+    save: {atr: con}
+    dano: [8d6 necrotic]
+er-mag-estrelas-anciaas:
+  img: icons/magic/light/beam-rays-yellow.webp
+  atividades:
+  - tipo: damage
+    nome: Estrelas Anciãs
+    dano: [10d4 radiant]
