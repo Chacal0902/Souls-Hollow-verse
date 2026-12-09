@@ -147,7 +147,27 @@
       "foundry": {
         "tipo": "npc"
       },
-      "recompensa": "200 geo"
+      "recompensa": "200 geo",
+      "fases": [
+        {
+          "nome": "Fase 2 — Armadura Rachada",
+          "gatilho": 50,
+          "desc": "A armadura racha e o verme lá dentro fica à mostra por um instante.",
+          "efeito": {
+            "nome": "Armadura Rachada",
+            "desc": "Exposto por 1 rodada.",
+            "status": "shvExposto",
+            "rodadas": 1,
+            "mudancas": [
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "-2"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "hk-mon-hornet",
@@ -269,6 +289,46 @@
         {
           "nome": "Teletransporte",
           "desc": "60 pés."
+        }
+      ],
+      "fases": [
+        {
+          "nome": "Fase 2 — Desespero",
+          "gatilho": 0,
+          "curar": 50,
+          "desc": "O Mestre da Alma finge cair e volta desesperado, mergulhando sem parar.",
+          "acoes": [
+            {
+              "nome": "Mergulho Desesperado",
+              "desc": "Cada criatura a até 10 pés faz teste de Destreza CD 15. Falha: 22 (5d8) força; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Desespero",
+            "desc": "+1d6 de dano nos ataques com arma, +0 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+0"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
         }
       ]
     },
@@ -465,7 +525,11 @@
       "fases": [
         {
           "nome": "Rei do Pesadelo",
-          "desc": "Versão ND 20: PV 320, +2d8 em tudo, espinhos de fogo em todo o chão a cada 3 rodadas."
+          "gatilho": "manual",
+          "ator": "hk-mon-rei-pesadelo",
+          "curar": "total",
+          "desc": "Na versão do pesadelo, Grimm volta como o Rei Pesadelo.",
+          "anuncio": "A trupe toca o último ato. Grimm se torna o Rei do Pesadelo."
         }
       ],
       "relacoes": [
@@ -559,7 +623,11 @@
       "fases": [
         {
           "nome": "Fase final — Radiância",
-          "desc": "Se os personagens tiverem o Ferrão dos Sonhos e o Coração Sombrio, entram no sonho e enfrentam a Radiância."
+          "gatilho": "manual",
+          "ator": "hk-mon-radiancia",
+          "curar": "total",
+          "desc": "Se o grupo tiver o Ferrão dos Sonhos e o Coração Sombrio, entram no sonho e enfrentam a Radiância.",
+          "anuncio": "O Recipiente cai. No sonho, a luz abre os olhos."
         }
       ],
       "relacoes": [
@@ -643,6 +711,19 @@
       ],
       "relacoes": [
         "hk-div-radiancia"
+      ],
+      "fases": [
+        {
+          "nome": "Fase 2 — Ascensão",
+          "gatilho": 50,
+          "desc": "A Radiância sobe ao céu do sonho; espadas de luz caem por toda parte.",
+          "acoes": [
+            {
+              "nome": "Chuva de Espadas de Luz",
+              "desc": "Cada criatura num raio de 30 pés de um ponto a até 120 pés faz teste de Destreza CD 22. Falha: 54 (12d8) radiante; sucesso: metade. (Recarga 5-6)"
+            }
+          ]
+        }
       ]
     },
     {
@@ -939,7 +1020,11 @@
       "fases": [
         {
           "nome": "Lace Perdida",
-          "desc": "No final, Lace consumida pelo Vazio: ND 20, PV 300, ataques +2d8 necrótico."
+          "gatilho": "manual",
+          "ator": "hk-mon-lace-perdida",
+          "curar": "total",
+          "desc": "No fim da história, Lace consumida pelo Vazio.",
+          "anuncio": "O Vazio toma Lace por completo."
         }
       ]
     },
@@ -1199,6 +1284,39 @@
       ],
       "relacoes": [
         "hk-div-karmelita"
+      ],
+      "fases": [
+        {
+          "nome": "Fase 2 — Rainha Furiosa",
+          "gatilho": 50,
+          "desc": "Karmelita gira mais rápido e não para de atacar.",
+          "efeito": {
+            "nome": "Fúria da Rainha Skarr",
+            "desc": "+1d8 de dano nos ataques com arma, +0 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+0"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
       ]
     },
     {
@@ -1339,7 +1457,21 @@
       "fases": [
         {
           "nome": "Fase 2 — Desfeita",
-          "desc": "Se a Melodia Tripla tocar, ela fica Exposta por 2 rodadas."
+          "gatilho": "manual",
+          "desc": "Se a Melodia Tripla tocar, a Mãe Seda fica Exposta por 2 rodadas.",
+          "efeito": {
+            "nome": "Desfeita",
+            "desc": "Exposta por 2 rodadas.",
+            "status": "shvExposto",
+            "rodadas": 2,
+            "mudancas": [
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "-2"
+              ]
+            ]
+          }
         }
       ],
       "relacoes": [
@@ -4359,12 +4491,7 @@
       "nd": "3",
       "sentidos": "Visão no escuro 60 pés, Percepção passiva 11",
       "idiomas": "—",
-      "tracos": [
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
-        }
-      ],
+      "tracos": [],
       "acoes": [
         {
           "nome": "Ataques Múltiplos",
@@ -4383,7 +4510,47 @@
         "tipo": "npc"
       },
       "recompensa": "300 Geo (365 with Fragile Greed )",
-      "fonte": "Dados de hollowsilk.gg; ficha própria"
+      "fonte": "Dados de hollowsilk.gg; ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Massive Moss Charger ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Golpe Devastador da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 13. Falha: 13 (3d8) concussão; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d6 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "hk-mon-watcher-knight",
@@ -4418,10 +4585,6 @@
         {
           "nome": "Resistência Lendária (2/dia)",
           "desc": "Se falhar num teste de resistência, pode escolher passar."
-        },
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
         }
       ],
       "acoes": [
@@ -4452,7 +4615,47 @@
           "desc": "Move metade do deslocamento sem provocar ataques."
         }
       ],
-      "fonte": "Dados de hollowsilk.gg; ficha própria"
+      "fonte": "Dados de hollowsilk.gg; ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Watcher Knight ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Golpe Devastador da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 19. Falha: 54 (12d8) concussão; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d8 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "hk-mon-god-tamer",
@@ -4487,10 +4690,6 @@
         {
           "nome": "Resistência Lendária (2/dia)",
           "desc": "Se falhar num teste de resistência, pode escolher passar."
-        },
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
         }
       ],
       "acoes": [
@@ -4521,7 +4720,47 @@
           "desc": "Move metade do deslocamento sem provocar ataques."
         }
       ],
-      "fonte": "Dados de hollowsilk.gg; ficha própria"
+      "fonte": "Dados de hollowsilk.gg; ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "God Tamer ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Golpe Devastador da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 19. Falha: 45 (10d8) concussão; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d8 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "hk-mon-oblobble",
@@ -4556,10 +4795,6 @@
         {
           "nome": "Resistência Lendária (2/dia)",
           "desc": "Se falhar num teste de resistência, pode escolher passar."
-        },
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
         }
       ],
       "acoes": [
@@ -4590,7 +4825,47 @@
           "desc": "Move metade do deslocamento sem provocar ataques."
         }
       ],
-      "fonte": "Dados de hollowsilk.gg; ficha própria"
+      "fonte": "Dados de hollowsilk.gg; ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Oblobble ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Golpe Devastador da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 16. Falha: 31 (7d8) concussão; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d8 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "hk-mon-nailmasters-oro-mato",
@@ -4625,10 +4900,6 @@
         {
           "nome": "Resistência Lendária (2/dia)",
           "desc": "Se falhar num teste de resistência, pode escolher passar."
-        },
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
         }
       ],
       "acoes": [
@@ -4659,7 +4930,47 @@
           "desc": "Move metade do deslocamento sem provocar ataques."
         }
       ],
-      "fonte": "Dados de hollowsilk.gg; ficha própria"
+      "fonte": "Dados de hollowsilk.gg; ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Nailmasters Oro & Mato ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Golpe Devastador da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 20. Falha: 58 (13d8) concussão; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d8 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "hk-mon-paintmaster-sheo",
@@ -4694,10 +5005,6 @@
         {
           "nome": "Resistência Lendária (2/dia)",
           "desc": "Se falhar num teste de resistência, pode escolher passar."
-        },
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
         }
       ],
       "acoes": [
@@ -4728,7 +5035,47 @@
           "desc": "Move metade do deslocamento sem provocar ataques."
         }
       ],
-      "fonte": "Dados de hollowsilk.gg; ficha própria"
+      "fonte": "Dados de hollowsilk.gg; ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Paintmaster Sheo ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Golpe Devastador da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 18. Falha: 45 (10d8) concussão; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d8 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "hk-mon-great-nailsage-sly",
@@ -4763,10 +5110,6 @@
         {
           "nome": "Resistência Lendária (2/dia)",
           "desc": "Se falhar num teste de resistência, pode escolher passar."
-        },
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
         }
       ],
       "acoes": [
@@ -4797,7 +5140,47 @@
           "desc": "Move metade do deslocamento sem provocar ataques."
         }
       ],
-      "fonte": "Dados de hollowsilk.gg; ficha própria"
+      "fonte": "Dados de hollowsilk.gg; ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Great Nailsage Sly ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Golpe Devastador da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 19. Falha: 45 (10d8) concussão; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d8 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "hk-mon-white-defender",
@@ -4832,10 +5215,6 @@
         {
           "nome": "Resistência Lendária (2/dia)",
           "desc": "Se falhar num teste de resistência, pode escolher passar."
-        },
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
         }
       ],
       "acoes": [
@@ -4866,7 +5245,47 @@
           "desc": "Move metade do deslocamento sem provocar ataques."
         }
       ],
-      "fonte": "Dados de hollowsilk.gg; ficha própria"
+      "fonte": "Dados de hollowsilk.gg; ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "White Defender ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Golpe Devastador da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 19. Falha: 54 (12d8) concussão; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d8 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "hk-mon-grimm-hk",
@@ -4901,10 +5320,6 @@
         {
           "nome": "Resistência Lendária (2/dia)",
           "desc": "Se falhar num teste de resistência, pode escolher passar."
-        },
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
         }
       ],
       "acoes": [
@@ -4935,7 +5350,47 @@
           "desc": "Move metade do deslocamento sem provocar ataques."
         }
       ],
-      "fonte": "Dados de hollowsilk.gg; ficha própria"
+      "fonte": "Dados de hollowsilk.gg; ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Grimm ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Golpe Devastador da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 18. Falha: 36 (8d8) concussão; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d8 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "hk-mon-nightmare-king",
@@ -4970,10 +5425,6 @@
         {
           "nome": "Resistência Lendária (2/dia)",
           "desc": "Se falhar num teste de resistência, pode escolher passar."
-        },
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
         }
       ],
       "acoes": [
@@ -5004,7 +5455,47 @@
           "desc": "Move metade do deslocamento sem provocar ataques."
         }
       ],
-      "fonte": "Dados de hollowsilk.gg; ficha própria"
+      "fonte": "Dados de hollowsilk.gg; ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Nightmare King ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Erupção da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 19. Falha: 54 (12d8) fogo; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d8 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "hk-mon-pale-lurker",
@@ -5035,12 +5526,7 @@
       "nd": "4",
       "sentidos": "Visão no escuro 60 pés, Percepção passiva 12",
       "idiomas": "—",
-      "tracos": [
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
-        }
-      ],
+      "tracos": [],
       "acoes": [
         {
           "nome": "Ataques Múltiplos",
@@ -5059,7 +5545,47 @@
         "tipo": "npc"
       },
       "recompensa": "Simple Key",
-      "fonte": "Dados de hollowsilk.gg; ficha própria"
+      "fonte": "Dados de hollowsilk.gg; ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Pale Lurker ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Golpe Devastador da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 14. Falha: 18 (4d8) concussão; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d6 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "hk-mon-zote-hk",
@@ -5090,12 +5616,7 @@
       "nd": "4",
       "sentidos": "Visão no escuro 60 pés, Percepção passiva 11",
       "idiomas": "—",
-      "tracos": [
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
-        }
-      ],
+      "tracos": [],
       "acoes": [
         {
           "nome": "Ataques Múltiplos",
@@ -5114,7 +5635,47 @@
         "tipo": "npc"
       },
       "recompensa": "Trial of the Warrior rewards",
-      "fonte": "Dados de hollowsilk.gg; ficha própria"
+      "fonte": "Dados de hollowsilk.gg; ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Zote ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Golpe Devastador da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 14. Falha: 18 (4d8) concussão; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d6 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "hk-mon-soul-warrior",
@@ -5145,12 +5706,7 @@
       "nd": "4",
       "sentidos": "Visão no escuro 60 pés, Percepção passiva 12",
       "idiomas": "—",
-      "tracos": [
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
-        }
-      ],
+      "tracos": [],
       "acoes": [
         {
           "nome": "Ataques Múltiplos",
@@ -5169,7 +5725,47 @@
         "tipo": "npc"
       },
       "recompensa": "Shade Soul (the one guarding it)",
-      "fonte": "Dados de hollowsilk.gg; ficha própria"
+      "fonte": "Dados de hollowsilk.gg; ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Soul Warrior ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Golpe Devastador da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 14. Falha: 18 (4d8) concussão; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d6 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "hk-mon-xero",
@@ -5200,12 +5796,7 @@
       "nd": "4",
       "sentidos": "Visão no escuro 60 pés, Percepção passiva 11",
       "idiomas": "—",
-      "tracos": [
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
-        }
-      ],
+      "tracos": [],
       "acoes": [
         {
           "nome": "Ataques Múltiplos",
@@ -5224,7 +5815,47 @@
         "tipo": "npc"
       },
       "recompensa": "100 Essence",
-      "fonte": "Dados de hollowsilk.gg; ficha própria"
+      "fonte": "Dados de hollowsilk.gg; ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Xero ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Grito da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 14. Falha: 18 (4d8) psíquico; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d6 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "hk-mon-gorb",
@@ -5255,12 +5886,7 @@
       "nd": "4",
       "sentidos": "Visão no escuro 60 pés, Percepção passiva 12",
       "idiomas": "—",
-      "tracos": [
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
-        }
-      ],
+      "tracos": [],
       "acoes": [
         {
           "nome": "Ataques Múltiplos",
@@ -5279,7 +5905,47 @@
         "tipo": "npc"
       },
       "recompensa": "100 Essence",
-      "fonte": "Dados de hollowsilk.gg; ficha própria"
+      "fonte": "Dados de hollowsilk.gg; ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Gorb ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Grito da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 14. Falha: 18 (4d8) psíquico; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d6 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "hk-mon-galien",
@@ -5310,12 +5976,7 @@
       "nd": "5",
       "sentidos": "Visão no escuro 60 pés, Percepção passiva 13",
       "idiomas": "—",
-      "tracos": [
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
-        }
-      ],
+      "tracos": [],
       "acoes": [
         {
           "nome": "Ataques Múltiplos",
@@ -5334,7 +5995,47 @@
         "tipo": "npc"
       },
       "recompensa": "200 Essence",
-      "fonte": "Dados de hollowsilk.gg; ficha própria"
+      "fonte": "Dados de hollowsilk.gg; ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Galien ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Grito da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 15. Falha: 18 (4d8) psíquico; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d6 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "hk-mon-no-eyes",
@@ -5365,12 +6066,7 @@
       "nd": "4",
       "sentidos": "Visão no escuro 60 pés, Percepção passiva 12",
       "idiomas": "—",
-      "tracos": [
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
-        }
-      ],
+      "tracos": [],
       "acoes": [
         {
           "nome": "Ataques Múltiplos",
@@ -5389,7 +6085,47 @@
         "tipo": "npc"
       },
       "recompensa": "200 Essence",
-      "fonte": "Dados de hollowsilk.gg; ficha própria"
+      "fonte": "Dados de hollowsilk.gg; ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "No Eyes ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Nuvem Tóxica da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 14. Falha: 18 (4d8) veneno; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d6 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "hk-mon-elder-hu",
@@ -5420,12 +6156,7 @@
       "nd": "5",
       "sentidos": "Visão no escuro 60 pés, Percepção passiva 15",
       "idiomas": "—",
-      "tracos": [
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
-        }
-      ],
+      "tracos": [],
       "acoes": [
         {
           "nome": "Ataques Múltiplos",
@@ -5444,7 +6175,47 @@
         "tipo": "npc"
       },
       "recompensa": "100 Essence",
-      "fonte": "Dados de hollowsilk.gg; ficha própria"
+      "fonte": "Dados de hollowsilk.gg; ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Elder Hu ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Nuvem Tóxica da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 15. Falha: 18 (4d8) veneno; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d6 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "hk-mon-hornet-sentinel",
@@ -5479,10 +6250,6 @@
         {
           "nome": "Resistência Lendária (2/dia)",
           "desc": "Se falhar num teste de resistência, pode escolher passar."
-        },
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
         }
       ],
       "acoes": [
@@ -5513,7 +6280,47 @@
           "desc": "Move metade do deslocamento sem provocar ataques."
         }
       ],
-      "fonte": "Dados de hollowsilk.gg; ficha própria"
+      "fonte": "Dados de hollowsilk.gg; ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Hornet Sentinel ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Golpe Devastador da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 17. Falha: 36 (8d8) concussão; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d8 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "hk-mon-enraged-guardian",
@@ -5544,12 +6351,7 @@
       "nd": "7",
       "sentidos": "Visão no escuro 60 pés, Percepção passiva 12",
       "idiomas": "—",
-      "tracos": [
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
-        }
-      ],
+      "tracos": [],
       "acoes": [
         {
           "nome": "Ataques Múltiplos",
@@ -5568,7 +6370,47 @@
         "tipo": "npc"
       },
       "recompensa": "Mask Shard",
-      "fonte": "Dados de hollowsilk.gg; ficha própria"
+      "fonte": "Dados de hollowsilk.gg; ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Enraged Guardian ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Onda de Choque da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 15. Falha: 22 (5d8) força; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d6 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "hk-mon-winged-nosk",
@@ -5603,10 +6445,6 @@
         {
           "nome": "Resistência Lendária (2/dia)",
           "desc": "Se falhar num teste de resistência, pode escolher passar."
-        },
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
         }
       ],
       "acoes": [
@@ -5637,7 +6475,47 @@
           "desc": "Move metade do deslocamento sem provocar ataques."
         }
       ],
-      "fonte": "Dados de hollowsilk.gg; ficha própria"
+      "fonte": "Dados de hollowsilk.gg; ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Winged Nosk ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Golpe Devastador da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 18. Falha: 36 (8d8) concussão; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d8 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "hk-mon-failed-champion",
@@ -5672,10 +6550,6 @@
         {
           "nome": "Resistência Lendária (2/dia)",
           "desc": "Se falhar num teste de resistência, pode escolher passar."
-        },
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
         }
       ],
       "acoes": [
@@ -5706,7 +6580,47 @@
           "desc": "Move metade do deslocamento sem provocar ataques."
         }
       ],
-      "fonte": "Dados de hollowsilk.gg; ficha própria"
+      "fonte": "Dados de hollowsilk.gg; ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Failed Champion ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Grito da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 19. Falha: 49 (11d8) psíquico; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d8 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "hk-mon-soul-tyrant",
@@ -5741,10 +6655,6 @@
         {
           "nome": "Resistência Lendária (2/dia)",
           "desc": "Se falhar num teste de resistência, pode escolher passar."
-        },
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
         }
       ],
       "acoes": [
@@ -5775,7 +6685,47 @@
           "desc": "Move metade do deslocamento sem provocar ataques."
         }
       ],
-      "fonte": "Dados de hollowsilk.gg; ficha própria"
+      "fonte": "Dados de hollowsilk.gg; ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Soul Tyrant ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Golpe Devastador da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 19. Falha: 49 (11d8) concussão; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d8 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "hk-mon-lost-kin",
@@ -5810,10 +6760,6 @@
         {
           "nome": "Resistência Lendária (2/dia)",
           "desc": "Se falhar num teste de resistência, pode escolher passar."
-        },
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
         }
       ],
       "acoes": [
@@ -5844,7 +6790,47 @@
           "desc": "Move metade do deslocamento sem provocar ataques."
         }
       ],
-      "fonte": "Dados de hollowsilk.gg; ficha própria"
+      "fonte": "Dados de hollowsilk.gg; ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Lost Kin ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Grito da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 19. Falha: 49 (11d8) psíquico; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d8 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "hk-mon-ooma",
@@ -11025,12 +12011,7 @@
       "nd": "7",
       "sentidos": "Visão no escuro 60 pés, Percepção passiva 12",
       "idiomas": "—",
-      "tracos": [
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
-        }
-      ],
+      "tracos": [],
       "acoes": [
         {
           "nome": "Ataques Múltiplos",
@@ -11049,7 +12030,47 @@
         "tipo": "npc"
       },
       "recompensa": "Access to the Pinstress",
-      "fonte": "Dados de hollowsilk.gg; ficha própria"
+      "fonte": "Dados de hollowsilk.gg; ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Great Conchfly ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Golpe Devastador da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 15. Falha: 22 (5d8) concussão; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d6 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "hk-mon-tormented-trobbio",
@@ -11084,10 +12105,6 @@
         {
           "nome": "Resistência Lendária (2/dia)",
           "desc": "Se falhar num teste de resistência, pode escolher passar."
-        },
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
         }
       ],
       "acoes": [
@@ -11118,7 +12135,47 @@
           "desc": "Move metade do deslocamento sem provocar ataques."
         }
       ],
-      "fonte": "Dados de hollowsilk.gg; ficha própria"
+      "fonte": "Dados de hollowsilk.gg; ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Tormented Trobbio ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Golpe Devastador da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 18. Falha: 45 (10d8) concussão; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d8 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "hk-mon-lost-garmond",
@@ -11153,10 +12210,6 @@
         {
           "nome": "Resistência Lendária (2/dia)",
           "desc": "Se falhar num teste de resistência, pode escolher passar."
-        },
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
         }
       ],
       "acoes": [
@@ -11187,7 +12240,47 @@
           "desc": "Move metade do deslocamento sem provocar ataques."
         }
       ],
-      "fonte": "Dados de hollowsilk.gg; ficha própria"
+      "fonte": "Dados de hollowsilk.gg; ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Lost Garmond ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Golpe Devastador da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 18. Falha: 40 (9d8) concussão; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d8 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "hk-mon-plasmified-zango",
@@ -11222,10 +12315,6 @@
         {
           "nome": "Resistência Lendária (2/dia)",
           "desc": "Se falhar num teste de resistência, pode escolher passar."
-        },
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
         }
       ],
       "acoes": [
@@ -11256,7 +12345,47 @@
           "desc": "Move metade do deslocamento sem provocar ataques."
         }
       ],
-      "fonte": "Dados de hollowsilk.gg; ficha própria"
+      "fonte": "Dados de hollowsilk.gg; ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Plasmified Zango ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Golpe Devastador da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 18. Falha: 45 (10d8) concussão; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d8 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "hk-mon-gurr-the-outcast",
@@ -11291,10 +12420,6 @@
         {
           "nome": "Resistência Lendária (2/dia)",
           "desc": "Se falhar num teste de resistência, pode escolher passar."
-        },
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
         }
       ],
       "acoes": [
@@ -11325,7 +12450,47 @@
           "desc": "Move metade do deslocamento sem provocar ataques."
         }
       ],
-      "fonte": "Dados de hollowsilk.gg; ficha própria"
+      "fonte": "Dados de hollowsilk.gg; ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Gurr the Outcast ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Golpe Devastador da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 18. Falha: 45 (10d8) concussão; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d8 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "hk-mon-crawfather",
@@ -11360,10 +12525,6 @@
         {
           "nome": "Resistência Lendária (2/dia)",
           "desc": "Se falhar num teste de resistência, pode escolher passar."
-        },
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
         }
       ],
       "acoes": [
@@ -11394,7 +12555,47 @@
           "desc": "Move metade do deslocamento sem provocar ataques."
         }
       ],
-      "fonte": "Dados de hollowsilk.gg; ficha própria"
+      "fonte": "Dados de hollowsilk.gg; ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Crawfather ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Onda Sombria da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 19. Falha: 49 (11d8) necrótico; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d8 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "hk-mon-watcher-at-the-edge",
@@ -11429,10 +12630,6 @@
         {
           "nome": "Resistência Lendária (2/dia)",
           "desc": "Se falhar num teste de resistência, pode escolher passar."
-        },
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
         }
       ],
       "acoes": [
@@ -11463,7 +12660,47 @@
           "desc": "Move metade do deslocamento sem provocar ataques."
         }
       ],
-      "fonte": "Dados de hollowsilk.gg; ficha própria"
+      "fonte": "Dados de hollowsilk.gg; ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Watcher at the Edge ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Golpe Devastador da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 18. Falha: 40 (9d8) concussão; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d8 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "hk-mon-shakra",
@@ -11498,10 +12735,6 @@
         {
           "nome": "Resistência Lendária (2/dia)",
           "desc": "Se falhar num teste de resistência, pode escolher passar."
-        },
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
         }
       ],
       "acoes": [
@@ -11532,7 +12765,47 @@
           "desc": "Move metade do deslocamento sem provocar ataques."
         }
       ],
-      "fonte": "Dados de hollowsilk.gg; ficha própria"
+      "fonte": "Dados de hollowsilk.gg; ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Shakra ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Golpe Devastador da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 16. Falha: 31 (7d8) concussão; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d8 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "hk-mon-summoned-saviour",
@@ -11567,10 +12840,6 @@
         {
           "nome": "Resistência Lendária (2/dia)",
           "desc": "Se falhar num teste de resistência, pode escolher passar."
-        },
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
         }
       ],
       "acoes": [
@@ -11601,7 +12870,47 @@
           "desc": "Move metade do deslocamento sem provocar ataques."
         }
       ],
-      "fonte": "Dados de hollowsilk.gg; ficha própria"
+      "fonte": "Dados de hollowsilk.gg; ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Summoned Saviour ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Golpe Devastador da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 16. Falha: 27 (6d8) concussão; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d6 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "hk-mon-lace-the-cradle",
@@ -11636,10 +12945,6 @@
         {
           "nome": "Resistência Lendária (2/dia)",
           "desc": "Se falhar num teste de resistência, pode escolher passar."
-        },
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
         }
       ],
       "acoes": [
@@ -11670,7 +12975,47 @@
           "desc": "Move metade do deslocamento sem provocar ataques."
         }
       ],
-      "fonte": "Dados de hollowsilk.gg; ficha própria"
+      "fonte": "Dados de hollowsilk.gg; ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Lace (The Cradle) ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Golpe Devastador da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 18. Falha: 36 (8d8) concussão; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d8 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "hk-mon-savage-beastfly-far-fields",
@@ -11705,10 +13050,6 @@
         {
           "nome": "Resistência Lendária (2/dia)",
           "desc": "Se falhar num teste de resistência, pode escolher passar."
-        },
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
         }
       ],
       "acoes": [
@@ -11739,7 +13080,47 @@
           "desc": "Move metade do deslocamento sem provocar ataques."
         }
       ],
-      "fonte": "Dados de hollowsilk.gg; ficha própria"
+      "fonte": "Dados de hollowsilk.gg; ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Savage Beastfly (Far Fields) ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Golpe Devastador da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 17. Falha: 31 (7d8) concussão; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d8 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "hk-mon-double-moss-mother",
@@ -11770,12 +13151,7 @@
       "nd": "6",
       "sentidos": "Visão no escuro 60 pés, Percepção passiva 12",
       "idiomas": "—",
-      "tracos": [
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
-        }
-      ],
+      "tracos": [],
       "acoes": [
         {
           "nome": "Ataques Múltiplos",
@@ -11794,7 +13170,47 @@
         "tipo": "npc"
       },
       "recompensa": "Weavelight",
-      "fonte": "Dados de hollowsilk.gg; ficha própria"
+      "fonte": "Dados de hollowsilk.gg; ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Double Moss Mother ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Golpe Devastador da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 15. Falha: 22 (5d8) concussão; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d6 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "hk-mon-pond-skipper",

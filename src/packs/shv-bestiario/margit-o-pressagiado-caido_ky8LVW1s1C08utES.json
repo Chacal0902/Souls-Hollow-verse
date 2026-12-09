@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Pressagiado de bengala e martelo de luz que barra o caminho ao Castelo Stormveil.</em></p></blockquote><p>É Morgott sob disfarce, a sombra que vigia os Maculados indignos na porta de Godrick.</p><p><strong>Recompensa:</strong> 12.000 runas, Grilhão de Margit</p><p class=\"shv-fonte\"><small>Original: Margit, the Fell Omen · Jogo: ER</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Pressagiado de bengala e martelo de luz que barra o caminho ao Castelo Stormveil.</em></p></blockquote><p>É Morgott sob disfarce, a sombra que vigia os Maculados indignos na porta de Godrick.</p><h3>Fases</h3><p><strong>Fase 2 — Martelo Dourado.</strong> Margit forja armas de luz no meio dos golpes.</p><p><strong>Recompensa:</strong> 12.000 runas, Grilhão de Margit</p><p class=\"shv-fonte\"><small>Original: Margit, the Fell Omen · Jogo: ER</small></p>",
     "public": ""
    },
    "alignment": "Leal Mau",
@@ -2096,7 +2096,271 @@
     "pressagiado",
     "limgrave",
     "tempestade"
-   ]
+   ],
+   "fases": {
+    "modo": "padrao",
+    "lista": [
+     {
+      "id": "5EDvQJUmELIwHdgX",
+      "nome": "Fase 2 — Martelo Dourado",
+      "desc": "Margit forja armas de luz no meio dos golpes.",
+      "gatilho": {
+       "tipo": "pv",
+       "pct": 50
+      },
+      "tipo": "alterar",
+      "update": {},
+      "criar": [
+       {
+        "_id": "5pwHZvWTf6EJ6hvu",
+        "name": "Bengala",
+        "type": "weapon",
+        "img": "icons/magic/light/explosion-star-glow-yellow.webp",
+        "system": {
+         "description": {
+          "value": "<p>+8, 10 pés. Acerto: 14 (2d8+5) concussão + 4 (1d8) radiante.</p>",
+          "chat": ""
+         },
+         "source": {
+          "custom": "",
+          "rules": "2024",
+          "book": "Souls Hollow Verse",
+          "page": "",
+          "license": "",
+          "revision": 1
+         },
+         "identified": true,
+         "unidentified": {
+          "description": ""
+         },
+         "container": null,
+         "quantity": 1,
+         "weight": {
+          "value": 0,
+          "units": "lb"
+         },
+         "price": {
+          "value": 0,
+          "denomination": "gp"
+         },
+         "rarity": "",
+         "attunement": "",
+         "attuned": false,
+         "equipped": true,
+         "cover": null,
+         "crewed": false,
+         "range": {
+          "value": null,
+          "long": null,
+          "units": "ft",
+          "reach": 10
+         },
+         "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+         },
+         "damage": {
+          "base": {
+           "number": null,
+           "denomination": 0,
+           "types": [],
+           "custom": {
+            "enabled": false
+           },
+           "scaling": {
+            "number": 1
+           },
+           "bonus": ""
+          },
+          "versatile": {
+           "number": null,
+           "denomination": null,
+           "bonus": "",
+           "types": [],
+           "custom": {
+            "enabled": false,
+            "formula": ""
+           },
+           "scaling": {
+            "mode": "",
+            "number": null,
+            "formula": ""
+           }
+          }
+         },
+         "armor": {
+          "value": null
+         },
+         "hp": {
+          "value": null,
+          "max": null,
+          "dt": null,
+          "conditions": ""
+         },
+         "type": {
+          "value": "natural",
+          "baseItem": ""
+         },
+         "magicalBonus": null,
+         "properties": [],
+         "proficient": null,
+         "activities": {
+          "3Ejd3Fuf7O86UABA": {
+           "type": "attack",
+           "name": "",
+           "_id": "3Ejd3Fuf7O86UABA",
+           "sort": 100000,
+           "activation": {
+            "type": "action",
+            "value": null,
+            "override": false,
+            "condition": ""
+           },
+           "consumption": {
+            "scaling": {
+             "allowed": false,
+             "max": ""
+            },
+            "spellSlot": true,
+            "targets": []
+           },
+           "description": {
+            "chatFlavor": ""
+           },
+           "duration": {
+            "units": "inst",
+            "concentration": false,
+            "override": false,
+            "value": "",
+            "special": ""
+           },
+           "effects": [],
+           "range": {
+            "override": false,
+            "units": "self",
+            "special": "",
+            "value": ""
+           },
+           "target": {
+            "template": {
+             "contiguous": false,
+             "units": "ft",
+             "type": "",
+             "stationary": false,
+             "size": "",
+             "count": "",
+             "width": "",
+             "height": ""
+            },
+            "affects": {
+             "choice": false,
+             "count": "",
+             "type": "self",
+             "special": ""
+            },
+            "override": false,
+            "prompt": true
+           },
+           "uses": {
+            "spent": 0,
+            "recovery": [],
+            "max": ""
+           },
+           "attack": {
+            "ability": "",
+            "bonus": "8",
+            "critical": {
+             "threshold": null
+            },
+            "flat": true,
+            "type": {
+             "value": "",
+             "classification": ""
+            }
+           },
+           "damage": {
+            "critical": {
+             "bonus": ""
+            },
+            "includeBase": false,
+            "parts": [
+             {
+              "number": 2,
+              "denomination": 8,
+              "bonus": "5",
+              "custom": {
+               "enabled": false,
+               "formula": ""
+              },
+              "types": [
+               "bludgeoning"
+              ],
+              "modifiers": [],
+              "scaling": {
+               "number": 1,
+               "mode": "",
+               "formula": ""
+              }
+             },
+             {
+              "number": 1,
+              "denomination": 8,
+              "bonus": "",
+              "custom": {
+               "enabled": false,
+               "formula": ""
+              },
+              "types": [
+               "radiant"
+              ],
+              "modifiers": [],
+              "scaling": {
+               "number": 1,
+               "mode": "",
+               "formula": ""
+              }
+             }
+            ]
+           },
+           "img": null,
+           "appliedEffects": [
+            "4awBYMh85YMXFJDS"
+           ],
+           "visibility": {
+            "identifier": "",
+            "level": {
+             "min": null,
+             "max": null
+            },
+            "requireAttunement": false,
+            "requireIdentification": false,
+            "requireMagic": false
+           },
+           "flags": {},
+           "behaviors": []
+          }
+         },
+         "identifier": "bengala",
+         "mastery": "",
+         "ammunition": {
+          "type": ""
+         }
+        },
+        "effects": [],
+        "sort": 910000,
+        "ownership": {
+         "default": 0
+        },
+        "flags": {}
+       }
+      ],
+      "remover": [
+       "Bengala"
+      ]
+     }
+    ]
+   }
   }
  },
  "_stats": {

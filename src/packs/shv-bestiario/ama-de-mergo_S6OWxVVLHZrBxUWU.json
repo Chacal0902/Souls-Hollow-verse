@@ -539,7 +539,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Grande Ser de muitos braços e lâminas que embala um berço vazio no alto do Pesadelo.</em></p></blockquote><p>Cuida de Mergo, o bebê do Grande Ser; seu choro é a razão pela qual a lua desce.</p><p><strong>Recompensa:</strong> 22.000 ecos de sangue, Cordão Umbilical de Um Terceiro</p><p class=\"shv-fonte\"><small>Original: Mergo's Wet Nurse · Jogo: BB</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Grande Ser de muitos braços e lâminas que embala um berço vazio no alto do Pesadelo.</em></p></blockquote><p>Cuida de Mergo, o bebê do Grande Ser; seu choro é a razão pela qual a lua desce.</p><h3>Fases</h3><p><strong>Fase 2 — Clone das Sombras.</strong> Um segundo vulto da ama surge e ataca junto.</p><p><strong>Recompensa:</strong> 22.000 ecos de sangue, Cordão Umbilical de Um Terceiro</p><p class=\"shv-fonte\"><small>Original: Mergo's Wet Nurse · Jogo: BB</small></p>",
     "public": ""
    },
    "alignment": "Leal Neutro",
@@ -2021,7 +2021,156 @@
     "grande ser",
     "pesadelo",
     "escuridão"
-   ]
+   ],
+   "fases": {
+    "modo": "padrao",
+    "lista": [
+     {
+      "id": "tDlqtlSbsRyncGNW",
+      "nome": "Fase 2 — Clone das Sombras",
+      "desc": "Um segundo vulto da ama surge e ataca junto.",
+      "gatilho": {
+       "tipo": "pv",
+       "pct": 50
+      },
+      "tipo": "alterar",
+      "update": {},
+      "criar": [
+       {
+        "_id": "iMJ23PajJjjxE3yr",
+        "name": "Ataques Múltiplos",
+        "type": "feat",
+        "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
+        "system": {
+         "description": {
+          "value": "<p>Quatro ataques com Lâminas.</p>",
+          "chat": ""
+         },
+         "source": {
+          "custom": "",
+          "rules": "2024",
+          "book": "Souls Hollow Verse",
+          "page": "",
+          "license": "",
+          "revision": 1
+         },
+         "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+         },
+         "type": {
+          "value": "monster",
+          "subtype": ""
+         },
+         "prerequisites": {
+          "level": null,
+          "items": [],
+          "repeatable": false
+         },
+         "properties": [],
+         "requirements": "",
+         "identifier": "ataques-multiplos",
+         "activities": {
+          "UbcMk2KY1OoObgX5": {
+           "type": "utility",
+           "name": "",
+           "_id": "UbcMk2KY1OoObgX5",
+           "activation": {
+            "type": "action",
+            "value": null,
+            "override": false,
+            "condition": ""
+           },
+           "consumption": {
+            "scaling": {
+             "allowed": false,
+             "max": ""
+            },
+            "spellSlot": true,
+            "targets": []
+           },
+           "description": {
+            "chatFlavor": ""
+           },
+           "duration": {
+            "units": "inst",
+            "concentration": false,
+            "override": false,
+            "value": "",
+            "special": ""
+           },
+           "effects": [],
+           "range": {
+            "override": false,
+            "units": "self",
+            "special": "",
+            "value": ""
+           },
+           "target": {
+            "template": {
+             "contiguous": false,
+             "units": "ft",
+             "type": "",
+             "stationary": false,
+             "size": "",
+             "count": "",
+             "width": "",
+             "height": ""
+            },
+            "affects": {
+             "choice": false,
+             "count": "",
+             "type": "self",
+             "special": ""
+            },
+            "override": false,
+            "prompt": true
+           },
+           "uses": {
+            "spent": 0,
+            "recovery": [],
+            "max": ""
+           },
+           "sort": 100000,
+           "roll": {
+            "prompt": false,
+            "visible": false,
+            "name": "",
+            "formula": ""
+           },
+           "img": null,
+           "visibility": {
+            "identifier": "",
+            "level": {
+             "min": null,
+             "max": null
+            },
+            "requireAttunement": false,
+            "requireIdentification": false,
+            "requireMagic": false
+           },
+           "behaviors": [],
+           "flags": {}
+          }
+         },
+         "advancement": {},
+         "enchant": {}
+        },
+        "effects": [],
+        "sort": 910000,
+        "ownership": {
+         "default": 0
+        },
+        "flags": {}
+       }
+      ],
+      "remover": [
+       "Ataques Múltiplos"
+      ]
+     }
+    ]
+   }
   }
  },
  "_stats": {

@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Juiz de armadura com alabarda que testa os Sem-Chama; ao meio da luta, explode em lodo negro.</em></p></blockquote><p>Gundyr espera os sem-chama no Cemitério das Cinzas; se falham, não seguem.</p><p><strong>Recompensa:</strong> 3.000 almas, Brasa</p><p class=\"shv-fonte\"><small>Original: Iudex Gundyr · Jogo: DS3</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Juiz de armadura com alabarda que testa os Sem-Chama; ao meio da luta, explode em lodo negro.</em></p></blockquote><p>Gundyr espera os sem-chama no Cemitério das Cinzas; se falham, não seguem.</p><h3>Fases</h3><p><strong>Fase 2 — Forma do Abismo.</strong> Uma massa negra estoura das costas de Gundyr.</p><p><strong>Recompensa:</strong> 3.000 almas, Brasa</p><p class=\"shv-fonte\"><small>Original: Iudex Gundyr · Jogo: DS3</small></p>",
     "public": ""
    },
    "alignment": "Leal Neutro",
@@ -1563,7 +1563,440 @@
     "juiz",
     "cemitério",
     "abismo"
-   ]
+   ],
+   "fases": {
+    "modo": "padrao",
+    "lista": [
+     {
+      "id": "eBKKmb9X4nOpm0YR",
+      "nome": "Fase 2 — Forma do Abismo",
+      "desc": "Uma massa negra estoura das costas de Gundyr.",
+      "gatilho": {
+       "tipo": "pv",
+       "pct": 50
+      },
+      "tipo": "alterar",
+      "update": {
+       "system.traits.size": "lg"
+      },
+      "criar": [
+       {
+        "_id": "aHPs4yBrFG7TLASh",
+        "name": "Tentáculo do Abismo",
+        "type": "weapon",
+        "img": "icons/magic/death/skull-energy-light-purple.webp",
+        "system": {
+         "description": {
+          "value": "<p>+8, 15 pés. Acerto: 18 (3d8+5) concussão + 7 (2d6) necrótico.</p>",
+          "chat": ""
+         },
+         "source": {
+          "custom": "",
+          "rules": "2024",
+          "book": "Souls Hollow Verse",
+          "page": "",
+          "license": "",
+          "revision": 1
+         },
+         "identified": true,
+         "unidentified": {
+          "description": ""
+         },
+         "container": null,
+         "quantity": 1,
+         "weight": {
+          "value": 0,
+          "units": "lb"
+         },
+         "price": {
+          "value": 0,
+          "denomination": "gp"
+         },
+         "rarity": "",
+         "attunement": "",
+         "attuned": false,
+         "equipped": true,
+         "cover": null,
+         "crewed": false,
+         "range": {
+          "value": null,
+          "long": null,
+          "units": "ft",
+          "reach": 15
+         },
+         "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+         },
+         "damage": {
+          "base": {
+           "number": null,
+           "denomination": 0,
+           "types": [],
+           "custom": {
+            "enabled": false
+           },
+           "scaling": {
+            "number": 1
+           },
+           "bonus": ""
+          },
+          "versatile": {
+           "number": null,
+           "denomination": null,
+           "bonus": "",
+           "types": [],
+           "custom": {
+            "enabled": false,
+            "formula": ""
+           },
+           "scaling": {
+            "mode": "",
+            "number": null,
+            "formula": ""
+           }
+          }
+         },
+         "armor": {
+          "value": null
+         },
+         "hp": {
+          "value": null,
+          "max": null,
+          "dt": null,
+          "conditions": ""
+         },
+         "type": {
+          "value": "natural",
+          "baseItem": ""
+         },
+         "magicalBonus": null,
+         "properties": [],
+         "proficient": null,
+         "activities": {
+          "HGtOe6ReVaO8EU79": {
+           "type": "attack",
+           "name": "",
+           "_id": "HGtOe6ReVaO8EU79",
+           "sort": 100000,
+           "activation": {
+            "type": "action",
+            "value": null,
+            "override": false,
+            "condition": ""
+           },
+           "consumption": {
+            "scaling": {
+             "allowed": false,
+             "max": ""
+            },
+            "spellSlot": true,
+            "targets": []
+           },
+           "description": {
+            "chatFlavor": ""
+           },
+           "duration": {
+            "units": "inst",
+            "concentration": false,
+            "override": false,
+            "value": "",
+            "special": ""
+           },
+           "effects": [],
+           "range": {
+            "override": false,
+            "units": "self",
+            "special": "",
+            "value": ""
+           },
+           "target": {
+            "template": {
+             "contiguous": false,
+             "units": "ft",
+             "type": "",
+             "stationary": false,
+             "size": "",
+             "count": "",
+             "width": "",
+             "height": ""
+            },
+            "affects": {
+             "choice": false,
+             "count": "",
+             "type": "self",
+             "special": ""
+            },
+            "override": false,
+            "prompt": true
+           },
+           "uses": {
+            "spent": 0,
+            "recovery": [],
+            "max": ""
+           },
+           "attack": {
+            "ability": "",
+            "bonus": "8",
+            "critical": {
+             "threshold": null
+            },
+            "flat": true,
+            "type": {
+             "value": "",
+             "classification": ""
+            }
+           },
+           "damage": {
+            "critical": {
+             "bonus": ""
+            },
+            "includeBase": false,
+            "parts": [
+             {
+              "number": 3,
+              "denomination": 8,
+              "bonus": "5",
+              "custom": {
+               "enabled": false,
+               "formula": ""
+              },
+              "types": [
+               "bludgeoning"
+              ],
+              "modifiers": [],
+              "scaling": {
+               "number": 1,
+               "mode": "",
+               "formula": ""
+              }
+             },
+             {
+              "number": 2,
+              "denomination": 6,
+              "bonus": "",
+              "custom": {
+               "enabled": false,
+               "formula": ""
+              },
+              "types": [
+               "necrotic"
+              ],
+              "modifiers": [],
+              "scaling": {
+               "number": 1,
+               "mode": "",
+               "formula": ""
+              }
+             }
+            ]
+           },
+           "img": null,
+           "appliedEffects": [
+            "4awBYMh85YMXFJDS"
+           ],
+           "visibility": {
+            "identifier": "",
+            "level": {
+             "min": null,
+             "max": null
+            },
+            "requireAttunement": false,
+            "requireIdentification": false,
+            "requireMagic": false
+           },
+           "flags": {},
+           "behaviors": []
+          }
+         },
+         "identifier": "tentaculo-do-abismo",
+         "mastery": "",
+         "ammunition": {
+          "type": ""
+         }
+        },
+        "effects": [],
+        "sort": 910000,
+        "ownership": {
+         "default": 0
+        },
+        "flags": {}
+       },
+       {
+        "_id": "XJH9VW5briMhhngD",
+        "name": "Investida do Abismo",
+        "type": "feat",
+        "img": "icons/magic/movement/trail-streak-zigzag-yellow.webp",
+        "system": {
+         "description": {
+          "value": "<p>Cada criatura a até 10 pés faz teste de Destreza CD 15. Falha: 22 (5d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
+          "chat": ""
+         },
+         "source": {
+          "custom": "",
+          "rules": "2024",
+          "book": "Souls Hollow Verse",
+          "page": "",
+          "license": "",
+          "revision": 1
+         },
+         "uses": {
+          "max": "1",
+          "recovery": [
+           {
+            "period": "recharge",
+            "formula": "5",
+            "type": "recoverAll"
+           }
+          ],
+          "spent": 0
+         },
+         "type": {
+          "value": "monster",
+          "subtype": ""
+         },
+         "prerequisites": {
+          "level": null,
+          "items": [],
+          "repeatable": false
+         },
+         "properties": [],
+         "requirements": "",
+         "identifier": "investida-do-abismo",
+         "activities": {
+          "L6UThfLyrjNHYPvu": {
+           "type": "save",
+           "name": "",
+           "activation": {
+            "type": "action",
+            "value": null,
+            "override": false,
+            "condition": ""
+           },
+           "consumption": {
+            "scaling": {
+             "allowed": false,
+             "max": ""
+            },
+            "spellSlot": true,
+            "targets": [
+             {
+              "type": "itemUses",
+              "value": "1",
+              "target": "",
+              "scaling": {}
+             }
+            ]
+           },
+           "description": {
+            "chatFlavor": ""
+           },
+           "duration": {
+            "units": "inst",
+            "concentration": false,
+            "override": false,
+            "value": "",
+            "special": ""
+           },
+           "effects": [],
+           "range": {
+            "override": false,
+            "units": "self",
+            "special": "",
+            "value": ""
+           },
+           "target": {
+            "template": {
+             "contiguous": false,
+             "units": "ft",
+             "type": "radius",
+             "stationary": false,
+             "size": "10",
+             "count": "1",
+             "width": "",
+             "height": ""
+            },
+            "affects": {
+             "choice": false,
+             "count": "",
+             "type": "",
+             "special": ""
+            },
+            "override": false,
+            "prompt": true
+           },
+           "uses": {
+            "spent": 0,
+            "recovery": [],
+            "max": ""
+           },
+           "sort": 100000,
+           "img": null,
+           "save": {
+            "ability": [
+             "dex"
+            ],
+            "dc": {
+             "calculation": "",
+             "formula": "15"
+            },
+            "bonus": "",
+            "visible": true
+           },
+           "behaviors": [],
+           "flags": {},
+           "visibility": {
+            "identifier": "",
+            "level": {
+             "min": null,
+             "max": null
+            },
+            "requireAttunement": false,
+            "requireIdentification": false,
+            "requireMagic": false
+           },
+           "damage": {
+            "onSave": "half",
+            "parts": [
+             {
+              "number": 5,
+              "denomination": 8,
+              "bonus": "",
+              "custom": {
+               "enabled": false,
+               "formula": ""
+              },
+              "types": [
+               "necrotic"
+              ],
+              "modifiers": [],
+              "scaling": {
+               "number": 1,
+               "mode": "",
+               "formula": ""
+              }
+             }
+            ]
+           },
+           "_id": "L6UThfLyrjNHYPvu"
+          }
+         },
+         "advancement": {},
+         "enchant": {}
+        },
+        "effects": [],
+        "sort": 910100,
+        "ownership": {
+         "default": 0
+        },
+        "flags": {}
+       }
+      ],
+      "remover": []
+     }
+    ]
+   }
   }
  },
  "_stats": {

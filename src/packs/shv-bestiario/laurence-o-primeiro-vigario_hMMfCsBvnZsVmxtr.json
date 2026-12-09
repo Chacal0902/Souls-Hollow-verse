@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>O fundador da Igreja Curativa, transformado numa fera de fogo e magma sob o Pesadelo.</em></p></blockquote><p>Ele avisou que o sangue devia ser temido. Não seguiu o próprio conselho.</p><p><strong>Recompensa:</strong> 28.000 ecos de sangue, Crânio de Laurence</p><p class=\"shv-fonte\"><small>Original: Laurence, the First Vicar · Jogo: BB</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>O fundador da Igreja Curativa, transformado numa fera de fogo e magma sob o Pesadelo.</em></p></blockquote><p>Ele avisou que o sangue devia ser temido. Não seguiu o próprio conselho.</p><h3>Fases</h3><p><strong>Fase 2 — Membros Queimados.</strong> As pernas de Laurence se partem. Ele se arrasta, deixando um rio de magma.</p><p><strong>Recompensa:</strong> 28.000 ecos de sangue, Crânio de Laurence</p><p class=\"shv-fonte\"><small>Original: Laurence, the First Vicar · Jogo: BB</small></p>",
     "public": ""
    },
    "alignment": "Caótico Mau",
@@ -1908,7 +1908,339 @@
     "igreja",
     "fogo",
     "dlc"
-   ]
+   ],
+   "fases": {
+    "modo": "padrao",
+    "lista": [
+     {
+      "id": "NhE8UC4MB7nMMYZV",
+      "nome": "Fase 2 — Membros Queimados",
+      "desc": "As pernas de Laurence se partem. Ele se arrasta, deixando um rio de magma.",
+      "gatilho": {
+       "tipo": "pv",
+       "pct": 50
+      },
+      "tipo": "alterar",
+      "update": {
+       "system.attributes.movement.speeds.walk": "25"
+      },
+      "criar": [
+       {
+        "_id": "07Cz22d2bssLOMmj",
+        "name": "Garra de Magma",
+        "type": "weapon",
+        "img": "icons/commodities/claws/claw-bear-brown-grey.webp",
+        "system": {
+         "description": {
+          "value": "<p>+12, 15 pés. Acerto: 23 (3d10+7) cortante + 7 (2d6) fogo + 9 (2d8) fogo.</p>",
+          "chat": ""
+         },
+         "source": {
+          "custom": "",
+          "rules": "2024",
+          "book": "Souls Hollow Verse",
+          "page": "",
+          "license": "",
+          "revision": 1
+         },
+         "identified": true,
+         "unidentified": {
+          "description": ""
+         },
+         "container": null,
+         "quantity": 1,
+         "weight": {
+          "value": 0,
+          "units": "lb"
+         },
+         "price": {
+          "value": 0,
+          "denomination": "gp"
+         },
+         "rarity": "",
+         "attunement": "",
+         "attuned": false,
+         "equipped": true,
+         "cover": null,
+         "crewed": false,
+         "range": {
+          "value": null,
+          "long": null,
+          "units": "ft",
+          "reach": 15
+         },
+         "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+         },
+         "damage": {
+          "base": {
+           "number": null,
+           "denomination": 0,
+           "types": [],
+           "custom": {
+            "enabled": false
+           },
+           "scaling": {
+            "number": 1
+           },
+           "bonus": ""
+          },
+          "versatile": {
+           "number": null,
+           "denomination": null,
+           "bonus": "",
+           "types": [],
+           "custom": {
+            "enabled": false,
+            "formula": ""
+           },
+           "scaling": {
+            "mode": "",
+            "number": null,
+            "formula": ""
+           }
+          }
+         },
+         "armor": {
+          "value": null
+         },
+         "hp": {
+          "value": null,
+          "max": null,
+          "dt": null,
+          "conditions": ""
+         },
+         "type": {
+          "value": "natural",
+          "baseItem": ""
+         },
+         "magicalBonus": null,
+         "properties": [],
+         "proficient": null,
+         "activities": {
+          "DWolNtze75iiSqOC": {
+           "type": "attack",
+           "name": "",
+           "_id": "DWolNtze75iiSqOC",
+           "sort": 100000,
+           "activation": {
+            "type": "action",
+            "value": null,
+            "override": false,
+            "condition": ""
+           },
+           "consumption": {
+            "scaling": {
+             "allowed": false,
+             "max": ""
+            },
+            "spellSlot": true,
+            "targets": []
+           },
+           "description": {
+            "chatFlavor": ""
+           },
+           "duration": {
+            "units": "inst",
+            "concentration": false,
+            "override": false,
+            "value": "",
+            "special": ""
+           },
+           "effects": [],
+           "range": {
+            "override": false,
+            "units": "self",
+            "special": "",
+            "value": ""
+           },
+           "target": {
+            "template": {
+             "contiguous": false,
+             "units": "ft",
+             "type": "",
+             "stationary": false,
+             "size": "",
+             "count": "",
+             "width": "",
+             "height": ""
+            },
+            "affects": {
+             "choice": false,
+             "count": "",
+             "type": "self",
+             "special": ""
+            },
+            "override": false,
+            "prompt": true
+           },
+           "uses": {
+            "spent": 0,
+            "recovery": [],
+            "max": ""
+           },
+           "attack": {
+            "ability": "",
+            "bonus": "12",
+            "critical": {
+             "threshold": null
+            },
+            "flat": true,
+            "type": {
+             "value": "",
+             "classification": ""
+            }
+           },
+           "damage": {
+            "critical": {
+             "bonus": ""
+            },
+            "includeBase": false,
+            "parts": [
+             {
+              "number": 3,
+              "denomination": 10,
+              "bonus": "7",
+              "custom": {
+               "enabled": false,
+               "formula": ""
+              },
+              "types": [
+               "slashing"
+              ],
+              "modifiers": [],
+              "scaling": {
+               "number": 1,
+               "mode": "",
+               "formula": ""
+              }
+             },
+             {
+              "number": 2,
+              "denomination": 6,
+              "bonus": "",
+              "custom": {
+               "enabled": false,
+               "formula": ""
+              },
+              "types": [
+               "fire"
+              ],
+              "modifiers": [],
+              "scaling": {
+               "number": 1,
+               "mode": "",
+               "formula": ""
+              }
+             },
+             {
+              "number": 2,
+              "denomination": 8,
+              "bonus": "",
+              "custom": {
+               "enabled": false,
+               "formula": ""
+              },
+              "types": [
+               "fire"
+              ],
+              "modifiers": [],
+              "scaling": {
+               "number": 1,
+               "mode": "",
+               "formula": ""
+              }
+             }
+            ]
+           },
+           "img": null,
+           "appliedEffects": [
+            "4awBYMh85YMXFJDS"
+           ],
+           "visibility": {
+            "identifier": "",
+            "level": {
+             "min": null,
+             "max": null
+            },
+            "requireAttunement": false,
+            "requireIdentification": false,
+            "requireMagic": false
+           },
+           "flags": {},
+           "behaviors": []
+          }
+         },
+         "identifier": "garra-de-magma",
+         "mastery": "",
+         "ammunition": {
+          "type": ""
+         }
+        },
+        "effects": [],
+        "sort": 910000,
+        "ownership": {
+         "default": 0
+        },
+        "flags": {}
+       },
+       {
+        "_id": "SaZtxY3aBbfl6PqB",
+        "name": "Rastro de Magma",
+        "type": "feat",
+        "img": "icons/svg/aura.svg",
+        "system": {
+         "description": {
+          "value": "<p>O chão por onde Laurence passa vira magma até o início do próximo turno dele. Criatura que entra ou começa o turno ali sofre 10 (3d6) de fogo.</p>",
+          "chat": ""
+         },
+         "source": {
+          "custom": "",
+          "rules": "2024",
+          "book": "Souls Hollow Verse",
+          "page": "",
+          "license": "",
+          "revision": 1
+         },
+         "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+         },
+         "type": {
+          "value": "monster",
+          "subtype": ""
+         },
+         "prerequisites": {
+          "level": null,
+          "items": [],
+          "repeatable": false
+         },
+         "properties": [
+          "trait"
+         ],
+         "requirements": "",
+         "identifier": "rastro-de-magma",
+         "activities": {},
+         "advancement": {},
+         "enchant": {}
+        },
+        "effects": [],
+        "sort": 910100,
+        "ownership": {
+         "default": 0
+        },
+        "flags": {}
+       }
+      ],
+      "remover": [
+       "Garra de Magma"
+      ]
+     }
+    ]
+   }
   }
  },
  "_stats": {

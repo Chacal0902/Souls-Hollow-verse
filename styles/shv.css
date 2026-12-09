@@ -165,3 +165,42 @@
 /* Cartão de acúmulo */
 .shv-acumulo-card .shv-botoes { display: flex; flex-wrap: wrap; gap: 4px; }
 .shv-acumulo-card .shv-botoes button { flex: 1 1 45%; line-height: 1.6; }
+
+/* Fases de chefe: anúncio no chat */
+.shv-fase-banner {
+  display: flex; gap: 0.6rem; align-items: center; padding: 0.5rem 0.6rem; border-radius: 6px;
+  border: 1px solid #8a6d3b; color: #efe4cc;
+  background: radial-gradient(circle at 20% 50%, rgba(170, 40, 30, 0.45), transparent 70%), linear-gradient(135deg, #1b1510, #2b1d14);
+  box-shadow: inset 0 0 18px rgba(0,0,0,0.6);
+}
+.shv-fase-banner img { width: 56px; height: 56px; object-fit: cover; border: 1px solid #c9a55b; border-radius: 4px; flex: 0 0 56px; }
+.shv-fase-banner .shv-fase-kicker { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.18em; color: #e0b86a; }
+.shv-fase-banner h3 { margin: 0.1rem 0 0.2rem; border: none; color: #fff3da; font-size: 1.15rem; text-shadow: 0 0 8px rgba(255,120,60,0.6); }
+.shv-fase-banner p { margin: 0; font-size: 0.82rem; line-height: 1.35; color: #d9ccb3; }
+/* Fases: pedido ao mestre */
+.shv-fase-pedido header { font-size: 0.95rem; margin-bottom: 0.25rem; }
+.shv-fase-pedido header i { color: #a8322a; }
+.shv-fase-pedido .shv-fase-desc { font-style: italic; font-size: 0.8rem; opacity: 0.85; }
+.shv-fase-pedido .shv-fase-botoes { display: flex; gap: 4px; }
+.shv-fase-pedido .shv-fase-botoes button { flex: 1; line-height: 1.7; }
+/* Fases: editor */
+.shv-fases-editor .window-content { gap: 0.5rem; }
+.shv-fases-editor .shv-fases-cab { display: flex; justify-content: space-between; align-items: center; gap: 0.6rem; }
+.shv-fases-editor .shv-fases-cab label { display: flex; gap: 0.4rem; align-items: center; }
+.shv-fases-editor .shv-fases-estado em { margin-left: 0.4rem; color: #c0392b; }
+.shv-fases-editor .shv-fases-lista { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0.45rem; }
+.shv-fases-editor .shv-fase { border: 1px solid var(--color-border, #7a7971); border-left: 4px solid #8a6d3b; border-radius: 5px; padding: 0.4rem 0.5rem; display: flex; flex-direction: column; gap: 0.3rem; }
+.shv-fases-editor .shv-fase.feita { opacity: 0.6; border-left-color: #556b2f; }
+.shv-fases-editor .shv-fase.proxima { border-left-color: #b03a2e; box-shadow: 0 0 8px -3px #b03a2e; }
+.shv-fases-editor .shv-fase-topo { display: flex; gap: 0.4rem; align-items: center; }
+.shv-fases-editor .shv-fase-topo input { flex: 1; font-weight: bold; }
+.shv-fases-editor .shv-fase-num { width: 1.5rem; height: 1.5rem; border-radius: 50%; display: grid; place-items: center; background: #3a2a1c; color: #f1d9a6; font-size: 0.8rem; }
+.shv-fases-editor .shv-fase-tipo { font-size: 0.72rem; padding: 0 0.4rem; border-radius: 8px; background: rgba(138,109,59,0.25); }
+.shv-fases-editor .shv-fase-campos { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; font-size: 0.82rem; }
+.shv-fases-editor .shv-fase-campos label { display: flex; gap: 0.3rem; align-items: center; }
+.shv-fases-editor .shv-pct input { width: 3.5rem; }
+.shv-fases-editor .shv-fase-resumo { margin: 0; font-size: 0.75rem; opacity: 0.8; }
+.shv-fases-editor .shv-vazio { font-style: italic; opacity: 0.75; padding: 0.4rem; }
+.shv-fases-editor .shv-fases-drop { border: 2px dashed #8a6d3b; border-radius: 6px; padding: 0.6rem; text-align: center; font-size: 0.8rem; opacity: 0.85; }
+.shv-fases-editor .shv-fases-acoes { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+.shv-fases-editor .shv-fases-acoes button { flex: 1 1 45%; }

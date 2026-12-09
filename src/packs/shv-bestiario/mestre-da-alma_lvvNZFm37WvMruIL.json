@@ -539,7 +539,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>O líder do Santuário da Alma, teleportando-se e lançando orbes.</em></p></blockquote><p>Fase 2: Tirano da Alma em sonho.</p><p><strong>Recompensa:</strong> Mergulho Desolado (feitiço)</p><p class=\"shv-fonte\"><small>Original: Soul Master · Jogo: HK</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>O líder do Santuário da Alma, teleportando-se e lançando orbes.</em></p></blockquote><p>Fase 2: Tirano da Alma em sonho.</p><h3>Fases</h3><p><strong>Fase 2 — Desespero.</strong> O Mestre da Alma finge cair e volta desesperado, mergulhando sem parar.</p><p><strong>Recompensa:</strong> Mergulho Desolado (feitiço)</p><p class=\"shv-fonte\"><small>Original: Soul Master · Jogo: HK</small></p>",
     "public": ""
    },
    "alignment": "Neutro Mau",
@@ -1572,7 +1572,287 @@
     "chefe",
     "alma",
     "magia"
-   ]
+   ],
+   "fases": {
+    "modo": "padrao",
+    "lista": [
+     {
+      "id": "vqo5xRszKRvRd6in",
+      "nome": "Fase 2 — Desespero",
+      "desc": "O Mestre da Alma finge cair e volta desesperado, mergulhando sem parar.",
+      "gatilho": {
+       "tipo": "zero"
+      },
+      "curar": 50,
+      "tipo": "alterar",
+      "update": {},
+      "criar": [
+       {
+        "_id": "PQoYakoJDimwC0BH",
+        "name": "Mergulho Desesperado",
+        "type": "feat",
+        "img": "icons/magic/movement/trail-streak-zigzag-yellow.webp",
+        "system": {
+         "description": {
+          "value": "<p>Cada criatura a até 10 pés faz teste de Destreza CD 15. Falha: 22 (5d8) força; sucesso: metade. (Recarga 5-6)</p>",
+          "chat": ""
+         },
+         "source": {
+          "custom": "",
+          "rules": "2024",
+          "book": "Souls Hollow Verse",
+          "page": "",
+          "license": "",
+          "revision": 1
+         },
+         "uses": {
+          "max": "1",
+          "recovery": [
+           {
+            "period": "recharge",
+            "formula": "5",
+            "type": "recoverAll"
+           }
+          ],
+          "spent": 0
+         },
+         "type": {
+          "value": "monster",
+          "subtype": ""
+         },
+         "prerequisites": {
+          "level": null,
+          "items": [],
+          "repeatable": false
+         },
+         "properties": [],
+         "requirements": "",
+         "identifier": "mergulho-desesperado",
+         "activities": {
+          "QAgeRoHTwnmMp5g9": {
+           "type": "save",
+           "name": "",
+           "activation": {
+            "type": "action",
+            "value": null,
+            "override": false,
+            "condition": ""
+           },
+           "consumption": {
+            "scaling": {
+             "allowed": false,
+             "max": ""
+            },
+            "spellSlot": true,
+            "targets": [
+             {
+              "type": "itemUses",
+              "value": "1",
+              "target": "",
+              "scaling": {}
+             }
+            ]
+           },
+           "description": {
+            "chatFlavor": ""
+           },
+           "duration": {
+            "units": "inst",
+            "concentration": false,
+            "override": false,
+            "value": "",
+            "special": ""
+           },
+           "effects": [],
+           "range": {
+            "override": false,
+            "units": "self",
+            "special": "",
+            "value": ""
+           },
+           "target": {
+            "template": {
+             "contiguous": false,
+             "units": "ft",
+             "type": "radius",
+             "stationary": false,
+             "size": "10",
+             "count": "1",
+             "width": "",
+             "height": ""
+            },
+            "affects": {
+             "choice": false,
+             "count": "",
+             "type": "",
+             "special": ""
+            },
+            "override": false,
+            "prompt": true
+           },
+           "uses": {
+            "spent": 0,
+            "recovery": [],
+            "max": ""
+           },
+           "sort": 100000,
+           "img": null,
+           "save": {
+            "ability": [
+             "dex"
+            ],
+            "dc": {
+             "calculation": "",
+             "formula": "15"
+            },
+            "bonus": "",
+            "visible": true
+           },
+           "behaviors": [],
+           "flags": {},
+           "visibility": {
+            "identifier": "",
+            "level": {
+             "min": null,
+             "max": null
+            },
+            "requireAttunement": false,
+            "requireIdentification": false,
+            "requireMagic": false
+           },
+           "damage": {
+            "onSave": "half",
+            "parts": [
+             {
+              "number": 5,
+              "denomination": 8,
+              "bonus": "",
+              "custom": {
+               "enabled": false,
+               "formula": ""
+              },
+              "types": [
+               "force"
+              ],
+              "modifiers": [],
+              "scaling": {
+               "number": 1,
+               "mode": "",
+               "formula": ""
+              }
+             }
+            ]
+           },
+           "_id": "QAgeRoHTwnmMp5g9"
+          }
+         },
+         "advancement": {},
+         "enchant": {}
+        },
+        "effects": [],
+        "sort": 910000,
+        "ownership": {
+         "default": 0
+        },
+        "flags": {}
+       }
+      ],
+      "remover": [],
+      "efeitos": [
+       {
+        "_id": "zyh5zTn5qjeihjrK",
+        "name": "Desespero",
+        "img": "icons/magic/fire/flame-burning-skull-orange.webp",
+        "type": "base",
+        "system": {
+         "changes": [
+          {
+           "key": "system.bonuses.mwak.damage",
+           "value": "+1d6",
+           "type": "add",
+           "phase": "initial",
+           "priority": null,
+           "_id": "ZFXxd4OA5Oq7x76X",
+           "conditions": "{}",
+           "replacement": ""
+          },
+          {
+           "key": "system.bonuses.rwak.damage",
+           "value": "+1d6",
+           "type": "add",
+           "phase": "initial",
+           "priority": null,
+           "_id": "axczQO02vWRh2iVg",
+           "conditions": "{}",
+           "replacement": ""
+          },
+          {
+           "key": "system.attributes.ac.bonus",
+           "value": "+0",
+           "type": "add",
+           "phase": "initial",
+           "priority": null,
+           "_id": "KtcEfVZaOFZ8QSrs",
+           "conditions": "{}",
+           "replacement": ""
+          },
+          {
+           "key": "system.attributes.movement.walk",
+           "value": "10",
+           "type": "add",
+           "phase": "initial",
+           "priority": null,
+           "_id": "DlfVcsL8mqh3F7al",
+           "conditions": "{}",
+           "replacement": ""
+          }
+         ],
+         "rider": {
+          "statuses": []
+         },
+         "origin": {
+          "actor": null,
+          "behavior": null,
+          "effect": null,
+          "item": null,
+          "message": null
+         },
+         "conditions": "{}",
+         "magical": false
+        },
+        "disabled": false,
+        "transfer": false,
+        "duration": {
+         "value": null,
+         "units": "seconds",
+         "expiry": null,
+         "expired": false
+        },
+        "description": "<p>+1d6 de dano nos ataques com arma, +0 na CA e +10 pés de deslocamento.</p>",
+        "origin": null,
+        "tint": "#ffffff",
+        "statuses": [],
+        "sort": 0,
+        "flags": {},
+        "start": null,
+        "showIcon": 1,
+        "folder": null,
+        "_stats": {
+         "duplicateSource": null,
+         "coreVersion": "14.369",
+         "systemId": "dnd5e",
+         "systemVersion": "6.1.2",
+         "createdTime": 1796083200000,
+         "modifiedTime": 1796083200000,
+         "lastModifiedBy": "shvbuilder000000",
+         "exportSource": null,
+         "compendiumSource": null
+        }
+       }
+      ]
+     }
+    ]
+   }
   }
  },
  "_stats": {

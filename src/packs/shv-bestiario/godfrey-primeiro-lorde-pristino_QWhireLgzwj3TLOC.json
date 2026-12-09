@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>O primeiro Lorde Prístino, que larga o título e luta como Hoarah Loux, o guerreiro de mãos nuas.</em></p></blockquote><p>Banido junto com os primeiros Maculados, voltou para provar se algum era digno; em sua segunda forma, rasga a terra.</p><p><strong>Recompensa:</strong> 300.000 runas, Memória de Hoarah Loux</p><p class=\"shv-fonte\"><small>Original: Godfrey, First Elden Lord / Hoarah Loux · Jogo: ER</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>O primeiro Lorde Prístino, que larga o título e luta como Hoarah Loux, o guerreiro de mãos nuas.</em></p></blockquote><p>Banido junto com os primeiros Maculados, voltou para provar se algum era digno; em sua segunda forma, rasga a terra.</p><h3>Fases</h3><p><strong>Fase 2 — Hoarah Loux, Guerreiro.</strong> Godfrey larga o machado e volta a ser Hoarah Loux, só com as mãos.</p><p><strong>Recompensa:</strong> 300.000 runas, Memória de Hoarah Loux</p><p class=\"shv-fonte\"><small>Original: Godfrey, First Elden Lord / Hoarah Loux · Jogo: ER</small></p>",
     "public": ""
    },
    "alignment": "Leal Neutro",
@@ -2213,7 +2213,553 @@
     "lorde prístino",
     "guerreiro",
     "cinzas"
-   ]
+   ],
+   "fases": {
+    "modo": "padrao",
+    "lista": [
+     {
+      "id": "osMlPorywF0aHaaQ",
+      "nome": "Fase 2 — Hoarah Loux, Guerreiro",
+      "desc": "Godfrey larga o machado e volta a ser Hoarah Loux, só com as mãos.",
+      "gatilho": {
+       "tipo": "pv",
+       "pct": 50
+      },
+      "anuncio": "\"Eu, Hoarah Loux, guerreiro!\"",
+      "tipo": "alterar",
+      "nome_ator": "Hoarah Loux, Guerreiro",
+      "update": {},
+      "criar": [
+       {
+        "_id": "WNwNZ7zmiIgnCxrm",
+        "name": "Ataques Múltiplos",
+        "type": "feat",
+        "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
+        "system": {
+         "description": {
+          "value": "<p>Dois ataques com Punhos de Hoarah Loux e um uso de Pisotear.</p>",
+          "chat": ""
+         },
+         "source": {
+          "custom": "",
+          "rules": "2024",
+          "book": "Souls Hollow Verse",
+          "page": "",
+          "license": "",
+          "revision": 1
+         },
+         "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+         },
+         "type": {
+          "value": "monster",
+          "subtype": ""
+         },
+         "prerequisites": {
+          "level": null,
+          "items": [],
+          "repeatable": false
+         },
+         "properties": [],
+         "requirements": "",
+         "identifier": "ataques-multiplos",
+         "activities": {
+          "1n0ZU7lePrjFELDM": {
+           "type": "utility",
+           "name": "",
+           "_id": "1n0ZU7lePrjFELDM",
+           "activation": {
+            "type": "action",
+            "value": null,
+            "override": false,
+            "condition": ""
+           },
+           "consumption": {
+            "scaling": {
+             "allowed": false,
+             "max": ""
+            },
+            "spellSlot": true,
+            "targets": []
+           },
+           "description": {
+            "chatFlavor": ""
+           },
+           "duration": {
+            "units": "inst",
+            "concentration": false,
+            "override": false,
+            "value": "",
+            "special": ""
+           },
+           "effects": [],
+           "range": {
+            "override": false,
+            "units": "self",
+            "special": "",
+            "value": ""
+           },
+           "target": {
+            "template": {
+             "contiguous": false,
+             "units": "ft",
+             "type": "",
+             "stationary": false,
+             "size": "",
+             "count": "",
+             "width": "",
+             "height": ""
+            },
+            "affects": {
+             "choice": false,
+             "count": "",
+             "type": "self",
+             "special": ""
+            },
+            "override": false,
+            "prompt": true
+           },
+           "uses": {
+            "spent": 0,
+            "recovery": [],
+            "max": ""
+           },
+           "sort": 100000,
+           "roll": {
+            "prompt": false,
+            "visible": false,
+            "name": "",
+            "formula": ""
+           },
+           "img": null,
+           "visibility": {
+            "identifier": "",
+            "level": {
+             "min": null,
+             "max": null
+            },
+            "requireAttunement": false,
+            "requireIdentification": false,
+            "requireMagic": false
+           },
+           "behaviors": [],
+           "flags": {}
+          }
+         },
+         "advancement": {},
+         "enchant": {}
+        },
+        "effects": [],
+        "sort": 910000,
+        "ownership": {
+         "default": 0
+        },
+        "flags": {}
+       },
+       {
+        "_id": "8w9XDwaehlX52m9S",
+        "name": "Punhos de Hoarah Loux",
+        "type": "weapon",
+        "img": "icons/skills/melee/unarmed-punch-fist-white.webp",
+        "system": {
+         "description": {
+          "value": "<p>+15, 10 pés. Acerto: 30 (4d10+8) concussão.</p>",
+          "chat": ""
+         },
+         "source": {
+          "custom": "",
+          "rules": "2024",
+          "book": "Souls Hollow Verse",
+          "page": "",
+          "license": "",
+          "revision": 1
+         },
+         "identified": true,
+         "unidentified": {
+          "description": ""
+         },
+         "container": null,
+         "quantity": 1,
+         "weight": {
+          "value": 0,
+          "units": "lb"
+         },
+         "price": {
+          "value": 0,
+          "denomination": "gp"
+         },
+         "rarity": "",
+         "attunement": "",
+         "attuned": false,
+         "equipped": true,
+         "cover": null,
+         "crewed": false,
+         "range": {
+          "value": null,
+          "long": null,
+          "units": "ft",
+          "reach": 10
+         },
+         "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+         },
+         "damage": {
+          "base": {
+           "number": null,
+           "denomination": 0,
+           "types": [],
+           "custom": {
+            "enabled": false
+           },
+           "scaling": {
+            "number": 1
+           },
+           "bonus": ""
+          },
+          "versatile": {
+           "number": null,
+           "denomination": null,
+           "bonus": "",
+           "types": [],
+           "custom": {
+            "enabled": false,
+            "formula": ""
+           },
+           "scaling": {
+            "mode": "",
+            "number": null,
+            "formula": ""
+           }
+          }
+         },
+         "armor": {
+          "value": null
+         },
+         "hp": {
+          "value": null,
+          "max": null,
+          "dt": null,
+          "conditions": ""
+         },
+         "type": {
+          "value": "natural",
+          "baseItem": ""
+         },
+         "magicalBonus": null,
+         "properties": [],
+         "proficient": null,
+         "activities": {
+          "cCpFHWwyz3yDHBYR": {
+           "type": "attack",
+           "name": "",
+           "_id": "cCpFHWwyz3yDHBYR",
+           "sort": 100000,
+           "activation": {
+            "type": "action",
+            "value": null,
+            "override": false,
+            "condition": ""
+           },
+           "consumption": {
+            "scaling": {
+             "allowed": false,
+             "max": ""
+            },
+            "spellSlot": true,
+            "targets": []
+           },
+           "description": {
+            "chatFlavor": ""
+           },
+           "duration": {
+            "units": "inst",
+            "concentration": false,
+            "override": false,
+            "value": "",
+            "special": ""
+           },
+           "effects": [],
+           "range": {
+            "override": false,
+            "units": "self",
+            "special": "",
+            "value": ""
+           },
+           "target": {
+            "template": {
+             "contiguous": false,
+             "units": "ft",
+             "type": "",
+             "stationary": false,
+             "size": "",
+             "count": "",
+             "width": "",
+             "height": ""
+            },
+            "affects": {
+             "choice": false,
+             "count": "",
+             "type": "self",
+             "special": ""
+            },
+            "override": false,
+            "prompt": true
+           },
+           "uses": {
+            "spent": 0,
+            "recovery": [],
+            "max": ""
+           },
+           "attack": {
+            "ability": "",
+            "bonus": "15",
+            "critical": {
+             "threshold": null
+            },
+            "flat": true,
+            "type": {
+             "value": "",
+             "classification": ""
+            }
+           },
+           "damage": {
+            "critical": {
+             "bonus": ""
+            },
+            "includeBase": false,
+            "parts": [
+             {
+              "number": 4,
+              "denomination": 10,
+              "bonus": "8",
+              "custom": {
+               "enabled": false,
+               "formula": ""
+              },
+              "types": [
+               "bludgeoning"
+              ],
+              "modifiers": [],
+              "scaling": {
+               "number": 1,
+               "mode": "",
+               "formula": ""
+              }
+             }
+            ]
+           },
+           "img": null,
+           "appliedEffects": [
+            "4awBYMh85YMXFJDS"
+           ],
+           "visibility": {
+            "identifier": "",
+            "level": {
+             "min": null,
+             "max": null
+            },
+            "requireAttunement": false,
+            "requireIdentification": false,
+            "requireMagic": false
+           },
+           "flags": {},
+           "behaviors": []
+          }
+         },
+         "identifier": "punhos-de-hoarah-loux",
+         "mastery": "",
+         "ammunition": {
+          "type": ""
+         }
+        },
+        "effects": [],
+        "sort": 910100,
+        "ownership": {
+         "default": 0
+        },
+        "flags": {}
+       },
+       {
+        "_id": "Ravt4Q1lt1aCCWj4",
+        "name": "Grito de Guerra",
+        "type": "feat",
+        "img": "icons/svg/book.svg",
+        "system": {
+         "description": {
+          "value": "<p>Cada criatura a até 30 pés faz teste de Constituição CD 20. Falha: 36 (8d8) trovejante; sucesso: metade. (Recarga 5-6)</p>",
+          "chat": ""
+         },
+         "source": {
+          "custom": "",
+          "rules": "2024",
+          "book": "Souls Hollow Verse",
+          "page": "",
+          "license": "",
+          "revision": 1
+         },
+         "uses": {
+          "max": "1",
+          "recovery": [
+           {
+            "period": "recharge",
+            "formula": "5",
+            "type": "recoverAll"
+           }
+          ],
+          "spent": 0
+         },
+         "type": {
+          "value": "monster",
+          "subtype": ""
+         },
+         "prerequisites": {
+          "level": null,
+          "items": [],
+          "repeatable": false
+         },
+         "properties": [],
+         "requirements": "",
+         "identifier": "grito-de-guerra",
+         "activities": {
+          "z8JysfiW71EtuIDv": {
+           "type": "save",
+           "name": "",
+           "activation": {
+            "type": "action",
+            "value": null,
+            "override": false,
+            "condition": ""
+           },
+           "consumption": {
+            "scaling": {
+             "allowed": false,
+             "max": ""
+            },
+            "spellSlot": true,
+            "targets": [
+             {
+              "type": "itemUses",
+              "value": "1",
+              "target": "",
+              "scaling": {}
+             }
+            ]
+           },
+           "description": {
+            "chatFlavor": ""
+           },
+           "duration": {
+            "units": "inst",
+            "concentration": false,
+            "override": false,
+            "value": "",
+            "special": ""
+           },
+           "effects": [],
+           "range": {
+            "override": false,
+            "units": "self",
+            "special": "",
+            "value": ""
+           },
+           "target": {
+            "template": {
+             "contiguous": false,
+             "units": "ft",
+             "type": "radius",
+             "stationary": false,
+             "size": "30",
+             "count": "1",
+             "width": "",
+             "height": ""
+            },
+            "affects": {
+             "choice": false,
+             "count": "",
+             "type": "",
+             "special": ""
+            },
+            "override": false,
+            "prompt": true
+           },
+           "uses": {
+            "spent": 0,
+            "recovery": [],
+            "max": ""
+           },
+           "sort": 100000,
+           "img": null,
+           "save": {
+            "ability": [
+             "con"
+            ],
+            "dc": {
+             "calculation": "",
+             "formula": "20"
+            },
+            "bonus": "",
+            "visible": true
+           },
+           "behaviors": [],
+           "flags": {},
+           "visibility": {
+            "identifier": "",
+            "level": {
+             "min": null,
+             "max": null
+            },
+            "requireAttunement": false,
+            "requireIdentification": false,
+            "requireMagic": false
+           },
+           "damage": {
+            "onSave": "half",
+            "parts": [
+             {
+              "number": 8,
+              "denomination": 8,
+              "bonus": "",
+              "custom": {
+               "enabled": false,
+               "formula": ""
+              },
+              "types": [
+               "thunder"
+              ],
+              "modifiers": [],
+              "scaling": {
+               "number": 1,
+               "mode": "",
+               "formula": ""
+              }
+             }
+            ]
+           },
+           "_id": "z8JysfiW71EtuIDv"
+          }
+         },
+         "advancement": {},
+         "enchant": {}
+        },
+        "effects": [],
+        "sort": 910200,
+        "ownership": {
+         "default": 0
+        },
+        "flags": {}
+       }
+      ],
+      "remover": [
+       "Ataques Múltiplos",
+       "Machado de Lorde"
+      ]
+     }
+    ]
+   }
   }
  },
  "_stats": {

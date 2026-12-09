@@ -337,6 +337,26 @@
       ],
       "relacoes": [
         "ds-mon-smough"
+      ],
+      "fases": [
+        {
+          "nome": "Superornstein",
+          "gatilho": "manual",
+          "curar": "total",
+          "tamanho": "Grande",
+          "ca": 20,
+          "desc": "Se Smough cair primeiro, Ornstein absorve o poder dele e cresce. Inicie esta fase quando Smough morrer.",
+          "anuncio": "Ornstein ergue a lança sobre o corpo de Smough e absorve o seu poder.",
+          "reforcar": {
+            "*": "9 (2d8) relâmpago"
+          },
+          "acoes": [
+            {
+              "nome": "Explosão Relâmpago",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 19. Falha: 36 (8d8) relâmpago; sucesso: metade. (Recarga 5-6)"
+            }
+          ]
+        }
       ]
     },
     {
@@ -400,6 +420,24 @@
       "recompensa": "Alma de Smough (10.000 almas)",
       "relacoes": [
         "ds-mon-ornstein-smough"
+      ],
+      "fases": [
+        {
+          "nome": "Supersmough",
+          "gatilho": "manual",
+          "curar": "total",
+          "desc": "Se Ornstein cair primeiro, Smough esmaga o corpo dele e ganha o seu raio. Inicie esta fase quando Ornstein morrer.",
+          "anuncio": "Smough esmaga Ornstein com o martelo; o martelo passa a estalar com raios.",
+          "reforcar": {
+            "*": "9 (2d8) relâmpago"
+          },
+          "acoes": [
+            {
+              "nome": "Martelada Relâmpago",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 19. Falha: 36 (8d8) relâmpago; sucesso: metade. (Recarga 5-6)"
+            }
+          ]
+        }
       ]
     },
     {
@@ -1060,7 +1098,19 @@
       "fases": [
         {
           "nome": "Fase 2 — Sangue do Lobo",
-          "desc": "O líder volta com 120 PV em chamas: ataques +2d6 de fogo, rastro de fogo."
+          "gatilho": 0,
+          "curar": 67,
+          "desc": "O líder cai e volta tomado pelo sangue do lobo, em chamas.",
+          "anuncio": "O sangue do lobo arde. Os vigilantes se levantam como um só.",
+          "reforcar": {
+            "*": "7 (2d6) fogo"
+          },
+          "tracos": [
+            {
+              "nome": "Rastro de Fogo",
+              "desc": "O chão por onde passa queima até o fim do próximo turno: 7 (2d6) de fogo a quem entrar ou começar o turno ali."
+            }
+          ]
         }
       ],
       "relacoes": [
@@ -1205,11 +1255,39 @@
       "fases": [
         {
           "nome": "Fase 2 — Pai Ariandel",
-          "desc": "Ariandel (ND 14, 180 PV) se junta, batendo uma tigela de fogo."
+          "gatilho": 0,
+          "curar": "total",
+          "desc": "Ariandel se liberta e traz Friede de volta; os dois lutam juntos.",
+          "anuncio": "Pai Ariandel bate na tigela, e o fogo desperta Friede.",
+          "acoes": [
+            {
+              "nome": "Tigela de Fogo",
+              "desc": "Cone de 30 pés. Cada criatura na área faz teste de Destreza CD 19. Falha: 36 (8d8) fogo; sucesso: metade. (Recarga 4-6)"
+            },
+            {
+              "nome": "Pancada de Ariandel",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 19. Falha: 27 (6d8) concussão; sucesso: metade. (Recarga 5-6)"
+            }
+          ]
         },
         {
           "nome": "Fase 3 — Chama Negra",
-          "desc": "Friede volta com 120 PV, foice de chama negra: +2d8 necrótico e fogo."
+          "gatilho": 0,
+          "curar": 55,
+          "desc": "Friede volta sozinha, com a foice em chama negra.",
+          "remover": [
+            "Tigela de Fogo",
+            "Pancada de Ariandel"
+          ],
+          "reforcar": {
+            "Foice": "9 (2d8) necrótico + 7 (2d6) fogo"
+          },
+          "acoes": [
+            {
+              "nome": "Chama Negra",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 20. Falha: 40 (9d8) necrótico; sucesso: metade. (Recarga 5-6)"
+            }
+          ]
         }
       ]
     },
@@ -1286,12 +1364,55 @@
       ],
       "fases": [
         {
-          "nome": "Fase 2",
-          "desc": "Ganha besta e capa em farrapos; ataques mais rápidos."
+          "nome": "Fase 2 — Capa em Farrapos",
+          "gatilho": 66,
+          "desc": "Gael rasga a capa e luta mais rápido, com a besta repetidora.",
+          "reforcar": {
+            "Espada Quebrada": "7 (2d6) necrótico"
+          },
+          "acoes_bonus": [
+            {
+              "nome": "Passo Sombrio",
+              "desc": "Move até 15 pés sem provocar ataques de oportunidade."
+            }
+          ]
         },
         {
-          "nome": "Fase 3",
-          "desc": "Raios escuros caem a cada turno em 3 pontos."
+          "nome": "Fase 3 — Sangue Escuro",
+          "gatilho": 33,
+          "desc": "O sangue escuro transborda: raios negros caem em volta a cada turno.",
+          "acoes": [
+            {
+              "nome": "Tempestade Escura",
+              "desc": "Cada criatura num raio de 20 pés de um ponto a até 60 pés faz teste de Destreza CD 21. Falha: 45 (10d8) necrótico; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Sangue Escuro",
+            "desc": "+1d8 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
         }
       ]
     },
@@ -1365,12 +1486,25 @@
       ],
       "fases": [
         {
-          "nome": "Fase 1 — Rei das Tormentas",
-          "desc": "Montado: o dragão (ND 16, 200 PV) cospe fogo."
-        },
-        {
-          "nome": "Fase 2",
-          "desc": "A pé, mais rápido."
+          "nome": "Fase 2 — A Pé",
+          "gatilho": 0,
+          "curar": "total",
+          "tamanho": "Médio",
+          "deslocamento": "40 pés",
+          "desc": "O dragão cai. O rei desce e luta a pé, rápido e implacável.",
+          "anuncio": "A tempestade perde o dragão, mas o rei continua de pé.",
+          "acoes_bonus": [
+            {
+              "nome": "Passo Tempestuoso",
+              "desc": "Move até 20 pés sem provocar ataques de oportunidade."
+            }
+          ],
+          "acoes": [
+            {
+              "nome": "Raio do Rei",
+              "desc": "Cada criatura num raio de 10 pés de um ponto a até 60 pés faz teste de Destreza CD 21. Falha: 36 (8d8) relâmpago; sucesso: metade. (Recarga 5-6)"
+            }
+          ]
         }
       ],
       "relacoes": [
@@ -1446,7 +1580,23 @@
       "fases": [
         {
           "nome": "Fase 2 — Senhor da Cinza",
-          "desc": "Combo de Gwyn: Agarrão de fogo e espada de raio."
+          "gatilho": 0,
+          "curar": "total",
+          "desc": "A Alma das Cinzas assume o estilo de Gwyn: espada de fogo e raio, agarrão em chamas.",
+          "anuncio": "A chama original reconhece seu senhor. A melodia muda.",
+          "reforcar": {
+            "Espada Antiga": "9 (2d8) relâmpago"
+          },
+          "acoes": [
+            {
+              "nome": "Agarrão de Fogo",
+              "desc": "+14, 5 pés. Acerto: o alvo é agarrado (CD 21 para escapar) e sofre 40 (9d8) de fogo. (Recarga 5-6)"
+            },
+            {
+              "nome": "Raios do Senhor",
+              "desc": "Cada criatura num raio de 10 pés de um ponto a até 90 pés faz teste de Destreza CD 21. Falha: 36 (8d8) relâmpago; sucesso: metade. (Recarga 5-6)"
+            }
+          ]
         }
       ]
     },
@@ -3090,6 +3240,16 @@
           "nome": "Aparar",
           "desc": "+4 de CA contra um ataque; se errar, o atacante fica Exposto."
         }
+      ],
+      "fases": [
+        {
+          "nome": "Fase 2 — Duas Mãos",
+          "gatilho": 50,
+          "desc": "Alonne segura a katana com as duas mãos e encadeia cortes perfeitos.",
+          "reforcar": {
+            "Katana": "7 (2d6) cortante"
+          }
+        }
       ]
     },
     {
@@ -3212,7 +3372,17 @@
       "foundry": {
         "tipo": "npc"
       },
-      "recompensa": "Coroa Real"
+      "recompensa": "Coroa Real",
+      "fases": [
+        {
+          "nome": "Fase 2 — Badalo Sombrio",
+          "gatilho": 50,
+          "desc": "Velstadt cobre o martelo de trevas.",
+          "reforcar": {
+            "Martelo de Velstadt": "9 (2d8) necrótico"
+          }
+        }
+      ]
     },
     {
       "id": "ds-mon-vendrick",
@@ -3521,7 +3691,25 @@
       "foundry": {
         "tipo": "npc"
       },
-      "recompensa": "3.000 almas, Brasa"
+      "recompensa": "3.000 almas, Brasa",
+      "fases": [
+        {
+          "nome": "Fase 2 — Forma do Abismo",
+          "gatilho": 50,
+          "tamanho": "Grande",
+          "desc": "Uma massa negra estoura das costas de Gundyr.",
+          "acoes": [
+            {
+              "nome": "Tentáculo do Abismo",
+              "desc": "+8, 15 pés. Acerto: 18 (3d8+5) concussão + 7 (2d6) necrótico."
+            },
+            {
+              "nome": "Investida do Abismo",
+              "desc": "Cada criatura a até 10 pés faz teste de Destreza CD 15. Falha: 22 (5d8) necrótico; sucesso: metade. (Recarga 5-6)"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "ds-mon-vordt",
@@ -3581,7 +3769,46 @@
         "tipo": "npc"
       },
       "recompensa": "3.000 almas, Alma de Vordt",
-      "resistencias": "frio"
+      "resistencias": "frio",
+      "fases": [
+        {
+          "nome": "Fase 2 — Fúria Gélida",
+          "gatilho": 50,
+          "desc": "Vordt corre de quatro e sopra gelo.",
+          "acoes": [
+            {
+              "nome": "Sopro Gélido",
+              "desc": "Cone de 30 pés. Cada criatura na área faz teste de Destreza CD 16. Falha: 27 (6d8) frio; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria de Vordt",
+            "desc": "+1d6 de dano nos ataques com arma, +0 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+0"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "ds-mon-sabio-cristal",
@@ -3836,6 +4063,19 @@
           "nome": "Avanço",
           "desc": "Move 40 pés."
         }
+      ],
+      "fases": [
+        {
+          "nome": "Fase 2 — Imagem Espectral",
+          "gatilho": 50,
+          "desc": "Sulyvahn projeta um fantasma de si mesmo que repete os golpes.",
+          "acoes": [
+            {
+              "nome": "Ataques Múltiplos",
+              "desc": "Quatro ataques: dois com Espada de Fogo e dois com Espada Mágica (dois deles são da imagem espectral)."
+            }
+          ]
+        }
       ]
     },
     {
@@ -3969,6 +4209,23 @@
           "nome": "Dança",
           "desc": "Move 40 pés sem provocar."
         }
+      ],
+      "fases": [
+        {
+          "nome": "Fase 2 — Segunda Espada",
+          "gatilho": 50,
+          "desc": "A Dançarina saca a espada sombria e mistura fogo e trevas.",
+          "acoes": [
+            {
+              "nome": "Ataques Múltiplos",
+              "desc": "Três ataques: dois com Espada de Fogo e um com Espada Sombria."
+            },
+            {
+              "nome": "Espada Sombria",
+              "desc": "+11, 10 pés. Acerto: 18 (3d8+5) cortante + 7 (2d6) necrótico."
+            }
+          ]
+        }
       ]
     },
     {
@@ -4096,7 +4353,40 @@
       "foundry": {
         "tipo": "npc"
       },
-      "recompensa": "58.000 almas, Alma de Oceiros"
+      "recompensa": "58.000 almas, Alma de Oceiros",
+      "fases": [
+        {
+          "nome": "Fase 2 — Pela Criança",
+          "gatilho": 50,
+          "desc": "Oceiros grita pelo filho e investe de quatro, sem controle.",
+          "efeito": {
+            "nome": "Loucura de Oceiros",
+            "desc": "+1d8 de dano nos ataques com arma, +0 na CA e +15 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+0"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "15"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "ds-mon-gundyr-campeao",
@@ -4168,6 +4458,39 @@
         {
           "nome": "Chute (2 ações)",
           "desc": "Um chute."
+        }
+      ],
+      "fases": [
+        {
+          "nome": "Fase 2 — Campeão Furioso",
+          "gatilho": 50,
+          "desc": "Gundyr arqueja e luta sem pausa, encadeando golpes.",
+          "efeito": {
+            "nome": "Fôlego do Campeão",
+            "desc": "+1d8 de dano nos ataques com arma, +0 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+0"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
         }
       ]
     },
@@ -4249,6 +4572,27 @@
         {
           "nome": "Magia (2 ações)",
           "desc": "Lanças de Luz."
+        }
+      ],
+      "fases": [
+        {
+          "nome": "Fase 2 — Lothric nas Costas",
+          "gatilho": 0,
+          "curar": "total",
+          "desc": "Lothric revive Lorian e sobe nas costas do irmão.",
+          "anuncio": "\"Levante-se, irmão.\" Lothric sussurra, e Lorian se ergue de novo.",
+          "acoes": [
+            {
+              "nome": "Lança Sagrada de Lothric",
+              "desc": "Cada criatura num raio de 10 pés de um ponto a até 90 pés faz teste de Destreza CD 20. Falha: 36 (8d8) radiante; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "tracos": [
+            {
+              "nome": "Laço dos Gêmeos",
+              "desc": "Enquanto Lothric não for derrotado, Lorian volta com PV cheios ao cair a 0 PV (1 vez por rodada). Lothric tem CA 16 e 60 PV e só pode ser atingido a até 5 pés."
+            }
+          ]
         }
       ]
     },
@@ -4332,7 +4676,36 @@
           "desc": "Esfera de 15 pés a 120 pés; Destreza CD 23: 27 (6d8) necrótico, metade em sucesso."
         }
       ],
-      "imunidades": "fogo, necrótico"
+      "imunidades": "fogo, necrótico",
+      "fases": [
+        {
+          "nome": "Fase 2 — Escuridão Total",
+          "gatilho": 50,
+          "desc": "Midir libera toda a escuridão que comeu: sopro escuro e couraça de trevas.",
+          "acoes": [
+            {
+              "nome": "Sopro das Trevas",
+              "desc": "Linha de 120 pés de comprimento e 10 de largura. Cada criatura na linha faz teste de Destreza CD 22. Falha: 54 (12d8) necrótico; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Couraça de Trevas",
+            "desc": "Resistência a dano necrótico e +1 CA.",
+            "mudancas": [
+              [
+                "system.traits.dr.value",
+                2,
+                "necrotic"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "ds-mon-principe-demonio",
@@ -5058,10 +5431,6 @@
         {
           "nome": "Resistência Lendária (2/dia)",
           "desc": "Se falhar num teste de resistência, pode escolher passar."
-        },
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
         }
       ],
       "acoes": [
@@ -5092,7 +5461,47 @@
           "desc": "Move metade do deslocamento sem provocar ataques."
         }
       ],
-      "fonte": "Dados da wiki (Dark Souls); ficha própria"
+      "fonte": "Dados da wiki (Dark Souls); ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Artorias the Abysswalker ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Onda Sombria da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 18. Falha: 36 (8d8) necrótico; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d8 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "ds-mon-banshee",
@@ -5319,10 +5728,6 @@
         {
           "nome": "Resistência Lendária (2/dia)",
           "desc": "Se falhar num teste de resistência, pode escolher passar."
-        },
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
         }
       ],
       "acoes": [
@@ -5353,7 +5758,47 @@
           "desc": "Move metade do deslocamento sem provocar ataques."
         }
       ],
-      "fonte": "Dados da wiki (Dark Souls); ficha própria"
+      "fonte": "Dados da wiki (Dark Souls); ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Black Hydra ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Onda Sombria da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 18. Falha: 36 (8d8) necrótico; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d8 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "ds-mon-blacksmith-andre",
@@ -5780,10 +6225,6 @@
         {
           "nome": "Resistência Lendária (2/dia)",
           "desc": "Se falhar num teste de resistência, pode escolher passar."
-        },
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
         }
       ],
       "acoes": [
@@ -5814,7 +6255,47 @@
           "desc": "Move metade do deslocamento sem provocar ataques."
         }
       ],
-      "fonte": "Dados da wiki (Dark Souls); ficha própria"
+      "fonte": "Dados da wiki (Dark Souls); ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Butcher ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Onda Sombria da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 18. Falha: 36 (8d8) necrótico; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d8 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "ds-mon-chained-prisoner",
@@ -7083,10 +7564,6 @@
         {
           "nome": "Resistência Lendária (2/dia)",
           "desc": "Se falhar num teste de resistência, pode escolher passar."
-        },
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
         }
       ],
       "acoes": [
@@ -7117,7 +7594,47 @@
           "desc": "Move metade do deslocamento sem provocar ataques."
         }
       ],
-      "fonte": "Dados da wiki (Dark Souls); ficha própria"
+      "fonte": "Dados da wiki (Dark Souls); ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Fang Boar ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Onda Sombria da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 18. Falha: 36 (8d8) necrótico; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d8 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "ds-mon-flaming-attack-dog",
@@ -7444,10 +7961,6 @@
         {
           "nome": "Resistência Lendária (2/dia)",
           "desc": "Se falhar num teste de resistência, pode escolher passar."
-        },
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
         }
       ],
       "acoes": [
@@ -7478,7 +7991,47 @@
           "desc": "Move metade do deslocamento sem provocar ataques."
         }
       ],
-      "fonte": "Dados da wiki (Dark Souls); ficha própria"
+      "fonte": "Dados da wiki (Dark Souls); ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Giant Cat ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Onda Sombria da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 18. Falha: 36 (8d8) necrótico; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d8 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "ds-mon-giant-humanity",
@@ -7647,10 +8200,6 @@
         {
           "nome": "Resistência Lendária (2/dia)",
           "desc": "Se falhar num teste de resistência, pode escolher passar."
-        },
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
         }
       ],
       "acoes": [
@@ -7681,7 +8230,47 @@
           "desc": "Move metade do deslocamento sem provocar ataques."
         }
       ],
-      "fonte": "Dados da wiki (Dark Souls); ficha própria"
+      "fonte": "Dados da wiki (Dark Souls); ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Giant Rat ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Onda Sombria da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 18. Falha: 36 (8d8) necrótico; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d8 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "ds-mon-giant-skeleton",
@@ -7817,10 +8406,6 @@
         {
           "nome": "Resistência Lendária (2/dia)",
           "desc": "Se falhar num teste de resistência, pode escolher passar."
-        },
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
         }
       ],
       "acoes": [
@@ -7851,7 +8436,47 @@
           "desc": "Move metade do deslocamento sem provocar ataques."
         }
       ],
-      "fonte": "Dados da wiki (Dark Souls); ficha própria"
+      "fonte": "Dados da wiki (Dark Souls); ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Golden Crystal Golem ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Onda Sombria da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 18. Falha: 36 (8d8) necrótico; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d8 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "ds-mon-grana-daughter-of-the-witch",
@@ -8086,10 +8711,6 @@
         {
           "nome": "Resistência Lendária (2/dia)",
           "desc": "Se falhar num teste de resistência, pode escolher passar."
-        },
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
         }
       ],
       "acoes": [
@@ -8120,7 +8741,47 @@
           "desc": "Move metade do deslocamento sem provocar ataques."
         }
       ],
-      "fonte": "Dados da wiki (Dark Souls); ficha própria"
+      "fonte": "Dados da wiki (Dark Souls); ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Havel The Rock ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Onda Sombria da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 18. Falha: 36 (8d8) necrótico; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d8 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "ds-mon-hawkeye-gough",
@@ -8205,10 +8866,6 @@
         {
           "nome": "Resistência Lendária (2/dia)",
           "desc": "Se falhar num teste de resistência, pode escolher passar."
-        },
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
         }
       ],
       "acoes": [
@@ -8239,7 +8896,47 @@
           "desc": "Move metade do deslocamento sem provocar ataques."
         }
       ],
-      "fonte": "Dados da wiki (Dark Souls); ficha própria"
+      "fonte": "Dados da wiki (Dark Souls); ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Hellkite Wyvern ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Onda Sombria da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 18. Falha: 36 (8d8) necrótico; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d8 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "ds-mon-hollow-warrior",
@@ -8358,10 +9055,6 @@
         {
           "nome": "Resistência Lendária (2/dia)",
           "desc": "Se falhar num teste de resistência, pode escolher passar."
-        },
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
         }
       ],
       "acoes": [
@@ -8392,7 +9085,47 @@
           "desc": "Move metade do deslocamento sem provocar ataques."
         }
       ],
-      "fonte": "Dados da wiki (Dark Souls); ficha própria"
+      "fonte": "Dados da wiki (Dark Souls); ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Hydra ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Onda Sombria da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 18. Falha: 36 (8d8) necrótico; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d8 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "ds-mon-infested-barbarian",
@@ -9227,10 +9960,6 @@
         {
           "nome": "Resistência Lendária (2/dia)",
           "desc": "Se falhar num teste de resistência, pode escolher passar."
-        },
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
         }
       ],
       "acoes": [
@@ -9261,7 +9990,47 @@
           "desc": "Move metade do deslocamento sem provocar ataques."
         }
       ],
-      "fonte": "Dados da wiki (Dark Souls); ficha própria"
+      "fonte": "Dados da wiki (Dark Souls); ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Mass of Souls ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Onda Sombria da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 16. Falha: 31 (7d8) necrótico; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d8 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "ds-mon-minor-capra-demon",
@@ -9496,10 +10265,6 @@
         {
           "nome": "Resistência Lendária (2/dia)",
           "desc": "Se falhar num teste de resistência, pode escolher passar."
-        },
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
         }
       ],
       "acoes": [
@@ -9530,7 +10295,47 @@
           "desc": "Move metade do deslocamento sem provocar ataques."
         }
       ],
-      "fonte": "Dados da wiki (Dark Souls); ficha própria"
+      "fonte": "Dados da wiki (Dark Souls); ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Nito ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Onda Sombria da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 19. Falha: 45 (10d8) necrótico; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d8 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "ds-mon-oolacile-resident",
@@ -9861,12 +10666,7 @@
       "nd": "4",
       "sentidos": "Visão no escuro 60 pés, Percepção passiva 12",
       "idiomas": "—",
-      "tracos": [
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
-        }
-      ],
+      "tracos": [],
       "acoes": [
         {
           "nome": "Ataques Múltiplos",
@@ -9885,7 +10685,47 @@
         "tipo": "npc"
       },
       "recompensa": "1000 Souls (NG+ 3000)",
-      "fonte": "Dados da wiki (Dark Souls); ficha própria"
+      "fonte": "Dados da wiki (Dark Souls); ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Parasitic Wall Hugger ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Onda Sombria da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 14. Falha: 18 (4d8) necrótico; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d6 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "ds-mon-petrus-of-thorolund",
@@ -10270,10 +11110,6 @@
         {
           "nome": "Resistência Lendária (2/dia)",
           "desc": "Se falhar num teste de resistência, pode escolher passar."
-        },
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
         }
       ],
       "acoes": [
@@ -10304,7 +11140,47 @@
           "desc": "Move metade do deslocamento sem provocar ataques."
         }
       ],
-      "fonte": "Dados da wiki (Dark Souls); ficha própria"
+      "fonte": "Dados da wiki (Dark Souls); ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Ricard the Archer ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Onda Sombria da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 18. Falha: 36 (8d8) necrótico; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d8 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "ds-mon-royal-sentinel",
@@ -11366,10 +12242,6 @@
         {
           "nome": "Resistência Lendária (2/dia)",
           "desc": "Se falhar num teste de resistência, pode escolher passar."
-        },
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
         }
       ],
       "acoes": [
@@ -11400,7 +12272,47 @@
           "desc": "Move metade do deslocamento sem provocar ataques."
         }
       ],
-      "fonte": "Dados da wiki (Dark Souls); ficha própria"
+      "fonte": "Dados da wiki (Dark Souls); ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "The Bridge Wyvern ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Onda Sombria da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 18. Falha: 36 (8d8) necrótico; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d8 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "ds-mon-the-channeler",
@@ -11485,10 +12397,6 @@
         {
           "nome": "Resistência Lendária (2/dia)",
           "desc": "Se falhar num teste de resistência, pode escolher passar."
-        },
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
         }
       ],
       "acoes": [
@@ -11519,7 +12427,47 @@
           "desc": "Move metade do deslocamento sem provocar ataques."
         }
       ],
-      "fonte": "Dados da wiki (Dark Souls); ficha própria"
+      "fonte": "Dados da wiki (Dark Souls); ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Titanite Demon ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Onda Sombria da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 16. Falha: 27 (6d8) necrótico; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d6 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "ds-mon-torch-hollows",
@@ -11880,10 +12828,6 @@
         {
           "nome": "Resistência Lendária (2/dia)",
           "desc": "Se falhar num teste de resistência, pode escolher passar."
-        },
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
         }
       ],
       "acoes": [
@@ -11914,7 +12858,47 @@
           "desc": "Move metade do deslocamento sem provocar ataques."
         }
       ],
-      "fonte": "Dados da wiki (Dark Souls); ficha própria"
+      "fonte": "Dados da wiki (Dark Souls); ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Undead Dragon ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Onda Sombria da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 18. Falha: 36 (8d8) necrótico; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d8 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "ds-mon-undead-knight-archer",
@@ -12635,10 +13619,6 @@
         {
           "nome": "Resistência Lendária (2/dia)",
           "desc": "Se falhar num teste de resistência, pode escolher passar."
-        },
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
         }
       ],
       "acoes": [
@@ -12671,7 +13651,47 @@
       ],
       "fonte": "Dados da wiki (Dark Souls II); ficha própria",
       "vulnerabilidades": "concussão, elétrico, necrótico, veneno",
-      "resistencias": "força"
+      "resistencias": "força",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "(Blue) Smelter Demon ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Onda Sombria da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 19. Falha: 49 (11d8) necrótico; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d8 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "ds-mon-aava-the-king-s-pet",
@@ -13158,10 +14178,6 @@
         {
           "nome": "Resistência Lendária (2/dia)",
           "desc": "Se falhar num teste de resistência, pode escolher passar."
-        },
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
         }
       ],
       "acoes": [
@@ -13194,7 +14210,47 @@
       ],
       "fonte": "Dados da wiki (Dark Souls II); ficha própria",
       "vulnerabilidades": "elétrico",
-      "resistencias": "fogo, veneno"
+      "resistencias": "fogo, veneno",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Ancient Dragon ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Onda Sombria da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 20. Falha: 58 (13d8) necrótico; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d8 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "ds-mon-archdrake-pilgrim",
@@ -13844,10 +14900,6 @@
         {
           "nome": "Resistência Lendária (2/dia)",
           "desc": "Se falhar num teste de resistência, pode escolher passar."
-        },
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
         }
       ],
       "acoes": [
@@ -13878,7 +14930,47 @@
           "desc": "Move metade do deslocamento sem provocar ataques."
         }
       ],
-      "fonte": "Dados da wiki (Dark Souls II); ficha própria"
+      "fonte": "Dados da wiki (Dark Souls II); ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Bashful Ray ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Golpe Devastador da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 18. Falha: 36 (8d8) concussão; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d8 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "ds-mon-belfry-gargoyle",
@@ -14408,10 +15500,6 @@
         {
           "nome": "Resistência Lendária (2/dia)",
           "desc": "Se falhar num teste de resistência, pode escolher passar."
-        },
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
         }
       ],
       "acoes": [
@@ -14442,7 +15530,47 @@
           "desc": "Move metade do deslocamento sem provocar ataques."
         }
       ],
-      "fonte": "Dados da wiki (Dark Souls II); ficha própria"
+      "fonte": "Dados da wiki (Dark Souls II); ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Bradley of the Old Guard ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Clarão da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 18. Falha: 36 (8d8) radiante; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d8 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "ds-mon-butcher-phantom",
@@ -15022,10 +16150,6 @@
         {
           "nome": "Resistência Lendária (2/dia)",
           "desc": "Se falhar num teste de resistência, pode escolher passar."
-        },
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
         }
       ],
       "acoes": [
@@ -15058,7 +16182,47 @@
       ],
       "fonte": "Dados da wiki (Dark Souls II); ficha própria",
       "vulnerabilidades": "fogo, força, perfurante",
-      "resistencias": "concussão, elétrico, veneno"
+      "resistencias": "concussão, elétrico, veneno",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Covetous Demon ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Onda Sombria da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 16. Falha: 27 (6d8) necrótico; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d6 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "ds-mon-cragslipper",
@@ -16040,10 +17204,6 @@
         {
           "nome": "Resistência Lendária (2/dia)",
           "desc": "Se falhar num teste de resistência, pode escolher passar."
-        },
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
         }
       ],
       "acoes": [
@@ -16077,7 +17237,47 @@
       "fonte": "Dados da wiki (Dark Souls II); ficha própria",
       "vulnerabilidades": "elétrico, fogo, força",
       "resistencias": "necrótico",
-      "imunidades": "veneno"
+      "imunidades": "veneno",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Darklurker ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Erupção da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 16. Falha: 31 (7d8) fogo; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d8 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "ds-mon-darksucker",
@@ -16155,10 +17355,6 @@
         {
           "nome": "Resistência Lendária (2/dia)",
           "desc": "Se falhar num teste de resistência, pode escolher passar."
-        },
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
         }
       ],
       "acoes": [
@@ -16191,7 +17387,47 @@
       ],
       "fonte": "Dados da wiki (Dark Souls II); ficha própria",
       "vulnerabilidades": "força, necrótico",
-      "resistencias": "veneno"
+      "resistencias": "veneno",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Demon of Song ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Onda Sombria da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 18. Falha: 36 (8d8) necrótico; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d8 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "ds-mon-desert-sorceress",
@@ -16460,12 +17696,7 @@
       "nd": "4",
       "sentidos": "Visão no escuro 60 pés, Percepção passiva 11",
       "idiomas": "—",
-      "tracos": [
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
-        }
-      ],
+      "tracos": [],
       "acoes": [
         {
           "nome": "Ataques Múltiplos",
@@ -16485,7 +17716,47 @@
       },
       "recompensa": "Dragonrider Soul Souls: 26,000 (Standard Game) 52,000 (NG+)",
       "fonte": "Dados da wiki (Dark Souls II); ficha própria",
-      "vulnerabilidades": "concussão, elétrico, fogo, necrótico, veneno"
+      "vulnerabilidades": "concussão, elétrico, fogo, necrótico, veneno",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "DragonRider(Second Encounter) ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Onda Sombria da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 14. Falha: 18 (4d8) necrótico; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d6 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "ds-mon-dragonfang-villard",
@@ -16871,10 +18142,6 @@
           "desc": "Se falhar num teste de resistência, pode escolher passar."
         },
         {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
-        },
-        {
           "nome": "Repertório",
           "desc": "Nos jogos, seus golpes conhecidos incluem: Staff Strike, Vertical Strike, Flame Swathe, Dark Blast, Dark Shot. Use os nomes para narrar as ações."
         }
@@ -16910,7 +18177,47 @@
       "fonte": "Dados da wiki (Dark Souls II); ficha própria",
       "vulnerabilidades": "força",
       "resistencias": "necrótico",
-      "imunidades": "veneno"
+      "imunidades": "veneno",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Elana, Squalid Queen ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Erupção da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 19. Falha: 49 (11d8) fogo; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d8 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "ds-mon-eleum-loyce-giant",
@@ -17650,12 +18957,7 @@
       "nd": "7",
       "sentidos": "Visão no escuro 60 pés, Percepção passiva 15",
       "idiomas": "—",
-      "tracos": [
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
-        }
-      ],
+      "tracos": [],
       "acoes": [
         {
           "nome": "Ataques Múltiplos",
@@ -17676,7 +18978,47 @@
       "recompensa": "Flexile Sentry Soul , Awestone",
       "fonte": "Dados da wiki (Dark Souls II); ficha própria",
       "vulnerabilidades": "elétrico",
-      "resistencias": "fogo"
+      "resistencias": "fogo",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Flexile Sentry ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Onda Sombria da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 15. Falha: 22 (5d8) necrótico; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d6 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "ds-mon-foreign-wanderer",
@@ -18143,10 +19485,6 @@
         {
           "nome": "Resistência Lendária (2/dia)",
           "desc": "Se falhar num teste de resistência, pode escolher passar."
-        },
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
         }
       ],
       "acoes": [
@@ -18178,7 +19516,47 @@
         }
       ],
       "fonte": "Dados da wiki (Dark Souls II); ficha própria",
-      "vulnerabilidades": "necrótico"
+      "vulnerabilidades": "necrótico",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Giant Lord ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Onda Sombria da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 17. Falha: 31 (7d8) necrótico; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d8 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "ds-mon-giant-warrior",
@@ -18873,10 +20251,6 @@
         {
           "nome": "Resistência Lendária (2/dia)",
           "desc": "Se falhar num teste de resistência, pode escolher passar."
-        },
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
         }
       ],
       "acoes": [
@@ -18909,7 +20283,47 @@
       ],
       "fonte": "Dados da wiki (Dark Souls II); ficha própria",
       "vulnerabilidades": "força, necrótico",
-      "resistencias": "fogo"
+      "resistencias": "fogo",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Guardian Dragon ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Onda Sombria da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 16. Falha: 31 (7d8) necrótico; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d8 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "ds-mon-gutter-denizen",
@@ -20744,10 +22158,6 @@
         {
           "nome": "Resistência Lendária (2/dia)",
           "desc": "Se falhar num teste de resistência, pode escolher passar."
-        },
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
         }
       ],
       "acoes": [
@@ -20780,7 +22190,47 @@
       ],
       "fonte": "Dados da wiki (Dark Souls II); ficha própria",
       "vulnerabilidades": "concussão, fogo, força, necrótico",
-      "resistencias": "elétrico"
+      "resistencias": "elétrico",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Looking Glass Knight ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Onda Sombria da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 18. Falha: 40 (9d8) necrótico; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d8 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "ds-mon-looking-glass-varlet",
@@ -21861,10 +23311,6 @@
         {
           "nome": "Resistência Lendária (2/dia)",
           "desc": "Se falhar num teste de resistência, pode escolher passar."
-        },
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
         }
       ],
       "acoes": [
@@ -21897,7 +23343,47 @@
       ],
       "fonte": "Dados da wiki (Dark Souls II); ficha própria",
       "vulnerabilidades": "fogo, perfurante, veneno",
-      "resistencias": "cortante, elétrico, força"
+      "resistencias": "cortante, elétrico, força",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Mytha, the Baneful Queen ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Onda Sombria da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 16. Falha: 27 (6d8) necrótico; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d6 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "ds-mon-npcs",
@@ -22174,12 +23660,7 @@
       "nd": "6",
       "sentidos": "Visão no escuro 60 pés, Percepção passiva 14",
       "idiomas": "—",
-      "tracos": [
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
-        }
-      ],
+      "tracos": [],
       "acoes": [
         {
           "nome": "Ataques Múltiplos",
@@ -22199,7 +23680,47 @@
       },
       "recompensa": "Old Dragonslayer Soul Old Leo Ring Souls: 20,000(Standard Game) 40,000 (NG+) 50,000(NG++) 55,000(NG+++)",
       "fonte": "Dados da wiki (Dark Souls II); ficha própria",
-      "resistencias": "necrótico"
+      "resistencias": "necrótico",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Old Dragonslayer ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Onda Sombria da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 15. Falha: 22 (5d8) necrótico; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d6 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "ds-mon-old-ironclad-soldier",
@@ -23971,12 +25492,7 @@
       "nd": "4",
       "sentidos": "Visão no escuro 60 pés, Percepção passiva 12",
       "idiomas": "—",
-      "tracos": [
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
-        }
-      ],
+      "tracos": [],
       "acoes": [
         {
           "nome": "Ataques Múltiplos",
@@ -23997,7 +25513,47 @@
       "recompensa": "Rat Vanguard Soul Rat Tail Souls: 11,000 (Standard Game) 22,000 (NG+) 36,300 (NG+4)",
       "fonte": "Dados da wiki (Dark Souls II); ficha própria",
       "vulnerabilidades": "fogo",
-      "resistencias": "veneno"
+      "resistencias": "veneno",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Royal Rat Vanguard ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Onda Sombria da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 14. Falha: 18 (4d8) necrótico; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d6 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "ds-mon-royal-soldier",
@@ -24167,10 +25723,6 @@
       "idiomas": "—",
       "tracos": [
         {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
-        },
-        {
           "nome": "Repertório",
           "desc": "Nos jogos, seus golpes conhecidos incluem: Horizontal Swing, Diagonal Swipes, Thrust & Swing, Overhead Slam, Shield Toss. Use os nomes para narrar as ações."
         }
@@ -24194,7 +25746,47 @@
       },
       "recompensa": "Ruin Sentinel Soul (boss only) Ruin Set armor pieces (rare, Drangleic Castle only)",
       "fonte": "Dados da wiki (Dark Souls II); ficha própria",
-      "vulnerabilidades": "concussão, elétrico, veneno"
+      "vulnerabilidades": "concussão, elétrico, veneno",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Ruin Sentinel ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Onda Sombria da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 15. Falha: 18 (4d8) necrótico; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d6 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "ds-mon-ruin-sentinels-yahim-ricce-and-alessia",
@@ -24576,10 +26168,6 @@
         {
           "nome": "Resistência Lendária (2/dia)",
           "desc": "Se falhar num teste de resistência, pode escolher passar."
-        },
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
         }
       ],
       "acoes": [
@@ -24613,7 +26201,47 @@
       "fonte": "Dados da wiki (Dark Souls II); ficha própria",
       "vulnerabilidades": "fogo, perfurante",
       "resistencias": "força",
-      "imunidades": "veneno"
+      "imunidades": "veneno",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Scorpioness Najka ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Onda Sombria da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 17. Falha: 31 (7d8) necrótico; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d8 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "ds-mon-sellsword-luet",
@@ -24648,10 +26276,6 @@
         {
           "nome": "Resistência Lendária (2/dia)",
           "desc": "Se falhar num teste de resistência, pode escolher passar."
-        },
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
         }
       ],
       "acoes": [
@@ -24682,7 +26306,47 @@
           "desc": "Move metade do deslocamento sem provocar ataques."
         }
       ],
-      "fonte": "Dados da wiki (Dark Souls II); ficha própria"
+      "fonte": "Dados da wiki (Dark Souls II); ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Sellsword Luet ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Golpe Devastador da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 18. Falha: 36 (8d8) concussão; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d8 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "ds-mon-shrine-of-amana",
@@ -24767,10 +26431,6 @@
         {
           "nome": "Resistência Lendária (2/dia)",
           "desc": "Se falhar num teste de resistência, pode escolher passar."
-        },
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
         }
       ],
       "acoes": [
@@ -24804,7 +26464,47 @@
       "fonte": "Dados da wiki (Dark Souls II); ficha própria",
       "vulnerabilidades": "força, necrótico",
       "resistencias": "fogo",
-      "imunidades": "veneno"
+      "imunidades": "veneno",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Sinh, the Slumbering Dragon ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Onda Sombria da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 19. Falha: 49 (11d8) necrótico; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d8 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "ds-mon-spider-drone",
@@ -25337,10 +27037,6 @@
         {
           "nome": "Resistência Lendária (2/dia)",
           "desc": "Se falhar num teste de resistência, pode escolher passar."
-        },
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
         }
       ],
       "acoes": [
@@ -25374,7 +27070,47 @@
       "fonte": "Dados da wiki (Dark Souls II); ficha própria",
       "vulnerabilidades": "concussão, fogo",
       "resistencias": "elétrico, força, necrótico",
-      "imunidades": "veneno"
+      "imunidades": "veneno",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "The Duke's Dear Freja ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Onda Sombria da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 16. Falha: 27 (6d8) necrótico; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d6 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "ds-mon-the-imperfect",
@@ -25461,10 +27197,6 @@
         {
           "nome": "Resistência Lendária (2/dia)",
           "desc": "Se falhar num teste de resistência, pode escolher passar."
-        },
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
         }
       ],
       "acoes": [
@@ -25497,7 +27229,47 @@
       ],
       "fonte": "Dados da wiki (Dark Souls II); ficha própria",
       "vulnerabilidades": "elétrico, perfurante",
-      "resistencias": "concussão, necrótico, veneno"
+      "resistencias": "concussão, necrótico, veneno",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "The Rotten ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Onda Sombria da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 20. Falha: 54 (12d8) necrótico; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d8 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "ds-mon-the-skeleton-lords",
@@ -25528,12 +27300,7 @@
       "nd": "3",
       "sentidos": "Visão no escuro 60 pés, Percepção passiva 11",
       "idiomas": "—",
-      "tracos": [
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
-        }
-      ],
+      "tracos": [],
       "acoes": [
         {
           "nome": "Ataques Múltiplos",
@@ -25555,7 +27322,47 @@
       "fonte": "Dados da wiki (Dark Souls II); ficha própria",
       "vulnerabilidades": "concussão, fogo",
       "resistencias": "força, perfurante",
-      "imunidades": "veneno"
+      "imunidades": "veneno",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "The Skeleton Lords ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Onda Sombria da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 13. Falha: 13 (3d8) necrótico; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d6 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "ds-mon-throne-watcher-and-throne-defender",
@@ -27496,10 +29303,6 @@
         {
           "nome": "Resistência Lendária (2/dia)",
           "desc": "Se falhar num teste de resistência, pode escolher passar."
-        },
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
         }
       ],
       "acoes": [
@@ -27532,7 +29335,47 @@
       ],
       "fonte": "Dados da wiki (Dark Souls III); ficha própria",
       "vulnerabilidades": "elétrico",
-      "resistencias": "veneno"
+      "resistencias": "veneno",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Champion's Gravetender and Gravetender Greatwolf ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Onda Sombria da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 16. Falha: 27 (6d8) necrótico; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d6 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "ds-mon-clawed-curse",
@@ -28220,10 +30063,6 @@
         {
           "nome": "Resistência Lendária (2/dia)",
           "desc": "Se falhar num teste de resistência, pode escolher passar."
-        },
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
         }
       ],
       "acoes": [
@@ -28256,7 +30095,47 @@
       ],
       "fonte": "Dados da wiki (Dark Souls III); ficha própria",
       "vulnerabilidades": "cortante",
-      "imunidades": "veneno"
+      "imunidades": "veneno",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Demon in Pain and Demon From Below ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Onda Sombria da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 19. Falha: 45 (10d8) necrótico; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d8 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "ds-mon-desert-pyromancer-zoey",
@@ -31445,12 +33324,7 @@
       "nd": "3",
       "sentidos": "Visão no escuro 60 pés, Percepção passiva 11",
       "idiomas": "—",
-      "tracos": [
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
-        }
-      ],
+      "tracos": [],
       "acoes": [
         {
           "nome": "Ataques Múltiplos",
@@ -31471,7 +33345,47 @@
       "recompensa": "Soul of the Twin Princes Cinders of a Lord",
       "fonte": "Dados da wiki (Dark Souls III); ficha própria",
       "vulnerabilidades": "força",
-      "imunidades": "veneno"
+      "imunidades": "veneno",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Lorian, Elder Prince ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Onda Sombria da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 13. Falha: 13 (3d8) necrótico; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d6 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "ds-mon-lothric-wyvern",
@@ -31558,10 +33472,6 @@
         {
           "nome": "Resistência Lendária (2/dia)",
           "desc": "Se falhar num teste de resistência, pode escolher passar."
-        },
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
         }
       ],
       "acoes": [
@@ -31595,7 +33505,47 @@
       "fonte": "Dados da wiki (Dark Souls III); ficha própria",
       "vulnerabilidades": "elétrico, força",
       "resistencias": "necrótico",
-      "imunidades": "veneno"
+      "imunidades": "veneno",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Lothric, Younger Prince ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Onda Sombria da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 18. Falha: 45 (10d8) necrótico; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d8 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "ds-mon-ludleth-of-courland",
@@ -33921,10 +35871,6 @@
         {
           "nome": "Resistência Lendária (2/dia)",
           "desc": "Se falhar num teste de resistência, pode escolher passar."
-        },
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
         }
       ],
       "acoes": [
@@ -33955,7 +35901,47 @@
           "desc": "Move metade do deslocamento sem provocar ataques."
         }
       ],
-      "fonte": "Dados da wiki (Dark Souls III); ficha própria"
+      "fonte": "Dados da wiki (Dark Souls III); ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Slave Knight Gael (Boss) ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Onda Sombria da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 19. Falha: 54 (12d8) necrótico; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d8 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "ds-mon-smoldering-ghru",

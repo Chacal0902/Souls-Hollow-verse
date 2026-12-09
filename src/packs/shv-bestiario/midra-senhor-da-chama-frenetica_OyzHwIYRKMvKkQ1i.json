@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Ex-senhor da Casa de Midra que guardou a Chama Frenética até virar seu hospedeiro, de pescoço longo e olhos ardentes.</em></p></blockquote><p>Midra resistiu à loucura por séculos; perdeu quando ninguém mais apareceu para o matar.</p><p><strong>Recompensa:</strong> Lembrança do Senhor da Chama Frenética</p><p class=\"shv-fonte\"><small>Original: Midra, Lord of Frenzied Flame · Jogo: SotE</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Ex-senhor da Casa de Midra que guardou a Chama Frenética até virar seu hospedeiro, de pescoço longo e olhos ardentes.</em></p></blockquote><p>Midra resistiu à loucura por séculos; perdeu quando ninguém mais apareceu para o matar.</p><h3>Fases</h3><p><strong>Fase 2 — Chama Frenética.</strong> Midra deixa a Chama Frenética consumi-lo: a cabeça se abre em fogo amarelo.</p><p><strong>Recompensa:</strong> Lembrança do Senhor da Chama Frenética</p><p class=\"shv-fonte\"><small>Original: Midra, Lord of Frenzied Flame · Jogo: SotE</small></p>",
     "public": ""
    },
    "alignment": "Caótico Neutro",
@@ -1856,7 +1856,458 @@
     "chama frenética",
     "loucura",
     "abismo"
-   ]
+   ],
+   "fases": {
+    "modo": "padrao",
+    "lista": [
+     {
+      "id": "NZ5X11ZDOZYhkL3j",
+      "nome": "Fase 2 — Chama Frenética",
+      "desc": "Midra deixa a Chama Frenética consumi-lo: a cabeça se abre em fogo amarelo.",
+      "gatilho": {
+       "tipo": "pv",
+       "pct": 50
+      },
+      "tipo": "alterar",
+      "update": {},
+      "criar": [
+       {
+        "_id": "LH0nDsp0kASoMKY3",
+        "name": "Espada Frenética",
+        "type": "weapon",
+        "img": "icons/skills/melee/weapons-crossed-swords-white-blue.webp",
+        "system": {
+         "description": {
+          "value": "<p>+14, 15 pés. Acerto: 29 (4d10+7) cortante + 9 (2d8) fogo + 9 (2d8) fogo.</p>",
+          "chat": ""
+         },
+         "source": {
+          "custom": "",
+          "rules": "2024",
+          "book": "Souls Hollow Verse",
+          "page": "",
+          "license": "",
+          "revision": 1
+         },
+         "identified": true,
+         "unidentified": {
+          "description": ""
+         },
+         "container": null,
+         "quantity": 1,
+         "weight": {
+          "value": 0,
+          "units": "lb"
+         },
+         "price": {
+          "value": 0,
+          "denomination": "gp"
+         },
+         "rarity": "",
+         "attunement": "",
+         "attuned": false,
+         "equipped": true,
+         "cover": null,
+         "crewed": false,
+         "range": {
+          "value": null,
+          "long": null,
+          "units": "ft",
+          "reach": 15
+         },
+         "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+         },
+         "damage": {
+          "base": {
+           "number": null,
+           "denomination": 0,
+           "types": [],
+           "custom": {
+            "enabled": false
+           },
+           "scaling": {
+            "number": 1
+           },
+           "bonus": ""
+          },
+          "versatile": {
+           "number": null,
+           "denomination": null,
+           "bonus": "",
+           "types": [],
+           "custom": {
+            "enabled": false,
+            "formula": ""
+           },
+           "scaling": {
+            "mode": "",
+            "number": null,
+            "formula": ""
+           }
+          }
+         },
+         "armor": {
+          "value": null
+         },
+         "hp": {
+          "value": null,
+          "max": null,
+          "dt": null,
+          "conditions": ""
+         },
+         "type": {
+          "value": "natural",
+          "baseItem": ""
+         },
+         "magicalBonus": null,
+         "properties": [],
+         "proficient": null,
+         "activities": {
+          "7DoN2SyQulKY224s": {
+           "type": "attack",
+           "name": "",
+           "_id": "7DoN2SyQulKY224s",
+           "sort": 100000,
+           "activation": {
+            "type": "action",
+            "value": null,
+            "override": false,
+            "condition": ""
+           },
+           "consumption": {
+            "scaling": {
+             "allowed": false,
+             "max": ""
+            },
+            "spellSlot": true,
+            "targets": []
+           },
+           "description": {
+            "chatFlavor": ""
+           },
+           "duration": {
+            "units": "inst",
+            "concentration": false,
+            "override": false,
+            "value": "",
+            "special": ""
+           },
+           "effects": [],
+           "range": {
+            "override": false,
+            "units": "self",
+            "special": "",
+            "value": ""
+           },
+           "target": {
+            "template": {
+             "contiguous": false,
+             "units": "ft",
+             "type": "",
+             "stationary": false,
+             "size": "",
+             "count": "",
+             "width": "",
+             "height": ""
+            },
+            "affects": {
+             "choice": false,
+             "count": "",
+             "type": "self",
+             "special": ""
+            },
+            "override": false,
+            "prompt": true
+           },
+           "uses": {
+            "spent": 0,
+            "recovery": [],
+            "max": ""
+           },
+           "attack": {
+            "ability": "",
+            "bonus": "14",
+            "critical": {
+             "threshold": null
+            },
+            "flat": true,
+            "type": {
+             "value": "",
+             "classification": ""
+            }
+           },
+           "damage": {
+            "critical": {
+             "bonus": ""
+            },
+            "includeBase": false,
+            "parts": [
+             {
+              "number": 4,
+              "denomination": 10,
+              "bonus": "7",
+              "custom": {
+               "enabled": false,
+               "formula": ""
+              },
+              "types": [
+               "slashing"
+              ],
+              "modifiers": [],
+              "scaling": {
+               "number": 1,
+               "mode": "",
+               "formula": ""
+              }
+             },
+             {
+              "number": 2,
+              "denomination": 8,
+              "bonus": "",
+              "custom": {
+               "enabled": false,
+               "formula": ""
+              },
+              "types": [
+               "fire"
+              ],
+              "modifiers": [],
+              "scaling": {
+               "number": 1,
+               "mode": "",
+               "formula": ""
+              }
+             },
+             {
+              "number": 2,
+              "denomination": 8,
+              "bonus": "",
+              "custom": {
+               "enabled": false,
+               "formula": ""
+              },
+              "types": [
+               "fire"
+              ],
+              "modifiers": [],
+              "scaling": {
+               "number": 1,
+               "mode": "",
+               "formula": ""
+              }
+             }
+            ]
+           },
+           "img": null,
+           "appliedEffects": [
+            "4awBYMh85YMXFJDS"
+           ],
+           "visibility": {
+            "identifier": "",
+            "level": {
+             "min": null,
+             "max": null
+            },
+            "requireAttunement": false,
+            "requireIdentification": false,
+            "requireMagic": false
+           },
+           "flags": {},
+           "behaviors": []
+          }
+         },
+         "identifier": "espada-frenetica",
+         "mastery": "",
+         "ammunition": {
+          "type": ""
+         }
+        },
+        "effects": [],
+        "sort": 910000,
+        "ownership": {
+         "default": 0
+        },
+        "flags": {}
+       },
+       {
+        "_id": "UwWImpyJdC9atvH9",
+        "name": "Sopro Frenético",
+        "type": "feat",
+        "img": "icons/creatures/abilities/dragon-fire-breath-orange.webp",
+        "system": {
+         "description": {
+          "value": "<p>Cone de 40 pés. Cada criatura na área faz teste de Sabedoria CD 20. Falha: 45 (10d8) psíquico; sucesso: metade. (Recarga 5-6)</p>",
+          "chat": ""
+         },
+         "source": {
+          "custom": "",
+          "rules": "2024",
+          "book": "Souls Hollow Verse",
+          "page": "",
+          "license": "",
+          "revision": 1
+         },
+         "uses": {
+          "max": "1",
+          "recovery": [
+           {
+            "period": "recharge",
+            "formula": "5",
+            "type": "recoverAll"
+           }
+          ],
+          "spent": 0
+         },
+         "type": {
+          "value": "monster",
+          "subtype": ""
+         },
+         "prerequisites": {
+          "level": null,
+          "items": [],
+          "repeatable": false
+         },
+         "properties": [],
+         "requirements": "",
+         "identifier": "sopro-frenetico",
+         "activities": {
+          "pjfgAGhLiQ1mT2eT": {
+           "type": "save",
+           "name": "",
+           "activation": {
+            "type": "action",
+            "value": null,
+            "override": false,
+            "condition": ""
+           },
+           "consumption": {
+            "scaling": {
+             "allowed": false,
+             "max": ""
+            },
+            "spellSlot": true,
+            "targets": [
+             {
+              "type": "itemUses",
+              "value": "1",
+              "target": "",
+              "scaling": {}
+             }
+            ]
+           },
+           "description": {
+            "chatFlavor": ""
+           },
+           "duration": {
+            "units": "inst",
+            "concentration": false,
+            "override": false,
+            "value": "",
+            "special": ""
+           },
+           "effects": [],
+           "range": {
+            "override": false,
+            "units": "self",
+            "special": "",
+            "value": ""
+           },
+           "target": {
+            "template": {
+             "contiguous": false,
+             "units": "ft",
+             "type": "cone",
+             "stationary": false,
+             "size": "40",
+             "count": "1",
+             "width": "",
+             "height": ""
+            },
+            "affects": {
+             "choice": false,
+             "count": "",
+             "type": "",
+             "special": ""
+            },
+            "override": false,
+            "prompt": true
+           },
+           "uses": {
+            "spent": 0,
+            "recovery": [],
+            "max": ""
+           },
+           "sort": 100000,
+           "img": null,
+           "save": {
+            "ability": [
+             "wis"
+            ],
+            "dc": {
+             "calculation": "",
+             "formula": "20"
+            },
+            "bonus": "",
+            "visible": true
+           },
+           "behaviors": [],
+           "flags": {},
+           "visibility": {
+            "identifier": "",
+            "level": {
+             "min": null,
+             "max": null
+            },
+            "requireAttunement": false,
+            "requireIdentification": false,
+            "requireMagic": false
+           },
+           "damage": {
+            "onSave": "half",
+            "parts": [
+             {
+              "number": 10,
+              "denomination": 8,
+              "bonus": "",
+              "custom": {
+               "enabled": false,
+               "formula": ""
+              },
+              "types": [
+               "psychic"
+              ],
+              "modifiers": [],
+              "scaling": {
+               "number": 1,
+               "mode": "",
+               "formula": ""
+              }
+             }
+            ]
+           },
+           "_id": "pjfgAGhLiQ1mT2eT"
+          }
+         },
+         "advancement": {},
+         "enchant": {}
+        },
+        "effects": [],
+        "sort": 910100,
+        "ownership": {
+         "default": 0
+        },
+        "flags": {}
+       }
+      ],
+      "remover": [
+       "Espada Frenética"
+      ]
+     }
+    ]
+   }
   }
  },
  "_stats": {

@@ -49,6 +49,25 @@ def check(kind, obj, errs, where):
             errs.append(f"{where}: {kind} '{path}' com tipo {sorted(bad)} (esperado {shape[path]})")
 
 
+def fases_de(d):
+    return ((d.get("flags") or {}).get("souls-hollow-verse") or {}).get("fases", {}).get("lista", [])
+
+
+def check_fases(docs, errs):
+    """Fases de chefe: remover só nomes que existem, gatilhos válidos."""
+    for f, d in docs:
+        nomes = {i["name"] for i in d.get("items", [])}
+        criados = set()
+        for fase in fases_de(d):
+            g = fase.get("gatilho", {})
+            if g.get("tipo") not in ("pv", "zero", "manual") or (g["tipo"] == "pv" and not 0 < g.get("pct", 0) < 100):
+                errs.append(f"{os.path.relpath(f, ROOT)}: gatilho inválido na fase {fase['nome']}")
+            for n in fase.get("remover", []):
+                if n not in nomes | criados:
+                    errs.append(f"{os.path.relpath(f, ROOT)}: fase {fase['nome']} remove '{n}', que não existe")
+            criados |= {i["name"] for i in fase.get("criar", [])}
+
+
 def main():
     errs = []
     ids = set()
@@ -65,7 +84,15 @@ def main():
             continue
         coll = "Actor" if d["_key"].startswith("!actors") else "Item"
         subs = [(coll, d)] + [("Item", i) for i in d.get("items", [])]
+        for fase in fases_de(d):
+            subs += [("Item", i) for i in fase.get("criar", [])]
+            subs += [("_efeito", {"effects": fase.get("efeitos", [])})]
         for c, doc in subs:
+            if c == "_efeito":
+                for e in doc["effects"]:
+                    check("Effect", {k: v for k, v in e.items() if k not in ("_stats", "_key")}, errs,
+                          f"{where} [efeito de fase {e['name']}]")
+                continue
             sysd = doc.get("system", {})
             check(f"{c}:{doc['type']}", {k: v for k, v in sysd.items() if k not in ("activities", "advancement")},
                   errs, where)
@@ -76,6 +103,7 @@ def main():
             for e in doc.get("effects", []):
                 check("Effect", {k: v for k, v in e.items() if k not in ("_stats", "_key")}, errs,
                       f"{where} [efeito {e['name']}]")
+    check_fases(docs, errs)
     # chaves de efeitos
     ek = set(json.load(open(os.path.join(ROOT, "tools", "lib", "effect_keys.json"))))
     ek |= {"system.rolls.attack.X.bonus", "system.rolls.ability.save.bonus", "system.rolls.ability.check.bonus",
@@ -95,6 +123,10 @@ def main():
         out = list(d.get("effects", []))
         for it in d.get("items", []):
             out += it.get("effects", [])
+        for fase in fases_de(d):
+            out += fase.get("efeitos", [])
+            for it in fase.get("criar", []):
+                out += it.get("effects", [])
         return out
     for f, d in docs:
         for e in effs_of(d):

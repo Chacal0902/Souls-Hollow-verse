@@ -539,7 +539,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Dragão antigo de corpo quebrado, sem uma asa e um braço, que ainda queima com relâmpago escarlate.</em></p></blockquote><p>Enfrentou Placidusax e quase venceu; foi aprisionado no Pico de Jagged, onde os dragões ainda o temem.</p><p><strong>Recompensa:</strong> Coração de Bayle, Lembrança do Pavor</p><p class=\"shv-fonte\"><small>Original: Bayle the Dread · Jogo: SotE</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Dragão antigo de corpo quebrado, sem uma asa e um braço, que ainda queima com relâmpago escarlate.</em></p></blockquote><p>Enfrentou Placidusax e quase venceu; foi aprisionado no Pico de Jagged, onde os dragões ainda o temem.</p><h3>Fases</h3><p><strong>Fase 2 — Raio Escarlate.</strong> Bayle invoca raios vermelhos e os golpes queimam.</p><p><strong>Recompensa:</strong> Coração de Bayle, Lembrança do Pavor</p><p class=\"shv-fonte\"><small>Original: Bayle the Dread · Jogo: SotE</small></p>",
     "public": ""
    },
    "alignment": "Caótico Mau",
@@ -2308,7 +2308,363 @@
     "dragão",
     "raio",
     "pico"
-   ]
+   ],
+   "fases": {
+    "modo": "padrao",
+    "lista": [
+     {
+      "id": "5FtYbSYRqjKrMfMs",
+      "nome": "Fase 2 — Raio Escarlate",
+      "desc": "Bayle invoca raios vermelhos e os golpes queimam.",
+      "gatilho": {
+       "tipo": "pv",
+       "pct": 50
+      },
+      "tipo": "alterar",
+      "update": {},
+      "criar": [
+       {
+        "_id": "TDCrQwXvbCX3cjKY",
+        "name": "Mordida",
+        "type": "weapon",
+        "img": "icons/creatures/abilities/fangs-teeth-bite.webp",
+        "system": {
+         "description": {
+          "value": "<p>+15, 15 pés. Acerto: 35 (4d12+9) perfurante + 9 (2d8) relâmpago.</p>",
+          "chat": ""
+         },
+         "source": {
+          "custom": "",
+          "rules": "2024",
+          "book": "Souls Hollow Verse",
+          "page": "",
+          "license": "",
+          "revision": 1
+         },
+         "identified": true,
+         "unidentified": {
+          "description": ""
+         },
+         "container": null,
+         "quantity": 1,
+         "weight": {
+          "value": 0,
+          "units": "lb"
+         },
+         "price": {
+          "value": 0,
+          "denomination": "gp"
+         },
+         "rarity": "",
+         "attunement": "",
+         "attuned": false,
+         "equipped": true,
+         "cover": null,
+         "crewed": false,
+         "range": {
+          "value": null,
+          "long": null,
+          "units": "ft",
+          "reach": 15
+         },
+         "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+         },
+         "damage": {
+          "base": {
+           "number": null,
+           "denomination": 0,
+           "types": [],
+           "custom": {
+            "enabled": false
+           },
+           "scaling": {
+            "number": 1
+           },
+           "bonus": ""
+          },
+          "versatile": {
+           "number": null,
+           "denomination": null,
+           "bonus": "",
+           "types": [],
+           "custom": {
+            "enabled": false,
+            "formula": ""
+           },
+           "scaling": {
+            "mode": "",
+            "number": null,
+            "formula": ""
+           }
+          }
+         },
+         "armor": {
+          "value": null
+         },
+         "hp": {
+          "value": null,
+          "max": null,
+          "dt": null,
+          "conditions": ""
+         },
+         "type": {
+          "value": "natural",
+          "baseItem": ""
+         },
+         "magicalBonus": null,
+         "properties": [],
+         "proficient": null,
+         "activities": {
+          "pR8Xn5qgVipf3Avr": {
+           "type": "attack",
+           "name": "",
+           "_id": "pR8Xn5qgVipf3Avr",
+           "sort": 100000,
+           "activation": {
+            "type": "action",
+            "value": null,
+            "override": false,
+            "condition": ""
+           },
+           "consumption": {
+            "scaling": {
+             "allowed": false,
+             "max": ""
+            },
+            "spellSlot": true,
+            "targets": []
+           },
+           "description": {
+            "chatFlavor": ""
+           },
+           "duration": {
+            "units": "inst",
+            "concentration": false,
+            "override": false,
+            "value": "",
+            "special": ""
+           },
+           "effects": [],
+           "range": {
+            "override": false,
+            "units": "self",
+            "special": "",
+            "value": ""
+           },
+           "target": {
+            "template": {
+             "contiguous": false,
+             "units": "ft",
+             "type": "",
+             "stationary": false,
+             "size": "",
+             "count": "",
+             "width": "",
+             "height": ""
+            },
+            "affects": {
+             "choice": false,
+             "count": "",
+             "type": "self",
+             "special": ""
+            },
+            "override": false,
+            "prompt": true
+           },
+           "uses": {
+            "spent": 0,
+            "recovery": [],
+            "max": ""
+           },
+           "attack": {
+            "ability": "",
+            "bonus": "15",
+            "critical": {
+             "threshold": null
+            },
+            "flat": true,
+            "type": {
+             "value": "",
+             "classification": ""
+            }
+           },
+           "damage": {
+            "critical": {
+             "bonus": ""
+            },
+            "includeBase": false,
+            "parts": [
+             {
+              "number": 4,
+              "denomination": 12,
+              "bonus": "9",
+              "custom": {
+               "enabled": false,
+               "formula": ""
+              },
+              "types": [
+               "piercing"
+              ],
+              "modifiers": [],
+              "scaling": {
+               "number": 1,
+               "mode": "",
+               "formula": ""
+              }
+             },
+             {
+              "number": 2,
+              "denomination": 8,
+              "bonus": "",
+              "custom": {
+               "enabled": false,
+               "formula": ""
+              },
+              "types": [
+               "lightning"
+              ],
+              "modifiers": [],
+              "scaling": {
+               "number": 1,
+               "mode": "",
+               "formula": ""
+              }
+             }
+            ]
+           },
+           "img": null,
+           "appliedEffects": [
+            "4awBYMh85YMXFJDS"
+           ],
+           "visibility": {
+            "identifier": "",
+            "level": {
+             "min": null,
+             "max": null
+            },
+            "requireAttunement": false,
+            "requireIdentification": false,
+            "requireMagic": false
+           },
+           "flags": {},
+           "behaviors": []
+          }
+         },
+         "identifier": "mordida",
+         "mastery": "",
+         "ammunition": {
+          "type": ""
+         }
+        },
+        "effects": [],
+        "sort": 910000,
+        "ownership": {
+         "default": 0
+        },
+        "flags": {}
+       }
+      ],
+      "remover": [
+       "Mordida"
+      ],
+      "efeitos": [
+       {
+        "_id": "Wxa9Id3juECkCBoX",
+        "name": "Pavor de Bayle",
+        "img": "icons/magic/fire/flame-burning-skull-orange.webp",
+        "type": "base",
+        "system": {
+         "changes": [
+          {
+           "key": "system.bonuses.mwak.damage",
+           "value": "+1d6",
+           "type": "add",
+           "phase": "initial",
+           "priority": null,
+           "_id": "XhRvrxArWV4dg7La",
+           "conditions": "{}",
+           "replacement": ""
+          },
+          {
+           "key": "system.bonuses.rwak.damage",
+           "value": "+1d6",
+           "type": "add",
+           "phase": "initial",
+           "priority": null,
+           "_id": "HIrS50pyCVo07U0Z",
+           "conditions": "{}",
+           "replacement": ""
+          },
+          {
+           "key": "system.attributes.ac.bonus",
+           "value": "+0",
+           "type": "add",
+           "phase": "initial",
+           "priority": null,
+           "_id": "lCOnvXwTnRuibf8E",
+           "conditions": "{}",
+           "replacement": ""
+          },
+          {
+           "key": "system.attributes.movement.walk",
+           "value": "0",
+           "type": "add",
+           "phase": "initial",
+           "priority": null,
+           "_id": "sOMgTTgYVjDkXGTY",
+           "conditions": "{}",
+           "replacement": ""
+          }
+         ],
+         "rider": {
+          "statuses": []
+         },
+         "origin": {
+          "actor": null,
+          "behavior": null,
+          "effect": null,
+          "item": null,
+          "message": null
+         },
+         "conditions": "{}",
+         "magical": false
+        },
+        "disabled": false,
+        "transfer": false,
+        "duration": {
+         "value": null,
+         "units": "seconds",
+         "expiry": null,
+         "expired": false
+        },
+        "description": "<p>+1d6 de dano nos ataques com arma, +0 na CA e +0 pés de deslocamento.</p>",
+        "origin": null,
+        "tint": "#ffffff",
+        "statuses": [],
+        "sort": 0,
+        "flags": {},
+        "start": null,
+        "showIcon": 1,
+        "folder": null,
+        "_stats": {
+         "duplicateSource": null,
+         "coreVersion": "14.369",
+         "systemId": "dnd5e",
+         "systemVersion": "6.1.2",
+         "createdTime": 1796083200000,
+         "modifiedTime": 1796083200000,
+         "lastModifiedBy": "shvbuilder000000",
+         "exportSource": null,
+         "compendiumSource": null
+        }
+       }
+      ]
+     }
+    ]
+   }
   }
  },
  "_stats": {

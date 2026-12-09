@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Rei de Lothric que virou um dragão deformado, obcecado com Seath e com o filho que nunca existiu.</em></p></blockquote><p>Oceiros buscou a imortalidade dos cristais e perdeu a mente no caminho.</p><p><strong>Recompensa:</strong> 58.000 almas, Alma de Oceiros</p><p class=\"shv-fonte\"><small>Original: Oceiros, the Consumed King · Jogo: DS3</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Rei de Lothric que virou um dragão deformado, obcecado com Seath e com o filho que nunca existiu.</em></p></blockquote><p>Oceiros buscou a imortalidade dos cristais e perdeu a mente no caminho.</p><h3>Fases</h3><p><strong>Fase 2 — Pela Criança.</strong> Oceiros grita pelo filho e investe de quatro, sem controle.</p><p><strong>Recompensa:</strong> 58.000 almas, Alma de Oceiros</p><p class=\"shv-fonte\"><small>Original: Oceiros, the Consumed King · Jogo: DS3</small></p>",
     "public": ""
    },
    "alignment": "Caótico Mau",
@@ -1747,7 +1747,117 @@
     "rei",
     "dragão",
     "lothric"
-   ]
+   ],
+   "fases": {
+    "modo": "padrao",
+    "lista": [
+     {
+      "id": "u2GQ7n19nLC7B90H",
+      "nome": "Fase 2 — Pela Criança",
+      "desc": "Oceiros grita pelo filho e investe de quatro, sem controle.",
+      "gatilho": {
+       "tipo": "pv",
+       "pct": 50
+      },
+      "tipo": "alterar",
+      "update": {},
+      "criar": [],
+      "remover": [],
+      "efeitos": [
+       {
+        "_id": "055svMItAylnV5ll",
+        "name": "Loucura de Oceiros",
+        "img": "icons/magic/fire/flame-burning-skull-orange.webp",
+        "type": "base",
+        "system": {
+         "changes": [
+          {
+           "key": "system.bonuses.mwak.damage",
+           "value": "+1d8",
+           "type": "add",
+           "phase": "initial",
+           "priority": null,
+           "_id": "EwPPK9GnQBXjwaOf",
+           "conditions": "{}",
+           "replacement": ""
+          },
+          {
+           "key": "system.bonuses.rwak.damage",
+           "value": "+1d8",
+           "type": "add",
+           "phase": "initial",
+           "priority": null,
+           "_id": "jlhI2UGO8UYU33Wg",
+           "conditions": "{}",
+           "replacement": ""
+          },
+          {
+           "key": "system.attributes.ac.bonus",
+           "value": "+0",
+           "type": "add",
+           "phase": "initial",
+           "priority": null,
+           "_id": "tubvonpHpYHaullI",
+           "conditions": "{}",
+           "replacement": ""
+          },
+          {
+           "key": "system.attributes.movement.walk",
+           "value": "15",
+           "type": "add",
+           "phase": "initial",
+           "priority": null,
+           "_id": "VddlJHB3cfGi2iO5",
+           "conditions": "{}",
+           "replacement": ""
+          }
+         ],
+         "rider": {
+          "statuses": []
+         },
+         "origin": {
+          "actor": null,
+          "behavior": null,
+          "effect": null,
+          "item": null,
+          "message": null
+         },
+         "conditions": "{}",
+         "magical": false
+        },
+        "disabled": false,
+        "transfer": false,
+        "duration": {
+         "value": null,
+         "units": "seconds",
+         "expiry": null,
+         "expired": false
+        },
+        "description": "<p>+1d8 de dano nos ataques com arma, +0 na CA e +15 pés de deslocamento.</p>",
+        "origin": null,
+        "tint": "#ffffff",
+        "statuses": [],
+        "sort": 0,
+        "flags": {},
+        "start": null,
+        "showIcon": 1,
+        "folder": null,
+        "_stats": {
+         "duplicateSource": null,
+         "coreVersion": "14.369",
+         "systemId": "dnd5e",
+         "systemVersion": "6.1.2",
+         "createdTime": 1796083200000,
+         "modifiedTime": 1796083200000,
+         "lastModifiedBy": "shvbuilder000000",
+         "exportSource": null,
+         "compendiumSource": null
+        }
+       }
+      ]
+     }
+    ]
+   }
   }
  },
  "_stats": {

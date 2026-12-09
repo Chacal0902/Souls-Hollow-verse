@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Um verme que roubou uma armadura gigante e uma maça, fingindo ser cavaleiro.</em></p></blockquote><p>Quando a armadura abre, o verme fica exposto.</p><p><strong>Recompensa:</strong> 200 geo</p><p class=\"shv-fonte\"><small>Original: False Knight · Jogo: HK</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Um verme que roubou uma armadura gigante e uma maça, fingindo ser cavaleiro.</em></p></blockquote><p>Quando a armadura abre, o verme fica exposto.</p><h3>Fases</h3><p><strong>Fase 2 — Armadura Rachada.</strong> A armadura racha e o verme lá dentro fica à mostra por um instante.</p><p><strong>Recompensa:</strong> 200 geo</p><p class=\"shv-fonte\"><small>Original: False Knight · Jogo: HK</small></p>",
     "public": ""
    },
    "alignment": "Caótico Neutro",
@@ -1255,7 +1255,89 @@
     "chefe",
     "casca",
     "início"
-   ]
+   ],
+   "fases": {
+    "modo": "padrao",
+    "lista": [
+     {
+      "id": "f66BB9QQp23H539Q",
+      "nome": "Fase 2 — Armadura Rachada",
+      "desc": "A armadura racha e o verme lá dentro fica à mostra por um instante.",
+      "gatilho": {
+       "tipo": "pv",
+       "pct": 50
+      },
+      "tipo": "alterar",
+      "update": {},
+      "criar": [],
+      "remover": [],
+      "efeitos": [
+       {
+        "_id": "s6trgYVJKMKJsnNS",
+        "name": "Armadura Rachada",
+        "img": "icons/magic/fire/flame-burning-skull-orange.webp",
+        "type": "base",
+        "system": {
+         "changes": [
+          {
+           "key": "system.attributes.ac.bonus",
+           "value": "-2",
+           "type": "add",
+           "phase": "initial",
+           "priority": null,
+           "_id": "bfkNAkuMIrvar7dy",
+           "conditions": "{}",
+           "replacement": ""
+          }
+         ],
+         "rider": {
+          "statuses": []
+         },
+         "origin": {
+          "actor": null,
+          "behavior": null,
+          "effect": null,
+          "item": null,
+          "message": null
+         },
+         "conditions": "{}",
+         "magical": false
+        },
+        "disabled": false,
+        "transfer": false,
+        "duration": {
+         "value": 1,
+         "units": "rounds",
+         "expiry": "turnStart",
+         "expired": false
+        },
+        "description": "<p>Exposto por 1 rodada.</p>",
+        "origin": null,
+        "tint": "#ffffff",
+        "statuses": [
+         "shvExposto"
+        ],
+        "sort": 0,
+        "flags": {},
+        "start": null,
+        "showIcon": 1,
+        "folder": null,
+        "_stats": {
+         "duplicateSource": null,
+         "coreVersion": "14.369",
+         "systemId": "dnd5e",
+         "systemVersion": "6.1.2",
+         "createdTime": 1796083200000,
+         "modifiedTime": 1796083200000,
+         "lastModifiedBy": "shvbuilder000000",
+         "exportSource": null,
+         "compendiumSource": null
+        }
+       }
+      ]
+     }
+    ]
+   }
   }
  },
  "_stats": {

@@ -2,13 +2,14 @@
  * Souls-Hollow-verse: compêndios soulslike para D&D 5.5e (dnd5e 6.x / Foundry v14).
  *
  * O script cuida do que os dados sozinhos não fazem: condições novas, acúmulos de status, Exposto,
- * ganho de Seda/ALMA, vínculos de consumo entre itens, efeitos "durante a Fúria" e o gerador de NPC.
+ * ganho de Seda/ALMA, vínculos de consumo entre itens, efeitos "durante a Fúria", fases de chefe e o gerador de NPC.
  */
 import { ACUMULOS, CONDICOES, MODULE_ID, loc } from "./constantes.js";
 import { acumular, alternarStatus, efeitosAcumulo, registrarQueries, removerAcumulo } from "./acumulos.js";
 import { registrarCombate } from "./combate.js";
 import { emFuria, registrarVinculos, resolverVinculos, sincronizarDurante } from "./vinculos.js";
 import { GeradorNPC, abrirGerador, gerar } from "./gerador.js";
+import { apiFases, registrarFases } from "./fases.js";
 
 function registrarConfiguracoes() {
   const s = (key, type, def, extra = {}) => game.settings.register(MODULE_ID, key, {
@@ -23,6 +24,10 @@ function registrarConfiguracoes() {
   s("ganhoRecurso", Boolean, true);
   s("vinculosAutomaticos", Boolean, true);
   s("duranteFuria", Boolean, true);
+  s("fasesModo", String, "confirmar", { choices: {
+    auto: "SHV.Fases.Modo_auto", confirmar: "SHV.Fases.Modo_confirmar",
+    manual: "SHV.Fases.Modo_manual", desligado: "SHV.Fases.Modo_desligado" } });
+  s("fasesAnuncio", Boolean, true);
 }
 
 function registrarCondicoes() {
@@ -40,6 +45,7 @@ Hooks.once("init", () => {
   registrarQueries();
   registrarCombate();
   registrarVinculos();
+  registrarFases();
 });
 
 Hooks.once("ready", () => {
@@ -47,7 +53,8 @@ Hooks.once("ready", () => {
   mod.api = {
     acumular, removerAcumulo, efeitosAcumulo, alternarStatus,
     resolverVinculos, sincronizarDurante, emFuria,
-    gerador: abrirGerador, gerar, GeradorNPC
+    gerador: abrirGerador, gerar, GeradorNPC,
+    fases: apiFases
   };
 });
 

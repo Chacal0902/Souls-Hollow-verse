@@ -539,7 +539,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Mulher-mariposa de corpo de centopeia e asas de pétala que espalha a podridão escarlate como fogo.</em></p></blockquote><p>Romina esperava a flor da podridão desabrochar para virar deusa, como Malenia antes dela.</p><p><strong>Recompensa:</strong> Lembrança da Santa do Broto</p><p class=\"shv-fonte\"><small>Original: Romina, Saint of the Bud · Jogo: SotE</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Mulher-mariposa de corpo de centopeia e asas de pétala que espalha a podridão escarlate como fogo.</em></p></blockquote><p>Romina esperava a flor da podridão desabrochar para virar deusa, como Malenia antes dela.</p><h3>Fases</h3><p><strong>Fase 2 — Asas do Broto.</strong> Romina ganha asas e espalha pétalas de podridão.</p><p><strong>Recompensa:</strong> Lembrança da Santa do Broto</p><p class=\"shv-fonte\"><small>Original: Romina, Saint of the Bud · Jogo: SotE</small></p>",
     "public": ""
    },
    "alignment": "Caótico Neutro",
@@ -1810,7 +1810,198 @@
     "podridão",
     "inseto",
     "igreja"
-   ]
+   ],
+   "fases": {
+    "modo": "padrao",
+    "lista": [
+     {
+      "id": "I7oVdCiVSLee8Fld",
+      "nome": "Fase 2 — Asas do Broto",
+      "desc": "Romina ganha asas e espalha pétalas de podridão.",
+      "gatilho": {
+       "tipo": "pv",
+       "pct": 50
+      },
+      "tipo": "alterar",
+      "update": {
+       "system.attributes.movement.speeds.walk": "30",
+       "system.attributes.movement.speeds.fly": "40"
+      },
+      "criar": [
+       {
+        "_id": "DmuGMI4nsqyw28BT",
+        "name": "Gaiola de Pétalas",
+        "type": "feat",
+        "img": "icons/creatures/abilities/stinger-poison-green.webp",
+        "system": {
+         "description": {
+          "value": "<p>Cada criatura num raio de 20 pés de um ponto a até 60 pés faz teste de Constituição CD 20. Falha: 36 (8d8) veneno; sucesso: metade. (Recarga 5-6)</p>",
+          "chat": ""
+         },
+         "source": {
+          "custom": "",
+          "rules": "2024",
+          "book": "Souls Hollow Verse",
+          "page": "",
+          "license": "",
+          "revision": 1
+         },
+         "uses": {
+          "max": "1",
+          "recovery": [
+           {
+            "period": "recharge",
+            "formula": "5",
+            "type": "recoverAll"
+           }
+          ],
+          "spent": 0
+         },
+         "type": {
+          "value": "monster",
+          "subtype": ""
+         },
+         "prerequisites": {
+          "level": null,
+          "items": [],
+          "repeatable": false
+         },
+         "properties": [],
+         "requirements": "",
+         "identifier": "gaiola-de-petalas",
+         "activities": {
+          "2ZyliGZfVQ1R8Fb4": {
+           "type": "save",
+           "name": "",
+           "activation": {
+            "type": "action",
+            "value": null,
+            "override": false,
+            "condition": ""
+           },
+           "consumption": {
+            "scaling": {
+             "allowed": false,
+             "max": ""
+            },
+            "spellSlot": true,
+            "targets": [
+             {
+              "type": "itemUses",
+              "value": "1",
+              "target": "",
+              "scaling": {}
+             }
+            ]
+           },
+           "description": {
+            "chatFlavor": ""
+           },
+           "duration": {
+            "units": "inst",
+            "concentration": false,
+            "override": false,
+            "value": "",
+            "special": ""
+           },
+           "effects": [],
+           "range": {
+            "override": false,
+            "units": "ft",
+            "special": "",
+            "value": "60"
+           },
+           "target": {
+            "template": {
+             "contiguous": false,
+             "units": "ft",
+             "type": "sphere",
+             "stationary": false,
+             "size": "20",
+             "count": "1",
+             "width": "",
+             "height": ""
+            },
+            "affects": {
+             "choice": false,
+             "count": "",
+             "type": "",
+             "special": ""
+            },
+            "override": false,
+            "prompt": true
+           },
+           "uses": {
+            "spent": 0,
+            "recovery": [],
+            "max": ""
+           },
+           "sort": 100000,
+           "img": null,
+           "save": {
+            "ability": [
+             "con"
+            ],
+            "dc": {
+             "calculation": "",
+             "formula": "20"
+            },
+            "bonus": "",
+            "visible": true
+           },
+           "behaviors": [],
+           "flags": {},
+           "visibility": {
+            "identifier": "",
+            "level": {
+             "min": null,
+             "max": null
+            },
+            "requireAttunement": false,
+            "requireIdentification": false,
+            "requireMagic": false
+           },
+           "damage": {
+            "onSave": "half",
+            "parts": [
+             {
+              "number": 8,
+              "denomination": 8,
+              "bonus": "",
+              "custom": {
+               "enabled": false,
+               "formula": ""
+              },
+              "types": [
+               "poison"
+              ],
+              "modifiers": [],
+              "scaling": {
+               "number": 1,
+               "mode": "",
+               "formula": ""
+              }
+             }
+            ]
+           },
+           "_id": "2ZyliGZfVQ1R8Fb4"
+          }
+         },
+         "advancement": {},
+         "enchant": {}
+        },
+        "effects": [],
+        "sort": 910000,
+        "ownership": {
+         "default": 0
+        },
+        "flags": {}
+       }
+      ],
+      "remover": []
+     }
+    ]
+   }
   }
  },
  "_stats": {

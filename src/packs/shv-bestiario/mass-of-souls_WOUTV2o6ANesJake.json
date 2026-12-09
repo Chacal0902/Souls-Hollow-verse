@@ -540,7 +540,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Chefe de Dark Souls em New Londo Ruins (Lower).</em></p></blockquote><p>Mass of Souls guarda em New Londo Ruins (Lower) e só cai depois de uma luta longa.</p><p><strong>Recompensa:</strong> 5000 Souls (NG+ 15000)</p><p class=\"shv-fonte\"><small>Original: Mass of Souls · Jogo: DS1</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Chefe de Dark Souls em New Londo Ruins (Lower).</em></p></blockquote><p>Mass of Souls guarda em New Londo Ruins (Lower) e só cai depois de uma luta longa.</p><h3>Fases</h3><p><strong>Segunda fase — Fúria.</strong> Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.</p><p><strong>Recompensa:</strong> 5000 Souls (NG+ 15000)</p><p class=\"shv-fonte\"><small>Original: Mass of Souls · Jogo: DS1</small></p>",
     "public": ""
    },
    "alignment": "Neutro e Mau",
@@ -776,67 +776,6 @@
    "folder": null
   },
   {
-   "_id": "Yz8zHAEE23RBoCjC",
-   "name": "Fúria da Segunda Fase",
-   "type": "feat",
-   "img": "icons/svg/aura.svg",
-   "system": {
-    "description": {
-     "value": "<p>Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8.</p>",
-     "chat": ""
-    },
-    "source": {
-     "custom": "",
-     "rules": "2024",
-     "book": "Souls Hollow Verse",
-     "page": "",
-     "license": "",
-     "revision": 1
-    },
-    "uses": {
-     "spent": 0,
-     "recovery": [],
-     "max": ""
-    },
-    "type": {
-     "value": "monster",
-     "subtype": ""
-    },
-    "prerequisites": {
-     "level": null,
-     "items": [],
-     "repeatable": false
-    },
-    "properties": [
-     "trait"
-    ],
-    "requirements": "",
-    "identifier": "furia-da-segunda-fase",
-    "activities": {},
-    "advancement": {},
-    "enchant": {}
-   },
-   "effects": [],
-   "sort": 200000,
-   "ownership": {
-    "default": 0
-   },
-   "flags": {},
-   "_stats": {
-    "duplicateSource": null,
-    "coreVersion": "14.369",
-    "systemId": "dnd5e",
-    "systemVersion": "6.1.2",
-    "createdTime": 1796083200000,
-    "modifiedTime": 1796083200000,
-    "lastModifiedBy": "shvbuilder000000",
-    "exportSource": null,
-    "compendiumSource": null
-   },
-   "_key": "!actors.items!WOUTV2o6ANesJake.Yz8zHAEE23RBoCjC",
-   "folder": null
-  },
-  {
    "_id": "mIw9efop5D8rvgCn",
    "name": "Ataques Múltiplos",
    "type": "feat",
@@ -958,7 +897,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 300000,
+   "sort": 200000,
    "ownership": {
     "default": 0
    },
@@ -1214,7 +1153,7 @@
     }
    },
    "effects": [],
-   "sort": 400000,
+   "sort": 300000,
    "ownership": {
     "default": 0
    },
@@ -1320,17 +1259,17 @@
        "template": {
         "contiguous": false,
         "units": "ft",
-        "type": "",
+        "type": "radius",
         "stationary": false,
-        "size": "",
-        "count": "",
+        "size": "15",
+        "count": "1",
         "width": "",
         "height": ""
        },
        "affects": {
         "choice": false,
         "count": "",
-        "type": "self",
+        "type": "",
         "special": ""
        },
        "override": false,
@@ -1396,7 +1335,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 500000,
+   "sort": 400000,
    "ownership": {
     "default": 0
    },
@@ -1544,7 +1483,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 600000,
+   "sort": 500000,
    "ownership": {
     "default": 0
    },
@@ -1692,7 +1631,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 700000,
+   "sort": 600000,
    "ownership": {
     "default": 0
    },
@@ -1817,7 +1756,288 @@
     "chefe",
     "dark souls",
     "wiki"
-   ]
+   ],
+   "fases": {
+    "modo": "padrao",
+    "lista": [
+     {
+      "id": "2upHz0dFB7ZuJYtB",
+      "nome": "Segunda fase — Fúria",
+      "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+      "gatilho": {
+       "tipo": "pv",
+       "pct": 50
+      },
+      "anuncio": "Mass of Souls ruge e entra na segunda fase.",
+      "tipo": "alterar",
+      "update": {},
+      "criar": [
+       {
+        "_id": "EFeZ9MZ5JDoaNEaR",
+        "name": "Onda Sombria da Segunda Fase",
+        "type": "feat",
+        "img": "icons/magic/death/skull-energy-light-purple.webp",
+        "system": {
+         "description": {
+          "value": "<p>Cada criatura a até 15 pés faz teste de Destreza CD 16. Falha: 31 (7d8) necrótico; sucesso: metade. (Recarga 5-6)</p>",
+          "chat": ""
+         },
+         "source": {
+          "custom": "",
+          "rules": "2024",
+          "book": "Souls Hollow Verse",
+          "page": "",
+          "license": "",
+          "revision": 1
+         },
+         "uses": {
+          "max": "1",
+          "recovery": [
+           {
+            "period": "recharge",
+            "formula": "5",
+            "type": "recoverAll"
+           }
+          ],
+          "spent": 0
+         },
+         "type": {
+          "value": "monster",
+          "subtype": ""
+         },
+         "prerequisites": {
+          "level": null,
+          "items": [],
+          "repeatable": false
+         },
+         "properties": [],
+         "requirements": "",
+         "identifier": "onda-sombria-da-segunda-fase",
+         "activities": {
+          "IsT1oe2T5eLAEy3V": {
+           "type": "save",
+           "name": "",
+           "activation": {
+            "type": "action",
+            "value": null,
+            "override": false,
+            "condition": ""
+           },
+           "consumption": {
+            "scaling": {
+             "allowed": false,
+             "max": ""
+            },
+            "spellSlot": true,
+            "targets": [
+             {
+              "type": "itemUses",
+              "value": "1",
+              "target": "",
+              "scaling": {}
+             }
+            ]
+           },
+           "description": {
+            "chatFlavor": ""
+           },
+           "duration": {
+            "units": "inst",
+            "concentration": false,
+            "override": false,
+            "value": "",
+            "special": ""
+           },
+           "effects": [],
+           "range": {
+            "override": false,
+            "units": "self",
+            "special": "",
+            "value": ""
+           },
+           "target": {
+            "template": {
+             "contiguous": false,
+             "units": "ft",
+             "type": "radius",
+             "stationary": false,
+             "size": "15",
+             "count": "1",
+             "width": "",
+             "height": ""
+            },
+            "affects": {
+             "choice": false,
+             "count": "",
+             "type": "",
+             "special": ""
+            },
+            "override": false,
+            "prompt": true
+           },
+           "uses": {
+            "spent": 0,
+            "recovery": [],
+            "max": ""
+           },
+           "sort": 100000,
+           "img": null,
+           "save": {
+            "ability": [
+             "dex"
+            ],
+            "dc": {
+             "calculation": "",
+             "formula": "16"
+            },
+            "bonus": "",
+            "visible": true
+           },
+           "behaviors": [],
+           "flags": {},
+           "visibility": {
+            "identifier": "",
+            "level": {
+             "min": null,
+             "max": null
+            },
+            "requireAttunement": false,
+            "requireIdentification": false,
+            "requireMagic": false
+           },
+           "damage": {
+            "onSave": "half",
+            "parts": [
+             {
+              "number": 7,
+              "denomination": 8,
+              "bonus": "",
+              "custom": {
+               "enabled": false,
+               "formula": ""
+              },
+              "types": [
+               "necrotic"
+              ],
+              "modifiers": [],
+              "scaling": {
+               "number": 1,
+               "mode": "",
+               "formula": ""
+              }
+             }
+            ]
+           },
+           "_id": "IsT1oe2T5eLAEy3V"
+          }
+         },
+         "advancement": {},
+         "enchant": {}
+        },
+        "effects": [],
+        "sort": 910000,
+        "ownership": {
+         "default": 0
+        },
+        "flags": {}
+       }
+      ],
+      "remover": [],
+      "efeitos": [
+       {
+        "_id": "WVsAFMtFuC1cDU4D",
+        "name": "Fúria da Segunda Fase",
+        "img": "icons/magic/fire/flame-burning-skull-orange.webp",
+        "type": "base",
+        "system": {
+         "changes": [
+          {
+           "key": "system.bonuses.mwak.damage",
+           "value": "+1d8",
+           "type": "add",
+           "phase": "initial",
+           "priority": null,
+           "_id": "SoBad1kV5AyNdzE5",
+           "conditions": "{}",
+           "replacement": ""
+          },
+          {
+           "key": "system.bonuses.rwak.damage",
+           "value": "+1d8",
+           "type": "add",
+           "phase": "initial",
+           "priority": null,
+           "_id": "2vVoW83jxbRCJrE7",
+           "conditions": "{}",
+           "replacement": ""
+          },
+          {
+           "key": "system.attributes.ac.bonus",
+           "value": "+1",
+           "type": "add",
+           "phase": "initial",
+           "priority": null,
+           "_id": "Rib2g07EcXj5tKUs",
+           "conditions": "{}",
+           "replacement": ""
+          },
+          {
+           "key": "system.attributes.movement.walk",
+           "value": "10",
+           "type": "add",
+           "phase": "initial",
+           "priority": null,
+           "_id": "A44ZYZVoVBIQhTGg",
+           "conditions": "{}",
+           "replacement": ""
+          }
+         ],
+         "rider": {
+          "statuses": []
+         },
+         "origin": {
+          "actor": null,
+          "behavior": null,
+          "effect": null,
+          "item": null,
+          "message": null
+         },
+         "conditions": "{}",
+         "magical": false
+        },
+        "disabled": false,
+        "transfer": false,
+        "duration": {
+         "value": null,
+         "units": "seconds",
+         "expiry": null,
+         "expired": false
+        },
+        "description": "<p>+1d8 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.</p>",
+        "origin": null,
+        "tint": "#ffffff",
+        "statuses": [],
+        "sort": 0,
+        "flags": {},
+        "start": null,
+        "showIcon": 1,
+        "folder": null,
+        "_stats": {
+         "duplicateSource": null,
+         "coreVersion": "14.369",
+         "systemId": "dnd5e",
+         "systemVersion": "6.1.2",
+         "createdTime": 1796083200000,
+         "modifiedTime": 1796083200000,
+         "lastModifiedBy": "shvbuilder000000",
+         "exportSource": null,
+         "compendiumSource": null
+        }
+       }
+      ]
+     }
+    ]
+   }
   }
  },
  "_stats": {

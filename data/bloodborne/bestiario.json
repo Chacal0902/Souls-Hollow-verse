@@ -284,8 +284,43 @@
       ],
       "fases": [
         {
-          "nome": "Fase 2 — Fera",
-          "desc": "Com metade dos PV vira fera (Grande): CA 14, ganha garras 3d8+5 e +10 pés de deslocamento."
+          "nome": "Fase 2 — Machado Estendido",
+          "gatilho": 75,
+          "desc": "Gascoigne estende o cabo do machado e passa a girar a lâmina em arcos largos.",
+          "acoes": [
+            {
+              "nome": "Giro do Machado",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 15. Falha: 22 (4d10) cortante; sucesso: metade. (Recarga 5-6)"
+            }
+          ]
+        },
+        {
+          "nome": "Fase 3 — Fera",
+          "gatilho": 50,
+          "tamanho": "Grande",
+          "ca": 14,
+          "deslocamento": "45 pés",
+          "desc": "Com metade dos PV, o padre vira uma fera: Grande, CA 14, mais rápido e só com garras.",
+          "anuncio": "O sangue fala mais alto. Padre Gascoigne se curva e rasga as vestes: agora é uma fera.",
+          "remover": [
+            "Machado de Caçador",
+            "Bacamarte",
+            "Giro do Machado"
+          ],
+          "acoes": [
+            {
+              "nome": "Ataques Múltiplos",
+              "desc": "Três ataques com Garras de Fera."
+            },
+            {
+              "nome": "Garras de Fera",
+              "desc": "+9, 10 pés. Acerto: 21 (3d8+8) cortante. Acúmulo de Sangramento (1)."
+            },
+            {
+              "nome": "Salto Selvagem",
+              "desc": "Cada criatura a até 10 pés faz teste de Destreza CD 16. Falha: 27 (6d8) concussão; sucesso: metade. (Recarga 5-6)"
+            }
+          ]
         }
       ]
     },
@@ -357,6 +392,39 @@
           "nome": "Salto",
           "desc": "Move 30 pés."
         }
+      ],
+      "fases": [
+        {
+          "nome": "Fase 2 — Fera Faminta",
+          "gatilho": 50,
+          "desc": "Amelia ruge e fica mais rápida e cruel; reza menos e ataca mais.",
+          "efeito": {
+            "nome": "Frenesi de Amelia",
+            "desc": "+1d8 de dano nos ataques com arma, +0 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+0"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
       ]
     },
     {
@@ -426,6 +494,23 @@
         {
           "nome": "Pilar",
           "desc": "Um pilar."
+        }
+      ],
+      "fases": [
+        {
+          "nome": "Fase 2 — Chuva Arcana",
+          "gatilho": 50,
+          "desc": "Rom chama meteoros do lago e um novo bando de aranhas.",
+          "acoes": [
+            {
+              "nome": "Chuva Arcana",
+              "desc": "Cada criatura num raio de 20 pés de um ponto a até 90 pés faz teste de Destreza CD 18. Falha: 31 (7d8) força; sucesso: metade. (Recarga 5-6)"
+            },
+            {
+              "nome": "Chamar Aranhas",
+              "desc": "Rom chama 1d4 Crias de Rom, que surgem a até 30 pés e agem logo depois dela na iniciativa. (Recarga 6)"
+            }
+          ]
         }
       ]
     },
@@ -548,6 +633,22 @@
         {
           "nome": "Cura (2 ações)",
           "desc": "Recupera 30 PV."
+        }
+      ],
+      "fases": [
+        {
+          "nome": "Fase 2 — Coroa da Ilusão",
+          "gatilho": 50,
+          "desc": "Logarius fica de pé, ergue a espada e chama lâminas espectrais.",
+          "reforcar": {
+            "Roda de Logarius": "9 (2d8) necrótico"
+          },
+          "acoes": [
+            {
+              "nome": "Lâminas Fantasmas",
+              "desc": "Cada criatura a até 30 pés faz teste de Destreza CD 18. Falha: 33 (6d10) necrótico; sucesso: metade. (Recarga 5-6)"
+            }
+          ]
         }
       ]
     },
@@ -729,7 +830,44 @@
       "fases": [
         {
           "nome": "Fase 2 — Lâmina Sagrada",
-          "desc": "Lúcido, a espada brilha: ondas de luz (linha 90 pés, 45 (10d8) radiante, Destreza CD 20, recarga 5-6)."
+          "gatilho": 50,
+          "desc": "Ludwig recupera a lucidez, empunha a Lâmina Lunar e dispara ondas de luz.",
+          "anuncio": "\"Ah, você estava ao meu lado o tempo todo...\" A espada luar acorda.",
+          "reforcar": {
+            "Patas e Espadas": "9 (2d8) radiante"
+          },
+          "acoes": [
+            {
+              "nome": "Onda de Luz Lunar",
+              "desc": "Linha de 90 pés de comprimento e 10 de largura. Cada criatura na linha faz teste de Destreza CD 20. Falha: 45 (10d8) radiante; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Lucidez de Ludwig",
+            "desc": "+1d8 de dano nos ataques com arma, +1 na CA e +0 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "0"
+              ]
+            ]
+          }
         }
       ]
     },
@@ -800,11 +938,26 @@
       "fases": [
         {
           "nome": "Fase 2 — Sangue",
-          "desc": "Golpes deixam rastros de sangue (+2d6 necrótico)."
+          "gatilho": 66,
+          "desc": "Maria corta o próprio pulso: os golpes deixam rastros de sangue.",
+          "reforcar": {
+            "*": "7 (2d6) necrótico"
+          }
         },
         {
           "nome": "Fase 3 — Sangue Ardente",
-          "desc": "+2d8 de fogo, explosões em área de 15 pés."
+          "gatilho": 33,
+          "desc": "O sangue pega fogo. Os ataques queimam e cada golpe explode em chamas.",
+          "anuncio": "O sangue de Maria entra em combustão.",
+          "reforcar": {
+            "*": "7 (2d6) necrótico + 9 (2d8) fogo"
+          },
+          "acoes": [
+            {
+              "nome": "Explosão de Sangue Ardente",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 19. Falha: 36 (8d8) fogo; sucesso: metade. (Recarga 5-6)"
+            }
+          ]
         }
       ]
     },
@@ -874,7 +1027,23 @@
       "fases": [
         {
           "nome": "Fase 2 — Raios",
-          "desc": "Raios do céu (3 pontos por turno, 27 (6d8) relâmpago); ataques ganham alcance."
+          "gatilho": 50,
+          "desc": "O Órfão grita para o céu. Raios caem em volta e os golpes da placenta crescem.",
+          "reforcar": {
+            "Placenta": "9 (2d8) relâmpago"
+          },
+          "acoes": [
+            {
+              "nome": "Raios do Céu",
+              "desc": "Cada criatura num raio de 15 pés de um ponto a até 60 pés faz teste de Destreza CD 20. Falha: 27 (6d8) relâmpago; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "tracos": [
+            {
+              "nome": "Tempestade da Costa",
+              "desc": "No início de cada turno do Órfão, um raio cai num ponto a até 60 pés: criatura a até 5 pés faz teste de Destreza CD 18 ou sofre 9 (2d8) de relâmpago."
+            }
+          ]
         }
       ]
     },
@@ -947,12 +1116,52 @@
       ],
       "fases": [
         {
-          "nome": "Fase 2",
-          "desc": "Ganha a ação Tiro Fantasma."
+          "nome": "Fase 2 — Caçador Fantasma",
+          "gatilho": 66,
+          "desc": "Gehrman passa a disparar tiros espectrais e se mover em rajadas.",
+          "acoes": [
+            {
+              "nome": "Tiro Fantasma",
+              "desc": "+13, 60 pés. Acerto: 22 (4d8+4) perfurante + 7 (2d6) força."
+            }
+          ]
         },
         {
-          "nome": "Fase 3",
-          "desc": "Usa raios cósmicos (como a Presença da Lua)."
+          "nome": "Fase 3 — Luz Cósmica",
+          "gatilho": 33,
+          "desc": "Os poderes da Presença da Lua o tocam: feixes cósmicos explodem em volta.",
+          "acoes": [
+            {
+              "nome": "Feixes Cósmicos",
+              "desc": "Cada criatura num raio de 20 pés de um ponto a até 60 pés faz teste de Destreza CD 20. Falha: 40 (9d8) força; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Vontade da Lua",
+            "desc": "+1d6 de dano nos ataques com arma, +0 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+0"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
         }
       ],
       "relacoes": [
@@ -3095,7 +3304,43 @@
           "desc": "Esfera de 15 pés; Destreza CD 19: 27 (6d8) concussão e caído."
         }
       ],
-      "vulnerabilidades": "relâmpago"
+      "vulnerabilidades": "relâmpago",
+      "fases": [
+        {
+          "nome": "Fase 2 — Braço Arrancado",
+          "gatilho": 50,
+          "desc": "A Amígdala arranca o próprio braço e passa a usá-lo como clava.",
+          "reforcar": {
+            "Braço": "7 (2d6) concussão"
+          },
+          "efeito": {
+            "nome": "Fúria Arcana",
+            "desc": "+1d6 de dano nos ataques com arma, +0 na CA e +0 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+0"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "0"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "bb-mon-ama-mergo",
@@ -3173,7 +3418,20 @@
           "desc": "Move 40 pés."
         }
       ],
-      "vulnerabilidades": "relâmpago"
+      "vulnerabilidades": "relâmpago",
+      "fases": [
+        {
+          "nome": "Fase 2 — Clone das Sombras",
+          "gatilho": 50,
+          "desc": "Um segundo vulto da ama surge e ataca junto.",
+          "acoes": [
+            {
+              "nome": "Ataques Múltiplos",
+              "desc": "Quatro ataques com Lâminas."
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "bb-mon-micolash",
@@ -3326,7 +3584,46 @@
           "desc": "Linha de 60 pés; Destreza CD 21: 36 (8d8) força."
         }
       ],
-      "vulnerabilidades": "relâmpago"
+      "vulnerabilidades": "relâmpago",
+      "fases": [
+        {
+          "nome": "Fase 2 — Lua Rubra",
+          "gatilho": 50,
+          "desc": "A lua sangra; a Presença lança feixes rubros do céu.",
+          "acoes": [
+            {
+              "nome": "Feixe Rubro",
+              "desc": "Cada criatura num raio de 20 pés de um ponto a até 120 pés faz teste de Destreza CD 21. Falha: 45 (10d8) necrótico; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fome da Presença",
+            "desc": "+1d8 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "bb-mon-fracassos-vivos",
@@ -3462,7 +3759,24 @@
           "desc": "Linha de 60 pés de lava; Destreza CD 20: 27 (6d8) fogo."
         }
       ],
-      "imunidades": "fogo"
+      "imunidades": "fogo",
+      "fases": [
+        {
+          "nome": "Fase 2 — Membros Queimados",
+          "gatilho": 50,
+          "deslocamento": "25 pés",
+          "desc": "As pernas de Laurence se partem. Ele se arrasta, deixando um rio de magma.",
+          "reforcar": {
+            "Garra de Magma": "9 (2d8) fogo"
+          },
+          "tracos": [
+            {
+              "nome": "Rastro de Magma",
+              "desc": "O chão por onde Laurence passa vira magma até o início do próximo turno dele. Criatura que entra ou começa o turno ali sofre 10 (3d6) de fogo."
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "bb-mon-gigante-morto-vivo",
@@ -3710,6 +4024,47 @@
         {
           "nome": "Choro",
           "desc": "Criaturas a 30 pés: Sabedoria CD 20 ou perdem a próxima reação."
+        }
+      ],
+      "fases": [
+        {
+          "nome": "Fase 2 — Sangue Antigo",
+          "gatilho": 66,
+          "desc": "A rainha cria uma espada de sangue e explode em ondas rubras.",
+          "reforcar": {
+            "Lâmina de Sangue": "7 (2d6) necrótico"
+          }
+        },
+        {
+          "nome": "Fase 3 — Meteoros de Sangue",
+          "gatilho": 33,
+          "desc": "A rainha desce o céu de sangue: meteoros vermelhos caem sem parar.",
+          "efeito": {
+            "nome": "Fúria da Rainha",
+            "desc": "+1d8 de dano nos ataques com arma, +1 na CA e +0 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "0"
+              ]
+            ]
+          }
         }
       ]
     },
@@ -4095,10 +4450,6 @@
       "idiomas": "—",
       "tracos": [
         {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
-        },
-        {
           "nome": "Repertório",
           "desc": "Nos jogos, seus golpes conhecidos incluem: Claw Combo, Grapple, Bite, Fire Spray, Fire Balls. Use os nomes para narrar as ações."
         }
@@ -4122,7 +4473,47 @@
       },
       "recompensa": "Tempering Blood Gemstone (2) or Adept Blood Gemstone (2)",
       "fonte": "Dados da wiki (Bloodborne); ficha própria",
-      "vulnerabilidades": "cortante, fogo"
+      "vulnerabilidades": "cortante, fogo",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Beast-possessed Soul ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Erupção da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 15. Falha: 18 (4d8) fogo; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d6 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "bb-mon-black-widow",
@@ -4255,10 +4646,6 @@
       "idiomas": "—",
       "tracos": [
         {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
-        },
-        {
           "nome": "Repertório",
           "desc": "Nos jogos, seus golpes conhecidos incluem: Charging Claw Swipe, Claw Swipe, Ground Pound, Backhand, Grab. Use os nomes para narrar as ações."
         }
@@ -4281,7 +4668,47 @@
         "tipo": "npc"
       },
       "recompensa": "Defiled Chalice",
-      "fonte": "Dados da wiki (Bloodborne); ficha própria"
+      "fonte": "Dados da wiki (Bloodborne); ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Bloodletting Beast ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Golpe Devastador da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 15. Falha: 22 (5d8) concussão; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d6 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "bb-mon-bloodsucking-beast",
@@ -5523,10 +5950,6 @@
         {
           "nome": "Resistência Lendária (2/dia)",
           "desc": "Se falhar num teste de resistência, pode escolher passar."
-        },
-        {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
         }
       ],
       "acoes": [
@@ -5557,7 +5980,47 @@
           "desc": "Move metade do deslocamento sem provocar ataques."
         }
       ],
-      "fonte": "Dados da wiki (Bloodborne); ficha própria"
+      "fonte": "Dados da wiki (Bloodborne); ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Forgotten Madman ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Golpe Devastador da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 17. Falha: 36 (8d8) concussão; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d8 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "bb-mon-gerhman-the-first-hunter",
@@ -5594,10 +6057,6 @@
           "desc": "Se falhar num teste de resistência, pode escolher passar."
         },
         {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
-        },
-        {
           "nome": "Repertório",
           "desc": "Nos jogos, seus golpes conhecidos incluem: Scythe Charge Attack, Leaping Scythe Attack, Gun Blast, Visceral Attack, Sword Flurry. Use os nomes para narrar as ações."
         }
@@ -5630,7 +6089,47 @@
           "desc": "Move metade do deslocamento sem provocar ataques."
         }
       ],
-      "fonte": "Dados da wiki (Bloodborne); ficha própria"
+      "fonte": "Dados da wiki (Bloodborne); ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Gerhman, The First Hunter ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Grito da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 19. Falha: 49 (11d8) psíquico; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d8 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "bb-mon-gilbert",
@@ -6414,10 +6913,6 @@
           "desc": "Se falhar num teste de resistência, pode escolher passar."
         },
         {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
-        },
-        {
           "nome": "Repertório",
           "desc": "Nos jogos, seus golpes conhecidos incluem: Flame Wave, Flame Burst, Ring of Fire, Dodging Slash, Running Slash. Use os nomes para narrar as ações."
         }
@@ -6450,7 +6945,47 @@
           "desc": "Move metade do deslocamento sem provocar ataques."
         }
       ],
-      "fonte": "Dados da wiki (Bloodborne); ficha própria"
+      "fonte": "Dados da wiki (Bloodborne); ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Keeper of the Old Lords ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Erupção da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 17. Falha: 31 (7d8) fogo; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d8 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "bb-mon-keeper-s-hunting-dog",
@@ -6637,10 +7172,6 @@
           "desc": "Se falhar num teste de resistência, pode escolher passar."
         },
         {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
-        },
-        {
           "nome": "Repertório",
           "desc": "Nos jogos, seus golpes conhecidos incluem: Lunging Cross-Sword Slash, Two-Slash Combo, Heavy Twinblade Attack. Use os nomes para narrar as ações."
         }
@@ -6673,7 +7204,47 @@
           "desc": "Move metade do deslocamento sem provocar ataques."
         }
       ],
-      "fonte": "Dados da wiki (Bloodborne); ficha própria"
+      "fonte": "Dados da wiki (Bloodborne); ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Lady Maria of the Astral Clocktower ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Golpe Devastador da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 19. Falha: 45 (10d8) concussão; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d8 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "bb-mon-laurence-bb",
@@ -6910,10 +7481,6 @@
           "desc": "Se falhar num teste de resistência, pode escolher passar."
         },
         {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
-        },
-        {
           "nome": "Repertório",
           "desc": "Nos jogos, seus golpes conhecidos incluem: Claw Swipes, Leap Swipe, Slam, Electric Nova, Electric Breath. Use os nomes para narrar as ações."
         }
@@ -6946,7 +7513,47 @@
           "desc": "Move metade do deslocamento sem provocar ataques."
         }
       ],
-      "fonte": "Dados da wiki (Bloodborne); ficha própria"
+      "fonte": "Dados da wiki (Bloodborne); ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Loran Darkbeast ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Golpe Devastador da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 20. Falha: 54 (12d8) concussão; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d8 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "bb-mon-ludwig-bb",
@@ -6983,10 +7590,6 @@
           "desc": "Se falhar num teste de resistência, pode escolher passar."
         },
         {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
-        },
-        {
           "nome": "Repertório",
           "desc": "Nos jogos, seus golpes conhecidos incluem: Jumping Hand Slam, Powerful Left Hand Slash, Left/Right Slash to combo, Bite to a combo, Nose poke charge. Use os nomes para narrar as ações."
         }
@@ -7019,7 +7622,47 @@
           "desc": "Move metade do deslocamento sem provocar ataques."
         }
       ],
-      "fonte": "Dados da wiki (Bloodborne); ficha própria"
+      "fonte": "Dados da wiki (Bloodborne); ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Ludwig ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Onda Sombria da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 19. Falha: 49 (11d8) necrótico; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d8 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "bb-mon-ludwig-the-holy-blade",
@@ -7056,10 +7699,6 @@
           "desc": "Se falhar num teste de resistência, pode escolher passar."
         },
         {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
-        },
-        {
           "nome": "Repertório",
           "desc": "Nos jogos, seus golpes conhecidos incluem: Jumping Hand Slam, Horizontal Slash, Horizontal Strike, Diagonal Slash to Combo, Two-Bite Lunge Combo. Use os nomes para narrar as ações."
         }
@@ -7092,7 +7731,47 @@
           "desc": "Move metade do deslocamento sem provocar ataques."
         }
       ],
-      "fonte": "Dados da wiki (Bloodborne); ficha própria"
+      "fonte": "Dados da wiki (Bloodborne); ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Ludwig, The Holy Blade ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Onda Sombria da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 19. Falha: 49 (11d8) necrótico; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d8 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "bb-mon-mad-one",
@@ -7267,10 +7946,6 @@
       "idiomas": "—",
       "tracos": [
         {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
-        },
-        {
           "nome": "Repertório",
           "desc": "Nos jogos, seus golpes conhecidos incluem: ??. Use os nomes para narrar as ações."
         }
@@ -7293,7 +7968,47 @@
         "tipo": "npc"
       },
       "recompensa": "Pthumeru Root Chalice",
-      "fonte": "Dados da wiki (Bloodborne); ficha própria"
+      "fonte": "Dados da wiki (Bloodborne); ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Merciless Watcher ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Golpe Devastador da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 13. Falha: 13 (3d8) concussão; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d6 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "bb-mon-mi-go-zombie",
@@ -7881,10 +8596,6 @@
       "idiomas": "—",
       "tracos": [
         {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
-        },
-        {
           "nome": "Repertório",
           "desc": "Nos jogos, seus golpes conhecidos incluem: Scattergun Burst, Horizontal Chop, Spark Uppercut, Jump Attack, Charged Spin. Use os nomes para narrar as ações."
         }
@@ -7907,7 +8618,47 @@
         "tipo": "npc"
       },
       "recompensa": "Oedon Tomb Key",
-      "fonte": "Dados da wiki (Bloodborne); ficha própria"
+      "fonte": "Dados da wiki (Bloodborne); ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Priest Gascoigne ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Golpe Devastador da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 13. Falha: 13 (3d8) concussão; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d6 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "bb-mon-pthumerian-elder",
@@ -7940,10 +8691,6 @@
       "idiomas": "—",
       "tracos": [
         {
-          "nome": "Fúria da Segunda Fase",
-          "desc": "Na primeira vez que cair à metade dos PV, recupera o fôlego: age de novo no topo da próxima rodada e o próximo ataque causa +1d8."
-        },
-        {
           "nome": "Repertório",
           "desc": "Nos jogos, seus golpes conhecidos incluem: Crossbow, Scythe Combo, Jumping Scythe Attack, Wide Scythe Swing, Mace Smash. Use os nomes para narrar as ações."
         }
@@ -7966,7 +8713,47 @@
         "tipo": "npc"
       },
       "recompensa": "Short Ritual Root Chalice",
-      "fonte": "Dados da wiki (Bloodborne); ficha própria"
+      "fonte": "Dados da wiki (Bloodborne); ficha própria",
+      "fases": [
+        {
+          "nome": "Segunda fase — Fúria",
+          "gatilho": 50,
+          "desc": "Com metade dos PV, a criatura recupera o fôlego e fica mais perigosa.",
+          "anuncio": "Pthumerian Elder ruge e entra na segunda fase.",
+          "acoes": [
+            {
+              "nome": "Golpe Devastador da Segunda Fase",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 15. Falha: 18 (4d8) concussão; sucesso: metade. (Recarga 5-6)"
+            }
+          ],
+          "efeito": {
+            "nome": "Fúria da Segunda Fase",
+            "desc": "+1d6 de dano nos ataques com arma, +1 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+1"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "bb-mon-pthumerian-undead",

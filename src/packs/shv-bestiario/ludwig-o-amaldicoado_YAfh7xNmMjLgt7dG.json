@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>O primeiro caçador da Igreja, que virou fera-cavalo e retoma a razão ao ver sua espada brilhar.</em></p></blockquote><p>Fase 2: 'Ludwig, a Lâmina Sagrada'.</p><h3>Fases</h3><p><strong>Fase 2 — Lâmina Sagrada.</strong> Lúcido, a espada brilha: ondas de luz (linha 90 pés, 45 (10d8) radiante, Destreza CD 20, recarga 5-6).</p><p><strong>Recompensa:</strong> 50.000 ecos, Lembrança da Espada Lunar</p><p class=\"shv-fonte\"><small>Original: Ludwig the Accursed · Jogo: TOH</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>O primeiro caçador da Igreja, que virou fera-cavalo e retoma a razão ao ver sua espada brilhar.</em></p></blockquote><p>Fase 2: 'Ludwig, a Lâmina Sagrada'.</p><h3>Fases</h3><p><strong>Fase 2 — Lâmina Sagrada.</strong> Ludwig recupera a lucidez, empunha a Lâmina Lunar e dispara ondas de luz.</p><p><strong>Recompensa:</strong> 50.000 ecos, Lembrança da Espada Lunar</p><p class=\"shv-fonte\"><small>Original: Ludwig the Accursed · Jogo: TOH</small></p>",
     "public": ""
    },
    "alignment": "Caótico Neutro",
@@ -837,67 +837,6 @@
    "folder": null
   },
   {
-   "_id": "5Kk3gnSbCVbpYX7H",
-   "name": "Fase: Fase 2 — Lâmina Sagrada",
-   "type": "feat",
-   "img": "icons/skills/melee/weapons-crossed-swords-white-blue.webp",
-   "system": {
-    "description": {
-     "value": "<p>Lúcido, a espada brilha: ondas de luz (linha 90 pés, 45 (10d8) radiante, Destreza CD 20, recarga 5-6).</p>",
-     "chat": ""
-    },
-    "source": {
-     "custom": "",
-     "rules": "2024",
-     "book": "Souls Hollow Verse",
-     "page": "",
-     "license": "",
-     "revision": 1
-    },
-    "uses": {
-     "spent": 0,
-     "recovery": [],
-     "max": ""
-    },
-    "type": {
-     "value": "monster",
-     "subtype": ""
-    },
-    "prerequisites": {
-     "level": null,
-     "items": [],
-     "repeatable": false
-    },
-    "properties": [
-     "trait"
-    ],
-    "requirements": "",
-    "identifier": "fase-fase-2-lamina-sagrada",
-    "activities": {},
-    "advancement": {},
-    "enchant": {}
-   },
-   "effects": [],
-   "sort": 300000,
-   "ownership": {
-    "default": 0
-   },
-   "flags": {},
-   "_stats": {
-    "duplicateSource": null,
-    "coreVersion": "14.369",
-    "systemId": "dnd5e",
-    "systemVersion": "6.1.2",
-    "createdTime": 1796083200000,
-    "modifiedTime": 1796083200000,
-    "lastModifiedBy": "shvbuilder000000",
-    "exportSource": null,
-    "compendiumSource": null
-   },
-   "_key": "!actors.items!YAfh7xNmMjLgt7dG.5Kk3gnSbCVbpYX7H",
-   "folder": null
-  },
-  {
    "_id": "FGQHkktBlU3s5Gxp",
    "name": "Ataques Múltiplos",
    "type": "feat",
@@ -1019,7 +958,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 400000,
+   "sort": 300000,
    "ownership": {
     "default": 0
    },
@@ -1257,7 +1196,7 @@
     }
    },
    "effects": [],
-   "sort": 500000,
+   "sort": 400000,
    "ownership": {
     "default": 0
    },
@@ -1426,7 +1365,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 600000,
+   "sort": 500000,
    "ownership": {
     "default": 0
    },
@@ -1574,7 +1513,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 700000,
+   "sort": 600000,
    "ownership": {
     "default": 0
    },
@@ -1722,7 +1661,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 800000,
+   "sort": 700000,
    "ownership": {
     "default": 0
    },
@@ -1848,7 +1787,288 @@
     "fera",
     "herói caído",
     "espada lunar"
-   ]
+   ],
+   "fases": {
+    "modo": "padrao",
+    "lista": [
+     {
+      "id": "lobrlVeoQPy6J4er",
+      "nome": "Fase 2 — Lâmina Sagrada",
+      "desc": "Ludwig recupera a lucidez, empunha a Lâmina Lunar e dispara ondas de luz.",
+      "gatilho": {
+       "tipo": "pv",
+       "pct": 50
+      },
+      "anuncio": "\"Ah, você estava ao meu lado o tempo todo...\" A espada luar acorda.",
+      "tipo": "alterar",
+      "update": {},
+      "criar": [
+       {
+        "_id": "B6W9x8hkifAZNQ2d",
+        "name": "Onda de Luz Lunar",
+        "type": "feat",
+        "img": "icons/magic/light/explosion-star-glow-yellow.webp",
+        "system": {
+         "description": {
+          "value": "<p>Linha de 90 pés de comprimento e 10 de largura. Cada criatura na linha faz teste de Destreza CD 20. Falha: 45 (10d8) radiante; sucesso: metade. (Recarga 5-6)</p>",
+          "chat": ""
+         },
+         "source": {
+          "custom": "",
+          "rules": "2024",
+          "book": "Souls Hollow Verse",
+          "page": "",
+          "license": "",
+          "revision": 1
+         },
+         "uses": {
+          "max": "1",
+          "recovery": [
+           {
+            "period": "recharge",
+            "formula": "5",
+            "type": "recoverAll"
+           }
+          ],
+          "spent": 0
+         },
+         "type": {
+          "value": "monster",
+          "subtype": ""
+         },
+         "prerequisites": {
+          "level": null,
+          "items": [],
+          "repeatable": false
+         },
+         "properties": [],
+         "requirements": "",
+         "identifier": "onda-de-luz-lunar",
+         "activities": {
+          "Zxu2HQT3M0Tw9BoW": {
+           "type": "save",
+           "name": "",
+           "activation": {
+            "type": "action",
+            "value": null,
+            "override": false,
+            "condition": ""
+           },
+           "consumption": {
+            "scaling": {
+             "allowed": false,
+             "max": ""
+            },
+            "spellSlot": true,
+            "targets": [
+             {
+              "type": "itemUses",
+              "value": "1",
+              "target": "",
+              "scaling": {}
+             }
+            ]
+           },
+           "description": {
+            "chatFlavor": ""
+           },
+           "duration": {
+            "units": "inst",
+            "concentration": false,
+            "override": false,
+            "value": "",
+            "special": ""
+           },
+           "effects": [],
+           "range": {
+            "override": false,
+            "units": "self",
+            "special": "",
+            "value": ""
+           },
+           "target": {
+            "template": {
+             "contiguous": false,
+             "units": "ft",
+             "type": "line",
+             "stationary": false,
+             "size": "90",
+             "count": "1",
+             "width": "5",
+             "height": ""
+            },
+            "affects": {
+             "choice": false,
+             "count": "",
+             "type": "",
+             "special": ""
+            },
+            "override": false,
+            "prompt": true
+           },
+           "uses": {
+            "spent": 0,
+            "recovery": [],
+            "max": ""
+           },
+           "sort": 100000,
+           "img": null,
+           "save": {
+            "ability": [
+             "dex"
+            ],
+            "dc": {
+             "calculation": "",
+             "formula": "20"
+            },
+            "bonus": "",
+            "visible": true
+           },
+           "behaviors": [],
+           "flags": {},
+           "visibility": {
+            "identifier": "",
+            "level": {
+             "min": null,
+             "max": null
+            },
+            "requireAttunement": false,
+            "requireIdentification": false,
+            "requireMagic": false
+           },
+           "damage": {
+            "onSave": "half",
+            "parts": [
+             {
+              "number": 10,
+              "denomination": 8,
+              "bonus": "",
+              "custom": {
+               "enabled": false,
+               "formula": ""
+              },
+              "types": [
+               "radiant"
+              ],
+              "modifiers": [],
+              "scaling": {
+               "number": 1,
+               "mode": "",
+               "formula": ""
+              }
+             }
+            ]
+           },
+           "_id": "Zxu2HQT3M0Tw9BoW"
+          }
+         },
+         "advancement": {},
+         "enchant": {}
+        },
+        "effects": [],
+        "sort": 910000,
+        "ownership": {
+         "default": 0
+        },
+        "flags": {}
+       }
+      ],
+      "remover": [],
+      "efeitos": [
+       {
+        "_id": "RI3Zap5cAQ94T7Lq",
+        "name": "Lucidez de Ludwig",
+        "img": "icons/magic/fire/flame-burning-skull-orange.webp",
+        "type": "base",
+        "system": {
+         "changes": [
+          {
+           "key": "system.bonuses.mwak.damage",
+           "value": "+1d8",
+           "type": "add",
+           "phase": "initial",
+           "priority": null,
+           "_id": "hPk0VCcr7fxNqsxi",
+           "conditions": "{}",
+           "replacement": ""
+          },
+          {
+           "key": "system.bonuses.rwak.damage",
+           "value": "+1d8",
+           "type": "add",
+           "phase": "initial",
+           "priority": null,
+           "_id": "oHf66YtMTEzq1yeP",
+           "conditions": "{}",
+           "replacement": ""
+          },
+          {
+           "key": "system.attributes.ac.bonus",
+           "value": "+1",
+           "type": "add",
+           "phase": "initial",
+           "priority": null,
+           "_id": "ciyFQyAMvhdj8mTi",
+           "conditions": "{}",
+           "replacement": ""
+          },
+          {
+           "key": "system.attributes.movement.walk",
+           "value": "0",
+           "type": "add",
+           "phase": "initial",
+           "priority": null,
+           "_id": "RSnqgovHXPO0R41D",
+           "conditions": "{}",
+           "replacement": ""
+          }
+         ],
+         "rider": {
+          "statuses": []
+         },
+         "origin": {
+          "actor": null,
+          "behavior": null,
+          "effect": null,
+          "item": null,
+          "message": null
+         },
+         "conditions": "{}",
+         "magical": false
+        },
+        "disabled": false,
+        "transfer": false,
+        "duration": {
+         "value": null,
+         "units": "seconds",
+         "expiry": null,
+         "expired": false
+        },
+        "description": "<p>+1d8 de dano nos ataques com arma, +1 na CA e +0 pés de deslocamento.</p>",
+        "origin": null,
+        "tint": "#ffffff",
+        "statuses": [],
+        "sort": 0,
+        "flags": {},
+        "start": null,
+        "showIcon": 1,
+        "folder": null,
+        "_stats": {
+         "duplicateSource": null,
+         "coreVersion": "14.369",
+         "systemId": "dnd5e",
+         "systemVersion": "6.1.2",
+         "createdTime": 1796083200000,
+         "modifiedTime": 1796083200000,
+         "lastModifiedBy": "shvbuilder000000",
+         "exportSource": null,
+         "compendiumSource": null
+        }
+       }
+      ]
+     }
+    ]
+   }
   }
  },
  "_stats": {

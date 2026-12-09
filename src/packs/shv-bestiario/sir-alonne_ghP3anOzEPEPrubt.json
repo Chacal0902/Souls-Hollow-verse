@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Cavaleiro estrangeiro de katana, honrado e mortal, que só se curva a um oponente digno.</em></p></blockquote><p>Serviu ao Rei de Ferro até ver seu senhor cair; depois buscou a morte nas próprias memórias.</p><p><strong>Recompensa:</strong> Alma de Sir Alonne</p><p class=\"shv-fonte\"><small>Original: Sir Alonne · Jogo: DS2</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Cavaleiro estrangeiro de katana, honrado e mortal, que só se curva a um oponente digno.</em></p></blockquote><p>Serviu ao Rei de Ferro até ver seu senhor cair; depois buscou a morte nas próprias memórias.</p><h3>Fases</h3><p><strong>Fase 2 — Duas Mãos.</strong> Alonne segura a katana com as duas mãos e encadeia cortes perfeitos.</p><p><strong>Recompensa:</strong> Alma de Sir Alonne</p><p class=\"shv-fonte\"><small>Original: Sir Alonne · Jogo: DS2</small></p>",
     "public": ""
    },
    "alignment": "Leal Neutro",
@@ -1948,7 +1948,278 @@
     "samurai",
     "katana",
     "dlc"
-   ]
+   ],
+   "fases": {
+    "modo": "padrao",
+    "lista": [
+     {
+      "id": "xrJiiSk6O6JxKTtR",
+      "nome": "Fase 2 — Duas Mãos",
+      "desc": "Alonne segura a katana com as duas mãos e encadeia cortes perfeitos.",
+      "gatilho": {
+       "tipo": "pv",
+       "pct": 50
+      },
+      "tipo": "alterar",
+      "update": {},
+      "criar": [
+       {
+        "_id": "udUtRWdWgLIQMmdP",
+        "name": "Katana",
+        "type": "weapon",
+        "img": "icons/skills/melee/weapons-crossed-swords-white-blue.webp",
+        "system": {
+         "description": {
+          "value": "<p>+12, 5 pés. Acerto: 17 (2d10+6) cortante + 7 (2d6) cortante. Acúmulo de Sangramento (1).</p>",
+          "chat": ""
+         },
+         "source": {
+          "custom": "",
+          "rules": "2024",
+          "book": "Souls Hollow Verse",
+          "page": "",
+          "license": "",
+          "revision": 1
+         },
+         "identified": true,
+         "unidentified": {
+          "description": ""
+         },
+         "container": null,
+         "quantity": 1,
+         "weight": {
+          "value": 0,
+          "units": "lb"
+         },
+         "price": {
+          "value": 0,
+          "denomination": "gp"
+         },
+         "rarity": "",
+         "attunement": "",
+         "attuned": false,
+         "equipped": true,
+         "cover": null,
+         "crewed": false,
+         "range": {
+          "value": null,
+          "long": null,
+          "units": "ft",
+          "reach": null
+         },
+         "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+         },
+         "damage": {
+          "base": {
+           "number": null,
+           "denomination": 0,
+           "types": [],
+           "custom": {
+            "enabled": false
+           },
+           "scaling": {
+            "number": 1
+           },
+           "bonus": ""
+          },
+          "versatile": {
+           "number": null,
+           "denomination": null,
+           "bonus": "",
+           "types": [],
+           "custom": {
+            "enabled": false,
+            "formula": ""
+           },
+           "scaling": {
+            "mode": "",
+            "number": null,
+            "formula": ""
+           }
+          }
+         },
+         "armor": {
+          "value": null
+         },
+         "hp": {
+          "value": null,
+          "max": null,
+          "dt": null,
+          "conditions": ""
+         },
+         "type": {
+          "value": "natural",
+          "baseItem": ""
+         },
+         "magicalBonus": null,
+         "properties": [],
+         "proficient": null,
+         "activities": {
+          "AElR5hFiXlQpkJ7X": {
+           "type": "attack",
+           "name": "",
+           "_id": "AElR5hFiXlQpkJ7X",
+           "sort": 100000,
+           "activation": {
+            "type": "action",
+            "value": null,
+            "override": false,
+            "condition": ""
+           },
+           "consumption": {
+            "scaling": {
+             "allowed": false,
+             "max": ""
+            },
+            "spellSlot": true,
+            "targets": []
+           },
+           "description": {
+            "chatFlavor": ""
+           },
+           "duration": {
+            "units": "inst",
+            "concentration": false,
+            "override": false,
+            "value": "",
+            "special": ""
+           },
+           "effects": [],
+           "range": {
+            "override": false,
+            "units": "self",
+            "special": "",
+            "value": ""
+           },
+           "target": {
+            "template": {
+             "contiguous": false,
+             "units": "ft",
+             "type": "",
+             "stationary": false,
+             "size": "",
+             "count": "",
+             "width": "",
+             "height": ""
+            },
+            "affects": {
+             "choice": false,
+             "count": "",
+             "type": "self",
+             "special": ""
+            },
+            "override": false,
+            "prompt": true
+           },
+           "uses": {
+            "spent": 0,
+            "recovery": [],
+            "max": ""
+           },
+           "attack": {
+            "ability": "",
+            "bonus": "12",
+            "critical": {
+             "threshold": null
+            },
+            "flat": true,
+            "type": {
+             "value": "",
+             "classification": ""
+            }
+           },
+           "damage": {
+            "critical": {
+             "bonus": ""
+            },
+            "includeBase": false,
+            "parts": [
+             {
+              "number": 2,
+              "denomination": 10,
+              "bonus": "6",
+              "custom": {
+               "enabled": false,
+               "formula": ""
+              },
+              "types": [
+               "slashing"
+              ],
+              "modifiers": [],
+              "scaling": {
+               "number": 1,
+               "mode": "",
+               "formula": ""
+              }
+             },
+             {
+              "number": 2,
+              "denomination": 6,
+              "bonus": "",
+              "custom": {
+               "enabled": false,
+               "formula": ""
+              },
+              "types": [
+               "slashing"
+              ],
+              "modifiers": [],
+              "scaling": {
+               "number": 1,
+               "mode": "",
+               "formula": ""
+              }
+             }
+            ]
+           },
+           "img": null,
+           "appliedEffects": [
+            "4awBYMh85YMXFJDS"
+           ],
+           "visibility": {
+            "identifier": "",
+            "level": {
+             "min": null,
+             "max": null
+            },
+            "requireAttunement": false,
+            "requireIdentification": false,
+            "requireMagic": false
+           },
+           "flags": {
+            "souls-hollow-verse": {
+             "acumulo": {
+              "tipo": "sangramento",
+              "valor": 1
+             }
+            }
+           },
+           "behaviors": []
+          }
+         },
+         "identifier": "katana",
+         "mastery": "",
+         "ammunition": {
+          "type": ""
+         }
+        },
+        "effects": [],
+        "sort": 910000,
+        "ownership": {
+         "default": 0
+        },
+        "flags": {}
+       }
+      ],
+      "remover": [
+       "Katana"
+      ]
+     }
+    ]
+   }
   }
  },
  "_stats": {

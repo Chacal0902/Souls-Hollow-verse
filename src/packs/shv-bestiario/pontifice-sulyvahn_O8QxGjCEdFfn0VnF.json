@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Feiticeiro tirano de Irithyll, com uma espada de fogo e outra mágica, que cria uma cópia de si.</em></p></blockquote><p>Sulyvahn alimentou Aldrich com os deuses e prendeu Yorshka; manda nos cavaleiros do Vale.</p><p><strong>Recompensa:</strong> 28.000 almas, Alma do Pontífice</p><p class=\"shv-fonte\"><small>Original: Pontiff Sulyvahn · Jogo: DS3</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Feiticeiro tirano de Irithyll, com uma espada de fogo e outra mágica, que cria uma cópia de si.</em></p></blockquote><p>Sulyvahn alimentou Aldrich com os deuses e prendeu Yorshka; manda nos cavaleiros do Vale.</p><h3>Fases</h3><p><strong>Fase 2 — Imagem Espectral.</strong> Sulyvahn projeta um fantasma de si mesmo que repete os golpes.</p><p><strong>Recompensa:</strong> 28.000 almas, Alma do Pontífice</p><p class=\"shv-fonte\"><small>Original: Pontiff Sulyvahn · Jogo: DS3</small></p>",
     "public": ""
    },
    "alignment": "Leal Mau",
@@ -2135,7 +2135,156 @@
     "pontífice",
     "irithyll",
     "duas espadas"
-   ]
+   ],
+   "fases": {
+    "modo": "padrao",
+    "lista": [
+     {
+      "id": "nenW2PUttsrm8uiA",
+      "nome": "Fase 2 — Imagem Espectral",
+      "desc": "Sulyvahn projeta um fantasma de si mesmo que repete os golpes.",
+      "gatilho": {
+       "tipo": "pv",
+       "pct": 50
+      },
+      "tipo": "alterar",
+      "update": {},
+      "criar": [
+       {
+        "_id": "aqq0RDeFKpuBOsNK",
+        "name": "Ataques Múltiplos",
+        "type": "feat",
+        "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
+        "system": {
+         "description": {
+          "value": "<p>Quatro ataques: dois com Espada de Fogo e dois com Espada Mágica (dois deles são da imagem espectral).</p>",
+          "chat": ""
+         },
+         "source": {
+          "custom": "",
+          "rules": "2024",
+          "book": "Souls Hollow Verse",
+          "page": "",
+          "license": "",
+          "revision": 1
+         },
+         "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+         },
+         "type": {
+          "value": "monster",
+          "subtype": ""
+         },
+         "prerequisites": {
+          "level": null,
+          "items": [],
+          "repeatable": false
+         },
+         "properties": [],
+         "requirements": "",
+         "identifier": "ataques-multiplos",
+         "activities": {
+          "FQJCibgbzXWmnx7b": {
+           "type": "utility",
+           "name": "",
+           "_id": "FQJCibgbzXWmnx7b",
+           "activation": {
+            "type": "action",
+            "value": null,
+            "override": false,
+            "condition": ""
+           },
+           "consumption": {
+            "scaling": {
+             "allowed": false,
+             "max": ""
+            },
+            "spellSlot": true,
+            "targets": []
+           },
+           "description": {
+            "chatFlavor": ""
+           },
+           "duration": {
+            "units": "inst",
+            "concentration": false,
+            "override": false,
+            "value": "",
+            "special": ""
+           },
+           "effects": [],
+           "range": {
+            "override": false,
+            "units": "self",
+            "special": "",
+            "value": ""
+           },
+           "target": {
+            "template": {
+             "contiguous": false,
+             "units": "ft",
+             "type": "",
+             "stationary": false,
+             "size": "",
+             "count": "",
+             "width": "",
+             "height": ""
+            },
+            "affects": {
+             "choice": false,
+             "count": "",
+             "type": "self",
+             "special": ""
+            },
+            "override": false,
+            "prompt": true
+           },
+           "uses": {
+            "spent": 0,
+            "recovery": [],
+            "max": ""
+           },
+           "sort": 100000,
+           "roll": {
+            "prompt": false,
+            "visible": false,
+            "name": "",
+            "formula": ""
+           },
+           "img": null,
+           "visibility": {
+            "identifier": "",
+            "level": {
+             "min": null,
+             "max": null
+            },
+            "requireAttunement": false,
+            "requireIdentification": false,
+            "requireMagic": false
+           },
+           "behaviors": [],
+           "flags": {}
+          }
+         },
+         "advancement": {},
+         "enchant": {}
+        },
+        "effects": [],
+        "sort": 910000,
+        "ownership": {
+         "default": 0
+        },
+        "flags": {}
+       }
+      ],
+      "remover": [
+       "Ataques Múltiplos"
+      ]
+     }
+    ]
+   }
   }
  },
  "_stats": {

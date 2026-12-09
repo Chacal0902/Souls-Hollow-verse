@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>O irmão mais velho, mudo e de espada em chamas, carrega o mais novo que lança magias.</em></p></blockquote><p>Lothric se recusou a ligar a Chama; Lorian levou a maldição por ele.</p><p><strong>Recompensa:</strong> 85.000 almas, Alma dos Príncipes Gêmeos</p><p class=\"shv-fonte\"><small>Original: Lorian &amp; Lothric · Jogo: DS3</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>O irmão mais velho, mudo e de espada em chamas, carrega o mais novo que lança magias.</em></p></blockquote><p>Lothric se recusou a ligar a Chama; Lorian levou a maldição por ele.</p><h3>Fases</h3><p><strong>Fase 2 — Lothric nas Costas.</strong> Lothric revive Lorian e sobe nas costas do irmão.</p><p><strong>Recompensa:</strong> 85.000 almas, Alma dos Príncipes Gêmeos</p><p class=\"shv-fonte\"><small>Original: Lorian &amp; Lothric · Jogo: DS3</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -2166,7 +2166,244 @@
     "príncipes",
     "lothric",
     "senhor das cinzas"
-   ]
+   ],
+   "fases": {
+    "modo": "padrao",
+    "lista": [
+     {
+      "id": "sPKxJdhl2acvCgvR",
+      "nome": "Fase 2 — Lothric nas Costas",
+      "desc": "Lothric revive Lorian e sobe nas costas do irmão.",
+      "gatilho": {
+       "tipo": "zero"
+      },
+      "anuncio": "\"Levante-se, irmão.\" Lothric sussurra, e Lorian se ergue de novo.",
+      "curar": "total",
+      "tipo": "alterar",
+      "update": {},
+      "criar": [
+       {
+        "_id": "ZyRdM6hQdUnsYgep",
+        "name": "Laço dos Gêmeos",
+        "type": "feat",
+        "img": "icons/svg/aura.svg",
+        "system": {
+         "description": {
+          "value": "<p>Enquanto Lothric não for derrotado, Lorian volta com PV cheios ao cair a 0 PV (1 vez por rodada). Lothric tem CA 16 e 60 PV e só pode ser atingido a até 5 pés.</p>",
+          "chat": ""
+         },
+         "source": {
+          "custom": "",
+          "rules": "2024",
+          "book": "Souls Hollow Verse",
+          "page": "",
+          "license": "",
+          "revision": 1
+         },
+         "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+         },
+         "type": {
+          "value": "monster",
+          "subtype": ""
+         },
+         "prerequisites": {
+          "level": null,
+          "items": [],
+          "repeatable": false
+         },
+         "properties": [
+          "trait"
+         ],
+         "requirements": "",
+         "identifier": "laco-dos-gemeos",
+         "activities": {},
+         "advancement": {},
+         "enchant": {}
+        },
+        "effects": [],
+        "sort": 910000,
+        "ownership": {
+         "default": 0
+        },
+        "flags": {}
+       },
+       {
+        "_id": "BE8D6Kdd9aIXEBTn",
+        "name": "Lança Sagrada de Lothric",
+        "type": "feat",
+        "img": "icons/skills/melee/spear-tips-quintuple-orange.webp",
+        "system": {
+         "description": {
+          "value": "<p>Cada criatura num raio de 10 pés de um ponto a até 90 pés faz teste de Destreza CD 20. Falha: 36 (8d8) radiante; sucesso: metade. (Recarga 5-6)</p>",
+          "chat": ""
+         },
+         "source": {
+          "custom": "",
+          "rules": "2024",
+          "book": "Souls Hollow Verse",
+          "page": "",
+          "license": "",
+          "revision": 1
+         },
+         "uses": {
+          "max": "1",
+          "recovery": [
+           {
+            "period": "recharge",
+            "formula": "5",
+            "type": "recoverAll"
+           }
+          ],
+          "spent": 0
+         },
+         "type": {
+          "value": "monster",
+          "subtype": ""
+         },
+         "prerequisites": {
+          "level": null,
+          "items": [],
+          "repeatable": false
+         },
+         "properties": [],
+         "requirements": "",
+         "identifier": "lanca-sagrada-de-lothric",
+         "activities": {
+          "as4kgWjs5u5ryP8w": {
+           "type": "save",
+           "name": "",
+           "activation": {
+            "type": "action",
+            "value": null,
+            "override": false,
+            "condition": ""
+           },
+           "consumption": {
+            "scaling": {
+             "allowed": false,
+             "max": ""
+            },
+            "spellSlot": true,
+            "targets": [
+             {
+              "type": "itemUses",
+              "value": "1",
+              "target": "",
+              "scaling": {}
+             }
+            ]
+           },
+           "description": {
+            "chatFlavor": ""
+           },
+           "duration": {
+            "units": "inst",
+            "concentration": false,
+            "override": false,
+            "value": "",
+            "special": ""
+           },
+           "effects": [],
+           "range": {
+            "override": false,
+            "units": "ft",
+            "special": "",
+            "value": "90"
+           },
+           "target": {
+            "template": {
+             "contiguous": false,
+             "units": "ft",
+             "type": "sphere",
+             "stationary": false,
+             "size": "10",
+             "count": "1",
+             "width": "",
+             "height": ""
+            },
+            "affects": {
+             "choice": false,
+             "count": "",
+             "type": "",
+             "special": ""
+            },
+            "override": false,
+            "prompt": true
+           },
+           "uses": {
+            "spent": 0,
+            "recovery": [],
+            "max": ""
+           },
+           "sort": 100000,
+           "img": null,
+           "save": {
+            "ability": [
+             "dex"
+            ],
+            "dc": {
+             "calculation": "",
+             "formula": "20"
+            },
+            "bonus": "",
+            "visible": true
+           },
+           "behaviors": [],
+           "flags": {},
+           "visibility": {
+            "identifier": "",
+            "level": {
+             "min": null,
+             "max": null
+            },
+            "requireAttunement": false,
+            "requireIdentification": false,
+            "requireMagic": false
+           },
+           "damage": {
+            "onSave": "half",
+            "parts": [
+             {
+              "number": 8,
+              "denomination": 8,
+              "bonus": "",
+              "custom": {
+               "enabled": false,
+               "formula": ""
+              },
+              "types": [
+               "radiant"
+              ],
+              "modifiers": [],
+              "scaling": {
+               "number": 1,
+               "mode": "",
+               "formula": ""
+              }
+             }
+            ]
+           },
+           "_id": "as4kgWjs5u5ryP8w"
+          }
+         },
+         "advancement": {},
+         "enchant": {}
+        },
+        "effects": [],
+        "sort": 910100,
+        "ownership": {
+         "default": 0
+        },
+        "flags": {}
+       }
+      ],
+      "remover": []
+     }
+    ]
+   }
   }
  },
  "_stats": {

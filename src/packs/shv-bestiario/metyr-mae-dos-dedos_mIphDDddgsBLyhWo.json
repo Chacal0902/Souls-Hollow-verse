@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Mão colossal com olhos e rostos que conjura magia cósmica, mãe dos Dois Dedos.</em></p></blockquote><p>Abandonada pela Vontade Maior, Metyr ainda espera uma mensagem que nunca chega.</p><p><strong>Recompensa:</strong> Lembrança da Mãe dos Dedos</p><p class=\"shv-fonte\"><small>Original: Metyr, Mother of Fingers · Jogo: SotE</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Mão colossal com olhos e rostos que conjura magia cósmica, mãe dos Dois Dedos.</em></p></blockquote><p>Abandonada pela Vontade Maior, Metyr ainda espera uma mensagem que nunca chega.</p><h3>Fases</h3><p><strong>Fase 2 — Luz Cósmica.</strong> Metyr acorda de vez e cobre a sala de raios cósmicos.</p><p><strong>Recompensa:</strong> Lembrança da Mãe dos Dedos</p><p class=\"shv-fonte\"><small>Original: Metyr, Mother of Fingers · Jogo: SotE</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -2005,7 +2005,195 @@
     "dedos",
     "cosmos",
     "catedral"
-   ]
+   ],
+   "fases": {
+    "modo": "padrao",
+    "lista": [
+     {
+      "id": "CQ6IJ3hezdFLVv2o",
+      "nome": "Fase 2 — Luz Cósmica",
+      "desc": "Metyr acorda de vez e cobre a sala de raios cósmicos.",
+      "gatilho": {
+       "tipo": "pv",
+       "pct": 50
+      },
+      "tipo": "alterar",
+      "update": {},
+      "criar": [
+       {
+        "_id": "ZU2gmojuYX5vLIRx",
+        "name": "Explosão Cósmica",
+        "type": "feat",
+        "img": "icons/magic/light/projectile-bolts-salvo-white.webp",
+        "system": {
+         "description": {
+          "value": "<p>Cada criatura a até 30 pés faz teste de Destreza CD 22. Falha: 54 (12d8) força; sucesso: metade. (Recarga 5-6)</p>",
+          "chat": ""
+         },
+         "source": {
+          "custom": "",
+          "rules": "2024",
+          "book": "Souls Hollow Verse",
+          "page": "",
+          "license": "",
+          "revision": 1
+         },
+         "uses": {
+          "max": "1",
+          "recovery": [
+           {
+            "period": "recharge",
+            "formula": "5",
+            "type": "recoverAll"
+           }
+          ],
+          "spent": 0
+         },
+         "type": {
+          "value": "monster",
+          "subtype": ""
+         },
+         "prerequisites": {
+          "level": null,
+          "items": [],
+          "repeatable": false
+         },
+         "properties": [],
+         "requirements": "",
+         "identifier": "explosao-cosmica",
+         "activities": {
+          "OsAxIloqBYKDoEEJ": {
+           "type": "save",
+           "name": "",
+           "activation": {
+            "type": "action",
+            "value": null,
+            "override": false,
+            "condition": ""
+           },
+           "consumption": {
+            "scaling": {
+             "allowed": false,
+             "max": ""
+            },
+            "spellSlot": true,
+            "targets": [
+             {
+              "type": "itemUses",
+              "value": "1",
+              "target": "",
+              "scaling": {}
+             }
+            ]
+           },
+           "description": {
+            "chatFlavor": ""
+           },
+           "duration": {
+            "units": "inst",
+            "concentration": false,
+            "override": false,
+            "value": "",
+            "special": ""
+           },
+           "effects": [],
+           "range": {
+            "override": false,
+            "units": "self",
+            "special": "",
+            "value": ""
+           },
+           "target": {
+            "template": {
+             "contiguous": false,
+             "units": "ft",
+             "type": "radius",
+             "stationary": false,
+             "size": "30",
+             "count": "1",
+             "width": "",
+             "height": ""
+            },
+            "affects": {
+             "choice": false,
+             "count": "",
+             "type": "",
+             "special": ""
+            },
+            "override": false,
+            "prompt": true
+           },
+           "uses": {
+            "spent": 0,
+            "recovery": [],
+            "max": ""
+           },
+           "sort": 100000,
+           "img": null,
+           "save": {
+            "ability": [
+             "dex"
+            ],
+            "dc": {
+             "calculation": "",
+             "formula": "22"
+            },
+            "bonus": "",
+            "visible": true
+           },
+           "behaviors": [],
+           "flags": {},
+           "visibility": {
+            "identifier": "",
+            "level": {
+             "min": null,
+             "max": null
+            },
+            "requireAttunement": false,
+            "requireIdentification": false,
+            "requireMagic": false
+           },
+           "damage": {
+            "onSave": "half",
+            "parts": [
+             {
+              "number": 12,
+              "denomination": 8,
+              "bonus": "",
+              "custom": {
+               "enabled": false,
+               "formula": ""
+              },
+              "types": [
+               "force"
+              ],
+              "modifiers": [],
+              "scaling": {
+               "number": 1,
+               "mode": "",
+               "formula": ""
+              }
+             }
+            ]
+           },
+           "_id": "OsAxIloqBYKDoEEJ"
+          }
+         },
+         "advancement": {},
+         "enchant": {}
+        },
+        "effects": [],
+        "sort": 910000,
+        "ownership": {
+         "default": 0
+        },
+        "flags": {}
+       }
+      ],
+      "remover": []
+     }
+    ]
+   }
   }
  },
  "_stats": {

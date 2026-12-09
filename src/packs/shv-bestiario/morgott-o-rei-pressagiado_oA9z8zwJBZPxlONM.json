@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>O pressagiado que defende a Térvore mesmo tendo sido renegado por ela.</em></p></blockquote><p>Disfarça-se de Margit para testar Maculados. Usa armas de luz dourada.</p><h3>Fases</h3><p><strong>Fase 2.</strong> Ganha a ação Chuva de Lâminas: sobe aos céus e lança espadas douradas em área de 30 pés (40 (9d8), Destreza CD 20).</p><p><strong>Recompensa:</strong> 120.000 runas, Grande Runa de Morgott</p><p class=\"shv-fonte\"><small>Original: Morgott the Omen King · Jogo: ER</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>O pressagiado que defende a Térvore mesmo tendo sido renegado por ela.</em></p></blockquote><p>Disfarça-se de Margit para testar Maculados. Usa armas de luz dourada.</p><h3>Fases</h3><p><strong>Fase 2 — Chuva de Lâminas.</strong> Morgott sobe aos céus e lança espadas douradas.</p><p><strong>Recompensa:</strong> 120.000 runas, Grande Runa de Morgott</p><p class=\"shv-fonte\"><small>Original: Morgott the Omen King · Jogo: ER</small></p>",
     "public": ""
    },
    "alignment": "Leal Neutro",
@@ -839,67 +839,6 @@
    "folder": null
   },
   {
-   "_id": "SQ4zJNdTRRnG41tb",
-   "name": "Fase: Fase 2",
-   "type": "feat",
-   "img": "icons/svg/aura.svg",
-   "system": {
-    "description": {
-     "value": "<p>Ganha a ação Chuva de Lâminas: sobe aos céus e lança espadas douradas em área de 30 pés (40 (9d8), Destreza CD 20).</p>",
-     "chat": ""
-    },
-    "source": {
-     "custom": "",
-     "rules": "2024",
-     "book": "Souls Hollow Verse",
-     "page": "",
-     "license": "",
-     "revision": 1
-    },
-    "uses": {
-     "spent": 0,
-     "recovery": [],
-     "max": ""
-    },
-    "type": {
-     "value": "monster",
-     "subtype": ""
-    },
-    "prerequisites": {
-     "level": null,
-     "items": [],
-     "repeatable": false
-    },
-    "properties": [
-     "trait"
-    ],
-    "requirements": "",
-    "identifier": "fase-fase-2",
-    "activities": {},
-    "advancement": {},
-    "enchant": {}
-   },
-   "effects": [],
-   "sort": 300000,
-   "ownership": {
-    "default": 0
-   },
-   "flags": {},
-   "_stats": {
-    "duplicateSource": null,
-    "coreVersion": "14.369",
-    "systemId": "dnd5e",
-    "systemVersion": "6.1.2",
-    "createdTime": 1796083200000,
-    "modifiedTime": 1796083200000,
-    "lastModifiedBy": "shvbuilder000000",
-    "exportSource": null,
-    "compendiumSource": null
-   },
-   "_key": "!actors.items!oA9z8zwJBZPxlONM.SQ4zJNdTRRnG41tb",
-   "folder": null
-  },
-  {
    "_id": "DBnKLwOp6tpu6GFe",
    "name": "Ataques Múltiplos",
    "type": "feat",
@@ -1021,7 +960,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 400000,
+   "sort": 300000,
    "ownership": {
     "default": 0
    },
@@ -1259,7 +1198,7 @@
     }
    },
    "effects": [],
-   "sort": 500000,
+   "sort": 400000,
    "ownership": {
     "default": 0
    },
@@ -1435,7 +1374,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 600000,
+   "sort": 500000,
    "ownership": {
     "default": 0
    },
@@ -1617,7 +1556,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 700000,
+   "sort": 600000,
    "ownership": {
     "default": 0
    },
@@ -1765,7 +1704,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 800000,
+   "sort": 700000,
    "ownership": {
     "default": 0
    },
@@ -1913,7 +1852,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 900000,
+   "sort": 800000,
    "ownership": {
     "default": 0
    },
@@ -2089,7 +2028,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 1000000,
+   "sort": 900000,
    "ownership": {
     "default": 0
    },
@@ -2215,7 +2154,196 @@
     "chefe",
     "pressagiado",
     "defensor"
-   ]
+   ],
+   "fases": {
+    "modo": "padrao",
+    "lista": [
+     {
+      "id": "hZKGimDw2GyBMxWZ",
+      "nome": "Fase 2 — Chuva de Lâminas",
+      "desc": "Morgott sobe aos céus e lança espadas douradas.",
+      "gatilho": {
+       "tipo": "pv",
+       "pct": 50
+      },
+      "anuncio": "\"Pressagiados, vocês não têm lugar na Térvore!\"",
+      "tipo": "alterar",
+      "update": {},
+      "criar": [
+       {
+        "_id": "advEE5MQ6l471PSc",
+        "name": "Chuva de Lâminas",
+        "type": "feat",
+        "img": "icons/skills/melee/weapons-crossed-swords-white-blue.webp",
+        "system": {
+         "description": {
+          "value": "<p>Cada criatura num raio de 15 pés de um ponto a até 90 pés faz teste de Destreza CD 20. Falha: 40 (9d8) radiante; sucesso: metade. (Recarga 5-6)</p>",
+          "chat": ""
+         },
+         "source": {
+          "custom": "",
+          "rules": "2024",
+          "book": "Souls Hollow Verse",
+          "page": "",
+          "license": "",
+          "revision": 1
+         },
+         "uses": {
+          "max": "1",
+          "recovery": [
+           {
+            "period": "recharge",
+            "formula": "5",
+            "type": "recoverAll"
+           }
+          ],
+          "spent": 0
+         },
+         "type": {
+          "value": "monster",
+          "subtype": ""
+         },
+         "prerequisites": {
+          "level": null,
+          "items": [],
+          "repeatable": false
+         },
+         "properties": [],
+         "requirements": "",
+         "identifier": "chuva-de-laminas",
+         "activities": {
+          "SfTFr9ljBaUa0VPC": {
+           "type": "save",
+           "name": "",
+           "activation": {
+            "type": "action",
+            "value": null,
+            "override": false,
+            "condition": ""
+           },
+           "consumption": {
+            "scaling": {
+             "allowed": false,
+             "max": ""
+            },
+            "spellSlot": true,
+            "targets": [
+             {
+              "type": "itemUses",
+              "value": "1",
+              "target": "",
+              "scaling": {}
+             }
+            ]
+           },
+           "description": {
+            "chatFlavor": ""
+           },
+           "duration": {
+            "units": "inst",
+            "concentration": false,
+            "override": false,
+            "value": "",
+            "special": ""
+           },
+           "effects": [],
+           "range": {
+            "override": false,
+            "units": "ft",
+            "special": "",
+            "value": "90"
+           },
+           "target": {
+            "template": {
+             "contiguous": false,
+             "units": "ft",
+             "type": "sphere",
+             "stationary": false,
+             "size": "15",
+             "count": "1",
+             "width": "",
+             "height": ""
+            },
+            "affects": {
+             "choice": false,
+             "count": "",
+             "type": "",
+             "special": ""
+            },
+            "override": false,
+            "prompt": true
+           },
+           "uses": {
+            "spent": 0,
+            "recovery": [],
+            "max": ""
+           },
+           "sort": 100000,
+           "img": null,
+           "save": {
+            "ability": [
+             "dex"
+            ],
+            "dc": {
+             "calculation": "",
+             "formula": "20"
+            },
+            "bonus": "",
+            "visible": true
+           },
+           "behaviors": [],
+           "flags": {},
+           "visibility": {
+            "identifier": "",
+            "level": {
+             "min": null,
+             "max": null
+            },
+            "requireAttunement": false,
+            "requireIdentification": false,
+            "requireMagic": false
+           },
+           "damage": {
+            "onSave": "half",
+            "parts": [
+             {
+              "number": 9,
+              "denomination": 8,
+              "bonus": "",
+              "custom": {
+               "enabled": false,
+               "formula": ""
+              },
+              "types": [
+               "radiant"
+              ],
+              "modifiers": [],
+              "scaling": {
+               "number": 1,
+               "mode": "",
+               "formula": ""
+              }
+             }
+            ]
+           },
+           "_id": "SfTFr9ljBaUa0VPC"
+          }
+         },
+         "advancement": {},
+         "enchant": {}
+        },
+        "effects": [],
+        "sort": 910000,
+        "ownership": {
+         "default": 0
+        },
+        "flags": {}
+       }
+      ],
+      "remover": []
+     }
+    ]
+   }
   }
  },
  "_stats": {

@@ -453,7 +453,19 @@
       "fases": [
         {
           "nome": "Fase 2 — Braço de Dragão",
-          "desc": "Com metade dos PV, Godrick enxerta uma cabeça de dragão no braço. Ganha a ação Sopro de Dragão (Recarga 5-6): cone de 30 pés, 35 (10d6) de fogo, Destreza CD 17 para metade."
+          "gatilho": 50,
+          "desc": "Godrick decepa o próprio braço e enxerta uma cabeça de dragão no lugar.",
+          "anuncio": "\"Contemplem: um verdadeiro dragão!\" A cabeça enxertada cospe fogo.",
+          "acoes": [
+            {
+              "nome": "Sopro de Dragão",
+              "desc": "Cone de 30 pés. Cada criatura na área faz teste de Destreza CD 17. Falha: 35 (10d6) fogo; sucesso: metade. (Recarga 5-6)"
+            },
+            {
+              "nome": "Mordida do Braço",
+              "desc": "+10, 15 pés. Acerto: 19 (2d12+6) perfurante + 7 (2d6) fogo."
+            }
+          ]
         }
       ]
     },
@@ -534,7 +546,17 @@
       "fases": [
         {
           "nome": "Fase 2 — Lua Cheia",
-          "desc": "Livre dos alunos, Rennala flutua num espaço de lua estrelada."
+          "gatilho": 0,
+          "curar": "total",
+          "desc": "Sem a proteção dos alunos, Rennala abre um espaço de lua estrelada e luta de verdade.",
+          "anuncio": "O salão some. Só resta a lua cheia e a rainha que a chama.",
+          "tracos": [
+            {
+              "nome": "Espaço Lunar",
+              "desc": "Rennala flutua e não pode ser derrubada. Uma vez por rodada pode refazer um teste de resistência de magia falho."
+            }
+          ],
+          "deslocamento": "30 pés, voo 30 pés (pairar)"
         }
       ]
     },
@@ -614,6 +636,23 @@
         {
           "nome": "Bomba de Gravidade (2 ações)",
           "desc": "Esfera de 10 pés: 27 (6d8) de força."
+        }
+      ],
+      "fases": [
+        {
+          "nome": "Fase 2 — Meteoro",
+          "gatilho": 50,
+          "desc": "Radahn salta até as estrelas e cai como um meteoro; a gravidade puxa tudo para ele.",
+          "anuncio": "Radahn some no céu. Uma estrela vermelha cai.",
+          "reforcar": {
+            "Espada Curva Gêmea": "7 (2d6) força"
+          },
+          "acoes": [
+            {
+              "nome": "Queda de Meteoro",
+              "desc": "Cada criatura num raio de 30 pés de um ponto a até 120 pés faz teste de Destreza CD 21. Falha: 55 (10d10) força; sucesso: metade. (Recarga 6)"
+            }
+          ]
         }
       ]
     },
@@ -697,8 +736,16 @@
       ],
       "fases": [
         {
-          "nome": "Fase 2",
-          "desc": "Ganha a ação Chuva de Lâminas: sobe aos céus e lança espadas douradas em área de 30 pés (40 (9d8), Destreza CD 20)."
+          "nome": "Fase 2 — Chuva de Lâminas",
+          "gatilho": 50,
+          "desc": "Morgott sobe aos céus e lança espadas douradas.",
+          "anuncio": "\"Pressagiados, vocês não têm lugar na Térvore!\"",
+          "acoes": [
+            {
+              "nome": "Chuva de Lâminas",
+              "desc": "Cada criatura num raio de 15 pés de um ponto a até 90 pés faz teste de Destreza CD 20. Falha: 40 (9d8) radiante; sucesso: metade. (Recarga 5-6)"
+            }
+          ]
         }
       ]
     },
@@ -783,6 +830,27 @@
       "relacoes": [
         "er-fac-dinastia-mohgwyn",
         "er-div-mae-formless"
+      ],
+      "fases": [
+        {
+          "nome": "Fase 2 — Asas de Sangue",
+          "gatilho": 50,
+          "deslocamento": "40 pés, voo 40 pés",
+          "desc": "Mohg abre asas de sangue e invoca as chamas da dinastia.",
+          "anuncio": "\"Juntos, você e eu, seremos o sangue de uma nova dinastia!\"",
+          "tracos": [
+            {
+              "nome": "Graça de Sangue",
+              "desc": "Sempre que uma criatura a até 30 pés sofre dano de Sangramento, Mohg recupera 10 PV."
+            }
+          ],
+          "acoes": [
+            {
+              "nome": "Chamas da Dinastia",
+              "desc": "Cada criatura a até 20 pés faz teste de Destreza CD 21. Falha: 45 (10d8) fogo; sucesso: metade. (Recarga 5-6)"
+            }
+          ]
+        }
       ]
     },
     {
@@ -867,7 +935,20 @@
       "fases": [
         {
           "nome": "Fase 2 — Deusa da Podridão",
-          "desc": "Com metade dos PV, desabrocha numa flor escarlate: esfera de 60 pés, 70 (20d6) de veneno, Constituição CD 23 para metade + Podridão Escarlate. Ganha asas e voo 40 pés. Recupera 100 PV uma única vez."
+          "gatilho": 0,
+          "curar": "total",
+          "deslocamento": "30 pés, voo 40 pés",
+          "desc": "Malenia desabrocha numa flor escarlate e volta com asas.",
+          "anuncio": "\"Eu sou Malenia, Lâmina de Miquella... e agora vocês conhecerão a podridão.\"",
+          "acoes": [
+            {
+              "nome": "Flor Escarlate",
+              "desc": "Cada criatura a até 60 pés faz teste de Constituição CD 23. Falha: 70 (20d6) veneno; sucesso: metade. (Recarga 6)"
+            }
+          ],
+          "reforcar": {
+            "Espada Protética": "7 (2d6) veneno"
+          }
         }
       ],
       "relacoes": [
@@ -947,6 +1028,23 @@
           "nome": "Lâminas Fantasma (2 ações)",
           "desc": "Três lâminas negras atacam a 60 pés (+12, 13 (3d8) necrótico)."
         }
+      ],
+      "fases": [
+        {
+          "nome": "Fase 2 — Morte Destinada",
+          "gatilho": 50,
+          "desc": "A Lâmina Negra libera a Morte Destinada.",
+          "anuncio": "\"Que a Morte Destinada volte a ser minha.\"",
+          "reforcar": {
+            "Lâmina Negra": "13 (3d8) necrótico"
+          },
+          "tracos": [
+            {
+              "nome": "Morte Destinada",
+              "desc": "Dano necrótico de Maliketh também reduz os PV máximos do alvo na mesma quantidade até ele terminar um descanso longo."
+            }
+          ]
+        }
       ]
     },
     {
@@ -1015,7 +1113,15 @@
       "fases": [
         {
           "nome": "Fase 2 — Rasteja e Queima",
-          "desc": "Arranca a perna e rasteja; ganha Fogo da Ruína (Recarga 5-6): cone de 90 pés, 63 (18d6) de fogo, Destreza CD 21."
+          "gatilho": 50,
+          "deslocamento": "20 pés",
+          "desc": "O gigante arranca a perna presa e se arrasta, cuspindo o fogo da ruína.",
+          "acoes": [
+            {
+              "nome": "Fogo da Ruína",
+              "desc": "Cone de 90 pés. Cada criatura na área faz teste de Destreza CD 21. Falha: 63 (18d6) fogo; sucesso: metade. (Recarga 5-6)"
+            }
+          ]
         }
       ]
     },
@@ -1096,7 +1202,15 @@
       "fases": [
         {
           "nome": "Fase 2 — Serpente Base",
-          "desc": "Serpentes saem do corpo; ganha ataque Mordida de Serpente (+13, 20 pés, 27 (4d10+5) perfurante + veneno)."
+          "gatilho": 50,
+          "desc": "Serpentes saem do corpo de Messmer e mordem tudo em volta.",
+          "anuncio": "Messmer abre os braços. A serpente que ele carrega desperta.",
+          "acoes": [
+            {
+              "nome": "Mordida de Serpente",
+              "desc": "+13, 20 pés. Acerto: 27 (4d10+5) perfurante + 14 (4d6) veneno."
+            }
+          ]
         }
       ],
       "relacoes": [
@@ -1170,6 +1284,22 @@
         {
           "nome": "Passo Lunar",
           "desc": "Move 30 pés."
+        }
+      ],
+      "fases": [
+        {
+          "nome": "Fase 2 — Luas Gêmeas",
+          "gatilho": 50,
+          "desc": "Rellana combina fogo e lua: a espada lunar ganha chamas.",
+          "reforcar": {
+            "Espada Lunar": "9 (2d8) fogo"
+          },
+          "acoes": [
+            {
+              "nome": "Lua de Carian",
+              "desc": "Cada criatura num raio de 20 pés de um ponto a até 90 pés faz teste de Destreza CD 20. Falha: 45 (10d8) frio; sucesso: metade. (Recarga 5-6)"
+            }
+          ]
         }
       ]
     },
@@ -2910,6 +3040,16 @@
           "nome": "Adaga Dourada",
           "desc": "Uma adaga dourada."
         }
+      ],
+      "fases": [
+        {
+          "nome": "Fase 2 — Martelo Dourado",
+          "gatilho": 50,
+          "desc": "Margit forja armas de luz no meio dos golpes.",
+          "reforcar": {
+            "Bengala": "4 (1d8) radiante"
+          }
+        }
       ]
     },
     {
@@ -3141,7 +3281,20 @@
           "desc": "Cone de 60 pés; Destreza CD 22: 36 (8d8) fogo."
         }
       ],
-      "imunidades": "fogo, veneno"
+      "imunidades": "fogo, veneno",
+      "fases": [
+        {
+          "nome": "Fase 2 — Blasfêmia",
+          "gatilho": 50,
+          "desc": "Rykard chama o grande crânio ardente e a lava sobe.",
+          "acoes": [
+            {
+              "nome": "Grande Crânio",
+              "desc": "Cada criatura num raio de 20 pés de um ponto a até 90 pés faz teste de Destreza CD 20. Falha: 45 (10d8) fogo; sucesso: metade. (Recarga 5-6)"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "er-mon-godfrey",
@@ -3218,6 +3371,32 @@
           "nome": "Rugido (2 ações)",
           "desc": "Esfera de 20 pés; Força CD 22 ou empurrado 20 pés e caído."
         }
+      ],
+      "fases": [
+        {
+          "nome": "Fase 2 — Hoarah Loux, Guerreiro",
+          "gatilho": 50,
+          "nome_ator": "Hoarah Loux, Guerreiro",
+          "desc": "Godfrey larga o machado e volta a ser Hoarah Loux, só com as mãos.",
+          "anuncio": "\"Eu, Hoarah Loux, guerreiro!\"",
+          "remover": [
+            "Machado de Lorde"
+          ],
+          "acoes": [
+            {
+              "nome": "Ataques Múltiplos",
+              "desc": "Dois ataques com Punhos de Hoarah Loux e um uso de Pisotear."
+            },
+            {
+              "nome": "Punhos de Hoarah Loux",
+              "desc": "+15, 10 pés. Acerto: 30 (4d10+8) concussão."
+            },
+            {
+              "nome": "Grito de Guerra",
+              "desc": "Cada criatura a até 30 pés faz teste de Constituição CD 20. Falha: 36 (8d8) trovejante; sucesso: metade. (Recarga 5-6)"
+            }
+          ]
+        }
       ]
     },
     {
@@ -3292,7 +3471,17 @@
           "desc": "Teleporta até 60 pés."
         }
       ],
-      "resistencias": "radiante"
+      "resistencias": "radiante",
+      "fases": [
+        {
+          "nome": "Fera Prístina",
+          "gatilho": 0,
+          "curar": "total",
+          "ator": "er-mon-fera-pristina",
+          "desc": "Radagon cai e a Fera Prístina sai dele, a vontade da Grande Vontade.",
+          "anuncio": "A Fera Prístina, espada da Grande Vontade, desce sobre a Térvore."
+        }
+      ]
     },
     {
       "id": "er-mon-fera-pristina",
@@ -3520,7 +3709,20 @@
           "desc": "Três linhas de 60 pés; Destreza CD 22: 22 (5d8) elétrico."
         }
       ],
-      "imunidades": "elétrico, fogo"
+      "imunidades": "elétrico, fogo",
+      "fases": [
+        {
+          "nome": "Fase 2 — Tempestade do Tempo",
+          "gatilho": 50,
+          "desc": "Placidusax perde mais uma cabeça e chama raios vermelhos fora do tempo.",
+          "acoes": [
+            {
+              "nome": "Raio do Tempo",
+              "desc": "Cada criatura num raio de 15 pés de um ponto a até 90 pés faz teste de Destreza CD 21. Falha: 45 (10d8) relâmpago; sucesso: metade. (Recarga 5-6)"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "er-mon-fortissax",
@@ -4033,6 +4235,19 @@
           "nome": "Chute Elétrico (2 ações)",
           "desc": "Esfera de 10 pés; Destreza CD 19: 22 (5d8) elétrico."
         }
+      ],
+      "fases": [
+        {
+          "nome": "Fase 2 — Perna Protética",
+          "gatilho": 50,
+          "desc": "Os espíritos caem e Niall bate a perna de metal, chamando raio sagrado.",
+          "acoes": [
+            {
+              "nome": "Relâmpago Sagrado",
+              "desc": "Cada criatura a até 15 pés faz teste de Destreza CD 18. Falha: 36 (8d8) relâmpago; sucesso: metade. (Recarga 5-6)"
+            }
+          ]
+        }
       ]
     },
     {
@@ -4249,6 +4464,50 @@
           "nome": "Salto (2 ações)",
           "desc": "Salta 50 pés; esfera de 15 pés onde cai, Destreza CD 21: 27 (6d8) concussão."
         }
+      ],
+      "fases": [
+        {
+          "nome": "Fase 2 — Vento e Raio",
+          "gatilho": 66,
+          "desc": "A fera troca o gelo pelo vento: redemoinhos e trovões.",
+          "acoes": [
+            {
+              "nome": "Redemoinho",
+              "desc": "Cada criatura a até 20 pés faz teste de Destreza CD 19. Falha: 36 (8d8) cortante; sucesso: metade. (Recarga 5-6)"
+            }
+          ]
+        },
+        {
+          "nome": "Fase 3 — Dança Final",
+          "gatilho": 33,
+          "desc": "As duas cabeças dançam juntas; os raios caem sem parar.",
+          "efeito": {
+            "nome": "Dança Final",
+            "desc": "+1d8 de dano nos ataques com arma, +0 na CA e +10 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d8"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+0"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "10"
+              ]
+            ]
+          }
+        }
       ]
     },
     {
@@ -4327,7 +4586,43 @@
           "desc": "Esfera de 20 pés; Destreza CD 23: 33 (6d10) concussão e caído."
         }
       ],
-      "imunidades": "fogo, elétrico"
+      "imunidades": "fogo, elétrico",
+      "fases": [
+        {
+          "nome": "Fase 2 — Raio Escarlate",
+          "gatilho": 50,
+          "desc": "Bayle invoca raios vermelhos e os golpes queimam.",
+          "reforcar": {
+            "Mordida": "9 (2d8) relâmpago"
+          },
+          "efeito": {
+            "nome": "Pavor de Bayle",
+            "desc": "+1d6 de dano nos ataques com arma, +0 na CA e +0 pés de deslocamento.",
+            "mudancas": [
+              [
+                "system.bonuses.mwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.bonuses.rwak.damage",
+                2,
+                "+1d6"
+              ],
+              [
+                "system.attributes.ac.bonus",
+                2,
+                "+0"
+              ],
+              [
+                "system.attributes.movement.speeds.walk",
+                2,
+                "0"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "er-mon-radahn-consorte",
@@ -4409,7 +4704,25 @@
           "desc": "Luz Sagrada."
         }
       ],
-      "resistencias": "força, radiante"
+      "resistencias": "força, radiante",
+      "fases": [
+        {
+          "nome": "Fase 2 — Miquella Desperto",
+          "gatilho": 50,
+          "deslocamento": "40 pés, voo 40 pés",
+          "desc": "Miquella aparece no peito de Radahn; os golpes ganham luz e asas.",
+          "anuncio": "\"Vem. Ao meu lado.\" A luz de Miquella atravessa o campo.",
+          "reforcar": {
+            "Espadas Gêmeas": "13 (3d8) radiante"
+          },
+          "acoes": [
+            {
+              "nome": "Juramento de Miquella",
+              "desc": "Cada criatura a até 30 pés faz teste de Destreza CD 22. Falha: 54 (12d8) radiante; sucesso: metade. (Recarga 6)"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "er-mon-midra",
@@ -4479,7 +4792,23 @@
           "desc": "Esfera de 20 pés; Destreza CD 21: 27 (6d8) fogo."
         }
       ],
-      "resistencias": "fogo, psíquico"
+      "resistencias": "fogo, psíquico",
+      "fases": [
+        {
+          "nome": "Fase 2 — Chama Frenética",
+          "gatilho": 50,
+          "desc": "Midra deixa a Chama Frenética consumi-lo: a cabeça se abre em fogo amarelo.",
+          "reforcar": {
+            "Espada Frenética": "9 (2d8) fogo"
+          },
+          "acoes": [
+            {
+              "nome": "Sopro Frenético",
+              "desc": "Cone de 40 pés. Cada criatura na área faz teste de Sabedoria CD 20. Falha: 45 (10d8) psíquico; sucesso: metade. (Recarga 5-6)"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "er-mon-romina",
@@ -4549,7 +4878,21 @@
           "desc": "Voa 30 pés."
         }
       ],
-      "imunidades": "veneno"
+      "imunidades": "veneno",
+      "fases": [
+        {
+          "nome": "Fase 2 — Asas do Broto",
+          "gatilho": 50,
+          "deslocamento": "30 pés, voo 40 pés",
+          "desc": "Romina ganha asas e espalha pétalas de podridão.",
+          "acoes": [
+            {
+              "nome": "Gaiola de Pétalas",
+              "desc": "Cada criatura num raio de 20 pés de um ponto a até 60 pés faz teste de Constituição CD 20. Falha: 36 (8d8) veneno; sucesso: metade. (Recarga 5-6)"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "er-mon-cavaleiro-putrescente",
@@ -4837,7 +5180,20 @@
           "desc": "Ataque mágico +14, 120 pés, 18 (4d8) força."
         }
       ],
-      "resistencias": "força, psíquico"
+      "resistencias": "força, psíquico",
+      "fases": [
+        {
+          "nome": "Fase 2 — Luz Cósmica",
+          "gatilho": 50,
+          "desc": "Metyr acorda de vez e cobre a sala de raios cósmicos.",
+          "acoes": [
+            {
+              "nome": "Explosão Cósmica",
+              "desc": "Cada criatura a até 30 pés faz teste de Destreza CD 22. Falha: 54 (12d8) força; sucesso: metade. (Recarga 5-6)"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "er-mon-hipopotamo-dourado",

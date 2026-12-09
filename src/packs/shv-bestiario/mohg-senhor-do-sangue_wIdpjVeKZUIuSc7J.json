@@ -539,7 +539,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>O pressagiado que fundou uma dinastia de sangue com a bênção da Mãe Formless.</em></p></blockquote><p>Guarda o casulo de Miquella no Palácio de Mohgwyn.</p><p><strong>Recompensa:</strong> 120.000 runas, Grande Runa de Mohg</p><p class=\"shv-fonte\"><small>Original: Mohg, Lord of Blood · Jogo: ER</small></p><p><strong>Veja também:</strong> @UUID[Compendium.souls-hollow-verse.shv-lore.JournalEntry.1Odp3WKtKrsAyPbH.JournalEntryPage.M8Bot0wgTtTpM0si]{Dinastia de Mohgwyn}, @UUID[Compendium.souls-hollow-verse.shv-lore.JournalEntry.3RdF7LYc3eYCMrg6.JournalEntryPage.vhlyqJqFxH0C3oNC]{Mãe Formless}</p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>O pressagiado que fundou uma dinastia de sangue com a bênção da Mãe Formless.</em></p></blockquote><p>Guarda o casulo de Miquella no Palácio de Mohgwyn.</p><h3>Fases</h3><p><strong>Fase 2 — Asas de Sangue.</strong> Mohg abre asas de sangue e invoca as chamas da dinastia.</p><p><strong>Recompensa:</strong> 120.000 runas, Grande Runa de Mohg</p><p class=\"shv-fonte\"><small>Original: Mohg, Lord of Blood · Jogo: ER</small></p><p><strong>Veja também:</strong> @UUID[Compendium.souls-hollow-verse.shv-lore.JournalEntry.1Odp3WKtKrsAyPbH.JournalEntryPage.M8Bot0wgTtTpM0si]{Dinastia de Mohgwyn}, @UUID[Compendium.souls-hollow-verse.shv-lore.JournalEntry.3RdF7LYc3eYCMrg6.JournalEntryPage.vhlyqJqFxH0C3oNC]{Mãe Formless}</p>",
     "public": ""
    },
    "alignment": "Caótico Mau",
@@ -2168,7 +2168,341 @@
     "chefe",
     "sangue",
     "pressagiado"
-   ]
+   ],
+   "fases": {
+    "modo": "padrao",
+    "lista": [
+     {
+      "id": "pHeFp01EYR29vwbq",
+      "nome": "Fase 2 — Asas de Sangue",
+      "desc": "Mohg abre asas de sangue e invoca as chamas da dinastia.",
+      "gatilho": {
+       "tipo": "pv",
+       "pct": 50
+      },
+      "anuncio": "\"Juntos, você e eu, seremos o sangue de uma nova dinastia!\"",
+      "tipo": "alterar",
+      "update": {
+       "system.attributes.movement.speeds.walk": "40",
+       "system.attributes.movement.speeds.fly": "40"
+      },
+      "criar": [
+       {
+        "_id": "Ppq7cAAwaUQp38BS",
+        "name": "Graça de Sangue",
+        "type": "feat",
+        "img": "icons/svg/aura.svg",
+        "system": {
+         "description": {
+          "value": "<p>Sempre que uma criatura a até 30 pés sofre dano de Sangramento, Mohg recupera 10 PV.</p>",
+          "chat": ""
+         },
+         "source": {
+          "custom": "",
+          "rules": "2024",
+          "book": "Souls Hollow Verse",
+          "page": "",
+          "license": "",
+          "revision": 1
+         },
+         "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+         },
+         "type": {
+          "value": "monster",
+          "subtype": ""
+         },
+         "prerequisites": {
+          "level": null,
+          "items": [],
+          "repeatable": false
+         },
+         "properties": [
+          "trait"
+         ],
+         "requirements": "",
+         "identifier": "graca-de-sangue",
+         "activities": {
+          "IeCEDZRm1h0xJc2j": {
+           "type": "heal",
+           "_id": "IeCEDZRm1h0xJc2j",
+           "activation": {
+            "type": "special",
+            "value": null,
+            "override": false,
+            "condition": ""
+           },
+           "consumption": {
+            "scaling": {
+             "allowed": false,
+             "max": ""
+            },
+            "spellSlot": true,
+            "targets": []
+           },
+           "description": {
+            "chatFlavor": ""
+           },
+           "duration": {
+            "units": "inst",
+            "concentration": false,
+            "override": false,
+            "value": "",
+            "special": ""
+           },
+           "effects": [],
+           "range": {
+            "override": false,
+            "units": "self",
+            "special": "",
+            "value": ""
+           },
+           "target": {
+            "template": {
+             "contiguous": false,
+             "units": "ft",
+             "type": "",
+             "stationary": false,
+             "size": "",
+             "count": "",
+             "width": "",
+             "height": ""
+            },
+            "affects": {
+             "choice": false,
+             "count": "",
+             "type": "self",
+             "special": ""
+            },
+            "override": false,
+            "prompt": true
+           },
+           "uses": {
+            "spent": 0,
+            "recovery": [],
+            "max": ""
+           },
+           "sort": 0,
+           "healing": {
+            "number": null,
+            "denomination": null,
+            "bonus": "",
+            "custom": {
+             "enabled": true,
+             "formula": "10"
+            },
+            "types": [
+             "healing"
+            ],
+            "modifiers": [],
+            "scaling": {
+             "number": 1,
+             "mode": "",
+             "formula": ""
+            }
+           },
+           "name": "",
+           "img": null,
+           "visibility": {
+            "identifier": "",
+            "level": {
+             "min": null,
+             "max": null
+            },
+            "requireAttunement": false,
+            "requireIdentification": false,
+            "requireMagic": false
+           },
+           "behaviors": [],
+           "flags": {}
+          }
+         },
+         "advancement": {},
+         "enchant": {}
+        },
+        "effects": [],
+        "sort": 910000,
+        "ownership": {
+         "default": 0
+        },
+        "flags": {}
+       },
+       {
+        "_id": "Vt0DCtKsP1O8VdtL",
+        "name": "Chamas da Dinastia",
+        "type": "feat",
+        "img": "icons/magic/fire/explosion-fireball-large-red-orange.webp",
+        "system": {
+         "description": {
+          "value": "<p>Cada criatura a até 20 pés faz teste de Destreza CD 21. Falha: 45 (10d8) fogo; sucesso: metade. (Recarga 5-6)</p>",
+          "chat": ""
+         },
+         "source": {
+          "custom": "",
+          "rules": "2024",
+          "book": "Souls Hollow Verse",
+          "page": "",
+          "license": "",
+          "revision": 1
+         },
+         "uses": {
+          "max": "1",
+          "recovery": [
+           {
+            "period": "recharge",
+            "formula": "5",
+            "type": "recoverAll"
+           }
+          ],
+          "spent": 0
+         },
+         "type": {
+          "value": "monster",
+          "subtype": ""
+         },
+         "prerequisites": {
+          "level": null,
+          "items": [],
+          "repeatable": false
+         },
+         "properties": [],
+         "requirements": "",
+         "identifier": "chamas-da-dinastia",
+         "activities": {
+          "5JhAQDsqmUREcUnu": {
+           "type": "save",
+           "name": "",
+           "activation": {
+            "type": "action",
+            "value": null,
+            "override": false,
+            "condition": ""
+           },
+           "consumption": {
+            "scaling": {
+             "allowed": false,
+             "max": ""
+            },
+            "spellSlot": true,
+            "targets": [
+             {
+              "type": "itemUses",
+              "value": "1",
+              "target": "",
+              "scaling": {}
+             }
+            ]
+           },
+           "description": {
+            "chatFlavor": ""
+           },
+           "duration": {
+            "units": "inst",
+            "concentration": false,
+            "override": false,
+            "value": "",
+            "special": ""
+           },
+           "effects": [],
+           "range": {
+            "override": false,
+            "units": "self",
+            "special": "",
+            "value": ""
+           },
+           "target": {
+            "template": {
+             "contiguous": false,
+             "units": "ft",
+             "type": "radius",
+             "stationary": false,
+             "size": "20",
+             "count": "1",
+             "width": "",
+             "height": ""
+            },
+            "affects": {
+             "choice": false,
+             "count": "",
+             "type": "",
+             "special": ""
+            },
+            "override": false,
+            "prompt": true
+           },
+           "uses": {
+            "spent": 0,
+            "recovery": [],
+            "max": ""
+           },
+           "sort": 100000,
+           "img": null,
+           "save": {
+            "ability": [
+             "dex"
+            ],
+            "dc": {
+             "calculation": "",
+             "formula": "21"
+            },
+            "bonus": "",
+            "visible": true
+           },
+           "behaviors": [],
+           "flags": {},
+           "visibility": {
+            "identifier": "",
+            "level": {
+             "min": null,
+             "max": null
+            },
+            "requireAttunement": false,
+            "requireIdentification": false,
+            "requireMagic": false
+           },
+           "damage": {
+            "onSave": "half",
+            "parts": [
+             {
+              "number": 10,
+              "denomination": 8,
+              "bonus": "",
+              "custom": {
+               "enabled": false,
+               "formula": ""
+              },
+              "types": [
+               "fire"
+              ],
+              "modifiers": [],
+              "scaling": {
+               "number": 1,
+               "mode": "",
+               "formula": ""
+              }
+             }
+            ]
+           },
+           "_id": "5JhAQDsqmUREcUnu"
+          }
+         },
+         "advancement": {},
+         "enchant": {}
+        },
+        "effects": [],
+        "sort": 910100,
+        "ownership": {
+         "default": 0
+        },
+        "flags": {}
+       }
+      ],
+      "remover": []
+     }
+    ]
+   }
   }
  },
  "_stats": {
