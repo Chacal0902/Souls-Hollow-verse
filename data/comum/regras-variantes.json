@@ -6,126 +6,632 @@
     {
       "id": "cm-regras-fogueira",
       "nome": "Fogueiras, Graças e Lanternas (pontos de descanso)",
-      "tags": ["descanso", "todos os universos"],
+      "tags": [
+        "descanso",
+        "todos os universos"
+      ],
       "resumo": "Descansos longos só acontecem em pontos sagrados; descansar neles cura tudo mas faz os inimigos comuns voltarem.",
       "regras": [
-        {"nome": "Ponto de Descanso", "desc": "Fogueira (Dark Souls), Local de Graça (Elden Ring), Lanterna do Sonho (Bloodborne) ou Banco (Hollow Knight). Um descanso longo completo só é possível num ponto de descanso. Fora deles, o descanso longo conta como curto e restaura metade dos Dados de Vida gastos."},
-        {"nome": "Repovoamento", "desc": "Ao terminar um descanso longo num ponto de descanso, criaturas comuns derrotadas na região (não chefes nem PdMs nomeados) voltam a seus postos. O Mestre pode ignorar isso em cidades."},
-        {"nome": "Viagem entre Pontos", "desc": "Quem já descansou em dois pontos pode viajar entre eles em 1 minuto de meditação (ou pelo Sonho/Bancos de Pedra/Besouro de Carga, conforme o universo)."},
-        {"nome": "Frascos Recarregados", "desc": "Frascos de Estus, Frascos Sagrados, Frascos de Sangue com limite de cargas se recarregam no descanso longo."}
+        {
+          "nome": "Ponto de Descanso",
+          "desc": "Fogueira (Dark Souls), Local de Graça (Elden Ring), Lanterna do Sonho (Bloodborne) ou Banco (Hollow Knight). Um descanso longo completo só é possível num ponto de descanso. Fora deles, o descanso longo conta como curto e restaura metade dos Dados de Vida gastos."
+        },
+        {
+          "nome": "Repovoamento",
+          "desc": "Ao terminar um descanso longo num ponto de descanso, criaturas comuns derrotadas na região (não chefes nem PdMs nomeados) voltam a seus postos. O Mestre pode ignorar isso em cidades."
+        },
+        {
+          "nome": "Viagem entre Pontos",
+          "desc": "Quem já descansou em dois pontos pode viajar entre eles em 1 minuto de meditação (ou pelo Sonho/Bancos de Pedra/Besouro de Carga, conforme o universo)."
+        },
+        {
+          "nome": "Frascos Recarregados",
+          "desc": "Frascos de Estus, Frascos Sagrados, Frascos de Sangue com limite de cargas se recarregam no descanso longo."
+        }
       ],
-      "foundry": {"tipo": "journal"}
+      "foundry": {
+        "tipo": "journal"
+      }
     },
     {
       "id": "cm-regras-moeda-xp",
       "nome": "Almas, Runas, Ecos e Geo (moeda que também é experiência)",
-      "tags": ["moeda", "xp", "morte"],
+      "tags": [
+        "moeda",
+        "xp",
+        "morte"
+      ],
       "resumo": "Uma moeda única serve para comprar e para subir de nível, e se perde ao morrer.",
       "regras": [
-        {"nome": "Ganho", "desc": "Cada criatura derrotada concede a moeda temática igual ao seu XP (Runas, Almas, Ecos de Sangue). Em Hollow Knight, Geo e Rosários são só dinheiro e o XP segue normal."},
-        {"nome": "Subir de Nível", "desc": "Para subir de nível o personagem precisa gastar, num ponto de descanso ou com uma figura específica (Donzela, Boneca, Melina, Guardiã do Fogo), a quantidade de moeda que normalmente seria o XP do próximo nível."},
-        {"nome": "Mancha de Morte", "desc": "Ao cair a 0 PV e falhar nos testes contra morte, o personagem renasce no último ponto de descanso (se o Mestre usar ressurreição soulslike) e toda a moeda carregada fica no local da morte. Se morrer de novo antes de recuperá-la, a moeda se perde."},
-        {"nome": "Itens de Moeda", "desc": "Almas e runas podem ser guardadas como itens consumíveis (Alma de Soldado Perdido, Runa Dourada), que não se perdem ao morrer."}
+        {
+          "nome": "Ganho",
+          "desc": "Cada criatura derrotada concede a moeda temática igual ao seu XP (Runas, Almas, Ecos de Sangue). Em Hollow Knight, Geo e Rosários são só dinheiro e o XP segue normal."
+        },
+        {
+          "nome": "Subir de Nível",
+          "desc": "Para subir de nível o personagem precisa gastar, num ponto de descanso ou com uma figura específica (Donzela, Boneca, Melina, Guardiã do Fogo), a quantidade de moeda que normalmente seria o XP do próximo nível."
+        },
+        {
+          "nome": "Mancha de Morte",
+          "desc": "Ao cair a 0 PV e falhar nos testes contra morte, o personagem renasce no último ponto de descanso (se o Mestre usar ressurreição soulslike) e toda a moeda carregada fica no local da morte. Se morrer de novo antes de recuperá-la, a moeda se perde."
+        },
+        {
+          "nome": "Itens de Moeda",
+          "desc": "Almas e runas podem ser guardadas como itens consumíveis (Alma de Soldado Perdido, Runa Dourada), que não se perdem ao morrer."
+        }
       ],
-      "foundry": {"tipo": "journal"}
+      "foundry": {
+        "tipo": "journal"
+      }
     },
     {
       "id": "cm-regras-esvaziamento",
       "nome": "Esvaziamento (Dark Souls)",
       "nome_original": "Hollowing",
-      "tags": ["dark souls", "morte", "loucura"],
+      "tags": [
+        "dark souls",
+        "morte",
+        "loucura"
+      ],
       "resumo": "Cada morte de um morto-vivo apaga um pouco de quem ele é; Humanidade e propósito seguram o processo.",
       "regras": [
-        {"nome": "Níveis de Esvaziamento", "desc": "Cada renascimento dá 1 nível (máximo 5). Nível 1: aparência ressecada (desvantagem em Persuasão). Nível 2: -1 em testes de Sabedoria. Nível 3: perde uma lembrança importante (o jogador escolhe). Nível 4: desvantagem em testes de Inteligência. Nível 5: o personagem vira um Esvaziado e passa ao controle do Mestre."},
-        {"nome": "Humanidade", "desc": "Consumir uma Humanidade (item) ou uma Efígie Humana remove todos os níveis. Cumprir um objetivo pessoal importante remove 1 nível."},
-        {"nome": "Propósito", "desc": "Uma vez por sessão, quando o jogador interpreta o objetivo que mantém o personagem de pé, ele pode ignorar o próximo nível ganho."}
+        {
+          "nome": "Níveis de Esvaziamento",
+          "desc": "Cada renascimento dá 1 nível (máximo 5). Nível 1: aparência ressecada (desvantagem em Persuasão). Nível 2: -1 em testes de Sabedoria. Nível 3: perde uma lembrança importante (o jogador escolhe). Nível 4: desvantagem em testes de Inteligência. Nível 5: o personagem vira um Esvaziado e passa ao controle do Mestre."
+        },
+        {
+          "nome": "Humanidade",
+          "desc": "Consumir uma Humanidade (item) ou uma Efígie Humana remove todos os níveis. Cumprir um objetivo pessoal importante remove 1 nível."
+        },
+        {
+          "nome": "Propósito",
+          "desc": "Uma vez por sessão, quando o jogador interpreta o objetivo que mantém o personagem de pé, ele pode ignorar o próximo nível ganho."
+        }
       ],
-      "foundry": {"tipo": "journal"}
+      "foundry": {
+        "tipo": "journal"
+      }
     },
     {
       "id": "cm-regras-discernimento",
       "nome": "Discernimento e Frenesi (Bloodborne)",
       "nome_original": "Insight & Frenzy",
-      "tags": ["bloodborne", "loucura", "cosmos"],
+      "tags": [
+        "bloodborne",
+        "loucura",
+        "cosmos"
+      ],
       "resumo": "Quanto mais o personagem entende o cosmos, mais vê o que está escondido e mais fácil enlouquece.",
       "regras": [
-        {"nome": "Discernimento", "desc": "Recurso de 0 a 20. Ganha 1 ao ver um Grande Ser, derrotar um chefe pela primeira vez ou ler um segredo proibido. Pode ser gasto: 1 ponto para rolar novamente um teste de Inteligência ou Sabedoria (1/descanso), ou para comprar itens no Mensageiro do Sonho."},
-        {"nome": "Revelações", "desc": "Com 5+ pontos, o personagem vê criaturas e símbolos invisíveis aos outros (o Mestre descreve). Com 15+, vê Amygdalas nas paredes e ouve o bebê chorando."},
-        {"nome": "Frenesi", "desc": "Criaturas e efeitos de frenesi pedem teste de resistência de Sabedoria (CD indicada). Em falha, acumula 1 ponto de Frenesi. Com 3 pontos, sofre 1d10 de dano psíquico por 10 pontos de Discernimento (mínimo 1d10) + 10% dos PV máximos e os pontos zeram. Sedativo remove 2 pontos."},
-        {"nome": "Bestialidade", "desc": "Discernimento baixo deixa o personagem mais próximo da fera: com 0 de Discernimento, ganha +1 de dano corpo a corpo, mas tem desvantagem contra efeitos de Fera."}
+        {
+          "nome": "Discernimento",
+          "desc": "Recurso de 0 a 20. Ganha 1 ao ver um Grande Ser, derrotar um chefe pela primeira vez ou ler um segredo proibido. Pode ser gasto: 1 ponto para rolar novamente um teste de Inteligência ou Sabedoria (1/descanso), ou para comprar itens no Mensageiro do Sonho."
+        },
+        {
+          "nome": "Revelações",
+          "desc": "Com 5+ pontos, o personagem vê criaturas e símbolos invisíveis aos outros (o Mestre descreve). Com 15+, vê Amygdalas nas paredes e ouve o bebê chorando."
+        },
+        {
+          "nome": "Frenesi",
+          "desc": "Criaturas e efeitos de frenesi pedem teste de resistência de Sabedoria (CD indicada). Em falha, acumula 1 ponto de Frenesi. Com 3 pontos, sofre 1d10 de dano psíquico por 10 pontos de Discernimento (mínimo 1d10) + 10% dos PV máximos e os pontos zeram. Sedativo remove 2 pontos."
+        },
+        {
+          "nome": "Bestialidade",
+          "desc": "Discernimento baixo deixa o personagem mais próximo da fera: com 0 de Discernimento, ganha +1 de dano corpo a corpo, mas tem desvantagem contra efeitos de Fera."
+        }
       ],
-      "foundry": {"tipo": "journal"}
+      "foundry": {
+        "tipo": "journal"
+      }
     },
     {
       "id": "cm-regras-frenesi",
       "nome": "Frenesi e outros acúmulos (Status de acúmulo)",
-      "tags": ["status", "sangramento", "veneno", "congelamento", "loucura", "sono"],
+      "tags": [
+        "status",
+        "sangramento",
+        "veneno",
+        "congelamento",
+        "loucura",
+        "sono"
+      ],
       "resumo": "Efeitos que se acumulam a cada golpe e disparam quando enchem a barra, como nos jogos.",
       "regras": [
-        {"nome": "Como funciona", "desc": "Uma arma ou magia com 'Acúmulo X (n)' dá n pontos do status X ao alvo quando acerta. Quando o alvo chega a 3 pontos (ou ao limite do Mestre), o efeito dispara e os pontos zeram. Os pontos diminuem em 1 no fim de cada turno em que o alvo não recebeu novos pontos."},
-        {"nome": "Sangramento", "desc": "Dispara: dano cortante igual a 10% dos PV máximos do alvo + 2d6 (máximo 50). Mortos-vivos, constructos e criaturas sem sangue são imunes."},
-        {"nome": "Veneno / Toxina", "desc": "Dispara: envenenado por 1 minuto, 1d6 de dano de veneno no início de cada turno (2d6 para toxina)."},
-        {"nome": "Podridão Escarlate", "desc": "Dispara: 1d10 de dano de veneno no início de cada turno por 1 minuto; teste de Constituição CD 15 no fim de cada turno encerra. Não pode ser curada por magia de 2º nível ou menor."},
-        {"nome": "Congelamento", "desc": "Dispara: 2d8 de dano de frio, deslocamento reduzido à metade e vulnerabilidade ao próximo golpe até o fim do próximo turno."},
-        {"nome": "Loucura", "desc": "Dispara: 3d6 de dano psíquico e o alvo fica atordoado até o fim do próximo turno. Criaturas sem mente são imunes."},
-        {"nome": "Sono", "desc": "Dispara: incapacitado e caído até sofrer dano ou por 1 rodada."},
-        {"nome": "Morte (Flagelo)", "desc": "Dispara: teste de Constituição CD 18; em falha, cai a 0 PV. Mortos-vivos e constructos são imunes. Use com muito cuidado."},
-        {"nome": "Maldição / Petrificação (Dark Souls)", "desc": "Dispara: petrificado até que um efeito de *restauração maior* ou um item Pedra Purgante seja usado."}
+        {
+          "nome": "Como funciona",
+          "desc": "Uma arma ou magia com 'Acúmulo X (n)' dá n pontos do status X ao alvo quando acerta. Quando o alvo chega a 3 pontos (ou ao limite do Mestre), o efeito dispara e os pontos zeram. Os pontos diminuem em 1 no fim de cada turno em que o alvo não recebeu novos pontos."
+        },
+        {
+          "nome": "Sangramento",
+          "desc": "Dispara: dano cortante igual a 10% dos PV máximos do alvo + 2d6 (máximo 50). Mortos-vivos, constructos e criaturas sem sangue são imunes."
+        },
+        {
+          "nome": "Veneno / Toxina",
+          "desc": "Dispara: envenenado por 1 minuto, 1d6 de dano de veneno no início de cada turno (2d6 para toxina)."
+        },
+        {
+          "nome": "Podridão Escarlate",
+          "desc": "Dispara: 1d10 de dano de veneno no início de cada turno por 1 minuto; teste de Constituição CD 15 no fim de cada turno encerra. Não pode ser curada por magia de 2º nível ou menor."
+        },
+        {
+          "nome": "Congelamento",
+          "desc": "Dispara: 2d8 de dano de frio, deslocamento reduzido à metade e vulnerabilidade ao próximo golpe até o fim do próximo turno."
+        },
+        {
+          "nome": "Loucura",
+          "desc": "Dispara: 3d6 de dano psíquico e o alvo fica atordoado até o fim do próximo turno. Criaturas sem mente são imunes."
+        },
+        {
+          "nome": "Sono",
+          "desc": "Dispara: incapacitado e caído até sofrer dano ou por 1 rodada."
+        },
+        {
+          "nome": "Morte (Flagelo)",
+          "desc": "Dispara: teste de Constituição CD 18; em falha, cai a 0 PV. Mortos-vivos e constructos são imunes. Use com muito cuidado."
+        },
+        {
+          "nome": "Maldição / Petrificação (Dark Souls)",
+          "desc": "Dispara: petrificado até que um efeito de *restauração maior* ou um item Pedra Purgante seja usado."
+        }
       ],
-      "foundry": {"tipo": "journal"}
+      "foundry": {
+        "tipo": "journal"
+      }
     },
     {
       "id": "cm-regras-postura",
       "nome": "Postura e Ataque Crítico (Riposte)",
-      "tags": ["combate", "parry", "postura"],
+      "tags": [
+        "combate",
+        "parry",
+        "postura"
+      ],
       "resumo": "Aparar e quebrar a postura abrem o inimigo para um golpe devastador.",
       "regras": [
-        {"nome": "Aparar (Parry)", "desc": "Quando uma criatura erra você com um ataque corpo a corpo por 5 ou mais, ou quando você usa a reação Aparar (ver talentos), o atacante fica Exposto até o fim do seu próximo turno."},
-        {"nome": "Postura", "desc": "Criaturas Grandes ou maiores têm Postura igual ao seu mod. de Constituição + 3. Cada acerto crítico, ataque carregado ou golpe de arma pesada que acerta remove 1. Em 0, a criatura fica Exposta e a Postura volta ao máximo."},
-        {"nome": "Exposto", "desc": "Uma criatura exposta concede vantagem no próximo ataque corpo a corpo contra ela, e esse ataque, se acertar, é um acerto crítico (o Golpe Visceral de Bloodborne ou o Riposte de Dark Souls)."}
+        {
+          "nome": "Aparar (Parry)",
+          "desc": "Quando uma criatura erra você com um ataque corpo a corpo por 5 ou mais, ou quando você usa a reação Aparar (ver talentos), o atacante fica Exposto até o fim do seu próximo turno."
+        },
+        {
+          "nome": "Postura",
+          "desc": "Criaturas Grandes ou maiores têm Postura igual ao seu mod. de Constituição + 3. Cada acerto crítico, ataque carregado ou golpe de arma pesada que acerta remove 1. Em 0, a criatura fica Exposta e a Postura volta ao máximo."
+        },
+        {
+          "nome": "Exposto",
+          "desc": "Uma criatura exposta concede vantagem no próximo ataque corpo a corpo contra ela, e esse ataque, se acertar, é um acerto crítico (o Golpe Visceral de Bloodborne ou o Riposte de Dark Souls)."
+        }
       ],
-      "foundry": {"tipo": "journal"}
+      "foundry": {
+        "tipo": "journal"
+      }
     },
     {
       "id": "cm-regras-alma",
       "nome": "ALMA (Hollow Knight)",
       "nome_original": "SOUL",
-      "tags": ["hollow knight", "recurso", "cura"],
+      "tags": [
+        "hollow knight",
+        "recurso",
+        "cura"
+      ],
       "resumo": "Energia vital colhida a cada golpe, usada para curar e para feitiços de alma.",
       "regras": [
-        {"nome": "Reserva", "desc": "Personagens de Hallownest têm uma reserva de ALMA de 3 + bônus de proficiência. Ganham 1 ponto a cada acerto corpo a corpo (máximo 1 por turno, 2 com o amuleto Coletor de Alma). A reserva zera no descanso longo."},
-        {"nome": "Focar", "desc": "Ação bônus, 3 ALMA: recupera 1d8 + metade do nível em PV. Se sofrer dano antes de agir, perde a cura."},
-        {"nome": "Feitiços de Alma", "desc": "Magias marcadas como 'tradição Alma' podem ser conjuradas gastando ALMA igual a 2 × o nível da magia em vez de um espaço de magia, uma vez por turno."}
+        {
+          "nome": "Reserva",
+          "desc": "Personagens de Hallownest têm uma reserva de ALMA de 3 + bônus de proficiência. Ganham 1 ponto a cada acerto corpo a corpo (máximo 1 por turno, 2 com o amuleto Coletor de Alma). A reserva zera no descanso longo."
+        },
+        {
+          "nome": "Focar",
+          "desc": "Ação bônus, 3 ALMA: recupera 1d8 + metade do nível em PV. Se sofrer dano antes de agir, perde a cura."
+        },
+        {
+          "nome": "Feitiços de Alma",
+          "desc": "Magias marcadas como 'tradição Alma' podem ser conjuradas gastando ALMA igual a 2 × o nível da magia em vez de um espaço de magia, uma vez por turno."
+        }
       ],
-      "foundry": {"tipo": "journal"}
+      "foundry": {
+        "tipo": "journal"
+      }
     },
     {
       "id": "cm-regras-seda",
       "nome": "Seda (Silksong)",
       "nome_original": "Silk",
-      "tags": ["silksong", "recurso", "cura", "ferramentas"],
+      "tags": [
+        "silksong",
+        "recurso",
+        "cura",
+        "ferramentas"
+      ],
       "resumo": "Fio vivo acumulado em combate para Atar feridas e usar Habilidades de Seda; também usado em Ferramentas.",
       "regras": [
-        {"nome": "Carretel", "desc": "Personagens de Pharloom têm um carretel de Seda com 3 + bônus de proficiência pontos (amplie com Fragmentos de Carretel). Ganham 1 ponto a cada acerto corpo a corpo, uma vez por turno."},
-        {"nome": "Atar", "desc": "Ação bônus, 3 Seda: recupera 2d6 + mod. de Des PV de uma vez (sem risco de interrupção). Ao atar, você também remove 1 ponto de acúmulo de status."},
-        {"nome": "Habilidades de Seda", "desc": "Golpes especiais que custam Seda (ver talentos e subclasses). Muitas funcionam como magias de 1º a 3º nível."},
-        {"nome": "Ferramentas", "desc": "Ferramentas (bumerangues, armadilhas, alfinetes) têm cargas que se recarregam em bancos gastando Fragmentos de Concha."},
-        {"nome": "Amaldiçoado pela Seda", "desc": "No Assombro, quem acumula Seda demais (carretel cheio por mais de 1 hora) faz teste de Sabedoria CD 12 ou ouve a Mãe Seda e fica encantado por ela até sair do Assombro (o Mestre controla pequenas ações)."}
+        {
+          "nome": "Carretel",
+          "desc": "Personagens de Pharloom têm um carretel de Seda com 3 + bônus de proficiência pontos (amplie com Fragmentos de Carretel). Ganham 1 ponto a cada acerto corpo a corpo, uma vez por turno."
+        },
+        {
+          "nome": "Atar",
+          "desc": "Ação bônus, 3 Seda: recupera 2d6 + mod. de Des PV de uma vez (sem risco de interrupção). Ao atar, você também remove 1 ponto de acúmulo de status."
+        },
+        {
+          "nome": "Habilidades de Seda",
+          "desc": "Golpes especiais que custam Seda (ver talentos e subclasses). Muitas funcionam como magias de 1º a 3º nível."
+        },
+        {
+          "nome": "Ferramentas",
+          "desc": "Ferramentas (bumerangues, armadilhas, alfinetes) têm cargas que se recarregam em bancos gastando Fragmentos de Concha."
+        },
+        {
+          "nome": "Amaldiçoado pela Seda",
+          "desc": "No Assombro, quem acumula Seda demais (carretel cheio por mais de 1 hora) faz teste de Sabedoria CD 12 ou ouve a Mãe Seda e fica encantado por ela até sair do Assombro (o Mestre controla pequenas ações)."
+        }
       ],
-      "foundry": {"tipo": "journal"}
+      "foundry": {
+        "tipo": "journal"
+      }
     },
     {
       "id": "cm-regras-frascos",
       "nome": "Frascos de Cura",
-      "tags": ["cura", "frasco", "estus", "sangue"],
+      "tags": [
+        "cura",
+        "frasco",
+        "estus",
+        "sangue"
+      ],
       "resumo": "Cura limitada e recarregável que substitui as poções comuns.",
       "regras": [
-        {"nome": "Frasco de Estus / Frasco Sagrado das Lágrimas Carmesins", "desc": "Ação bônus: recupera 2d8 + mod. de Constituição PV. Cargas: 3 (5 no 5º nível, 7 no 11º, 9 no 17º). Recarrega no descanso longo num ponto de descanso. Pode ser reforçado com Fragmentos de Estus / Sementes Douradas (+1 carga) e Ossos Undead / Lágrimas Sagradas (+1d8 de cura)."},
-        {"nome": "Frasco de Cinza / Frasco Cerúleo", "desc": "Ação bônus: recupera um espaço de magia de nível até metade do bônus de proficiência (arredondado para cima). Divide as cargas com o frasco de vida: o jogador escolhe a proporção no descanso."},
-        {"nome": "Frasco de Sangue (Bloodborne)", "desc": "Não recarrega: é consumível. Ação bônus, recupera 3d8 PV; um caçador carrega até 20. Se o personagem foi atingido no turno anterior, a cura recebe +1d8 (Regain/Retomada)."},
-        {"nome": "Retomada (Bloodborne)", "desc": "Quando você sofre dano de um ataque, até o fim do seu próximo turno, cada ataque corpo a corpo que acertar recupera 1d6 PV (máximo igual ao dano sofrido)."}
+        {
+          "nome": "Frasco de Estus / Frasco Sagrado das Lágrimas Carmesins",
+          "desc": "Ação bônus: recupera 2d8 + mod. de Constituição PV. Cargas: 3 (5 no 5º nível, 7 no 11º, 9 no 17º). Recarrega no descanso longo num ponto de descanso. Pode ser reforçado com Fragmentos de Estus / Sementes Douradas (+1 carga) e Ossos Undead / Lágrimas Sagradas (+1d8 de cura)."
+        },
+        {
+          "nome": "Frasco de Cinza / Frasco Cerúleo",
+          "desc": "Ação bônus: recupera um espaço de magia de nível até metade do bônus de proficiência (arredondado para cima). Divide as cargas com o frasco de vida: o jogador escolhe a proporção no descanso."
+        },
+        {
+          "nome": "Frasco de Sangue (Bloodborne)",
+          "desc": "Não recarrega: é consumível. Ação bônus, recupera 3d8 PV; um caçador carrega até 20. Se o personagem foi atingido no turno anterior, a cura recebe +1d8 (Regain/Retomada)."
+        },
+        {
+          "nome": "Retomada (Bloodborne)",
+          "desc": "Quando você sofre dano de um ataque, até o fim do seu próximo turno, cada ataque corpo a corpo que acertar recupera 1d6 PV (máximo igual ao dano sofrido)."
+        }
       ],
-      "foundry": {"tipo": "journal"}
+      "foundry": {
+        "tipo": "journal"
+      }
+    },
+    {
+      "id": "cm-regras-er-maculados",
+      "nome": "Elden Ring: Maculados, Graça e a Mesa Redonda",
+      "tags": [
+        "elden ring",
+        "descanso",
+        "geoh"
+      ],
+      "resumo": "Como a graça guia os Maculados e onde eles podem descansar.",
+      "fonte": "Ideias adaptadas de Geoh (Elden Ring 5e), texto próprio",
+      "regras": [
+        {
+          "nome": "Maculados",
+          "desc": "Os seguidores de Godfrey foram banidos das Entre-Terras e perderam a graça. Agora ela volta a chamá-los para buscar o Anel Prístino. Personagens Maculados enxergam a orientação da graça (fios de luz dourada) e podem usar os Locais de Graça."
+        },
+        {
+          "nome": "Locais de Graça",
+          "desc": "Um Maculado só faz descanso longo num Local de Graça. Ao terminar, pode também encerrar condições e doenças que têm duração definida."
+        },
+        {
+          "nome": "Mesa Redonda",
+          "desc": "Quem foi aceito por uma Donzela dos Dedos pode, ao descansar numa graça, acordar na Fortaleza da Mesa Redonda e voltar ao mesmo Local de Graça depois."
+        },
+        {
+          "nome": "Viagem entre Graças (opcional)",
+          "desc": "A partir do 13º nível, uma vez por dia, ao descansar numa graça o grupo pode acordar em outra graça que já conheça."
+        },
+        {
+          "nome": "Personagens que não são Maculados",
+          "desc": "Podem descansar em qualquer lugar seguro, como numa campanha comum, mas não enxergam a graça nem usam a Mesa Redonda."
+        }
+      ]
+    },
+    {
+      "id": "cm-regras-er-runas",
+      "nome": "Elden Ring: Runas como moeda e experiência",
+      "tags": [
+        "elden ring",
+        "runas",
+        "geoh"
+      ],
+      "resumo": "Runas servem de dinheiro e, se o Mestre quiser, de experiência.",
+      "fonte": "Ideias adaptadas de Geoh (Elden Ring 5e), texto próprio",
+      "regras": [
+        {
+          "nome": "Runas são a moeda",
+          "desc": "Nas Entre-Terras ninguém aceita moedas; preços em peças de ouro viram runas na proporção de 1 po = 10 runas (ajuste à sua mesa)."
+        },
+        {
+          "nome": "Perder runas",
+          "desc": "Quando um Maculado cai inconsciente, suas runas caem com ele e formam uma muda ilusória no chão. Basta uma ação para recuperá-las. A muda some depois de um dia ou se ele cair de novo antes."
+        },
+        {
+          "nome": "Ganho",
+          "desc": "Criaturas que não são Maculadas dão runas iguais ao XP delas ao morrer. Para evitar farm, o Mestre pode limitar isso a inimigos importantes e entregar o resto como tesouro (Runas Douradas e afins)."
+        },
+        {
+          "nome": "Runas e níveis (opcional)",
+          "desc": "Gastar runas com uma Donzela dos Dedos substitui o XP: a cada nível o custo é o XP do nível seguinte, em runas."
+        },
+        {
+          "nome": "Donzelas dos Dedos",
+          "desc": "Guiam os Maculados e convertem runas em força. Servem aos Dois Dedos; algumas agem diretamente, outras traem ou são sacrificadas."
+        },
+        {
+          "nome": "Preços",
+          "desc": "Escolha o nível em que quer que o grupo compre o item e cobre o que ele ganharia de runas até lá."
+        }
+      ]
+    },
+    {
+      "id": "cm-regras-er-frascos",
+      "nome": "Elden Ring: Frascos Sagrados e Lágrimas",
+      "tags": [
+        "elden ring",
+        "cura",
+        "geoh"
+      ],
+      "resumo": "Frascos de lágrimas, sementes douradas e lágrimas de cristal.",
+      "fonte": "Ideias adaptadas de Geoh (Elden Ring 5e), texto próprio",
+      "regras": [
+        {
+          "nome": "Frascos",
+          "desc": "Frascos de Lágrimas Carmesins curam e os de Lágrimas Cerúleas recuperam espaços de magia. Começam com 1 carga e se enchem num Local de Graça."
+        },
+        {
+          "nome": "Lágrima Sagrada",
+          "desc": "Aplicada aos frascos, aumenta o quanto cada gole recupera."
+        },
+        {
+          "nome": "Semente Dourada",
+          "desc": "Colhida na base de árvores ilusórias; dá mais uma carga ao frasco. Cada frasco aceita um número limitado de sementes."
+        },
+        {
+          "nome": "Frasco Prodigioso e Lágrimas de Cristal",
+          "desc": "O Frasco Prodigioso mistura até duas Lágrimas de Cristal; cada uma dá um efeito curto quando você bebe (cura gradual, resistência, bônus de ataque, magia barata, e assim por diante)."
+        }
+      ]
+    },
+    {
+      "id": "cm-regras-er-espiritos",
+      "nome": "Elden Ring: Invocação de Espíritos",
+      "tags": [
+        "elden ring",
+        "invocação",
+        "geoh"
+      ],
+      "resumo": "Como o Sino de Invocação traz aliados das cinzas.",
+      "fonte": "Ideias adaptadas de Geoh (Elden Ring 5e), texto próprio",
+      "regras": [
+        {
+          "nome": "Sino de Invocação",
+          "desc": "Só funciona a até 1 milha de um Monumento do Renascimento. Com uma ação, você toca o sino e invoca o espírito de uma Cinza que carrega."
+        },
+        {
+          "nome": "Cinzas Espirituais",
+          "desc": "Cada cinza guarda a ficha de uma criatura. O espírito age no seu turno, some quando chega a 0 PV ou depois de 1 minuto, e a cinza só volta a ser usada após um descanso longo."
+        },
+        {
+          "nome": "Criar cinzas",
+          "desc": "O Mestre pode transformar qualquer criatura do bestiário numa cinza: use a ficha dela e escolha uma raridade pelo ND."
+        }
+      ]
+    },
+    {
+      "id": "cm-regras-er-morte",
+      "nome": "Elden Ring: Morte, Renascimento e os que Vivem na Morte",
+      "tags": [
+        "elden ring",
+        "morte",
+        "geoh"
+      ],
+      "resumo": "Opções para a morte não ser definitiva nas Entre-Terras.",
+      "fonte": "Ideias adaptadas de Geoh (Elden Ring 5e), texto próprio",
+      "regras": [
+        {
+          "nome": "Sepultura da Térvore",
+          "desc": "Quem não foi rejeitado pela Grande Vontade é enterrado nas raízes da Térvore e renasce em Leyndell. Role 1d4 para a escala (1: 1d6 dias; 2: 1d4 semanas; 3: 1d12 meses; 4: 1d4 anos)."
+        },
+        {
+          "nome": "Renascimento natural",
+          "desc": "Quem vive fora da Ordem (Pressagiados, Malnascidos, Semi-humanos, Nox) também volta, mas o tempo da tabela é multiplicado por dez, e o corpo volta murcho: 1d4 níveis de exaustão que não somem por 1d100 dias."
+        },
+        {
+          "nome": "Graça de Ouro (opcional)",
+          "desc": "Para imitar o jogo: um Maculado que morre volta na manhã seguinte no último Local de Graça onde descansou. Muda muito o tom da campanha."
+        },
+        {
+          "nome": "Os que Vivem na Morte",
+          "desc": "Criaturas tocadas pela Raiz da Morte. Só morrem de vez se os ossos forem destruídos por encantamentos da Ordem Dourada; senão se refazem em tempo que depende de quão espalhados ficaram os ossos (de um dia a anos)."
+        },
+        {
+          "nome": "Idade",
+          "desc": "Quem renasce há muito tempo continua envelhecendo; nobres anciãos podem ter séculos."
+        },
+        {
+          "nome": "Ó, Morte",
+          "desc": "Um fragmento da Runa da Morte ainda existe. É ele que dá às Facas Negras e à Raiz da Morte o poder de matar de verdade."
+        },
+        {
+          "nome": "Prisões Eternas",
+          "desc": "Criminosos graves demais para renascer são selados em prisões eternas, guardadas por constructos de orbes de pedra. Só se abrem por fora."
+        }
+      ]
+    },
+    {
+      "id": "cm-regras-er-tipos",
+      "nome": "Elden Ring: Tipos de criatura",
+      "tags": [
+        "elden ring",
+        "bestiário",
+        "geoh"
+      ],
+      "resumo": "Como encaixar os habitantes das Entre-Terras nos tipos de criatura do 5e.",
+      "fonte": "Ideias adaptadas de Geoh (Elden Ring 5e), texto próprio",
+      "regras": [
+        {
+          "nome": "Aberrações",
+          "desc": "Seres caídos das estrelas: feras estrelas cadentes, os nascidos do vazio, as coisas de Astel."
+        },
+        {
+          "nome": "Feras",
+          "desc": "Mais ferozes que em outras terras: falcões com lâminas, ursos rúnicos, lobos."
+        },
+        {
+          "nome": "Celestiais",
+          "desc": "Seres próximos da Ordem Dourada: Marika e seus filhos Empíreos."
+        },
+        {
+          "nome": "Constructos",
+          "desc": "Feitos de matéria e animados por magia, como golens de Raya Lucaria e jarros guerreiros (diferente dos albináuricos, que são vida artificial)."
+        },
+        {
+          "nome": "Dragões",
+          "desc": "Inclui dragões, serpes de magma e soldados dracônicos."
+        },
+        {
+          "nome": "Gigantes",
+          "desc": "Gigantes de fogo, trolls e seus descendentes."
+        },
+        {
+          "nome": "Humanoides",
+          "desc": "Qualquer criatura de forma humana, mesmo com chifres, asas ou cabeça de bicho."
+        },
+        {
+          "nome": "Monstruosidades",
+          "desc": "Feras e humanoides deformados até ficarem irreconhecíveis."
+        },
+        {
+          "nome": "Limos e Plantas",
+          "desc": "Limos de esqueleto, lágrimas prateadas e as mudas de Miranda."
+        },
+        {
+          "nome": "Mortos-vivos",
+          "desc": "Os que Vivem na Morte, espíritos e fantasmas."
+        },
+        {
+          "nome": "Sem equivalentes",
+          "desc": "Não há elementais, fadas nem ínferos nas Entre-Terras; use outro tipo próximo se precisar."
+        }
+      ]
+    },
+    {
+      "id": "cm-regras-er-condicoes",
+      "nome": "Elden Ring: Condições especiais",
+      "tags": [
+        "elden ring",
+        "condições",
+        "acúmulo",
+        "geoh"
+      ],
+      "resumo": "Praga da Morte, Loucura Frenética, Congelamento e Podridão Escarlate, e como ligar ao Acúmulo do módulo.",
+      "fonte": "Ideias adaptadas de Geoh (Elden Ring 5e), texto próprio",
+      "regras": [
+        {
+          "nome": "Praga da Morte (Morte)",
+          "desc": "Medida em 6 níveis, sem efeito até o sexto, quando a criatura morre. Descanso curto ou longo zera os níveis. No módulo, use o Acúmulo de morte."
+        },
+        {
+          "nome": "Loucura Frenética (Loucura)",
+          "desc": "Medida em 3 níveis. No terceiro, a criatura sofre 1d12 + nível (ou ND) psíquico, perde o espaço de magia mais alto e fica atordoada até o fim do próximo turno; depois zera. No módulo, use o Acúmulo de loucura."
+        },
+        {
+          "nome": "Congelamento",
+          "desc": "Deslocamento pela metade, ação ou ação bônus (não as duas) e só um ataque por turno. Dano de fogo encerra. Criaturas com resistência a frio costumam ser imunes. No módulo, use o Acúmulo de congelamento."
+        },
+        {
+          "nome": "Podridão Escarlate",
+          "desc": "Quem começa o turno com ela sofre necrótico igual ao bônus de proficiência. No módulo, use o Acúmulo de podridão."
+        },
+        {
+          "nome": "Imunidade",
+          "desc": "Criaturas que não são humanoides costumam ser imunes a Loucura e Morte."
+        }
+      ]
+    },
+    {
+      "id": "cm-regras-er-perigos",
+      "nome": "Elden Ring: Perigos, armadilhas e paredes ilusórias",
+      "tags": [
+        "elden ring",
+        "perigos",
+        "armadilhas",
+        "geoh"
+      ],
+      "resumo": "Lava, pântanos, armadilhas de catacumba e segredos.",
+      "fonte": "Ideias adaptadas de Geoh (Elden Ring 5e), texto próprio",
+      "regras": [
+        {
+          "nome": "Lava",
+          "desc": "Terreno difícil. Quem entra ou começa o turno nela sofre fogo conforme a profundidade: superfície 2d10, rasa 6d10, até a cintura 8d10, submerso 12d10."
+        },
+        {
+          "nome": "Pântano venenoso",
+          "desc": "Terreno difícil; quem entra ou começa o turno faz teste de Constituição ou fica envenenado por 1 minuto."
+        },
+        {
+          "nome": "Pântano de Podridão",
+          "desc": "Terreno difícil; teste de Constituição ou pega Podridão Escarlate. Normal: CD 14, 1 minuto. Insuportável: CD 17, 10 minutos."
+        },
+        {
+          "nome": "Podridão de longo prazo",
+          "desc": "A Podridão comum passa; a de Caelid pode virar doença crônica que avança por estágios se não for tratada."
+        },
+        {
+          "nome": "Baú Transportador",
+          "desc": "Ao abrir, uma névoa envolve quem estiver a 30 pés: teste de Destreza CD 20 (pode falhar de propósito) ou é levado a outro lugar fixo."
+        },
+        {
+          "nome": "Pilar de Chama do Diabrete",
+          "desc": "Solta fogo em linhas de 60 pés, alternando direções. Passar no tempo certo exige Destreza CD 15; falha causa 8d6 de fogo. Golpear o pilar faz ele subir ou descer."
+        },
+        {
+          "nome": "Adaga Cariana",
+          "desc": "Cravada no chão; Percepção passiva 13 nota. Ao pisar por cima ela dispara: +5 para acertar, 4d4 de força."
+        },
+        {
+          "nome": "Placa de dardos",
+          "desc": "Percepção passiva 16 nota. Dispara um dardo com +10: 1d8+5 perfurante, e o tipo de dardo pode somar veneno, fogo ou força."
+        },
+        {
+          "nome": "Chaves Espada de Pedra",
+          "desc": "Abrem os selos de estátuas de diabrete; a chave fica presa na estátua."
+        },
+        {
+          "nome": "Paredes ilusórias",
+          "desc": "Perto de Raya Lucaria é comum esconder coisas atrás de paredes falsas que somem com um golpe. Investigação acha pistas; um ataque revela."
+        }
+      ]
+    },
+    {
+      "id": "cm-regras-er-montarias",
+      "nome": "Elden Ring: Montarias espirituais",
+      "tags": [
+        "elden ring",
+        "montaria",
+        "geoh"
+      ],
+      "resumo": "Corcéis espectrais e as fontes espirituais.",
+      "fonte": "Ideias adaptadas de Geoh (Elden Ring 5e), texto próprio",
+      "regras": [
+        {
+          "nome": "Corcel espectral",
+          "desc": "Invocado com o Apito do Corcel Espectral como ação bônus, já montado. Se morrer, volta depois de um descanso longo (ou ao beber do frasco, se o Mestre permitir)."
+        },
+        {
+          "nome": "Fontes espirituais",
+          "desc": "Redemoinhos naturais: se o corcel saltar dentro de um, ele e o cavaleiro sobem até 200 pés e ficam imunes a dano de queda por uma rodada."
+        }
+      ]
     }
   ]
 }
