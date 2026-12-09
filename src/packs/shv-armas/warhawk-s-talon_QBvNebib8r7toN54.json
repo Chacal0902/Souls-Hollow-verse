@@ -1,0 +1,335 @@
+{
+ "_id": "QBvNebib8r7toN54",
+ "name": "Warhawk's Talon",
+ "type": "weapon",
+ "img": "icons/weapons/swords/greatsword-guard.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Arma (espada reta), comum</em></p><blockquote class=\"shv-epigrafe\"><p><em>Espada reta das Entre-Terras.</em></p></blockquote><p>Habilidade — <strong>Spinning Slash.</strong> Ação: um golpe que atinge tudo ao redor. Cada criatura a até 10 pés faz teste de Destreza (CD 8 + proficiência + Força ou Destreza): 2d6 de dano cortante, metade se passar. Usos: bônus de proficiência por descanso curto ou longo. Onde achar: Castelo Stormveil. Aceita cinzas de guerra.</p><p><strong>Veja também:</strong> @UUID[Compendium.souls-hollow-verse.shv-itens.Item.vA2bdcADDUUCQVyH]{Cinza de Guerra: Corte Giratório}</p><p class=\"shv-fonte\"><small>Original: Warhawk's Talon · Jogo: ER</small></p>",
+   "chat": ""
+  },
+  "price": {
+   "value": 15,
+   "denomination": "gp"
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "identified": true,
+  "unidentified": {
+   "description": ""
+  },
+  "container": null,
+  "quantity": 1,
+  "weight": {
+   "value": 3,
+   "units": "lb"
+  },
+  "rarity": "",
+  "attunement": "",
+  "attuned": false,
+  "equipped": false,
+  "cover": null,
+  "crewed": false,
+  "range": {
+   "value": null,
+   "long": null,
+   "units": "ft",
+   "reach": null
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [
+    {
+     "period": "sr",
+     "type": "recoverAll"
+    },
+    {
+     "period": "lr",
+     "type": "recoverAll"
+    }
+   ],
+   "max": "@prof"
+  },
+  "damage": {
+   "versatile": {
+    "number": 1,
+    "denomination": 10,
+    "bonus": "",
+    "types": [],
+    "custom": {
+     "enabled": false,
+     "formula": ""
+    },
+    "scaling": {
+     "mode": "",
+     "number": null,
+     "formula": ""
+    }
+   },
+   "base": {
+    "number": 1,
+    "denomination": 8,
+    "types": [
+     "slashing"
+    ],
+    "custom": {
+     "enabled": false
+    },
+    "scaling": {
+     "number": 1
+    },
+    "bonus": ""
+   }
+  },
+  "armor": {
+   "value": null
+  },
+  "hp": {
+   "value": null,
+   "max": null,
+   "dt": null,
+   "conditions": ""
+  },
+  "type": {
+   "value": "martialM",
+   "baseItem": "longsword"
+  },
+  "magicalBonus": null,
+  "properties": [
+   "ver"
+  ],
+  "proficient": null,
+  "activities": {
+   "rSuaoVglq7Z6Uwdk": {
+    "type": "attack",
+    "activation": {
+     "type": "action",
+     "value": 1,
+     "condition": "",
+     "override": false
+    },
+    "consumption": {
+     "targets": [],
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "concentration": false,
+     "value": "",
+     "units": "inst",
+     "special": "",
+     "override": false
+    },
+    "effects": [],
+    "range": {
+     "value": "5",
+     "units": "ft",
+     "special": "",
+     "override": false
+    },
+    "target": {
+     "template": {
+      "count": "",
+      "contiguous": false,
+      "type": "",
+      "size": "",
+      "width": "",
+      "height": "",
+      "units": ""
+     },
+     "affects": {
+      "count": "",
+      "type": "",
+      "choice": false,
+      "special": ""
+     },
+     "prompt": false,
+     "override": false
+    },
+    "attack": {
+     "ability": "",
+     "bonus": "",
+     "critical": {
+      "threshold": null
+     },
+     "flat": false,
+     "type": {
+      "value": "melee",
+      "classification": "weapon"
+     }
+    },
+    "damage": {
+     "critical": {
+      "bonus": ""
+     },
+     "includeBase": true,
+     "parts": []
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 0,
+    "_id": "rSuaoVglq7Z6Uwdk",
+    "name": "",
+    "img": "",
+    "appliedEffects": []
+   },
+   "uhvNw58iY7ewlA0B": {
+    "type": "save",
+    "name": "Spinning Slash",
+    "activation": {
+     "type": "action",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": [
+      {
+       "type": "itemUses",
+       "value": "1",
+       "target": "",
+       "scaling": {}
+      }
+     ]
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "radius",
+      "stationary": false,
+      "size": "10",
+      "count": "1",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 100000,
+    "img": null,
+    "save": {
+     "ability": [
+      "dex"
+     ],
+     "dc": {
+      "calculation": "",
+      "formula": "8 + @prof + max(@abilities.str.mod, @abilities.dex.mod)"
+     },
+     "bonus": "",
+     "visible": true
+    },
+    "behaviors": [],
+    "flags": {},
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "damage": {
+     "onSave": "half",
+     "parts": [
+      {
+       "number": 2,
+       "denomination": 6,
+       "bonus": "",
+       "custom": {
+        "enabled": false,
+        "formula": ""
+       },
+       "types": [
+        "slashing"
+       ],
+       "modifiers": [],
+       "scaling": {
+        "number": 1,
+        "mode": "",
+        "formula": ""
+       }
+      }
+     ]
+    },
+    "_id": "uhvNw58iY7ewlA0B"
+   }
+  },
+  "ammunition": {},
+  "mastery": "sap",
+  "identifier": "warhawk-s-talon"
+ },
+ "effects": [],
+ "folder": "FaTX1s4HfWqlng1F",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "er-item-warhawk-s-talon"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!QBvNebib8r7toN54"
+}

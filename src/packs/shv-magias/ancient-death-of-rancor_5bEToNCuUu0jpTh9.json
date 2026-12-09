@@ -1,0 +1,263 @@
+{
+ "_id": "5bEToNCuUu0jpTh9",
+ "name": "Ancient Death of Rancor",
+ "type": "spell",
+ "img": "icons/magic/unholy/projectile-missile-green.webp",
+ "system": {
+  "description": {
+   "value": "<p>Feitiço da escola da morte.</p><p>Por 1 minuto, seus ataques com arma causam +2 de dano com ataques de arma. Custo no jogo: 20 PF. Onde achar: Liurnia dos Lagos, Academia de Raya Lucaria.</p><p><strong>Tradição:</strong> Feitiçaria da morte. <strong>Listas:</strong> Mago, Feiticeiro, Bruxo.</p><p class=\"shv-fonte\"><small>Original: Ancient Death of Rancor · Jogo: ER</small></p>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "activation": {
+   "type": "action",
+   "value": null,
+   "condition": ""
+  },
+  "duration": {
+   "value": "1",
+   "units": "minute",
+   "special": ""
+  },
+  "target": {
+   "affects": {
+    "choice": false,
+    "count": "1",
+    "type": "creature",
+    "special": ""
+   },
+   "template": {
+    "contiguous": false,
+    "units": "ft",
+    "type": "",
+    "stationary": false,
+    "size": "",
+    "count": "",
+    "width": "",
+    "height": ""
+   }
+  },
+  "range": {
+   "value": "",
+   "units": "self",
+   "special": ""
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [],
+   "max": ""
+  },
+  "level": 3,
+  "school": "enc",
+  "properties": [
+   "vocal",
+   "somatic",
+   "material"
+  ],
+  "materials": {
+   "value": "cajado",
+   "consumed": false,
+   "cost": 0,
+   "supply": 0
+  },
+  "method": "spell",
+  "prepared": 0,
+  "identifier": "ancient-death-of-rancor",
+  "activities": {
+   "Je9y7Ic5Vuhltv2G": {
+    "type": "utility",
+    "name": "Ancient Death of Rancor",
+    "_id": "Je9y7Ic5Vuhltv2G",
+    "activation": {
+     "type": "action",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": []
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [
+     {
+      "_id": "c7Cnx7bGZ5sio15V"
+     }
+    ],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "self",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 100000,
+    "roll": {
+     "prompt": false,
+     "visible": false,
+     "name": "",
+     "formula": ""
+    },
+    "img": null,
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {}
+   }
+  },
+  "sourceClass": ""
+ },
+ "effects": [
+  {
+   "_id": "c7Cnx7bGZ5sio15V",
+   "name": "Ancient Death of Rancor",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.bonuses.mwak.damage",
+      "value": "+2",
+      "type": "add",
+      "phase": "initial",
+      "priority": null,
+      "_id": "FufhqGv1zgmygZdH",
+      "conditions": "{}",
+      "replacement": ""
+     },
+     {
+      "key": "system.bonuses.rwak.damage",
+      "value": "+2",
+      "type": "add",
+      "phase": "initial",
+      "priority": null,
+      "_id": "Kxb4p1VJMPrwir9p",
+      "conditions": "{}",
+      "replacement": ""
+     }
+    ],
+    "rider": {
+     "statuses": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": false
+   },
+   "disabled": false,
+   "transfer": false,
+   "duration": {
+    "value": 60,
+    "units": "seconds",
+    "expiry": "turnStart",
+    "expired": false
+   },
+   "description": "",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!5bEToNCuUu0jpTh9.c7Cnx7bGZ5sio15V"
+  }
+ ],
+ "folder": "JwgD57NRwJxItGet",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "er-mag-ancient-death-of-rancor",
+   "classes": [
+    "wizard",
+    "sorcerer",
+    "warlock"
+   ],
+   "tradicao": "Feitiçaria da morte"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!5bEToNCuUu0jpTh9"
+}

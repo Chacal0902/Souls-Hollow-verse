@@ -141,7 +141,7 @@ def grupo_item(e, sp):
             return "shv-armas", nome
     if base in GRUPO_ARMA:
         return "shv-armas", GRUPO_ARMA[base]
-    if cat.startswith("arma"):
+    if cat == "arma" or cat.startswith(("arma ", "arma(")):
         return "shv-armas", "Outras armas"
     for chaves, nome in GRUPO_ITEM:
         if any(cat.startswith(c) for c in chaves):
@@ -1106,6 +1106,13 @@ def build_itens():
                     s["quantity"] = sp.get("quantidade", 1)
                     s["uses"] = core.uses(usos_sp)
                     s["activities"] = {a["_id"]: a for a in acts}
+                    if sp.get("armadura"):  # {ca, des (máx. ou null), forca}
+                        arm = sp["armadura"]
+                        s["armor"] = {"value": arm["ca"], "magicalBonus": sp.get("bonus"), "dex": arm.get("des")}
+                        s["strength"] = arm.get("forca")
+                        s["weight"] = {"value": {"light": 10, "medium": 25, "heavy": 55}.get(tipo, 5), "units": "lb"}
+                        if arm.get("furtividade"):
+                            s["properties"] = s["properties"] + ["stealthDisadvantage"]
             doc = item(key, e["nome"], kind, s, img=img, effects=effs, folder=pasta["_id"], flags=flags)
             add(pack, doc, key)
     for pk in pastas:

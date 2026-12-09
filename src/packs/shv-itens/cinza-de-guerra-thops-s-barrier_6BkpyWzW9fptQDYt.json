@@ -1,0 +1,254 @@
+{
+ "_id": "6BkpyWzW9fptQDYt",
+ "name": "Cinza de Guerra: Thops's Barrier",
+ "type": "equipment",
+ "img": "icons/magic/symbols/runes-etched-steel-blade.webp",
+ "system": {
+  "activities": {
+   "fEnd2Y6rY2FS15kB": {
+    "type": "utility",
+    "name": "Thops's Barrier",
+    "_id": "fEnd2Y6rY2FS15kB",
+    "activation": {
+     "type": "reaction",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": [
+      {
+       "type": "itemUses",
+       "value": "1",
+       "target": "",
+       "scaling": {}
+      }
+     ]
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [
+     {
+      "_id": "kRAXT2LL7QVK2bWF"
+     }
+    ],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "self",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 100000,
+    "roll": {
+     "prompt": false,
+     "visible": false,
+     "name": "",
+     "formula": ""
+    },
+    "img": null,
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {}
+   }
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [
+    {
+     "period": "sr",
+     "type": "recoverAll"
+    },
+    {
+     "period": "lr",
+     "type": "recoverAll"
+    }
+   ],
+   "max": "@prof"
+  },
+  "description": {
+   "value": "<p><em>Cinza de guerra, incomum</em></p><blockquote class=\"shv-epigrafe\"><p><em>Memória de batalha que se funde a uma arma e ensina uma técnica.</em></p></blockquote><p><strong>Thops's Barrier.</strong> Reação, quando um ataque corpo a corpo o atingiria: +3 na CA contra esse ataque. Se ele errar, o atacante fica exposto e o próximo ataque contra ele até o fim do seu turno tem vantagem. <strong>Afinidade:</strong> Mágica.</p><p class=\"shv-fonte\"><small>Original: Ash of War: Thops's Barrier · Jogo: ER</small></p><section class=\"secret\" id=\"secret-pG6DMKxnqm8WIG0R\"><p><strong>Nota do Foundry</strong></p><p>Os usos são compartilhados entre todas as Cinzas de Guerra (proficiência por descanso curto ou longo).</p></section>",
+   "chat": ""
+  },
+  "identifier": "cinza-de-guerra-thops-s-barrier",
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "identified": true,
+  "unidentified": {
+   "description": ""
+  },
+  "container": null,
+  "quantity": 1,
+  "weight": {
+   "value": 0,
+   "units": "lb"
+  },
+  "price": {
+   "value": 400,
+   "denomination": "gp"
+  },
+  "rarity": "uncommon",
+  "attunement": "",
+  "attuned": false,
+  "equipped": false,
+  "armor": {
+   "value": null,
+   "magicalBonus": null,
+   "dex": null
+  },
+  "cover": null,
+  "crewed": false,
+  "hp": {
+   "value": null,
+   "max": null,
+   "dt": null,
+   "conditions": ""
+  },
+  "type": {
+   "value": "trinket",
+   "baseItem": ""
+  },
+  "properties": [
+   "mgc"
+  ],
+  "strength": null,
+  "proficient": null
+ },
+ "effects": [
+  {
+   "_id": "kRAXT2LL7QVK2bWF",
+   "name": "Thops's Barrier: aparar",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.attributes.ac.bonus",
+      "value": "+3",
+      "type": "add",
+      "phase": "initial",
+      "priority": null,
+      "_id": "0a3X5X4uqPVVagNc",
+      "conditions": "{}",
+      "replacement": ""
+     }
+    ],
+    "rider": {
+     "statuses": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": false
+   },
+   "disabled": false,
+   "transfer": false,
+   "duration": {
+    "value": 1,
+    "units": "rounds",
+    "expiry": "turnStart",
+    "expired": false
+   },
+   "description": "",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!6BkpyWzW9fptQDYt.kRAXT2LL7QVK2bWF"
+  }
+ ],
+ "folder": "XGfTf71qyiPcvXXO",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "er-item-ash-of-war-thops-s-barrier"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!6BkpyWzW9fptQDYt"
+}
