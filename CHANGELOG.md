@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.3.0
+
+Extração completa das fontes enviadas pelo Renan e novo visual do gerador.
+
+- Elden Ring, a partir da conversão 5e do Geoh (nomes e ideias de regra; texto reescrito em português e creditado em
+  `data/FONTES.md`): 132 feitiçarias e encantamentos com automação, 79 talismãs, 134 armas e catalisadores,
+  88 Cinzas de Guerra, 121 consumíveis (potes, graxas, aromáticos, bolos, carnes, munições, pedras e livros de
+  receitas), 3 espécies novas (Jarro Vivo, Homem-Serpente, Númen), 9 linhagens novas e 9 páginas de regras de mundo
+  (graça, runas, frascos, invocação, morte e renascimento, tipos de criatura, condições, perigos e montarias).
+- Bloodborne, Dark Souls 1-3, Hollow Knight e Silksong, a partir das wikis: bestiário de 291 para 1.424 entradas
+  (inimigos, chefes e PdMs), itens de 134 para 2.299, magias de 72 para 369, regiões de 93 para 296 e pactos.
+  Fichas e textos próprios; das wikis vieram nomes, locais, PV relativo (para o ND), recompensas, fraquezas e
+  resistências.
+- Gerador de NPC: janela nova em duas colunas, universo em blocos, papel em chips, ND em controle deslizante,
+  interruptor de chefe e prévia ao vivo em formato de bloco de estatísticas.
+
 ## 0.2.0
 
 Expansão de conteúdo com base nas wikis de cada jogo.

@@ -9,13 +9,13 @@ Módulo de Foundry VTT (v14, sistema dnd5e 6.x, regras 2024) com conteúdo inspi
 | Compêndio | O que tem |
 |---|---|
 | Classes e Subclasses | 38 subclasses com 212 características automatizadas (atividades, efeitos, usos, escalas, magias concedidas) |
-| Espécies e Antecedentes | 44 espécies com linhagens e traços, 46 antecedentes no formato 2024 |
+| Espécies e Antecedentes | 47 espécies com linhagens e traços (incluindo Jarro Vivo, Homem-Serpente e Númen), 46 antecedentes no formato 2024 |
 | Talentos | 40 talentos |
-| Magias | 72 magias novas (feitiçarias, encantamentos, piromancias, milagres, rituais de sangue, feitiços de alma) |
-| Itens | 134 itens: armas de truque, armas lendárias, anéis, talismãs, frascos e consumíveis |
+| Magias | 369 magias (132 feitiçarias e encantamentos de Elden Ring, feitiçarias, milagres, piromancias e maleficências de Dark Souls 1-3, ferramentas de caçador, magias de alma e habilidades de seda) |
+| Itens | 2.299 itens: armas, escudos, catalisadores, anéis, talismãs, Cinzas de Guerra, runas de Caryll, gemas de sangue, amuletos, ferramentas, brasões, trajes, consumíveis, munições e itens de missão |
 | Mecânicas | Carretel de Seda, Reserva de ALMA, Discernimento, Frenesi, Esvaziamento, frascos e Acúmulos de Status |
-| Bestiário | 291 criaturas e chefes com ataques, testes, áreas, recargas, ações bônus, reações, ações e resistências lendárias |
-| Lore e Regras | Guia do módulo, regras variantes e lore de 93 regiões, 56 facções e 49 divindades |
+| Bestiário | 1.424 criaturas, chefes e PdMs com ataques, testes, áreas, recargas, ações bônus, reações, ações e resistências lendárias |
+| Lore e Regras | Guia do módulo, regras variantes (inclui 9 páginas de regras de mundo de Elden Ring) e lore de 296 regiões, 75 facções e 49 divindades |
 
 ### Automação do script
 
