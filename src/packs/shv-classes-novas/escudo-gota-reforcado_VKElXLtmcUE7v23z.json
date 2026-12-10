@@ -1,0 +1,386 @@
+{
+ "_id": "VKElXLtmcUE7v23z",
+ "name": "Escudo Gota Reforçado",
+ "type": "equipment",
+ "img": "icons/equipment/shield/kite-steel-boss-gold.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Categoria:</strong> Médio &middot; <strong>CA:</strong> +2 &middot; <strong>Peso:</strong> 12 lb &middot; <strong>Preço:</strong> 20 PO</p><p>A versão robusta do Escudo Gota, com reforços de metal por todo o corpo. Pode ser oval ou quadrado.</p><p><strong>Qualidades.</strong> Reação, quando um ataque à distância o atingiria: meia cobertura (+2 na CA) contra ele. Ou, reação, quando uma criatura o ataca corpo a corpo: ela tem desvantagem nesse ataque.</p>",
+   "chat": ""
+  },
+  "price": {
+   "value": 20,
+   "denomination": "gp"
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "identified": true,
+  "unidentified": {
+   "description": ""
+  },
+  "container": null,
+  "quantity": 1,
+  "weight": {
+   "value": 12,
+   "units": "lb"
+  },
+  "rarity": "",
+  "attunement": "",
+  "attuned": false,
+  "equipped": false,
+  "cover": null,
+  "crewed": false,
+  "uses": {
+   "max": "",
+   "spent": 0,
+   "recovery": []
+  },
+  "armor": {
+   "value": 2,
+   "magicalBonus": null,
+   "dex": null
+  },
+  "hp": {
+   "value": null,
+   "max": null,
+   "dt": null,
+   "conditions": ""
+  },
+  "type": {
+   "value": "shield",
+   "baseItem": "shield"
+  },
+  "properties": [],
+  "speed": {
+   "value": null,
+   "conditions": ""
+  },
+  "strength": null,
+  "proficient": null,
+  "identifier": "escudo-gota-reforcado",
+  "activities": {
+   "ERj3PzSPh7xBZwPc": {
+    "type": "utility",
+    "name": "Erguer contra projéteis",
+    "_id": "ERj3PzSPh7xBZwPc",
+    "activation": {
+     "type": "reaction",
+     "value": null,
+     "override": false,
+     "condition": "Quando um ataque à distância o atingiria."
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": []
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [
+     {
+      "_id": "GzjGgftI1bEGrnVo"
+     }
+    ],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "self",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 100000,
+    "roll": {
+     "prompt": false,
+     "visible": false,
+     "name": "",
+     "formula": ""
+    },
+    "img": null,
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {},
+    "useConditionText": "reaction === \"isHit\" && [\"rwak\", \"rsak\"].includes(workflow.activity?.actionType)"
+   },
+   "mqflNKeffec85yg5": {
+    "type": "utility",
+    "name": "Bloquear",
+    "_id": "mqflNKeffec85yg5",
+    "activation": {
+     "type": "reaction",
+     "value": null,
+     "override": false,
+     "condition": "Quando uma criatura o ataca corpo a corpo."
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": []
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [
+     {
+      "_id": "sNPFKGyauZvQqltA"
+     }
+    ],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "self",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 200000,
+    "roll": {
+     "prompt": false,
+     "visible": false,
+     "name": "",
+     "formula": ""
+    },
+    "img": null,
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {},
+    "useConditionText": "reaction === \"isAttacked\" && workflow.activity?.actionType === \"mwak\""
+   }
+  }
+ },
+ "effects": [
+  {
+   "_id": "GzjGgftI1bEGrnVo",
+   "name": "Atrás do escudo",
+   "img": "icons/equipment/shield/kite-steel-boss-gold.webp",
+   "type": "base",
+   "system": {
+    "changes": [],
+    "rider": {
+     "statuses": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": false
+   },
+   "disabled": false,
+   "transfer": false,
+   "duration": {
+    "value": 1,
+    "units": "turns",
+    "expiry": "turnStart",
+    "expired": false
+   },
+   "description": "Meia cobertura contra este ataque à distância.",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [
+    "coverHalf"
+   ],
+   "sort": 0,
+   "flags": {},
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!VKElXLtmcUE7v23z.GzjGgftI1bEGrnVo"
+  },
+  {
+   "_id": "sNPFKGyauZvQqltA",
+   "name": "Bloqueio do escudo",
+   "img": "icons/equipment/shield/kite-steel-boss-gold.webp",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "flags.midi-qol.grants.disadvantage.attack.mwak",
+      "value": "1",
+      "type": "override",
+      "phase": "initial",
+      "priority": null,
+      "_id": "WO9EmDc44mb6g8IW",
+      "conditions": "{}",
+      "replacement": ""
+     }
+    ],
+    "rider": {
+     "statuses": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": false
+   },
+   "disabled": false,
+   "transfer": false,
+   "duration": {
+    "value": 1,
+    "units": "turns",
+    "expiry": "turnStart",
+    "expired": false
+   },
+   "description": "O ataque corpo a corpo contra você tem desvantagem.",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {
+    "dae": {
+     "specialDuration": [
+      "isAttacked"
+     ]
+    }
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!VKElXLtmcUE7v23z.sNPFKGyauZvQqltA"
+  }
+ ],
+ "folder": "byDTPk8Yn60UIiiK",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "cn-mestre-do-escudo:escudo:escudo-gota-reforcado",
+   "categoriaEscudo": "medio"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!VKElXLtmcUE7v23z"
+}

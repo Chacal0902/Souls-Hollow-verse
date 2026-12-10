@@ -1,0 +1,230 @@
+{
+ "_id": "UZX7MGVmlYqxruyt",
+ "name": "Força Indomável",
+ "type": "feat",
+ "img": "icons/skills/melee/shield-block-gray-orange.webp",
+ "system": {
+  "description": {
+   "value": "<p>Uma vez por turno, quando acerta uma Pancada com Escudo, você pode obrigar o alvo a fazer um teste de resistência de Força (CD 8 + seu bônus de proficiência + seu modificador de Força). Se falhar, ele cai derrubado e não pode fazer reações até o início do seu próximo turno. Se passar, só cai derrubado se for do seu tamanho ou menor.</p><p><strong>Escudo pesado.</strong> Se falhar, o alvo também é empurrado 3 metros antes de cair.</p><section class=\"secret\" id=\"secret-J3vGoaaJVywepK8y\"><p><strong>Nota do Foundry</strong></p><p>Se o alvo passar, ainda cai derrubado quando for do seu tamanho ou menor (aplique Derrubado pelo HUD).</p></section>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [],
+   "max": ""
+  },
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "level": 3,
+   "items": [],
+   "repeatable": false
+  },
+  "properties": [],
+  "requirements": "Mestre do Escudo: Imortal",
+  "identifier": "forca-indomavel",
+  "activities": {
+   "PQmz6hn2rSva5sEM": {
+    "type": "save",
+    "name": "Força Indomável",
+    "activation": {
+     "type": "special",
+     "value": null,
+     "override": false,
+     "condition": "Uma vez por turno"
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": []
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [
+     {
+      "_id": "NhhJmIHRhWutR2qO",
+      "onSave": false
+     }
+    ],
+    "range": {
+     "override": false,
+     "units": "ft",
+     "special": "",
+     "value": "5"
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "1",
+      "type": "creature",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 100000,
+    "img": null,
+    "save": {
+     "ability": [
+      "str"
+     ],
+     "dc": {
+      "calculation": "",
+      "formula": "8 + @prof + @abilities.str.mod"
+     },
+     "bonus": "",
+     "visible": true
+    },
+    "behaviors": [],
+    "flags": {},
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "damage": {
+     "onSave": "none",
+     "parts": []
+    },
+    "_id": "PQmz6hn2rSva5sEM"
+   }
+  },
+  "advancement": {},
+  "enchant": {}
+ },
+ "effects": [
+  {
+   "_id": "NhhJmIHRhWutR2qO",
+   "name": "Derrubado e sem reação",
+   "img": "icons/skills/melee/shield-block-gray-orange.webp",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "flags.midi-qol.actions.reactionsMax",
+      "value": "0",
+      "type": "override",
+      "phase": "initial",
+      "priority": null,
+      "_id": "HMaifETvJc3WsCBM",
+      "conditions": "{}",
+      "replacement": ""
+     }
+    ],
+    "rider": {
+     "statuses": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": false
+   },
+   "disabled": false,
+   "transfer": false,
+   "duration": {
+    "value": 1,
+    "units": "rounds",
+    "expiry": "turnStart",
+    "expired": false
+   },
+   "description": "Derrubado e sem reações até o início do próximo turno do Mestre do Escudo (com escudo pesado, empurrado 3 m antes de cair).",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [
+    "prone"
+   ],
+   "sort": 0,
+   "flags": {
+    "dae": {
+     "specialDuration": [
+      "turnStartSource"
+     ]
+    }
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!UZX7MGVmlYqxruyt.NhhJmIHRhWutR2qO"
+  }
+ ],
+ "folder": "6tzk6pkECaDAdG0U",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "cn-mestre-do-escudo-imortal:forca-indomavel",
+   "exigeEscudo": true
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!UZX7MGVmlYqxruyt"
+}

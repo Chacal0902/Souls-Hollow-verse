@@ -1,0 +1,293 @@
+{
+ "_id": "CAGJhNXYPH1nAEjs",
+ "name": "Barreira Hostil",
+ "type": "feat",
+ "img": "icons/magic/defensive/shield-barrier-blades-teal.webp",
+ "system": {
+  "description": {
+   "value": "<p>Ignorar você é um erro. Uma vez por turno, quando uma criatura hostil entra no seu alcance, você pode fazer contra ela uma Pancada com Escudo sem gastar a reação. Se acertar, o deslocamento do alvo vira 0 até o início do seu próximo turno.</p>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [],
+   "max": ""
+  },
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "level": 17,
+   "items": [],
+   "repeatable": false
+  },
+  "properties": [],
+  "requirements": "Mestre do Escudo",
+  "identifier": "barreira-hostil",
+  "activities": {
+   "9x5JqO3MRJbRph9v": {
+    "type": "attack",
+    "name": "Pancada (Barreira Hostil)",
+    "_id": "9x5JqO3MRJbRph9v",
+    "sort": 100000,
+    "activation": {
+     "type": "special",
+     "value": null,
+     "override": false,
+     "condition": "Uma vez por turno"
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": []
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [
+     {
+      "_id": "SshRIhU9mP04Ypo7"
+     }
+    ],
+    "range": {
+     "override": false,
+     "units": "ft",
+     "special": "",
+     "value": "5"
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "1",
+      "type": "creature",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "attack": {
+     "ability": "str",
+     "bonus": "",
+     "critical": {
+      "threshold": null
+     },
+     "flat": false,
+     "type": {
+      "value": "melee",
+      "classification": "weapon"
+     }
+    },
+    "damage": {
+     "critical": {
+      "bonus": ""
+     },
+     "includeBase": false,
+     "parts": [
+      {
+       "number": null,
+       "denomination": null,
+       "bonus": "",
+       "custom": {
+        "enabled": true,
+        "formula": "@flags.souls-hollow-verse.escudo.dado+@mod"
+       },
+       "types": [
+        "bludgeoning"
+       ],
+       "modifiers": [],
+       "scaling": {
+        "number": 1,
+        "mode": "",
+        "formula": ""
+       }
+      }
+     ]
+    },
+    "img": null,
+    "appliedEffects": [
+     "4awBYMh85YMXFJDS"
+    ],
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "flags": {},
+    "behaviors": []
+   }
+  },
+  "advancement": {},
+  "enchant": {}
+ },
+ "effects": [
+  {
+   "_id": "SshRIhU9mP04Ypo7",
+   "name": "Barrado",
+   "img": "icons/magic/defensive/shield-barrier-blades-teal.webp",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.attributes.movement.speeds.walk",
+      "value": "0",
+      "type": "override",
+      "phase": "initial",
+      "priority": null,
+      "_id": "hdaHpPKIhdLFir9D",
+      "conditions": "{}",
+      "replacement": ""
+     },
+     {
+      "key": "system.attributes.movement.speeds.fly",
+      "value": "0",
+      "type": "override",
+      "phase": "initial",
+      "priority": null,
+      "_id": "D5zpKnMcIONZFDeI",
+      "conditions": "{}",
+      "replacement": ""
+     },
+     {
+      "key": "system.attributes.movement.speeds.swim",
+      "value": "0",
+      "type": "override",
+      "phase": "initial",
+      "priority": null,
+      "_id": "9tp1FZzrdjEvAW5P",
+      "conditions": "{}",
+      "replacement": ""
+     },
+     {
+      "key": "system.attributes.movement.speeds.climb",
+      "value": "0",
+      "type": "override",
+      "phase": "initial",
+      "priority": null,
+      "_id": "Cb1vfBOMgKwKyAga",
+      "conditions": "{}",
+      "replacement": ""
+     },
+     {
+      "key": "system.attributes.movement.speeds.burrow",
+      "value": "0",
+      "type": "override",
+      "phase": "initial",
+      "priority": null,
+      "_id": "JuSiTPSo93PA6COD",
+      "conditions": "{}",
+      "replacement": ""
+     }
+    ],
+    "rider": {
+     "statuses": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": false
+   },
+   "disabled": false,
+   "transfer": false,
+   "duration": {
+    "value": 1,
+    "units": "rounds",
+    "expiry": "turnStart",
+    "expired": false
+   },
+   "description": "Deslocamento 0 até o início do próximo turno do Mestre do Escudo.",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {
+    "dae": {
+     "specialDuration": [
+      "turnStartSource"
+     ]
+    }
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!CAGJhNXYPH1nAEjs.SshRIhU9mP04Ypo7"
+  }
+ ],
+ "folder": "PtpXIXaKL0kQOCQH",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "cn-mestre-do-escudo:barreira-hostil",
+   "exigeEscudo": true
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!CAGJhNXYPH1nAEjs"
+}

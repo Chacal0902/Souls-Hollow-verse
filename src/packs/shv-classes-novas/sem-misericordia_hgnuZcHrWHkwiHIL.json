@@ -1,0 +1,533 @@
+{
+ "_id": "hgnuZcHrWHkwiHIL",
+ "name": "Sem Misericórdia",
+ "type": "feat",
+ "img": "icons/skills/targeting/crosshair-triple-strike-orange.webp",
+ "system": {
+  "description": {
+   "value": "<p>Quando um aliado que você pode ver cai a 0 PV, ou fica derrubado ou inconsciente por causa de uma criatura, você pode usar uma ação bônus para marcar essa criatura por 1 minuto. Enquanto estiver marcada, ela tem desvantagem nas jogadas de ataque, você tem vantagem nas jogadas de ataque contra ela e seus ataques com arma causam um dado de dano extra da arma. Ao marcar a criatura, cada aliado a até 9 metros que não tenha um dado Homérico recebe um, sem gastar usos.</p><p>Você pode usar esta característica uma vez e recupera o uso ao terminar um descanso longo.</p><section class=\"secret\" id=\"secret-Dh3vjoGvHphYGb50\"><p><strong>Nota do Foundry</strong></p><p>O dado extra vem como bônus opcional de +1d8 no MidiQOL; se a sua arma usa outro dado, troque o valor no efeito. Aliados que já têm um Dado Homérico não recebem outro.</p></section>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [
+    {
+     "period": "lr",
+     "type": "recoverAll"
+    }
+   ],
+   "max": "1"
+  },
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "level": 18,
+   "items": [],
+   "repeatable": false
+  },
+  "properties": [],
+  "requirements": "Mestre do Escudo: Audaz",
+  "identifier": "sem-misericordia",
+  "activities": {
+   "a3zOiS007SzZs7Oy": {
+    "type": "utility",
+    "name": "Marcar sem Misericórdia",
+    "_id": "a3zOiS007SzZs7Oy",
+    "activation": {
+     "type": "bonus",
+     "value": null,
+     "override": false,
+     "condition": "Quando um aliado cai a 0 PV"
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": [
+      {
+       "type": "itemUses",
+       "value": "1",
+       "target": "",
+       "scaling": {}
+      }
+     ]
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "minute",
+     "concentration": false,
+     "override": false,
+     "value": "1",
+     "special": ""
+    },
+    "effects": [
+     {
+      "_id": "0s7yKtr1DvhEgqKM"
+     },
+     {
+      "_id": "JQOLOFpgCJZnl7vL"
+     }
+    ],
+    "range": {
+     "override": false,
+     "units": "ft",
+     "special": "",
+     "value": "120"
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "1",
+      "type": "creature",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 100000,
+    "roll": {
+     "prompt": false,
+     "visible": false,
+     "name": "",
+     "formula": ""
+    },
+    "img": null,
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {}
+   },
+   "6XMEwnO9hwbNaQgd": {
+    "type": "utility",
+    "name": "Dado Homérico para os aliados",
+    "_id": "6XMEwnO9hwbNaQgd",
+    "activation": {
+     "type": "special",
+     "value": null,
+     "override": false,
+     "condition": "Ao marcar a criatura (sem gastar usos)."
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": []
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "minute",
+     "concentration": false,
+     "override": false,
+     "value": "10",
+     "special": ""
+    },
+    "effects": [
+     {
+      "_id": "VldcsFQrCTHT6YzW"
+     }
+    ],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "radius",
+      "stationary": false,
+      "size": "30",
+      "count": "1",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "ally",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 200000,
+    "roll": {
+     "prompt": false,
+     "visible": false,
+     "name": "",
+     "formula": ""
+    },
+    "img": null,
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {}
+   }
+  },
+  "advancement": {},
+  "enchant": {}
+ },
+ "effects": [
+  {
+   "_id": "0s7yKtr1DvhEgqKM",
+   "name": "Marcado sem Misericórdia",
+   "img": "icons/skills/targeting/crosshair-triple-strike-orange.webp",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "flags.midi-qol.disadvantage.attack.all",
+      "value": "1",
+      "type": "override",
+      "phase": "initial",
+      "priority": null,
+      "_id": "WK7nEvvHtD0k3cxE",
+      "conditions": "{}",
+      "replacement": ""
+     }
+    ],
+    "rider": {
+     "statuses": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": false
+   },
+   "disabled": false,
+   "transfer": false,
+   "duration": {
+    "value": 60,
+    "units": "seconds",
+    "expiry": "turnStart",
+    "expired": false
+   },
+   "description": "Desvantagem nas jogadas de ataque.",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [
+    "shvSemMisericordia"
+   ],
+   "sort": 0,
+   "flags": {},
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!hgnuZcHrWHkwiHIL.0s7yKtr1DvhEgqKM"
+  },
+  {
+   "_id": "JQOLOFpgCJZnl7vL",
+   "name": "Caçada sem Misericórdia",
+   "img": "icons/skills/targeting/crosshair-bars-yellow.webp",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "flags.midi-qol.advantage.attack.all",
+      "value": "hasCondition(targetUuid, \"shvSemMisericordia\")",
+      "type": "override",
+      "phase": "initial",
+      "priority": null,
+      "_id": "XHELKHUAGyq35VIS",
+      "conditions": "{}",
+      "replacement": ""
+     },
+     {
+      "key": "flags.midi-qol.optional.semMisericordia.label",
+      "value": "Sem Misericórdia: dado extra da arma",
+      "type": "override",
+      "phase": "initial",
+      "priority": null,
+      "_id": "SI2qq8xRyNTaTlOR",
+      "conditions": "{}",
+      "replacement": ""
+     },
+     {
+      "key": "flags.midi-qol.optional.semMisericordia.damage.mwak",
+      "value": "+1d8",
+      "type": "override",
+      "phase": "initial",
+      "priority": null,
+      "_id": "TazWXwIfxUADuYHJ",
+      "conditions": "{}",
+      "replacement": ""
+     },
+     {
+      "key": "flags.midi-qol.optional.semMisericordia.damage.rwak",
+      "value": "+1d8",
+      "type": "override",
+      "phase": "initial",
+      "priority": null,
+      "_id": "qWgeLMca8y5yAH6s",
+      "conditions": "{}",
+      "replacement": ""
+     },
+     {
+      "key": "flags.midi-qol.optional.semMisericordia.activation",
+      "value": "hasCondition(targetUuid, \"shvSemMisericordia\")",
+      "type": "override",
+      "phase": "initial",
+      "priority": null,
+      "_id": "3Pt2qCjnp1Qarbwv",
+      "conditions": "{}",
+      "replacement": ""
+     },
+     {
+      "key": "flags.midi-qol.optional.semMisericordia.count",
+      "value": "every",
+      "type": "override",
+      "phase": "initial",
+      "priority": null,
+      "_id": "55s2D9VRO4yFz4OD",
+      "conditions": "{}",
+      "replacement": ""
+     }
+    ],
+    "rider": {
+     "statuses": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": false
+   },
+   "disabled": false,
+   "transfer": false,
+   "duration": {
+    "value": 60,
+    "units": "seconds",
+    "expiry": "turnStart",
+    "expired": false
+   },
+   "description": "Vantagem e um dado de dano extra da arma contra a criatura marcada.",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {
+    "dae": {
+     "selfTarget": true
+    }
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!hgnuZcHrWHkwiHIL.JQOLOFpgCJZnl7vL"
+  },
+  {
+   "_id": "VldcsFQrCTHT6YzW",
+   "name": "Dado Homérico",
+   "img": "icons/skills/social/wave-halt-stop.webp",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "flags.midi-qol.optional.homerico.label",
+      "value": "Dado Homérico",
+      "type": "override",
+      "phase": "initial",
+      "priority": null,
+      "_id": "g540vAef0nfxksIc",
+      "conditions": "{}",
+      "replacement": ""
+     },
+     {
+      "key": "flags.midi-qol.optional.homerico.damage.all",
+      "value": "+@scale.audaz.inspiracao-homerica",
+      "type": "override",
+      "phase": "initial",
+      "priority": null,
+      "_id": "1oDlN8oKQE2Kyjr1",
+      "conditions": "{}",
+      "replacement": ""
+     },
+     {
+      "key": "flags.midi-qol.optional.homerico.check.all",
+      "value": "+@scale.audaz.inspiracao-homerica",
+      "type": "override",
+      "phase": "initial",
+      "priority": null,
+      "_id": "xqzwAI9F0iQPsXxy",
+      "conditions": "{}",
+      "replacement": ""
+     },
+     {
+      "key": "flags.midi-qol.optional.homerico.skill.all",
+      "value": "+@scale.audaz.inspiracao-homerica",
+      "type": "override",
+      "phase": "initial",
+      "priority": null,
+      "_id": "9jPX3ERxtwjOKINY",
+      "conditions": "{}",
+      "replacement": ""
+     },
+     {
+      "key": "flags.midi-qol.optional.homerico.count",
+      "value": "1",
+      "type": "override",
+      "phase": "initial",
+      "priority": null,
+      "_id": "ezy4qPV85mvbZKHV",
+      "conditions": "{}",
+      "replacement": ""
+     }
+    ],
+    "rider": {
+     "statuses": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": false
+   },
+   "disabled": false,
+   "transfer": false,
+   "duration": {
+    "value": 600,
+    "units": "seconds",
+    "expiry": "turnStart",
+    "expired": false
+   },
+   "description": "",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {
+    "souls-hollow-verse": {
+     "origem": true
+    }
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!hgnuZcHrWHkwiHIL.VldcsFQrCTHT6YzW"
+  }
+ ],
+ "folder": "PGUEETaQIEbcGRZp",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "cn-mestre-do-escudo-audaz:sem-misericordia"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!hgnuZcHrWHkwiHIL"
+}

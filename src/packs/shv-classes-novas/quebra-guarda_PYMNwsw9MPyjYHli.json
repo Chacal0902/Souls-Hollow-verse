@@ -1,0 +1,299 @@
+{
+ "_id": "PYMNwsw9MPyjYHli",
+ "name": "Quebra-Guarda",
+ "type": "feat",
+ "img": "icons/skills/melee/shield-damaged-broken-orange.webp",
+ "system": {
+  "description": {
+   "value": "<p>Você conhece todas as defesas porque vive delas. Com uma ação bônus, escolha uma criatura que você possa ver: seu próximo ataque contra ela neste turno ignora 2 pontos da CA dela (recebe +2 na jogada). Se esse ataque acertar, o próximo ataque feito por qualquer criatura contra o alvo, antes do início do seu próximo turno, tem vantagem.</p><p>O valor ignorado aumenta para 3 no 17º nível e 4 no 20º nível.</p><section class=\"secret\" id=\"secret-I1pxLDR295P4JFSf\"><p><strong>Nota do Foundry</strong></p><p>O bônus vale para o próximo ataque contra o alvo marcado; se esse ataque errar, remova a Guarda Quebrada.</p></section>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [],
+   "max": ""
+  },
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "level": 13,
+   "items": [],
+   "repeatable": false
+  },
+  "properties": [],
+  "requirements": "Mestre do Escudo",
+  "identifier": "quebra-guarda",
+  "activities": {
+   "miduvnSGqECKm8Xy": {
+    "type": "utility",
+    "name": "Quebra-Guarda",
+    "_id": "miduvnSGqECKm8Xy",
+    "activation": {
+     "type": "bonus",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": []
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "turn",
+     "concentration": false,
+     "override": false,
+     "value": "1",
+     "special": ""
+    },
+    "effects": [
+     {
+      "_id": "y8kPVzVYguJsNacL"
+     },
+     {
+      "_id": "uhsuZFT8evJoxmvh"
+     }
+    ],
+    "range": {
+     "override": false,
+     "units": "ft",
+     "special": "",
+     "value": "60"
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "1",
+      "type": "creature",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 100000,
+    "roll": {
+     "prompt": false,
+     "visible": false,
+     "name": "",
+     "formula": ""
+    },
+    "img": null,
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {}
+   }
+  },
+  "advancement": {},
+  "enchant": {}
+ },
+ "effects": [
+  {
+   "_id": "y8kPVzVYguJsNacL",
+   "name": "Guarda Aberta",
+   "img": "icons/skills/melee/shield-damaged-broken-orange.webp",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.rolls.attack.mwak.bonus",
+      "value": "+@scale.mestre-do-escudo.quebra-guarda",
+      "type": "add",
+      "phase": "initial",
+      "priority": null,
+      "_id": "CkOsbYvQDLj1yA9M",
+      "conditions": "{}",
+      "replacement": ""
+     },
+     {
+      "key": "system.rolls.attack.rwak.bonus",
+      "value": "+@scale.mestre-do-escudo.quebra-guarda",
+      "type": "add",
+      "phase": "initial",
+      "priority": null,
+      "_id": "ZBJDbWL09N4jark6",
+      "conditions": "{}",
+      "replacement": ""
+     }
+    ],
+    "rider": {
+     "statuses": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": false
+   },
+   "disabled": false,
+   "transfer": false,
+   "duration": {
+    "value": 1,
+    "units": "turns",
+    "expiry": "turnStart",
+    "expired": false
+   },
+   "description": "O próximo ataque deste turno ignora parte da CA do alvo marcado.",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {
+    "dae": {
+     "specialDuration": [
+      "1Attack"
+     ],
+     "selfTarget": true
+    }
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!PYMNwsw9MPyjYHli.y8kPVzVYguJsNacL"
+  },
+  {
+   "_id": "uhsuZFT8evJoxmvh",
+   "name": "Guarda Quebrada",
+   "img": "icons/skills/melee/shield-damaged-broken-blue.webp",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "flags.midi-qol.grants.advantage.attack.all",
+      "value": "1",
+      "type": "override",
+      "phase": "initial",
+      "priority": null,
+      "_id": "49162FatqVXYGmCu",
+      "conditions": "{}",
+      "replacement": ""
+     }
+    ],
+    "rider": {
+     "statuses": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": false
+   },
+   "disabled": false,
+   "transfer": false,
+   "duration": {
+    "value": 1,
+    "units": "rounds",
+    "expiry": "turnStart",
+    "expired": false
+   },
+   "description": "O próximo ataque contra esta criatura tem vantagem.",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {
+    "dae": {
+     "specialDuration": [
+      "isAttacked",
+      "turnStartSource"
+     ]
+    }
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!PYMNwsw9MPyjYHli.uhsuZFT8evJoxmvh"
+  }
+ ],
+ "folder": "PtpXIXaKL0kQOCQH",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "cn-mestre-do-escudo:quebra-guarda"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!PYMNwsw9MPyjYHli"
+}

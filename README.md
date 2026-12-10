@@ -1,7 +1,7 @@
 # Souls-Hollow-verse
 Repositório totalmente focado para expansões de conteúdo voltados para o sistema de D&amp;D 5.5e na plataforma do Foundry VTT. Todo o conteúdo é feito via estudos próprios e mesclas com vibe coding (estou em processo de aprendizado costante na programação, e gosto de usar a IA como uma boa ferramenta de consulta e auxílio básico)
 
-## Conteúdo da versão 0.4.0
+## Conteúdo da versão 0.5.0
 
 Módulo de Foundry VTT (v14, sistema dnd5e 6.x, regras 2024) com conteúdo inspirado em *Elden Ring*, *Dark Souls*,
 *Bloodborne* e *Hollow Knight / Silksong*. Os nomes vêm dos jogos; regras e textos são escritos para o módulo.
@@ -9,6 +9,7 @@ Módulo de Foundry VTT (v14, sistema dnd5e 6.x, regras 2024) com conteúdo inspi
 | Compêndio | O que tem |
 |---|---|
 | Classes e Subclasses | 38 subclasses com 212 características automatizadas (atividades, efeitos, usos, escalas, magias concedidas) |
+| Classes Novas | **Mestre do Escudo**: classe completa no formato 2024 (níveis 1 a 20), 3 caminhos (Audaz, Imortal, Assolador de Magia), 4 estilos de luta e 7 escudos, automatizada para MidiQOL, DAE e Aura Effects |
 | Espécies e Antecedentes | 47 espécies com linhagens e traços (incluindo Jarro Vivo, Homem-Serpente e Númen), 46 antecedentes no formato 2024 |
 | Talentos | 40 talentos |
 | Magias | 433 magias (196 feitiços e encantamentos de Elden Ring, separados por escola; feitiçarias, milagres, piromancias e maleficências de Dark Souls 1-3, ferramentas de caçador, magias de alma e habilidades de seda) |
@@ -31,7 +32,9 @@ Módulo de Foundry VTT (v14, sistema dnd5e 6.x, regras 2024) com conteúdo inspi
 - **Efeitos durante a Fúria** ligados e desligados sozinhos.
 - **Gerador de NPC/criatura**: base do bestiário ou do SRD 5.2 (ou do zero), reescala por ND, papel de combate,
   moldes temáticos dos quatro universos e pacote de chefe.
-- Funciona com e sem **MidiQOL**.
+- **Escudo das classes novas**: categoria do escudo empunhado (leve, médio, pesado), dado da Pancada com Escudo,
+  efeitos que dependem de escudo, armadura ou nível, auras com ou sem o Aura Effects.
+- Funciona com e sem **MidiQOL**. Recomendados para as classes novas: **MidiQOL**, **DAE** e **Aura Effects**.
 
 ## Instalação
 

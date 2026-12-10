@@ -63,3 +63,11 @@ Usados só como modelo de estrutura e balanceamento: Compêndio de Raças, Homeb
   runas, lembranças e lágrimas de cristal da https://eldenring.wiki.fextralife.com. Da wiki vieram nomes, classe,
   dano elemental, acúmulos, habilidade da arma, custo em PF, requisitos, locais e tabelas de golpes; regras, números de
   5e e textos são próprios. Entradas marcadas com a tag `wiki`.
+
+## Atualização 0.5.0
+
+- **Mestre do Escudo**: classe homebrew "Shield Master" publicada no r/UnearthedArcana, na tradução para o português
+  de Daniel Freitas e Crônicas Fantásticas (PDF enviado pelo Renan). Foram usados os nomes, a estrutura da classe e as
+  ideias de regra; o texto foi reescrito para o módulo e a classe foi rebalanceada para as regras 2024 (dado de vida,
+  níveis das características, Maestria, Dádiva Épica, característica nova no 15º nível e no 6º do Assolador de Magia,
+  testes de resistência em efeitos que antes não tinham). Todo o crédito do conceito é dos autores originais.

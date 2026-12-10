@@ -15,6 +15,10 @@ export const CONDICOES = {
   shvRetomada: {
     name: "SHV.Condicao.Retomada", img: `${ST}/bloodied.svg`, pseudo: true,
     description: "SHV.Condicao.RetomadaDesc"
+  },
+  shvSemMisericordia: {
+    name: "SHV.Condicao.SemMisericordia", img: `${ST}/marked.svg`, pseudo: true,
+    description: "SHV.Condicao.SemMisericordiaDesc"
   }
 };
 

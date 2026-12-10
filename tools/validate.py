@@ -16,6 +16,22 @@ EXTRA_OK = {"Activity:*": {"consumption.scaling.max", "target.template.size", "t
             "damage.parts[].scaling.mode", "visibility.level.min", "damage.parts[].scaling.formula", "enchant.identifier"}}
 
 
+MIDI_ACT_OK = {"useConditionText", "effectConditionText", "midiProperties", "triggeredActivityId",
+               "triggeredActivityTargets", "triggeredActivityConditionText", "triggeredActivityConsume",
+               "triggeredActivityConfigure", "chooseEffects", "magicEffect", "magicDamage"}
+# chaves de efeito do MidiQOL usadas pelo módulo (conferidas no FLAGS.md do MidiQOL 14)
+MIDI_FLAGS = [
+    r"optional\.\w+\.(label|count|countAlt|activation|force|acOnHit|acOnAttack|criticalDamage)",
+    r"optional\.\w+\.(damage|attack|save|check|skill)\.(all|mwak|rwak|msak|rsak|str|dex|con|int|wis|cha)",
+    r"optional\.\w+\.(save|check|skill|attack)\.fail\.(all|str|dex|con|int|wis|cha)",
+    r"(advantage|disadvantage)\.(attack|save|check|skill)\.(all|mwak|rwak|msak|rsak|str|dex|con|int|wis|cha)",
+    r"(advantage|disadvantage)\.concentration",
+    r"grants\.(advantage|disadvantage)\.attack\.(all|mwak|rwak|msak|rsak)",
+    r"(semiSuperSaver|superSaver|magicResistance)\.(all|str|dex|con|int|wis|cha)",
+    r"uncanny-dodge", r"actions\.reactionsMax",
+]
+
+
 BASE_ACT = {"activation", "consumption", "description", "duration", "effects", "range", "target", "uses",
             "visibility", "name", "img", "sort", "flags", "_id", "type", "behaviors"}
 
@@ -30,6 +46,14 @@ def check(kind, obj, errs, where):
     extra = EXTRA_OK.get(kind.split(":")[0] + ":*", set())
     for path, types in out.get(kind, {}).items():
         if path in extra:
+            continue
+        # campos do MidiQOL nas atividades (o dnd5e descarta quando o MidiQOL não está ativo)
+        if kind.startswith("Activity:") and (path in ("useConditionText", "effectConditionText") or
+                                             path.split(".")[0] == "midiProperties"):
+            if path.split(".")[-1] in MIDI_ACT_OK:
+                continue
+        # escalas de dado em qualquer nível
+        if re.fullmatch(r"configuration\.scale\.\d+\.(number|faces|modifiers|value)", path) and kind == "Advancement:ScaleValue":
             continue
         if path not in shape and kind.startswith("Activity:") and path.split(".")[0].split("[")[0] in BASE_ACT and \
                 any(path in SHAPE[k] for k in SHAPE if k.startswith("Activity:")):
@@ -132,6 +156,12 @@ def main():
         for e in effs_of(d):
             for c in e["system"]["changes"]:
                 if c["key"].startswith("flags.souls-hollow-verse."):
+                    continue
+                if c["key"].startswith("flags.midi-qol.") and any(
+                        re.fullmatch(rx, c["key"][len("flags.midi-qol."):]) for rx in MIDI_FLAGS):
+                    continue
+                if re.fullmatch(r"system\.traits\.dm\.amount\.(acid|bludgeoning|cold|fire|force|lightning|necrotic|"
+                                r"piercing|poison|psychic|radiant|slashing|thunder)", c["key"]):
                     continue
                 if norm(c["key"]) not in ek:
                     errs.append(f"{os.path.relpath(f, ROOT)}: chave de efeito desconhecida {c['key']} ({e['name']})")

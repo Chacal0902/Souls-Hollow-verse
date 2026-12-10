@@ -205,6 +205,28 @@ def build_effects(owner_key, specs):
             e["flags"][core.MODULE_ID] = {"durante": CLASS_RES.get("@" + sp["durante"], "@" + sp["durante"]).lstrip("@")}
         if sp.get("acumulo"):
             e["flags"].setdefault(core.MODULE_ID, {})["acumulo"] = sp["acumulo"]
+        # extensões das classes novas: DAE, exigências (escudo/armadura/nível), auras e valores da origem
+        mf = e["flags"].setdefault(core.MODULE_ID, {})
+        for chave in ("requer", "origem", "penalidadePesado"):
+            if sp.get(chave if chave != "penalidadePesado" else "penalidade_pesado"):
+                mf[chave] = sp[chave if chave != "penalidadePesado" else "penalidade_pesado"]
+        if sp.get("requer"):
+            e["disabled"] = True  # o script liga quando a exigência é cumprida
+        if sp.get("aura"):
+            au = sp["aura"]
+            mf["aura"] = {"raio": au.get("raio", 5),
+                          "disposicao": {"aliado": 1, "inimigo": -1, "qualquer": 0}.get(au.get("disposicao", "aliado"), 1),
+                          "aplicaASi": bool(au.get("a_si", False))}
+            e["transfer"], e["disabled"] = False, True  # modelo: o script cria a aura de verdade
+        dae = {}
+        if sp.get("dae"):
+            dae["specialDuration"] = list(sp["dae"])
+        if sp.get("proprio"):
+            dae["selfTarget"] = True
+        if dae:
+            e["flags"]["dae"] = dae
+        if not mf:
+            e["flags"].pop(core.MODULE_ID)
         effs.append(e)
         by_name[sp["nome"]] = e["_id"]
     return effs, by_name
@@ -252,7 +274,34 @@ def build_activities(owner_key, specs, eff_ids, links_out, classe=""):
             a["flags"][core.MODULE_ID] = {"acumulo": sp["acumulo"]}
         for ln in a.pop("_links", []):
             links_out.append({"activity": a["_id"], **ln})
+        if sp.get("midi"):
+            mi = sp["midi"]
+            if mi.get("condicao") is not None:
+                a["useConditionText"] = str(mi["condicao"])
+            mp = {}
+            if mi.get("escolher_efeitos"):
+                mp["chooseEffects"] = True
+            if mi.get("dispara"):
+                mp["_dispara"] = mi["dispara"]
+                mp["triggeredActivityTargets"] = mi.get("dispara_alvos", "hitTargets")
+                mp["triggeredActivityConditionText"] = mi.get("dispara_condicao", "")
+                mp["triggeredActivityConsume"] = False
+                mp["triggeredActivityConfigure"] = False
+            if mi.get("magico"):
+                mp["magicEffect"] = mp["magicDamage"] = True
+            if mp:
+                a["midiProperties"] = mp
         acts.append(a)
+    # MidiQOL: atividade disparada pelo nome -> id
+    by_name = {a["name"]: a["_id"] for a in acts}
+    for a in acts:
+        mp = a.get("midiProperties") or {}
+        alvo = mp.pop("_dispara", None)
+        if alvo:
+            if alvo in by_name:
+                mp["triggeredActivityId"] = by_name[alvo]
+            else:
+                WARN.append(f"{owner_key}: atividade disparada '{alvo}' não existe")
     return acts
 
 
@@ -1309,6 +1358,338 @@ def build_lore():
     flush_folders(pack, folders, used)
 
 
+# ---------------------------------------------------------------------------
+# Classes novas (data/classes-novas/*.json + automacao/classes-novas/*.yaml)
+# ---------------------------------------------------------------------------
+
+TIPOS_MAGICOS = ["acid", "lightning", "force", "fire", "cold", "poison", "necrotic", "psychic", "radiant", "thunder"]
+PERICIAS = {"acr": "Acrobacia", "ani": "Adestrar Animais", "arc": "Arcanismo", "ath": "Atletismo", "dec": "Enganação",
+            "his": "História", "ins": "Intuição", "itm": "Intimidação", "inv": "Investigação", "med": "Medicina",
+            "nat": "Natureza", "prc": "Percepção", "prf": "Atuação", "per": "Persuasão", "rel": "Religião",
+            "slt": "Prestidigitação", "ste": "Furtividade", "sur": "Sobrevivência"}
+ATRIB_PT = {"str": "Força", "dex": "Destreza", "con": "Constituição", "int": "Inteligência", "wis": "Sabedoria",
+            "cha": "Carisma"}
+ARMAS_PT = {"sim": "armas simples", "mar": "armas marciais"}
+ARMAD_PT = {"lgt": "armaduras leves", "med": "armaduras médias", "hvy": "armaduras pesadas", "shl": "escudos"}
+CAT_ESCUDO = {"leve": "Leve", "medio": "Médio", "pesado": "Pesado"}
+ESTILO_UUIDS = []
+
+
+def desc_html(texto):
+    return "".join(p(x) for x in (texto or "").split("\n") if x.strip())
+
+
+def adv_asi(owner_key, level, nome=""):
+    return {"_id": make_id("adv", owner_key, "asi", level), "type": "AbilityScoreImprovement",
+            "configuration": {"points": 2, "fixed": {a: 0 for a in ATRIB_PT}, "cap": 2, "locked": [],
+                              "recommendation": None},
+            "value": {"type": "asi"}, "level": level, "title": nome, "hint": "", "flags": {}}
+
+
+def adv_item_choice_estilo(owner_key, pool):
+    choices = {"1": {"count": 1, "replacement": False}}
+    for lv in range(2, 21):
+        choices[str(lv)] = {"count": None, "replacement": True}
+    return {"_id": make_id("adv", owner_key, "estilo"), "type": "ItemChoice",
+            "configuration": {"choices": choices, "allowDrops": True, "type": "feat",
+                              "pool": [{"uuid": u} for u in pool], "spell": None,
+                              "restriction": {"type": "feat", "subtype": "fightingStyle", "list": [], "school": []},
+                              "sorting": "a"},
+            "value": {"added": {}, "replaced": {}}, "title": "Estilo de Luta", "hint": "", "flags": {}}
+
+
+def trait_cls(owner_key, level, grants=(), choices=(), title="", restriction="primary"):
+    a = core.adv_trait(owner_key, level, grants, choices, title=title)
+    a["_id"] = make_id("adv", owner_key, "trait", level, title, restriction)
+    a["classRestriction"] = restriction
+    return a
+
+
+def feature_nova(key, nome, desc, fs, *, classe, requisito, nivel, folder_id, img_default):
+    fs = dict(fs or {})
+    advs = []
+    owner = f"feat:{key}"
+    for lv, n in sorted((fs.get("maestria") or {}).items()):
+        advs.append(core.adv_trait(owner, int(lv), choices=[(n, ["weapon:sim:*", "weapon:mar:*"])],
+                                   title="Maestria em Armas", mode="mastery"))
+    for lv, n in sorted((fs.get("resistencias") or {}).items()):
+        advs.append(core.adv_trait(owner, int(lv), choices=[(n, [f"dr:{t}" for t in TIPOS_MAGICOS])],
+                                   title="Tolerância Mágica"))
+    for lv, n in sorted((fs.get("imunidades") or {}).items()):
+        advs.append(core.adv_trait(owner, int(lv), choices=[(n, [f"di:{t}" for t in TIPOS_MAGICOS])],
+                                   title="Imunidade Antimagia"))
+    if fs.get("escolha_estilo"):
+        advs.append(adv_item_choice_estilo(owner, ESTILO_UUIDS))
+    doc = feature_doc(key, nome, desc, fs, ftype="class", requirements=requisito, level=nivel,
+                      img_default=img_default, folder_id=folder_id, classe=classe)
+    for a in advs:
+        doc["system"]["advancement"][a["_id"]] = a
+    if fs.get("exige_escudo"):
+        doc["flags"][core.MODULE_ID]["exigeEscudo"] = True
+    return doc
+
+
+def build_classes_novas():
+    pack = "shv-classes-novas"
+    for path in sorted(glob.glob(os.path.join(DATA, "classes-novas", "*.json"))):
+        c = json.load(open(path, encoding="utf-8"))
+        spec = load_yaml(os.path.join(AUTO, "classes-novas", f"{c['identificador']}.yaml")) or {}
+        cid = c["identificador"]
+        raiz = folder(f"{pack}:{cid}", c["nome"], "Item", color=spec.get("cor"), sort=100000)
+        f_car = folder(f"{pack}:{cid}:car", "Características da Classe", "Item", parent=raiz["_id"], sort=200000)
+        f_est = folder(f"{pack}:{cid}:est", "Estilos de Luta", "Item", parent=raiz["_id"], sort=800000)
+        f_esc = folder(f"{pack}:{cid}:esc", "Escudos", "Item", parent=raiz["_id"], sort=900000)
+        PACKS.setdefault(pack, []).extend([raiz, f_car, f_est, f_esc])
+
+        # estilos de luta (talentos)
+        ESTILO_UUIDS.clear()
+        for est in c.get("estilos", []):
+            es = (spec.get("estilos") or {}).get(est["nome"]) or {}
+            key = f"{c['id']}:estilo:{slug(est['nome'])}"
+            doc = feature_doc(key, est["nome"], p(est["desc"]), es, ftype="feat", subtype="fightingStyle",
+                              requirements="Estilo de Luta", img_default="icons/svg/book.svg", folder_id=f_est["_id"])
+            if es.get("exige_escudo"):
+                doc["flags"][core.MODULE_ID]["exigeEscudo"] = True
+            add(pack, doc, key)
+            ESTILO_UUIDS.append(uuid(pack, doc["_id"]))
+
+        # escudos
+        for esc in c.get("escudos", []):
+            build_escudo(pack, c, esc, (spec.get("escudos") or {}).get(esc["nome"]) or {}, f_esc["_id"])
+
+        # características da classe
+        grants, car = {}, spec.get("caracteristicas") or {}
+        for ft in c["caracteristicas"]:
+            key = f"{c['id']}:{slug(ft['nome'])}"
+            fs = car.get(ft["nome"])
+            if fs is None:
+                WARN.append(f"{c['id']}: característica '{ft['nome']}' sem automação")
+            doc = feature_nova(key, ft["nome"], desc_html(ft["desc"]), fs, classe=cid, requisito=c["nome"],
+                               nivel=ft["nivel"], folder_id=f_car["_id"], img_default=spec.get("img"))
+            add(pack, doc, key)
+            grants.setdefault(ft["nivel"], []).append(uuid(pack, doc["_id"]))
+
+        ck = f"class:{c['id']}"
+        advs = [{"_id": make_id("adv", ck, "hp"), "type": "HitPoints", "configuration": {}, "value": {},
+                 "flags": {}, "hint": "", "title": ""}]
+        for lv, uu in sorted(grants.items()):
+            advs.append(core.adv_item_grant(ck, lv, uu, title="Características"))
+        for lv in (4, 8, 12, 16):
+            advs.append(adv_asi(ck, lv))
+        boon = adv_asi(ck, 19, "Dádiva Épica")
+        advs.append(boon)
+        advs.append({"_id": make_id("adv", ck, "subclass"), "type": "Subclass", "configuration": {},
+                     "value": {"document": None, "uuid": None}, "level": 3, "title": "", "hint": "", "flags": {}})
+        for sc in spec.get("escalas", []):
+            advs.append(core.adv_scale(ck, sc["id"], sc["nome"], sc.get("tipo", "number"), sc["valores"]))
+        per = c["pericias"]
+        advs += [
+            trait_cls(ck, 1, [f"saves:{a}" for a in c["salvaguardas"]], title="Proficiência em Salvaguardas"),
+            trait_cls(ck, 1, choices=[(per["quantidade"], [f"skills:{x}" for x in per["opcoes"]])],
+                      title="Proficiência em Perícias"),
+            trait_cls(ck, 1, [f"weapon:{x}" for x in c["armas"]], title="Proficiência em Armas"),
+            trait_cls(ck, 1, [f"armor:{x}" for x in c["armaduras"]], title="Treino com Armaduras"),
+            trait_cls(ck, 1, [f"weapon:{x}" for x in c["multiclasse"]["armas"]], title="Proficiência em Armas",
+                      restriction="secondary"),
+            trait_cls(ck, 1, [f"armor:{x}" for x in c["multiclasse"]["armaduras"]], title="Treino com Armaduras",
+                      restriction="secondary"),
+        ]
+        html = classe_html(c, spec)
+        system = {
+            "description": {"value": html, "chat": ""}, "source": core.source(), "identifier": cid, "levels": 1,
+            "spellcasting": {"progression": "none", "ability": "", "preparation": {"formula": ""}},
+            "wealth": str(c.get("riqueza", "")),
+            "primaryAbility": {"value": list(c["atributo_primario"]), "all": False},
+            "hd": {"denomination": f"d{c['dado_vida']}", "spent": 0, "additional": ""},
+            "properties": [], "startingEquipment": equipamento_inicial(ck, pack, c),
+            "advancement": {a["_id"]: a for a in advs},
+        }
+        doc = item(ck, c["nome"], "class", system, img=spec.get("img"), folder=raiz["_id"])
+        add(pack, doc, c["id"])
+
+        # subclasses
+        for i, sub in enumerate(c.get("subclasses", [])):
+            ss = (spec.get("subclasses") or {}).get(sub["id"]) or {}
+            fsub = folder(f"{pack}:{sub['id']}", sub["nome"], "Item", parent=raiz["_id"], sort=300000 + i * 100000)
+            PACKS[pack].append(fsub)
+            grants, car = {}, ss.get("caracteristicas") or {}
+            for ft in sub["caracteristicas"]:
+                key = f"{sub['id']}:{slug(ft['nome'])}"
+                fs = car.get(ft["nome"])
+                if fs is None:
+                    WARN.append(f"{sub['id']}: característica '{ft['nome']}' sem automação")
+                doc = feature_nova(key, ft["nome"], desc_html(ft["desc"]), fs, classe=cid,
+                                   requisito=f"{c['nome']}: {sub['nome']}", nivel=ft["nivel"],
+                                   folder_id=fsub["_id"], img_default=ss.get("img"))
+                add(pack, doc, key)
+                grants.setdefault(ft["nivel"], []).append(uuid(pack, doc["_id"]))
+            sk = f"subclass:{sub['id']}"
+            advs = [core.adv_item_grant(sk, lv, uu, title="Características do Caminho") for lv, uu in sorted(grants.items())]
+            for sc in ss.get("escalas", []):
+                advs.append(core.adv_scale(sk, sc["id"], sc["nome"], sc.get("tipo", "number"), sc["valores"]))
+            html = (p(sub.get("resumo")) + p(sub.get("lore")) +
+                    "".join(f"<h3>{f['nivel']}º nível: {md(f['nome'])}</h3>" + desc_html(f["desc"])
+                            for f in sub["caracteristicas"]))
+            system = {
+                "description": {"value": html, "chat": ""}, "source": core.source(),
+                "identifier": sub["identificador"], "classIdentifier": cid,
+                "advancement": {a["_id"]: a for a in advs},
+                "spellcasting": {"progression": "none", "ability": "", "preparation": {"formula": ""}},
+            }
+            doc = item(sk, sub["nome"], "subclass", system, img=ss.get("img"), folder=fsub["_id"],
+                       flags={"classe": cid})
+            add(pack, doc, sub["id"])
+
+
+def equipamento_inicial(ck, pack, c):
+    """Opções A, B ou PO, com os escudos da própria classe."""
+    def ent(n, **kw):
+        return {"_id": make_id("equip", ck, n), "requiresProficiency": False, "sort": len(out) * 100000 + 100000,
+                "group": kw.pop("group", ""), **kw}
+    out = []
+    escudo = {e["nome"]: INDEX.get(f"{c['id']}:escudo:{slug(e['nome'])}") for e in c.get("escudos", [])}
+    raiz = ent("or", type="OR"); out.append(raiz)
+    a = ent("a", type="AND", group=raiz["_id"]); out.append(a)
+    for n, kw in [("a1", dict(type="armor", key="hvy", count=None)),
+                  ("a2", dict(type="linked", key=uuid(*escudo["Escudo Heater"][:2]) if escudo.get("Escudo Heater") else "", count=None)),
+                  ("a3", dict(type="weapon", key="mar", count=None)),
+                  ("a4", dict(type="weapon", key="sim", count=4)),
+                  ("a5", dict(type="currency", key="gp", count=8))]:
+        out.append(ent(n, group=a["_id"], **kw))
+    b = ent("b", type="AND", group=raiz["_id"]); out.append(b)
+    for n, kw in [("b1", dict(type="armor", key="med", count=None)),
+                  ("b2", dict(type="linked", key=uuid(*escudo["Escudo Gota"][:2]) if escudo.get("Escudo Gota") else "", count=None)),
+                  ("b3", dict(type="weapon", key="mar", count=None)),
+                  ("b4", dict(type="weapon", key="mar", count=None)),
+                  ("b5", dict(type="currency", key="gp", count=11))]:
+        out.append(ent(n, group=b["_id"], **kw))
+    out.append(ent("c", type="currency", key="gp", count=int(c.get("riqueza", 150) or 150), group=raiz["_id"]))
+    return [e for e in out if e.get("type") != "linked" or e.get("key")]
+
+
+def build_escudo(pack, c, esc, sp, folder_id):
+    key = f"{c['id']}:escudo:{slug(esc['nome'])}"
+    owner = f"item:{key}"
+    cat = esc["categoria"]
+    efs, ats = [], []
+    if cat == "pesado":
+        efs.append({"nome": "Peso do escudo pesado", "passivo": True, "penalidade_pesado": True,
+                    "img": "icons/skills/movement/feet-winged-boots-brown.webp",
+                    "mudancas": [["system.attributes.movement.bonus", "-5", "add"]],
+                    "desc": "Deslocamento reduzido em 1,5 m enquanto este escudo estiver equipado."})
+    cob = sp.get("cobertura")
+    if cob == "meia":
+        efs.append({"nome": "Atrás do escudo", "duracao": ["turno", 1], "status": ["coverHalf"],
+                    "img": sp.get("img"), "desc": "Meia cobertura contra este ataque à distância."})
+        ats.append({"tipo": "utility", "nome": "Erguer contra projéteis", "alcance": "self", "efeitos": ["Atrás do escudo"],
+                    "ativacao": {"tipo": "reacao", "condicao": "Quando um ataque à distância o atingiria."},
+                    "midi": {"condicao": 'reaction === "isHit" && ["rwak", "rsak"].includes(workflow.activity?.actionType)'}})
+    elif cob == "total":
+        efs.append({"nome": "Escondido atrás do escudo", "duracao": ["turno", 1],
+                    "img": sp.get("img"), "mudancas": [["system.attributes.ac.bonus", "+99", "add"]],
+                    "desc": "Cobertura total contra este ataque à distância."})
+        ats.append({"tipo": "utility", "nome": "Cobertura total", "alcance": "self", "efeitos": ["Escondido atrás do escudo"],
+                    "ativacao": {"tipo": "reacao", "condicao": "Quando um ataque à distância o atingiria."},
+                    "midi": {"condicao": 'reaction === "isHit" && ["rwak", "rsak"].includes(workflow.activity?.actionType)'}})
+    if sp.get("bloqueio"):
+        efs.append({"nome": "Bloqueio do escudo", "duracao": ["turno", 1], "dae": ["isAttacked"],
+                    "img": sp.get("img"), "mudancas": [["flags.midi-qol.grants.disadvantage.attack.mwak", "1", "override"]],
+                    "desc": "O ataque corpo a corpo contra você tem desvantagem."})
+        ats.append({"tipo": "utility", "nome": "Bloquear", "alcance": "self", "efeitos": ["Bloqueio do escudo"],
+                    "ativacao": {"tipo": "reacao", "condicao": "Quando uma criatura o ataca corpo a corpo."},
+                    "midi": {"condicao": 'reaction === "isAttacked" && workflow.activity?.actionType === "mwak"'}})
+    if sp.get("aparar"):
+        efs.append({"nome": "Aparar com o broquel", "duracao": ["turno", 1], "dae": ["isDamaged"],
+                    "img": sp.get("img"), "mudancas": [["flags.midi-qol.uncanny-dodge", "1", "override"]],
+                    "desc": "O dano do ataque corpo a corpo cai à metade."})
+        ats.append({"tipo": "utility", "nome": "Aparar", "alcance": "self", "efeitos": ["Aparar com o broquel"],
+                    "ativacao": {"tipo": "reacao", "condicao": "Destreza 15 ou mais, quando um ataque corpo a corpo o atinge."},
+                    "midi": {"condicao": 'reaction === "isHit" && workflow.activity?.actionType === "mwak" && (target?.abilities?.dex?.value ?? 0) >= 15'}})
+    if sp.get("fincar"):
+        efs.append({"nome": "Atrás do Baluarte", "duracao": ["minuto", 1], "status": ["coverHalf"],
+                    "img": sp.get("img"), "desc": "Meia cobertura enquanto o Baluarte estiver fincado e o portador não se mover."})
+        ats.append({"tipo": "utility", "nome": "Fincar o Baluarte", "ativacao": "acao", "alcance": "self",
+                    "area": {"emanacao": 5}, "alvo": {"tipo": "aliado"}, "efeitos": ["Atrás do Baluarte"]})
+    effs, eff_ids = build_effects(owner, efs)
+    links = []
+    acts = build_activities(owner, ats, eff_ids, links)
+    linhas = [f"<p><strong>Categoria:</strong> {CAT_ESCUDO[cat]} &middot; <strong>CA:</strong> +{esc['ca']} &middot; "
+              f"<strong>Peso:</strong> {esc['peso']} lb &middot; <strong>Preço:</strong> {esc['preco']} PO"
+              + (f" &middot; <strong>Força:</strong> {esc['forca']}" if esc.get("forca") else "") + "</p>",
+              p(esc["desc"]), p(f"**Qualidades.** {esc['qualidades']}")]
+    if cat == "pesado":
+        linhas.append(p("Escudos pesados pedem treino próprio (Discípulo do Escudo Pesado). O módulo avisa quando "
+                        "alguém sem esse treino equipa um."))
+    system = {
+        "description": {"value": "".join(linhas), "chat": ""},
+        "price": {"value": esc["preco"], "denomination": "gp"}, "source": core.source(), "identified": True,
+        "unidentified": {"description": ""}, "container": None, "quantity": 1,
+        "weight": {"value": esc["peso"], "units": "lb"}, "rarity": "", "attunement": "", "attuned": False,
+        "equipped": False, "cover": None, "crewed": False, "uses": {"max": "", "spent": 0, "recovery": []},
+        "armor": {"value": esc["ca"], "magicalBonus": None, "dex": None},
+        "hp": {"value": None, "max": None, "dt": None, "conditions": ""},
+        "type": {"value": "shield", "baseItem": "shield" if cat != "pesado" else ""},
+        "properties": ["stealthDisadvantage"] if cat == "pesado" else [],
+        "speed": {"value": None, "conditions": ""}, "strength": esc.get("forca"), "proficient": None,
+        "identifier": slug(esc["nome"]), "activities": {a["_id"]: a for a in acts},
+    }
+    flags = {"categoriaEscudo": cat}
+    if links:
+        flags["links"] = links
+    doc = item(key, esc["nome"], "equipment", system, img=sp.get("img"), effects=effs, folder=folder_id, flags=flags)
+    add(pack, doc, key)
+
+
+def classe_html(c, spec):
+    nomes = {}
+    for ft in c["caracteristicas"]:
+        nomes.setdefault(ft["nivel"], []).append(ft["nome"])
+    for lv in (8, 12, 16):
+        nomes.setdefault(lv, []).append("Aumento no Valor de Atributo")
+    for lv in (6, 10, 14, 18):
+        nomes.setdefault(lv, []).append("Característica do Caminho")
+    nomes[4] = [n for n in nomes[4]]
+    qg = {lv: v for sc in spec.get("escalas", []) if sc["id"] == "quebra-guarda" for lv, v in sc["valores"].items()}
+    mae = {1: 2, 4: 3, 10: 4}
+    linhas, q, m = [], "—", 2
+    for lv in range(1, 21):
+        q = qg.get(lv, q)
+        m = mae.get(lv, m)
+        prof = 2 + (lv - 1) // 4
+        linhas.append(f"<tr><td>{lv}</td><td>+{prof}</td><td>{', '.join(nomes.get(lv, [])) or '—'}</td>"
+                      f"<td>{m}</td><td>{('+' + str(q)) if q != '—' else q}</td></tr>")
+    tabela = ("<table><thead><tr><td>Nível</td><td>Bônus de Proficiência</td><td>Características</td>"
+              "<td>Maestria</td><td>Quebra-Guarda</td></tr></thead><tbody>" + "".join(linhas) + "</tbody></table>")
+    per = c["pericias"]
+    traits = (
+        "<h2>Traços básicos</h2><ul>"
+        f"<li><strong>Atributo primário:</strong> {', '.join(ATRIB_PT[a] for a in c['atributo_primario'])}</li>"
+        f"<li><strong>Dado de Pontos de Vida:</strong> d{c['dado_vida']} por nível</li>"
+        f"<li><strong>Salvaguardas:</strong> {' e '.join(ATRIB_PT[a] for a in c['salvaguardas'])}</li>"
+        f"<li><strong>Perícias:</strong> escolha {per['quantidade']} entre "
+        f"{', '.join(PERICIAS[x] for x in per['opcoes'])}</li>"
+        f"<li><strong>Armas:</strong> {' e '.join(ARMAS_PT[x] for x in c['armas'])}</li>"
+        f"<li><strong>Treino com armaduras:</strong> {', '.join(ARMAD_PT[x] for x in c['armaduras'])}</li>"
+        f"<li><strong>Equipamento inicial:</strong> {md(c['equipamento'])}</li></ul>"
+        "<h3>Multiclasse</h3>"
+        f"<p>Requisito: {md(c['multiclasse']['requisito'])}. Você ganha proficiência com "
+        f"{' e '.join(ARMAS_PT[x] for x in c['multiclasse']['armas'])} e treino com "
+        f"{', '.join(ARMAD_PT[x] for x in c['multiclasse']['armaduras'])}.</p>")
+    notas = "<h2>O que mudou na adaptação para 5.5e</h2><ul>" + "".join(f"<li>{md(n)}</li>" for n in c["notas_adaptacao"]) + "</ul>"
+    auto = ("<h2>Automação</h2><p>A classe funciona só com o dnd5e, mas foi feita para rodar com <strong>MidiQOL</strong>, "
+            "<strong>DAE</strong> e <strong>Aura Effects</strong>: reações aparecem sozinhas, bônus opcionais viram botões "
+            "nas rolagens, efeitos expiram no momento certo e as auras do Imortal seguem o token. O script do módulo "
+            "acompanha o escudo empunhado (leve, médio ou pesado), liga e desliga os efeitos que dependem dele e calcula "
+            "o dado da Pancada com Escudo.</p>")
+    escudos = "<h2>Escudos</h2>" + p(c.get("escudos_intro")) + (
+        "<table><thead><tr><td>Escudo</td><td>Categoria</td><td>CA</td><td>Força</td><td>Peso</td><td>Preço</td></tr></thead><tbody>"
+        + "".join(f"<tr><td>{md(e['nome'])}</td><td>{CAT_ESCUDO[e['categoria']]}</td><td>+{e['ca']}</td>"
+                  f"<td>{e.get('forca') or '—'}</td><td>{e['peso']} lb</td><td>{e['preco']} PO</td></tr>" for e in c["escudos"])
+        + "</tbody></table>")
+    return (p(c.get("resumo")) + p(c.get("lore")) + "<h2>Criando um Mestre do Escudo</h2>" + desc_html(c.get("criacao"))
+            + traits + "<h2>Tabela da classe</h2>" + tabela + escudos + auto + notas + p(f"*Fonte:* {c['fonte']}"))
+
+
 def write_packs():
     if os.path.isdir(OUT):
         shutil.rmtree(OUT)
@@ -1339,6 +1720,7 @@ def build_all():
     build_itens()
     build_bestiario()
     build_subclasses()
+    build_classes_novas()
     build_lore()
 
 

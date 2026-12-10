@@ -38,7 +38,9 @@
       "ExpostoDesc": "The next melee attack against the creature has advantage and is a critical hit if it hits.",
       "Retomada": "Rally",
       "RetomadaDesc": "Each melee attack that hits restores 1d6 HP.",
-      "RetomadaCura": "Rally: healing from the hit"
+      "RetomadaCura": "Rally: healing from the hit",
+      "SemMisericordia": "Marked without Mercy",
+      "SemMisericordiaDesc": "Marked by a Daring Shield Master: disadvantage on attacks, and they have advantage and extra damage against you."
     },
     "Config": {
       "acumuloAutomatico": {
@@ -80,6 +82,18 @@
       "fasesAnuncio": {
         "Nome": "Announce phase change",
         "Dica": "Posts a public chat banner when a boss enters a new phase."
+      },
+      "escudoAutomatico": {
+        "Nome": "New classes: shield tracking",
+        "Dica": "Tracks the wielded shield (light, medium or heavy), computes the Shield Bash die and toggles effects that depend on the shield, armor or level."
+      },
+      "escudoExigido": {
+        "Nome": "Require a shield",
+        "Dica": "Features marked as requiring a shield (Shield Bash, Guard...) can't be used without an equipped shield."
+      },
+      "aurasSemModulo": {
+        "Nome": "Auras without Aura Effects",
+        "Dica": "Without the Aura Effects module, the active GM applies and removes aura effects (like Bulwark) on nearby tokens."
       }
     },
     "Gerador": {
@@ -205,6 +219,10 @@
       "ResumoFicha": "swaps to the saved sheet",
       "SoAtores": "Drop an actor.",
       "HUD": "Phases ({atual}/{total}). Click: editor. Shift+click: next phase."
+    },
+    "Escudo": {
+      "SemEscudo": "{nome}: you must wield a shield.",
+      "SemTreinoPesado": "{nome} equipped {escudo}, a heavy shield, without the Heavy Shield Disciple training."
     }
   }
 }

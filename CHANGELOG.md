@@ -1,5 +1,23 @@
 # Changelog
 
+## 0.5.0
+
+Classes novas: o Mestre do Escudo. Inclui tudo da 0.4.0, que não chegou a ser lançada.
+
+- **Compêndio novo: Classes Novas.** Um bloco do módulo para classes completas, com classe, caminhos, estilos de luta
+  e equipamento próprio em pastas.
+- **Mestre do Escudo**, adaptado para as regras 2024: d10, Força como atributo primário, Maestria em Armas, Estilo de
+  Luta no 2º nível, caminho no 3º com características no 6º, 10º, 14º e 18º, Ataque Extra no 5º, Dádiva Épica no 19º
+  e Mestre Diamante no 20º. Três caminhos: **Audaz**, **Imortal** e **Assolador de Magia**. Quatro estilos de luta
+  (Defesa, Duelismo, Resguardo, Proteção) e sete escudos em três categorias (leve, médio, pesado), com reações próprias.
+- **Automação com MidiQOL, DAE e Aura Effects**: ativação encadeada (Impacto do Escudo ao acertar a Pancada),
+  reações com gatilho, bônus opcionais (Inquebrável, Dado Homérico, Proteção Superior), durações especiais do DAE,
+  aura do Paredão. Tudo continua utilizável sem esses módulos.
+- **Script do escudo**: calcula o dado da Pancada, liga e desliga efeitos que dependem do escudo, da armadura ou do
+  nível, remove a penalidade do escudo pesado quando a classe permite, bloqueia características que exigem escudo e
+  avisa sobre escudo pesado sem treino. Três opções novas nas configurações.
+- **Condição nova**: Marcado sem Misericórdia.
+
 ## 0.4.0
 
 Segunda fase de chefes, compêndios reorganizados, fichas refeitas e Elden Ring completo.

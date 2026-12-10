@@ -13,6 +13,8 @@ paginas:
       <ul>
       <li><strong>Classes e Subclasses</strong>: as subclasses e suas características, com atividades, efeitos,
       usos e escalas. Arraste a subclasse para a ficha no nível em que ela é escolhida.</li>
+      <li><strong>Classes Novas</strong>: classes completas no formato 2024. A primeira é o Mestre do Escudo, com
+      três caminhos, estilos de luta e sete escudos.</li>
       <li><strong>Espécies e Antecedentes</strong>: espécies com linhagens, traços e idiomas; antecedentes no
       formato 2024 (atributos, perícias e talento de origem).</li>
       <li><strong>Talentos</strong> e <strong>Magias</strong>: talentos novos e magias das tradições dos jogos.</li>
@@ -118,14 +120,49 @@ paginas:
       <p>O modo geral fica nas configurações do módulo; cada criatura pode ter o seu próprio modo no editor de fases
       (botão <em>Fases</em> no cabeçalho da ficha). O editor também permite iniciar, desfazer e reiniciar fases e
       criar fases novas para qualquer criatura.</p>
+  - nome: Classes novas e o Mestre do Escudo
+    html: >-
+      <p>O compêndio <strong>Classes Novas</strong> traz classes completas no formato 2024, prontas para arrastar
+      para a ficha. A primeira é o <strong>Mestre do Escudo</strong>, combatente que usa o escudo como arma, com três
+      caminhos: <strong>Audaz</strong> (inspira e lidera a carga), <strong>Imortal</strong> (protege quem está ao
+      lado) e <strong>Assolador de Magia</strong> (absorve e devolve magia).</p>
+      <h2>Como usar</h2>
+      <ul>
+      <li>Arraste a classe <em>Mestre do Escudo</em> para a ficha. No 1º nível ela pede perícias e as armas da
+      Maestria; no 2º, o Estilo de Luta (Defesa, Duelismo, Resguardo, Proteção ou qualquer outro); no 3º, o caminho.</li>
+      <li>Equipe um escudo. Os sete escudos da classe (Targe, Escudo Gota, Broquel, Gota Reforçado, Heater, Torre e
+      Baluarte) estão na pasta Escudos; o escudo do SRD e os dos outros compêndios também servem (+1 conta como leve,
+      +2 como médio, +3 ou mais como pesado).</li>
+      <li>Use a <strong>Pancada com Escudo</strong> no lugar de um ataque. O dado (1d6, 1d8 com escudo pesado, e um
+      dado a mais com Força Bruta) é calculado pelo módulo.</li>
+      </ul>
+      <h2>O que é automático</h2>
+      <ul>
+      <li><strong>Só o dnd5e</strong>: atividades, usos, escalas (Maestria, Quebra-Guarda, Dado Homérico, Investida,
+      Projeção Arcana, Proteção Superior), efeitos passivos, e o script do escudo, que liga e desliga os efeitos que
+      dependem do escudo (Pele Blindada, Discípulo do Escudo, Paredão...), da armadura (Defesa) ou do nível
+      (imunidade a medo do Audaz no 12º), e tira a redução de deslocamento do escudo pesado com Braço Incansável e
+      Força 15+.</li>
+      <li><strong>MidiQOL</strong>: o Impacto do Escudo dispara quando a Pancada acerta; reações aparecem na hora
+      certa (Resguardo, Contra-ataque Esmagador, Castelo de Pedra, Distúrbio Mágico, Sorvedouro Arcano, Escudo
+      Refletor e as reações dos escudos); Inquebrável, Dado Homérico e Proteção Superior viram botões nas rolagens;
+      evasão do escudo pesado, vantagem da Mente de Aço e do Mestre Antimagia.</li>
+      <li><strong>DAE</strong>: durações especiais (até o próximo ataque, ao ser atacado, no início do turno de quem
+      aplicou) e valores lidos da ficha de quem aplicou o efeito.</li>
+      <li><strong>Aura Effects</strong>: o Paredão do Imortal segue o token. Sem esse módulo, o mestre conectado
+      aplica e remove a aura quando os tokens se movem (dá para desligar nas configurações).</li>
+      </ul>
+      <p>Cada característica tem uma nota curta dizendo o que fica com a mesa. Nada disso exige os módulos: sem eles,
+      as atividades continuam funcionando como botões comuns.</p>
   - nome: Configurações
     html: >-
       <p>Em <em>Configurar Módulos</em>, o módulo tem opções para ligar ou desligar: acúmulos automáticos,
       limite de acúmulo, decaimento, crítico dobrando acúmulo, Exposto automático, ganho de Seda/ALMA, vínculos
-      entre itens, efeitos durante a Fúria, modo das fases de chefe e anúncio de fase no chat.</p>
+      entre itens, efeitos durante a Fúria, modo das fases de chefe, anúncio de fase no chat, escudo das classes novas, exigir
+      escudo e auras sem o Aura Effects.</p>
       <h2>Para desenvolvedores</h2>
       <p><code>game.modules.get("souls-hollow-verse").api</code> expõe: <code>acumular(actor, tipo, valor)</code>,
       <code>removerAcumulo(actor, pontos)</code>, <code>alternarStatus(actor, status, ativo)</code>,
       <code>resolverVinculos(actor)</code>, <code>sincronizarDurante(actor)</code>, <code>emFuria(actor)</code>,
       <code>gerador()</code>, <code>gerar(opcoes)</code> e <code>fases</code> (iniciar, desfazer, reiniciar e abrir
-      o editor de fases de um ator).</p>
+      o editor de fases de um ator) e <code>escudo</code> (estado, categoria, sincronizar, auras e resolverOrigem).</p>
