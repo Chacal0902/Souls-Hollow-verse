@@ -1,0 +1,425 @@
+{
+ "_id": "95aiFsiH9ru6dPs3",
+ "name": "Investida Superior",
+ "type": "feat",
+ "img": "icons/skills/movement/arrow-upward-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p>Com uma ação, você corre até o seu deslocamento em linha reta na direção de uma criatura e termina com uma Pancada com Escudo. Se acertar, ela sofre 3d8 de dano de concussão extra, é empurrada 4,5 metros (3 metros se for maior que você) e cai derrubada. Depois, cada inimigo a até 1,5 metro de você faz um teste de resistência de Sabedoria (CD 8 + seu bônus de proficiência + seu modificador de Carisma) ou fica amedrontado por você até o fim do seu próximo turno.</p><p>Você pode usar esta característica uma vez e recupera o uso ao terminar um descanso curto ou longo.</p><p><strong>Investida Heroica (14º nível).</strong> O dano extra vira 5d8 e o empurrão 6 metros (4,5 se for maior que você). Um aliado que possa vê-lo pode usar a reação para se mover até metade do deslocamento dele e fazer um ataque contra o mesmo alvo.</p><p><strong>16º nível.</strong> O dano extra vira 8d8 e até três aliados podem acompanhá-lo.</p><section class=\"secret\" id=\"secret-y1Tno7aVHU3e5wpe\"><p><strong>Nota do Foundry</strong></p><p>O dano extra sobe sozinho (3d8, 5d8 no 14º e 8d8 no 16º nível). Aliados que acompanham a Investida Heroica usam a própria reação e um ataque normal.</p></section>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [
+    {
+     "period": "sr",
+     "type": "recoverAll"
+    },
+    {
+     "period": "lr",
+     "type": "recoverAll"
+    }
+   ],
+   "max": "1"
+  },
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "level": 10,
+   "items": [],
+   "repeatable": false
+  },
+  "properties": [],
+  "requirements": "Mestre do Escudo: Audaz",
+  "identifier": "investida-superior",
+  "activities": {
+   "S5CX5JJCukxcO9RL": {
+    "type": "attack",
+    "name": "Investida Superior",
+    "_id": "S5CX5JJCukxcO9RL",
+    "sort": 100000,
+    "activation": {
+     "type": "action",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": [
+      {
+       "type": "itemUses",
+       "value": "1",
+       "target": "",
+       "scaling": {}
+      }
+     ]
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [
+     {
+      "_id": "b7N2F6S6yCl7y2oP"
+     }
+    ],
+    "range": {
+     "override": false,
+     "units": "ft",
+     "special": "",
+     "value": "5"
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "1",
+      "type": "creature",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "attack": {
+     "ability": "str",
+     "bonus": "",
+     "critical": {
+      "threshold": null
+     },
+     "flat": false,
+     "type": {
+      "value": "melee",
+      "classification": "weapon"
+     }
+    },
+    "damage": {
+     "critical": {
+      "bonus": ""
+     },
+     "includeBase": false,
+     "parts": [
+      {
+       "number": null,
+       "denomination": null,
+       "bonus": "",
+       "custom": {
+        "enabled": true,
+        "formula": "@flags.souls-hollow-verse.escudo.dado+@mod"
+       },
+       "types": [
+        "bludgeoning"
+       ],
+       "modifiers": [],
+       "scaling": {
+        "number": 1,
+        "mode": "",
+        "formula": ""
+       }
+      },
+      {
+       "number": null,
+       "denomination": null,
+       "bonus": "",
+       "custom": {
+        "enabled": true,
+        "formula": "@scale.audaz.investida"
+       },
+       "types": [
+        "bludgeoning"
+       ],
+       "modifiers": [],
+       "scaling": {
+        "number": 1,
+        "mode": "",
+        "formula": ""
+       }
+      }
+     ]
+    },
+    "img": null,
+    "appliedEffects": [
+     "4awBYMh85YMXFJDS"
+    ],
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "flags": {},
+    "behaviors": []
+   },
+   "lFegcijaeP7kSfQa": {
+    "type": "save",
+    "name": "Grito da Investida",
+    "activation": {
+     "type": "special",
+     "value": null,
+     "override": false,
+     "condition": "Logo depois da Investida."
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": []
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [
+     {
+      "_id": "40Z7q9eumVlPOMpZ",
+      "onSave": false
+     }
+    ],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "radius",
+      "stationary": false,
+      "size": "5",
+      "count": "1",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "enemy",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 200000,
+    "img": null,
+    "save": {
+     "ability": [
+      "wis"
+     ],
+     "dc": {
+      "calculation": "",
+      "formula": "8 + @prof + @abilities.cha.mod"
+     },
+     "bonus": "",
+     "visible": true
+    },
+    "behaviors": [],
+    "flags": {},
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "damage": {
+     "onSave": "none",
+     "parts": []
+    },
+    "_id": "lFegcijaeP7kSfQa"
+   }
+  },
+  "advancement": {},
+  "enchant": {}
+ },
+ "effects": [
+  {
+   "_id": "b7N2F6S6yCl7y2oP",
+   "name": "Derrubado pela Investida",
+   "img": "icons/skills/movement/arrow-upward-yellow.webp",
+   "type": "base",
+   "system": {
+    "changes": [],
+    "rider": {
+     "statuses": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": false
+   },
+   "disabled": false,
+   "transfer": false,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "Empurrado 4,5 m (6 m a partir do 14º nível; 1,5 m a menos se for maior que você) e derrubado.",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [
+    "prone"
+   ],
+   "sort": 0,
+   "flags": {},
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!95aiFsiH9ru6dPs3.b7N2F6S6yCl7y2oP"
+  },
+  {
+   "_id": "40Z7q9eumVlPOMpZ",
+   "name": "Amedrontado pela Investida",
+   "img": "icons/magic/control/fear-fright-monster-grin-red-orange.webp",
+   "type": "base",
+   "system": {
+    "changes": [],
+    "rider": {
+     "statuses": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": false
+   },
+   "disabled": false,
+   "transfer": false,
+   "duration": {
+    "value": 2,
+    "units": "rounds",
+    "expiry": "turnStart",
+    "expired": false
+   },
+   "description": "",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [
+    "frightened"
+   ],
+   "sort": 0,
+   "flags": {
+    "dae": {
+     "specialDuration": [
+      "turnEndSource"
+     ]
+    }
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!95aiFsiH9ru6dPs3.40Z7q9eumVlPOMpZ"
+  }
+ ],
+ "folder": "PGUEETaQIEbcGRZp",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "cn-mestre-do-escudo-audaz:investida-superior",
+   "exigeEscudo": true
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!95aiFsiH9ru6dPs3"
+}

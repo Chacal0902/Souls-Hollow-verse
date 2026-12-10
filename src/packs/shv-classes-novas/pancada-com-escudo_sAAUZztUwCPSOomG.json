@@ -1,0 +1,447 @@
+{
+ "_id": "sAAUZztUwCPSOomG",
+ "name": "Pancada com Escudo",
+ "type": "feat",
+ "img": "icons/skills/melee/shield-block-bash-blue.webp",
+ "system": {
+  "description": {
+   "value": "<p>Você luta com o escudo tão bem quanto com qualquer arma. Quando faz a ação de Ataque, pode trocar qualquer um dos ataques por uma Pancada com Escudo, desde que esteja empunhando um escudo.</p><p>A Pancada é um ataque corpo a corpo com arma, com Força e seu bônus de proficiência, e causa 1d6 + seu modificador de Força de dano de concussão (1d8 com escudo pesado).</p><p><strong>Escudo pesado.</strong> Quando a Pancada acerta, o alvo faz um teste de resistência de Força (CD 8 + seu bônus de proficiência + seu modificador de Força). Se falhar, é empurrado 1,5 metro para longe de você.</p><section class=\"secret\" id=\"secret-1iYmCFcgJA8aRu98\"><p><strong>Nota do Foundry</strong></p><p>Com o MidiQOL, o Impacto do Escudo dispara sozinho quando a Pancada acerta com escudo pesado ou a partir do 11º nível, e você escolhe os efeitos (antes do 11º nível, só o empurrão). Sem escudo empunhado o módulo bloqueia o uso.</p></section>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [],
+   "max": ""
+  },
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "level": 1,
+   "items": [],
+   "repeatable": false
+  },
+  "properties": [],
+  "requirements": "Mestre do Escudo",
+  "identifier": "pancada-com-escudo",
+  "activities": {
+   "qxx7tvm027SCZYCF": {
+    "type": "attack",
+    "name": "Pancada com Escudo",
+    "_id": "qxx7tvm027SCZYCF",
+    "sort": 100000,
+    "activation": {
+     "type": "action",
+     "value": null,
+     "override": false,
+     "condition": "Substitui um dos ataques da ação Ataque."
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": []
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [],
+    "range": {
+     "override": false,
+     "units": "ft",
+     "special": "",
+     "value": "5"
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "1",
+      "type": "creature",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "attack": {
+     "ability": "str",
+     "bonus": "",
+     "critical": {
+      "threshold": null
+     },
+     "flat": false,
+     "type": {
+      "value": "melee",
+      "classification": "weapon"
+     }
+    },
+    "damage": {
+     "critical": {
+      "bonus": ""
+     },
+     "includeBase": false,
+     "parts": [
+      {
+       "number": null,
+       "denomination": null,
+       "bonus": "",
+       "custom": {
+        "enabled": true,
+        "formula": "@flags.souls-hollow-verse.escudo.dado+@mod"
+       },
+       "types": [
+        "bludgeoning"
+       ],
+       "modifiers": [],
+       "scaling": {
+        "number": 1,
+        "mode": "",
+        "formula": ""
+       }
+      }
+     ]
+    },
+    "img": null,
+    "appliedEffects": [
+     "4awBYMh85YMXFJDS"
+    ],
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "flags": {},
+    "behaviors": [],
+    "midiProperties": {
+     "triggeredActivityTargets": "hitTargets",
+     "triggeredActivityConditionText": "(flags?.[\"souls-hollow-verse\"]?.escudo?.pesado ?? 0) > 0 || (classes?.[\"mestre-do-escudo\"]?.levels ?? 0) >= 11",
+     "triggeredActivityConsume": false,
+     "triggeredActivityConfigure": false,
+     "triggeredActivityId": "V1lIm72YD6lffFJD"
+    }
+   },
+   "V1lIm72YD6lffFJD": {
+    "type": "save",
+    "name": "Impacto do Escudo",
+    "activation": {
+     "type": "special",
+     "value": null,
+     "override": false,
+     "condition": "Quando a Pancada acerta (escudo pesado ou Força Bruta)."
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": []
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [
+     {
+      "_id": "JsWSXjbgbBHk8zMk",
+      "onSave": false
+     },
+     {
+      "_id": "zToOTALxJz7Jwt8k",
+      "onSave": false
+     },
+     {
+      "_id": "VzSNdlmQdRvwquhg",
+      "onSave": false
+     }
+    ],
+    "range": {
+     "override": false,
+     "units": "ft",
+     "special": "",
+     "value": "5"
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "1",
+      "type": "creature",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 200000,
+    "img": null,
+    "save": {
+     "ability": [
+      "str"
+     ],
+     "dc": {
+      "calculation": "",
+      "formula": "8 + @prof + @abilities.str.mod"
+     },
+     "bonus": "",
+     "visible": true
+    },
+    "behaviors": [],
+    "flags": {},
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "damage": {
+     "onSave": "none",
+     "parts": []
+    },
+    "_id": "V1lIm72YD6lffFJD",
+    "midiProperties": {
+     "chooseEffects": true
+    }
+   }
+  },
+  "advancement": {},
+  "enchant": {}
+ },
+ "effects": [
+  {
+   "_id": "JsWSXjbgbBHk8zMk",
+   "name": "Derrubado pela Pancada",
+   "img": "icons/skills/melee/shield-block-bash-blue.webp",
+   "type": "base",
+   "system": {
+    "changes": [],
+    "rider": {
+     "statuses": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": false
+   },
+   "disabled": false,
+   "transfer": false,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "Força Bruta (11º nível). O alvo cai derrubado.",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [
+    "prone"
+   ],
+   "sort": 0,
+   "flags": {},
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!sAAUZztUwCPSOomG.JsWSXjbgbBHk8zMk"
+  },
+  {
+   "_id": "zToOTALxJz7Jwt8k",
+   "name": "Desarmado pela Pancada",
+   "img": "icons/skills/melee/shield-damaged-broken-blue.webp",
+   "type": "base",
+   "system": {
+    "changes": [],
+    "rider": {
+     "statuses": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": false
+   },
+   "disabled": false,
+   "transfer": false,
+   "duration": {
+    "value": 1,
+    "units": "turns",
+    "expiry": "turnStart",
+    "expired": false
+   },
+   "description": "Força Bruta (11º nível). O alvo larga um objeto que esteja segurando.",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!sAAUZztUwCPSOomG.zToOTALxJz7Jwt8k"
+  },
+  {
+   "_id": "VzSNdlmQdRvwquhg",
+   "name": "Empurrado pela Pancada",
+   "img": "icons/skills/melee/shield-block-gray-orange.webp",
+   "type": "base",
+   "system": {
+    "changes": [],
+    "rider": {
+     "statuses": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": false
+   },
+   "disabled": false,
+   "transfer": false,
+   "duration": {
+    "value": 1,
+    "units": "turns",
+    "expiry": "turnStart",
+    "expired": false
+   },
+   "description": "O alvo é empurrado para longe de você (1,5 m com escudo pesado; 3 m com Força Bruta).",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!sAAUZztUwCPSOomG.VzSNdlmQdRvwquhg"
+  }
+ ],
+ "folder": "PtpXIXaKL0kQOCQH",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "cn-mestre-do-escudo:pancada-com-escudo",
+   "exigeEscudo": true
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!sAAUZztUwCPSOomG"
+}

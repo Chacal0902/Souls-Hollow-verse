@@ -1,0 +1,446 @@
+{
+ "_id": "ZmnfYqnOK09Y4z7W",
+ "name": "Baluarte",
+ "type": "equipment",
+ "img": "icons/equipment/shield/wardoor-wooden-boss-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Categoria:</strong> Pesado &middot; <strong>CA:</strong> +3 &middot; <strong>Peso:</strong> 33 lb &middot; <strong>Preço:</strong> 100 PO &middot; <strong>Força:</strong> 17</p><p>Uma pequena fortaleza que se carrega nas costas até a hora de usar. Só quem tem força para levantá-lo aproveita a proteção que dá.</p><p><strong>Qualidades.</strong> Reduz seu deslocamento em 1,5 metro. Desvantagem em Furtividade. Reação, quando um ataque à distância o atingiria: cobertura total contra ele. Com uma ação, você pode fincar o Baluarte no chão: até se mover, você e os aliados adjacentes ganham meia cobertura.</p><p>Escudos pesados pedem treino próprio (Discípulo do Escudo Pesado). O módulo avisa quando alguém sem esse treino equipa um.</p>",
+   "chat": ""
+  },
+  "price": {
+   "value": 100,
+   "denomination": "gp"
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "identified": true,
+  "unidentified": {
+   "description": ""
+  },
+  "container": null,
+  "quantity": 1,
+  "weight": {
+   "value": 33,
+   "units": "lb"
+  },
+  "rarity": "",
+  "attunement": "",
+  "attuned": false,
+  "equipped": false,
+  "cover": null,
+  "crewed": false,
+  "uses": {
+   "max": "",
+   "spent": 0,
+   "recovery": []
+  },
+  "armor": {
+   "value": 3,
+   "magicalBonus": null,
+   "dex": null
+  },
+  "hp": {
+   "value": null,
+   "max": null,
+   "dt": null,
+   "conditions": ""
+  },
+  "type": {
+   "value": "shield",
+   "baseItem": ""
+  },
+  "properties": [
+   "stealthDisadvantage"
+  ],
+  "speed": {
+   "value": null,
+   "conditions": ""
+  },
+  "strength": 17,
+  "proficient": null,
+  "identifier": "baluarte",
+  "activities": {
+   "4HCUTJe7D7hsmzis": {
+    "type": "utility",
+    "name": "Cobertura total",
+    "_id": "4HCUTJe7D7hsmzis",
+    "activation": {
+     "type": "reaction",
+     "value": null,
+     "override": false,
+     "condition": "Quando um ataque à distância o atingiria."
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": []
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [
+     {
+      "_id": "x1KQjNKV1EdL2Rcr"
+     }
+    ],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "self",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 100000,
+    "roll": {
+     "prompt": false,
+     "visible": false,
+     "name": "",
+     "formula": ""
+    },
+    "img": null,
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {},
+    "useConditionText": "reaction === \"isHit\" && [\"rwak\", \"rsak\"].includes(workflow.activity?.actionType)"
+   },
+   "lyPSbWwdUuQhjtOA": {
+    "type": "utility",
+    "name": "Fincar o Baluarte",
+    "_id": "lyPSbWwdUuQhjtOA",
+    "activation": {
+     "type": "action",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": []
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [
+     {
+      "_id": "rwn95lQL3IS6uwky"
+     }
+    ],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "radius",
+      "stationary": false,
+      "size": "5",
+      "count": "1",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "ally",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 200000,
+    "roll": {
+     "prompt": false,
+     "visible": false,
+     "name": "",
+     "formula": ""
+    },
+    "img": null,
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {}
+   }
+  }
+ },
+ "effects": [
+  {
+   "_id": "15JKWo7sDCjneF1Q",
+   "name": "Peso do escudo pesado",
+   "img": "icons/skills/movement/feet-winged-boots-brown.webp",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.attributes.movement.bonus",
+      "value": "-5",
+      "type": "add",
+      "phase": "initial",
+      "priority": null,
+      "_id": "bHcSYxSV3vgDD5WM",
+      "conditions": "{}",
+      "replacement": ""
+     }
+    ],
+    "rider": {
+     "statuses": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": false
+   },
+   "disabled": false,
+   "transfer": true,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "Deslocamento reduzido em 1,5 m enquanto este escudo estiver equipado.",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {
+    "souls-hollow-verse": {
+     "penalidadePesado": true
+    }
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!ZmnfYqnOK09Y4z7W.15JKWo7sDCjneF1Q"
+  },
+  {
+   "_id": "x1KQjNKV1EdL2Rcr",
+   "name": "Escondido atrás do escudo",
+   "img": "icons/equipment/shield/wardoor-wooden-boss-brown.webp",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.attributes.ac.bonus",
+      "value": "+99",
+      "type": "add",
+      "phase": "initial",
+      "priority": null,
+      "_id": "aYRu8PsVjwli5Gze",
+      "conditions": "{}",
+      "replacement": ""
+     }
+    ],
+    "rider": {
+     "statuses": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": false
+   },
+   "disabled": false,
+   "transfer": false,
+   "duration": {
+    "value": 1,
+    "units": "turns",
+    "expiry": "turnStart",
+    "expired": false
+   },
+   "description": "Cobertura total contra este ataque à distância.",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!ZmnfYqnOK09Y4z7W.x1KQjNKV1EdL2Rcr"
+  },
+  {
+   "_id": "rwn95lQL3IS6uwky",
+   "name": "Atrás do Baluarte",
+   "img": "icons/equipment/shield/wardoor-wooden-boss-brown.webp",
+   "type": "base",
+   "system": {
+    "changes": [],
+    "rider": {
+     "statuses": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": false
+   },
+   "disabled": false,
+   "transfer": false,
+   "duration": {
+    "value": 60,
+    "units": "seconds",
+    "expiry": "turnStart",
+    "expired": false
+   },
+   "description": "Meia cobertura enquanto o Baluarte estiver fincado e o portador não se mover.",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [
+    "coverHalf"
+   ],
+   "sort": 0,
+   "flags": {},
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!ZmnfYqnOK09Y4z7W.rwn95lQL3IS6uwky"
+  }
+ ],
+ "folder": "byDTPk8Yn60UIiiK",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "cn-mestre-do-escudo:escudo:baluarte",
+   "categoriaEscudo": "pesado"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!ZmnfYqnOK09Y4z7W"
+}

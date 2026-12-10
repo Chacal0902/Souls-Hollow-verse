@@ -1,0 +1,179 @@
+{
+ "_id": "LGtaZwxG6YG1Hb4v",
+ "name": "Mestre Antimagia",
+ "type": "feat",
+ "img": "icons/magic/defensive/shield-barrier-glowing-triangle-magenta.webp",
+ "system": {
+  "description": {
+   "value": "<p>Anos enfrentando conjuradores ensinaram você a lidar com eles. Ataques mágicos contra você têm desvantagem, e você tem vantagem em testes de resistência contra magias e outros efeitos mágicos. Escolha um dos tipos da Tolerância Mágica: você fica imune a ele.</p><p>As magias que atravessaram seu corpo também alongaram sua vida: você envelhece três vezes mais devagar que o normal da sua espécie.</p>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [],
+   "max": ""
+  },
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "level": 18,
+   "items": [],
+   "repeatable": false
+  },
+  "properties": [],
+  "requirements": "Mestre do Escudo: Assolador de Magia",
+  "identifier": "mestre-antimagia",
+  "activities": {},
+  "advancement": {
+   "E5gPIJadE4Ee9Ajg": {
+    "_id": "E5gPIJadE4Ee9Ajg",
+    "type": "Trait",
+    "configuration": {
+     "mode": "default",
+     "allowReplacements": false,
+     "grants": [],
+     "choices": [
+      {
+       "count": 1,
+       "pool": [
+        "di:acid",
+        "di:lightning",
+        "di:force",
+        "di:fire",
+        "di:cold",
+        "di:poison",
+        "di:necrotic",
+        "di:psychic",
+        "di:radiant",
+        "di:thunder"
+       ]
+      }
+     ]
+    },
+    "value": {
+     "chosen": []
+    },
+    "level": 18,
+    "title": "Imunidade Antimagia",
+    "hint": "",
+    "flags": {}
+   }
+  },
+  "enchant": {}
+ },
+ "effects": [
+  {
+   "_id": "FzLp5fqbiOb4XsXj",
+   "name": "Mestre Antimagia",
+   "img": "icons/magic/defensive/shield-barrier-glowing-triangle-magenta.webp",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "flags.midi-qol.magicResistance.all",
+      "value": "1",
+      "type": "override",
+      "phase": "initial",
+      "priority": null,
+      "_id": "pIFa1VXMNIR3CioE",
+      "conditions": "{}",
+      "replacement": ""
+     },
+     {
+      "key": "flags.midi-qol.grants.disadvantage.attack.msak",
+      "value": "1",
+      "type": "override",
+      "phase": "initial",
+      "priority": null,
+      "_id": "LhBW9TmnpzpEso94",
+      "conditions": "{}",
+      "replacement": ""
+     },
+     {
+      "key": "flags.midi-qol.grants.disadvantage.attack.rsak",
+      "value": "1",
+      "type": "override",
+      "phase": "initial",
+      "priority": null,
+      "_id": "TS7Nf8sTB6Jz91ap",
+      "conditions": "{}",
+      "replacement": ""
+     }
+    ],
+    "rider": {
+     "statuses": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": false
+   },
+   "disabled": false,
+   "transfer": true,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "Ataques mágicos contra você têm desvantagem; vantagem em testes de resistência contra magia.",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!LGtaZwxG6YG1Hb4v.FzLp5fqbiOb4XsXj"
+  }
+ ],
+ "folder": "arz71hkX1KCzNqqq",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "cn-mestre-do-escudo-assolador:mestre-antimagia"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!LGtaZwxG6YG1Hb4v"
+}

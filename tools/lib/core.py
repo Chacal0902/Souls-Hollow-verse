@@ -379,6 +379,19 @@ def activity(owner_key, kind, spec):
                              "properties": [], "type": en.get("tipo", "weapon")}
     elif kind == "teleport":
         a["teleport"] = {"value": str(spec.get("distancia", 30)), "units": "ft", "override": False}
+    elif kind == "summon":
+        # spec["perfis"]: [{"uuid", "nome", "quantidade"}] (uuid resolvido pelo build a partir do id do bestiário)
+        a["bonuses"] = {"ac": "", "hd": "", "hp": "", "attackDamage": "", "saveDamage": "", "healing": ""}
+        a["creatureSizes"], a["creatureTypes"] = [], []
+        a["match"] = {"attacks": False, "proficiency": False, "saves": False, "disposition": True, "ability": ""}
+        a["profiles"] = [{"_id": make_id("profile", a["_id"], i), "count": str(pf.get("quantidade", 1)),
+                          "name": pf.get("nome", ""), "uuid": pf["uuid"], "level": {"min": None, "max": None},
+                          "types": []} for i, pf in enumerate(spec.get("perfis", []))]
+        a["summon"] = {"identifier": "", "mode": "", "prompt": True}
+        a["tempHP"] = ""
+        a["range"].update({"units": "ft", "value": str(spec.get("alcance", 30))})
+        a["target"]["affects"].update({"type": "space", "count": "1"})
+        a["target"]["prompt"] = False
     return a
 
 

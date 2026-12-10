@@ -1,0 +1,289 @@
+{
+ "_id": "EXi8EkSwTr82ketS",
+ "name": "Tolerância Mágica",
+ "type": "feat",
+ "img": "icons/magic/defensive/shield-barrier-flaming-diamond-blue-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p>Seu treino ensinou o corpo a aguentar os elementos que a magia comanda. Escolha um tipo de dano entre ácido, elétrico, de força, de fogo, de frio, de veneno, necrótico, psíquico, radiante ou trovejante: você tem resistência a ele. Você escolhe um tipo adicional no 7º e no 15º nível.</p><p><strong>Projeção Arcana.</strong> Com uma ação, você dispara do escudo uma projeção da magia que absorveu: ataque mágico à distância (alcance 12 metros) usando Constituição, que causa 1d8 de dano de um dos tipos escolhidos na Tolerância Mágica. O dano vira 2d8 no 5º nível, 3d8 no 11º e 4d8 no 17º.</p><section class=\"secret\" id=\"secret-1IIDXRZLYWjnnkIM\"><p><strong>Nota do Foundry</strong></p><p>Na rolagem de dano, escolha um dos tipos que você marcou na Tolerância Mágica.</p></section>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [],
+   "max": ""
+  },
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "level": 3,
+   "items": [],
+   "repeatable": false
+  },
+  "properties": [],
+  "requirements": "Mestre do Escudo: Assolador de Magia",
+  "identifier": "tolerancia-magica",
+  "activities": {
+   "5vnFKsrYTvRkZAo2": {
+    "type": "attack",
+    "name": "Projeção Arcana",
+    "_id": "5vnFKsrYTvRkZAo2",
+    "sort": 100000,
+    "activation": {
+     "type": "action",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": []
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [],
+    "range": {
+     "override": false,
+     "units": "ft",
+     "special": "",
+     "value": "40"
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "1",
+      "type": "creature",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "attack": {
+     "ability": "con",
+     "bonus": "",
+     "critical": {
+      "threshold": null
+     },
+     "flat": false,
+     "type": {
+      "value": "ranged",
+      "classification": "spell"
+     }
+    },
+    "damage": {
+     "critical": {
+      "bonus": ""
+     },
+     "includeBase": false,
+     "parts": [
+      {
+       "number": null,
+       "denomination": null,
+       "bonus": "",
+       "custom": {
+        "enabled": true,
+        "formula": "@scale.assolador-de-magia.projecao-arcana"
+       },
+       "types": [
+        "acid",
+        "lightning",
+        "force",
+        "fire",
+        "cold",
+        "poison",
+        "necrotic",
+        "psychic",
+        "radiant",
+        "thunder"
+       ],
+       "modifiers": [],
+       "scaling": {
+        "number": 1,
+        "mode": "",
+        "formula": ""
+       }
+      }
+     ]
+    },
+    "img": null,
+    "appliedEffects": [
+     "4awBYMh85YMXFJDS"
+    ],
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "flags": {},
+    "behaviors": []
+   }
+  },
+  "advancement": {
+   "B2TeLizoIZMi3P65": {
+    "_id": "B2TeLizoIZMi3P65",
+    "type": "Trait",
+    "configuration": {
+     "mode": "default",
+     "allowReplacements": false,
+     "grants": [],
+     "choices": [
+      {
+       "count": 1,
+       "pool": [
+        "dr:acid",
+        "dr:lightning",
+        "dr:force",
+        "dr:fire",
+        "dr:cold",
+        "dr:poison",
+        "dr:necrotic",
+        "dr:psychic",
+        "dr:radiant",
+        "dr:thunder"
+       ]
+      }
+     ]
+    },
+    "value": {
+     "chosen": []
+    },
+    "level": 3,
+    "title": "Tolerância Mágica",
+    "hint": "",
+    "flags": {}
+   },
+   "HV2LQR815HLeBwLm": {
+    "_id": "HV2LQR815HLeBwLm",
+    "type": "Trait",
+    "configuration": {
+     "mode": "default",
+     "allowReplacements": false,
+     "grants": [],
+     "choices": [
+      {
+       "count": 1,
+       "pool": [
+        "dr:acid",
+        "dr:lightning",
+        "dr:force",
+        "dr:fire",
+        "dr:cold",
+        "dr:poison",
+        "dr:necrotic",
+        "dr:psychic",
+        "dr:radiant",
+        "dr:thunder"
+       ]
+      }
+     ]
+    },
+    "value": {
+     "chosen": []
+    },
+    "level": 7,
+    "title": "Tolerância Mágica",
+    "hint": "",
+    "flags": {}
+   },
+   "m21pNYNFHvGHAzNC": {
+    "_id": "m21pNYNFHvGHAzNC",
+    "type": "Trait",
+    "configuration": {
+     "mode": "default",
+     "allowReplacements": false,
+     "grants": [],
+     "choices": [
+      {
+       "count": 1,
+       "pool": [
+        "dr:acid",
+        "dr:lightning",
+        "dr:force",
+        "dr:fire",
+        "dr:cold",
+        "dr:poison",
+        "dr:necrotic",
+        "dr:psychic",
+        "dr:radiant",
+        "dr:thunder"
+       ]
+      }
+     ]
+    },
+    "value": {
+     "chosen": []
+    },
+    "level": 15,
+    "title": "Tolerância Mágica",
+    "hint": "",
+    "flags": {}
+   }
+  },
+  "enchant": {}
+ },
+ "effects": [],
+ "folder": "arz71hkX1KCzNqqq",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "cn-mestre-do-escudo-assolador:tolerancia-magica"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!EXi8EkSwTr82ketS"
+}

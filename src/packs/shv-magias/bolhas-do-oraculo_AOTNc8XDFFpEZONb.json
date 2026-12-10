@@ -1,0 +1,208 @@
+{
+ "_id": "AOTNc8XDFFpEZONb",
+ "name": "Bolhas do Oráculo",
+ "type": "spell",
+ "img": "icons/magic/sonic/explosion-shock-wave-teal.webp",
+ "system": {
+  "description": {
+   "value": "<p>Feitiço de pedra-brilhante ensinado nas academias.</p><p>Bolhas flutuam num cone de 30 pés. Quem se move dentro da área sofre 2d4 de trovão a cada 5 pés. No início do seu próximo turno elas estouram (1d4 de trovão em todos) e a magia acaba.</p><p><strong><em>Usando um Espaço de Magia de Nível Superior.</em></strong> Efeito melhora com espaços de nível superior (ver descrição).</p><p><strong>Tradição:</strong> Feitiçaria de pedra-brilhante. <strong>Listas:</strong> Artífice, Bardo, Druida, Feiticeiro, Mago.</p><p class=\"shv-fonte\"><small>Original: Oracle Bubbles · Jogo: ER</small></p>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "activation": {
+   "type": "action",
+   "value": null,
+   "condition": ""
+  },
+  "duration": {
+   "value": "1",
+   "units": "round",
+   "special": ""
+  },
+  "target": {
+   "affects": {
+    "choice": false,
+    "count": "",
+    "type": "",
+    "special": ""
+   },
+   "template": {
+    "contiguous": false,
+    "units": "ft",
+    "type": "cone",
+    "stationary": false,
+    "size": "30",
+    "count": "1",
+    "width": "",
+    "height": ""
+   }
+  },
+  "range": {
+   "value": "",
+   "units": "self",
+   "special": ""
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [],
+   "max": ""
+  },
+  "level": 2,
+  "school": "evo",
+  "properties": [
+   "somatic",
+   "material"
+  ],
+  "materials": {
+   "value": "",
+   "consumed": false,
+   "cost": 0,
+   "supply": 0
+  },
+  "method": "spell",
+  "prepared": 0,
+  "identifier": "bolhas-do-oraculo",
+  "activities": {
+   "UrCo2MCfN7C0EFnJ": {
+    "type": "damage",
+    "name": "Bolhas do Oráculo",
+    "_id": "UrCo2MCfN7C0EFnJ",
+    "sort": 100000,
+    "activation": {
+     "type": "action",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": []
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "self",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "damage": {
+     "critical": {
+      "allow": false,
+      "bonus": ""
+     },
+     "parts": [
+      {
+       "number": 2,
+       "denomination": 4,
+       "bonus": "",
+       "custom": {
+        "enabled": false,
+        "formula": ""
+       },
+       "types": [
+        "thunder"
+       ],
+       "modifiers": [],
+       "scaling": {
+        "number": 1,
+        "mode": "whole",
+        "formula": ""
+       }
+      }
+     ]
+    },
+    "img": null,
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {}
+   }
+  },
+  "sourceClass": ""
+ },
+ "effects": [],
+ "folder": "4aN2UVYFbjdVe2Fg",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "er-mag-bolhas-oraculo",
+   "classes": [
+    "artificer",
+    "bard",
+    "druid",
+    "sorcerer",
+    "wizard"
+   ],
+   "tradicao": "Feitiçaria de pedra-brilhante"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!AOTNc8XDFFpEZONb"
+}

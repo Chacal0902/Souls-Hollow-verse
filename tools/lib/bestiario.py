@@ -241,6 +241,10 @@ def parse_area(desc):
         if m.group(1) == "área":
             tam = str(int(tam) // 2)
         return {forma: tam}
+    m = re.search(r"raio\s+de\s+(\d+)\s*pés", d)
+    if m:
+        centro = re.search(r"(?:centrad[oa]|em torno de|ao redor de)\s+(?:um|uma)\s+ponto|ponto\s+(?:a|que)", d)
+        return {"esfera": m.group(1)} if centro else {"emanacao": m.group(1)}
     m = re.search(r"(\d+)\s*pés\s*(?:de\s+)?(?:raio|esfera)", d)
     if m:
         return {"esfera": m.group(1)}
@@ -503,7 +507,17 @@ def _item_traco(actor_key, actor_id, grupo, ordem, entrada, sistema):
     return _embed(actor_id, doc)
 
 
-def npc_doc(e, folder_id, img_por_tipo=None, extra_html=""):
+PERICIAS = {"acrobacia": "acr", "adestrar animais": "ani", "arcanismo": "arc", "atletismo": "ath",
+            "enganação": "dec", "história": "his", "intuição": "ins", "intimidação": "itm",
+            "investigação": "inv", "medicina": "med", "natureza": "nat", "percepção": "prc",
+            "atuação": "prf", "persuasão": "per", "religião": "rel", "prestidigitação": "slt",
+            "furtividade": "ste", "sobrevivência": "sur"}
+PERICIA_ATR = {"acr": "dex", "ani": "wis", "arc": "int", "ath": "str", "dec": "cha", "his": "int", "ins": "wis",
+               "itm": "cha", "inv": "int", "med": "wis", "nat": "int", "prc": "wis", "prf": "cha", "per": "cha",
+               "rel": "int", "slt": "dex", "ste": "dex", "sur": "wis"}
+
+
+def npc_doc(e, folder_id, img_por_tipo=None, extra_html="", magias_db=None):
     key = e["id"]
     aid = make_id("actor", key)
     base = copy.deepcopy(NPC_BASE)
@@ -545,6 +559,14 @@ def npc_doc(e, folder_id, img_por_tipo=None, extra_html=""):
             s["skills"]["prc"]["value"] = 2
         elif dif >= prof:
             s["skills"]["prc"]["value"] = 1
+    # perícias: "Percepção +5, Furtividade +7"
+    for nome_p, bonus_p in re.findall(r"([A-Za-zÀ-ú]+(?: [A-Za-zÀ-ú]+)?)\s*\+(\d+)", e.get("pericias", "") or ""):
+        chave = PERICIAS.get(nome_p.strip().lower())
+        if not chave:
+            continue
+        atr_p = s["skills"][chave].get("ability") or PERICIA_ATR[chave]
+        dif = int(bonus_p) - (s["abilities"][atr_p]["value"] - 10) // 2
+        s["skills"][chave]["value"] = 2 if dif >= prof * 2 else 1
     # tipo, tamanho, alinhamento
     tam = TAMANHO.get(e.get("tamanho", "médio").split()[0].lower(), "med")
     s["traits"]["size"] = tam
@@ -597,11 +619,11 @@ def npc_doc(e, folder_id, img_por_tipo=None, extra_html=""):
     for t in e.get("tracos", []):
         items.append(_item_traco(key, aid, "traco", ordem, t, s))
         ordem += 100000
-    for f in e.get("fases", []):
-        items.append(_item_traco(key, aid, "fase", ordem, {"nome": f"Fase: {f['nome']}", "desc": f.get("desc", "")}, s))
-        ordem += 100000
     for a in e.get("acoes", []):
         items.append(_item_acao(key, aid, "acao", ordem, a, "acao"))
+        ordem += 100000
+    for a in e.get("acoes_bonus", []) or []:
+        items.append(_item_acao(key, aid, "bonus", ordem, a, "bonus"))
         ordem += 100000
     for a in e.get("reacoes", []) or []:
         items.append(_item_acao(key, aid, "reacao", ordem, a, "reacao"))
@@ -609,6 +631,34 @@ def npc_doc(e, folder_id, img_por_tipo=None, extra_html=""):
     for a in e.get("acoes_lendarias", []) or []:
         items.append(_item_acao(key, aid, "lendaria", ordem, a, "acao", legendary=True))
         ordem += 100000
+
+    # magias (conjuração inata): {"atr", "nivel", "listas": [{"uso": "vontade"|"N/dia", "ids": [...]}]}
+    mg = e.get("magias")
+    if mg and magias_db:
+        s["attributes"]["spellcasting"] = ABREV.get(mg.get("atr", "int"), mg.get("atr", "int"))
+        s["attributes"]["spell"]["level"] = int(mg.get("nivel") or max(1, int(nd or 1)))
+        for lista in mg.get("listas", []):
+            uso = str(lista.get("uso", "vontade"))
+            m_uso = re.match(r"(\d+)\s*/\s*dia", uso)
+            for sid in lista.get("ids", []):
+                fonte = magias_db.get(sid)
+                if not fonte:
+                    continue
+                sp = copy.deepcopy(fonte)
+                sp["_id"] = make_id("item", f"npc:{key}:magia:{sid}")
+                sp["sort"] = ordem
+                ordem += 100000
+                sp["system"]["method"] = "innate" if m_uso else "atwill"
+                sp["system"]["prepared"] = 1
+                if m_uso:
+                    sp["system"]["uses"] = {"max": m_uso.group(1), "spent": 0,
+                                            "recovery": [{"period": "day", "type": "recoverAll"}]}
+                sp["effects"] = [dict(ef, _id=make_id("effect", sp["_id"], ef["_id"])) for ef in sp.get("effects", [])]
+                for act in (sp["system"].get("activities") or {}).values():
+                    act["effects"] = [dict(x, _id=make_id("effect", sp["_id"], x["_id"])) for x in act.get("effects", [])]
+                sp.pop("_stats", None)
+                sp["_stats"] = core.stats()
+                items.append(_embed(aid, sp))
 
     tok = copy.deepcopy(base["prototypeToken"])
     w = TOKEN.get(tam, 1)
@@ -624,4 +674,133 @@ def npc_doc(e, folder_id, img_por_tipo=None, extra_html=""):
         "flags": {core.MODULE_ID: {"dbId": key, "tags": e.get("tags", [])}},
         "_stats": core.stats(), "_key": f"!actors!{aid}",
     }
+    if e.get("fases"):
+        doc["flags"][core.MODULE_ID]["fases"] = fases_flag(e, aid, s)
+    if e.get("imune_acumulos"):
+        doc["flags"][core.MODULE_ID]["imuneAcumulos"] = list(e["imune_acumulos"])
     return doc
+
+
+BESTIARIO_UUID = "Compendium.souls-hollow-verse.shv-bestiario.Actor.{}"
+DANO_RE = re.compile(r"(\d+\s*\(\d+d\d+(?:\s*[+-]\s*\d+)?\)\s*(?:de\s+)?[a-zà-ú]+)", re.I)
+
+
+def reforcar_desc(desc, extra):
+    """Acrescenta um dano extra ('7 (2d6) necrótico') depois do último dano do texto do ataque."""
+    achados = list(DANO_RE.finditer(desc))
+    if not achados:
+        return desc
+    m = achados[-1]
+    return desc[:m.end()] + f" + {extra}" + desc[m.end():]
+
+
+def _limpo(doc):
+    doc = copy.deepcopy(doc)
+    for k in ("_key", "folder", "_stats"):
+        doc.pop(k, None)
+    for ef in doc.get("effects", []):
+        ef.pop("_key", None)
+    return doc
+
+
+def fases_flag(e, aid, sistema):
+    """Monta flags.souls-hollow-verse.fases a partir de e["fases"] (lido por scripts/fases.js).
+
+    Campos de cada fase no database:
+      nome, desc, anuncio, gatilho (% de PV; 0 = ao chegar a 0; "manual"), curar ("nenhum"|"total"|%),
+      ator (id de outra entrada do bestiário: troca a ficha inteira), nome_ator, img_token,
+      ca, pv_max, tamanho, deslocamento, atributos{}, resistencias, imunidades, vulnerabilidades,
+      imunidades_condicao, acoes[], acoes_bonus[], reacoes[], tracos[], acoes_lendarias[],
+      remover[nomes], reforcar{nome da ação|"*": "dano extra"}, efeito{nome, desc, mudancas[[chave, modo, valor]]}
+    """
+    key = e["id"]
+    lista = []
+    for n, f in enumerate(e["fases"], start=1):
+        g = f.get("gatilho", 50)
+        gat = {"tipo": "manual"} if g == "manual" else {"tipo": "zero"} if int(g) == 0 else {"tipo": "pv", "pct": int(g)}
+        fase = {"id": make_id("fase", f"{key}:{n}")[:16], "nome": f["nome"], "desc": f.get("desc", ""),
+                "gatilho": gat}
+        if f.get("anuncio"):
+            fase["anuncio"] = f["anuncio"]
+        if "curar" in f:
+            fase["curar"] = f["curar"]
+        if f.get("ator"):
+            fase.update(tipo="ator", ator=BESTIARIO_UUID.format(make_id("actor", f["ator"])))
+            if f.get("nome_ator"):
+                fase["nome_ator"] = f["nome_ator"]
+            lista.append(fase)
+            continue
+        fase["tipo"] = "alterar"
+        up = {}
+        if f.get("nome_ator"):
+            fase["nome_ator"] = f["nome_ator"]
+        if f.get("ca") is not None:
+            up["system.attributes.ac.flat"] = int(f["ca"])
+        if f.get("pv_max"):
+            up["system.attributes.hp.max"] = int(f["pv_max"])
+        if f.get("tamanho"):
+            up["system.traits.size"] = TAMANHO[f["tamanho"].split()[0].lower()]
+        if f.get("deslocamento"):
+            speeds, special, hover = parse_deslocamento(f["deslocamento"])
+            for k, v in speeds.items():
+                up[f"system.attributes.movement.speeds.{k}"] = v
+            if hover:
+                up["system.attributes.movement.hover"] = True
+        for k, v in (f.get("atributos") or {}).items():
+            up[f"system.abilities.{ABREV[k]}.value"] = int(v)
+        for campo, chave in (("resistencias", "dr"), ("imunidades", "di"), ("vulnerabilidades", "dv")):
+            if f.get(campo) is not None:
+                up[f"system.traits.{chave}.value"] = lista_tipos(f[campo])
+        if f.get("imunidades_condicao") is not None:
+            up["system.traits.ci.value"] = lista_condicoes(f["imunidades_condicao"])
+        if f.get("acoes_lendarias") and not e.get("acoes_lendarias"):
+            up["system.resources.legact.max"] = 3
+        fase["update"] = up
+        if f.get("img_token"):
+            fase["token"] = {"img": f["img_token"]}
+        criar, remover = [], list(f.get("remover", []))
+        grupo = f"fase{n}"
+        ordem = 900000 + n * 10000
+        # ações reforçadas: a original sai e entra uma cópia com o dano extra
+        reforco = f.get("reforcar") or {}
+        if reforco:
+            for a in e.get("acoes", []):
+                extra = reforco.get(a["nome"]) or reforco.get("*")
+                if not extra or not DANO_RE.search(a.get("desc", "")) or a["nome"].lower().startswith("ataques m"):
+                    continue
+                if not re.match(r"\s*\+\d+", a.get("desc", "")):
+                    continue
+                remover.append(a["nome"])
+                criar.append(_item_acao(key, aid, grupo + "r", ordem,
+                                        {"nome": a["nome"], "desc": reforcar_desc(a["desc"], extra)}, "acao"))
+                ordem += 100
+        for t in f.get("tracos", []) or []:
+            sis = copy.deepcopy(sistema)
+            criar.append(_item_traco(key, aid, grupo, ordem, t, sis))
+            if sis["resources"]["legres"]["max"] != sistema["resources"]["legres"]["max"]:
+                up["system.resources.legres.max"] = sis["resources"]["legres"]["max"]
+            ordem += 100
+        for campo, ativ in (("acoes", "acao"), ("acoes_bonus", "bonus"), ("reacoes", "reacao")):
+            for a in f.get(campo, []) or []:
+                if a["nome"] in [x["nome"] for x in e.get(campo, [])]:
+                    remover.append(a["nome"])
+                criar.append(_item_acao(key, aid, grupo, ordem, a, ativ))
+                ordem += 100
+        for a in f.get("acoes_lendarias", []) or []:
+            criar.append(_item_acao(key, aid, grupo + "l", ordem, a, "acao", legendary=True))
+            ordem += 100
+        fase["criar"] = [_limpo(c) for c in criar]
+        fase["remover"] = sorted(set(remover))
+        ef = f.get("efeito")
+        if ef:
+            tipos = {0: "custom", 1: "multiply", 2: "add", 3: "downgrade", 4: "upgrade", 5: "override"}
+            doc_ef = core.effect(f"npc:{key}:{grupo}", ef["nome"],
+                                 [(c[0], str(c[2]), tipos.get(int(c[1]), "add")) for c in ef.get("mudancas", [])],
+                                 img=ef.get("img", "icons/magic/fire/flame-burning-skull-orange.webp"),
+                                 statuses=[ef["status"]] if ef.get("status") else (),
+                                 duration=("rodada", int(ef["rodadas"])) if ef.get("rodadas") else None,
+                                 description=p(ef.get("desc", "")))
+            doc_ef.pop("_key", None)
+            fase["efeitos"] = [doc_ef]
+        lista.append(fase)
+    return {"modo": "padrao", "lista": lista}

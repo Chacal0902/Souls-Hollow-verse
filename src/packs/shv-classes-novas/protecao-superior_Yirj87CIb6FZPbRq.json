@@ -1,0 +1,247 @@
+{
+ "_id": "Yirj87CIb6FZPbRq",
+ "name": "Proteção Superior",
+ "type": "feat",
+ "img": "icons/magic/defensive/shield-barrier-deflect-teal.webp",
+ "system": {
+  "description": {
+   "value": "<p>Você sabe exatamente onde pôr o escudo. Quando um ataque acertaria você, você pode usar a reação para erguer o escudo e fazê-lo errar.</p><p>Você pode usar esta característica uma vez, duas vezes a partir do 17º nível e três vezes a partir do 20º nível, e recupera os usos ao terminar um descanso longo.</p><section class=\"secret\" id=\"secret-qipSyyYwhMcMd1tJ\"><p><strong>Nota do Foundry</strong></p><p>Com o MidiQOL, quando um ataque acerta você aparece a opção de erguer o escudo; o ataque é conferido de novo e erra. Isso usa a sua reação.</p></section>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [
+    {
+     "period": "lr",
+     "type": "recoverAll"
+    }
+   ],
+   "max": "@scale.imortal.protecao-superior"
+  },
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "level": 14,
+   "items": [],
+   "repeatable": false
+  },
+  "properties": [],
+  "requirements": "Mestre do Escudo: Imortal",
+  "identifier": "protecao-superior",
+  "activities": {
+   "sn2xt0pra1VgXMD4": {
+    "type": "utility",
+    "name": "Proteção Superior (sem MidiQOL)",
+    "_id": "sn2xt0pra1VgXMD4",
+    "activation": {
+     "type": "reaction",
+     "value": null,
+     "override": false,
+     "condition": "Quando um ataque acertaria você."
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": [
+      {
+       "type": "itemUses",
+       "value": "1",
+       "target": "",
+       "scaling": {}
+      }
+     ]
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "self",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 100000,
+    "roll": {
+     "prompt": false,
+     "visible": false,
+     "name": "",
+     "formula": ""
+    },
+    "img": null,
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {},
+    "useConditionText": "false"
+   }
+  },
+  "advancement": {},
+  "enchant": {}
+ },
+ "effects": [
+  {
+   "_id": "xItXZhnNcg249VxZ",
+   "name": "Proteção Superior",
+   "img": "icons/magic/defensive/shield-barrier-deflect-teal.webp",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "flags.midi-qol.optional.protecaoSuperior.label",
+      "value": "Proteção Superior: fazer o ataque errar",
+      "type": "override",
+      "phase": "initial",
+      "priority": null,
+      "_id": "FbsfnEFjZTKWjm5R",
+      "conditions": "{}",
+      "replacement": ""
+     },
+     {
+      "key": "flags.midi-qol.optional.protecaoSuperior.acOnHit",
+      "value": "+99",
+      "type": "override",
+      "phase": "initial",
+      "priority": null,
+      "_id": "4juGxYDhlMCNOF3d",
+      "conditions": "{}",
+      "replacement": ""
+     },
+     {
+      "key": "flags.midi-qol.optional.protecaoSuperior.count",
+      "value": "ItemUses.identifier.protecao-superior",
+      "type": "override",
+      "phase": "initial",
+      "priority": null,
+      "_id": "UyBZAwbya3rX6tN1",
+      "conditions": "{}",
+      "replacement": ""
+     }
+    ],
+    "rider": {
+     "statuses": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": false
+   },
+   "disabled": true,
+   "transfer": true,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {
+    "souls-hollow-verse": {
+     "requer": {
+      "escudo": "qualquer"
+     }
+    }
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!Yirj87CIb6FZPbRq.xItXZhnNcg249VxZ"
+  }
+ ],
+ "folder": "6tzk6pkECaDAdG0U",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "cn-mestre-do-escudo-imortal:protecao-superior",
+   "exigeEscudo": true
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!Yirj87CIb6FZPbRq"
+}

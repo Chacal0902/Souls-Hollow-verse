@@ -1,0 +1,263 @@
+{
+ "_id": "ROpieWo4fj5Xi2RT",
+ "name": "Burn, O Flame!",
+ "type": "spell",
+ "img": "icons/magic/fire/projectile-fireball-smoke-orange.webp",
+ "system": {
+  "description": {
+   "value": "<p>Encantamento da escola da Chama Frenética, com o calor das brasas.</p><p>Por 1 minuto, seus ataques com arma causam +2 de dano com ataques de arma. Custo no jogo: 20 PF.</p><p><strong>Tradição:</strong> Encantamento da Chama Frenética. <strong>Listas:</strong> Clérigo, Paladino, Bruxo.</p><p class=\"shv-fonte\"><small>Original: Burn, O Flame! · Jogo: ER</small></p>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "activation": {
+   "type": "action",
+   "value": null,
+   "condition": ""
+  },
+  "duration": {
+   "value": "1",
+   "units": "minute",
+   "special": ""
+  },
+  "target": {
+   "affects": {
+    "choice": false,
+    "count": "1",
+    "type": "creature",
+    "special": ""
+   },
+   "template": {
+    "contiguous": false,
+    "units": "ft",
+    "type": "",
+    "stationary": false,
+    "size": "",
+    "count": "",
+    "width": "",
+    "height": ""
+   }
+  },
+  "range": {
+   "value": "",
+   "units": "self",
+   "special": ""
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [],
+   "max": ""
+  },
+  "level": 3,
+  "school": "enc",
+  "properties": [
+   "vocal",
+   "somatic",
+   "material"
+  ],
+  "materials": {
+   "value": "selo sagrado",
+   "consumed": false,
+   "cost": 0,
+   "supply": 0
+  },
+  "method": "spell",
+  "prepared": 0,
+  "identifier": "burn-o-flame",
+  "activities": {
+   "1rSmpR6yiaqDD2DD": {
+    "type": "utility",
+    "name": "Burn, O Flame!",
+    "_id": "1rSmpR6yiaqDD2DD",
+    "activation": {
+     "type": "action",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": []
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [
+     {
+      "_id": "En4uLgntDyYk6hy7"
+     }
+    ],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "self",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 100000,
+    "roll": {
+     "prompt": false,
+     "visible": false,
+     "name": "",
+     "formula": ""
+    },
+    "img": null,
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {}
+   }
+  },
+  "sourceClass": ""
+ },
+ "effects": [
+  {
+   "_id": "En4uLgntDyYk6hy7",
+   "name": "Burn, O Flame",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.bonuses.mwak.damage",
+      "value": "+2",
+      "type": "add",
+      "phase": "initial",
+      "priority": null,
+      "_id": "IqDtG1e4IZyZkvQa",
+      "conditions": "{}",
+      "replacement": ""
+     },
+     {
+      "key": "system.bonuses.rwak.damage",
+      "value": "+2",
+      "type": "add",
+      "phase": "initial",
+      "priority": null,
+      "_id": "zX43qPq6VAjv4Q13",
+      "conditions": "{}",
+      "replacement": ""
+     }
+    ],
+    "rider": {
+     "statuses": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": false
+   },
+   "disabled": false,
+   "transfer": false,
+   "duration": {
+    "value": 60,
+    "units": "seconds",
+    "expiry": "turnStart",
+    "expired": false
+   },
+   "description": "",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!ROpieWo4fj5Xi2RT.En4uLgntDyYk6hy7"
+  }
+ ],
+ "folder": "a4A9mXhsK4zczHne",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "er-mag-burn-o-flame",
+   "classes": [
+    "cleric",
+    "paladin",
+    "warlock"
+   ],
+   "tradicao": "Encantamento da Chama Frenética"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!ROpieWo4fj5Xi2RT"
+}

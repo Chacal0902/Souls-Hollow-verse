@@ -38,7 +38,9 @@
       "ExpostoDesc": "The next melee attack against the creature has advantage and is a critical hit if it hits.",
       "Retomada": "Rally",
       "RetomadaDesc": "Each melee attack that hits restores 1d6 HP.",
-      "RetomadaCura": "Rally: healing from the hit"
+      "RetomadaCura": "Rally: healing from the hit",
+      "SemMisericordia": "Marked without Mercy",
+      "SemMisericordiaDesc": "Marked by a Daring Shield Master: disadvantage on attacks, and they have advantage and extra damage against you."
     },
     "Config": {
       "acumuloAutomatico": {
@@ -72,6 +74,26 @@
       "duranteFuria": {
         "Nome": "Effects while raging",
         "Dica": "Automatically toggles subclass effects that only apply while the barbarian is raging."
+      },
+      "fasesModo": {
+        "Nome": "Boss phases",
+        "Dica": "How bosses change phase when HP reaches the trigger: automatic, GM approval (chat card), manual only or off. Each actor can override this in the phase editor (skull icon in the sheet header)."
+      },
+      "fasesAnuncio": {
+        "Nome": "Announce phase change",
+        "Dica": "Posts a public chat banner when a boss enters a new phase."
+      },
+      "escudoAutomatico": {
+        "Nome": "New classes: shield tracking",
+        "Dica": "Tracks the wielded shield (light, medium or heavy), computes the Shield Bash die and toggles effects that depend on the shield, armor or level."
+      },
+      "escudoExigido": {
+        "Nome": "Require a shield",
+        "Dica": "Features marked as requiring a shield (Shield Bash, Guard...) can't be used without an equipped shield."
+      },
+      "aurasSemModulo": {
+        "Nome": "Auras without Aura Effects",
+        "Dica": "Without the Aura Effects module, the active GM applies and removes aura effects (like Bulwark) on nearby tokens."
       }
     },
     "Gerador": {
@@ -135,7 +157,72 @@
       "Molde": {
         "Rotulo": "Themed template",
         "Nenhum": "None"
+      },
+      "Passos": {
+        "Titulo": "How the generator works",
+        "Base": "Copies the chosen creature (or builds one from scratch using the combat role).",
+        "Escala": "Recalculates AC, HP, attack, damage and DCs using the CR table.",
+        "Molde": "Applies the thematic template: traits, resistances, buildups and a special action.",
+        "Pasta": "Creates the sheet in the \"Souls-Hollow-verse: Generated\" folder and opens it for review."
       }
+    },
+    "Fases": {
+      "Titulo": "Boss phases",
+      "Pedido": "Reached the trigger for phase <strong>{fase}</strong> ({pv}% HP). Start it now?",
+      "Iniciar": "Start phase",
+      "Ignorar": "Ignore",
+      "AvisoPedido": "{nome}: ready for phase \"{fase}\". Confirm in chat.",
+      "SemAtor": "Actor not found.",
+      "JaResolvida": "This request was already resolved.",
+      "Iniciada": "Phase started.",
+      "Ignorada": "Phase ignored (re-arms if HP rises above the trigger).",
+      "SoMestre": "Only the GM can change phases.",
+      "SemFase": "This actor has no next phase.",
+      "NadaDesfazer": "No phase to undo.",
+      "Desfeita": "{nome} returned to the previous phase.",
+      "NovaFase": "New phase",
+      "Modo": "Mode",
+      "Modo_padrao": "World default",
+      "Modo_auto": "Automatic",
+      "Modo_confirmar": "GM approval",
+      "Modo_manual": "Manual (buttons only)",
+      "Modo_desligado": "Off",
+      "Estado": "Current phase: {atual} of {total}",
+      "Pendente": "awaiting approval",
+      "Vazio": "This actor has no phases. Create one, capture the current sheet or drop an actor here.",
+      "Soltar": "Drop an actor here (sidebar or compendium) to use its sheet as a phase",
+      "Nova": "New phase",
+      "NovaNome": "Second phase",
+      "Capturar": "Capture current sheet",
+      "Capturada": "The current sheet was saved as a phase. You can now revert the sheet.",
+      "Desfazer": "Undo last",
+      "Reiniciar": "Back to base",
+      "Subir": "Move up",
+      "IniciarAgora": "Start this phase now",
+      "Remover": "Remove phase",
+      "Gatilho": "Trigger",
+      "GatilhoPV": "HP below",
+      "GatilhoZero": "At 0 HP",
+      "GatilhoManual": "Manual only",
+      "Curar": "HP on change",
+      "CurarPadrao": "Default",
+      "CurarNenhum": "Keep proportion",
+      "CurarTotal": "Full heal",
+      "CurarPct": "Percentage",
+      "Descricao": "What happens (shown in the announcement)",
+      "Tipo": {
+        "alterar": "Changes",
+        "substituir": "Saved sheet",
+        "ator": "Other actor"
+      },
+      "ResumoAtor": "swaps to another actor's sheet",
+      "ResumoFicha": "swaps to the saved sheet",
+      "SoAtores": "Drop an actor.",
+      "HUD": "Phases ({atual}/{total}). Click: editor. Shift+click: next phase."
+    },
+    "Escudo": {
+      "SemEscudo": "{nome}: you must wield a shield.",
+      "SemTreinoPesado": "{nome} equipped {escudo}, a heavy shield, without the Heavy Shield Disciple training."
     }
   }
 }

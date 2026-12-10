@@ -51,3 +51,49 @@ caracteristicas:
 O identificador de outro item (`@seda`, `@rage`, `@monks-focus`...) é
 resolvido na ficha pelo script do módulo quando o item é adicionado, porque o
 dnd5e guarda o consumo entre itens pelo id local de cada ator.
+
+## Classes novas
+
+Classe completa: o texto fica em `data/classes-novas/<identificador>.json` (traços, características por nível,
+subclasses, estilos de luta e escudos) e a automação em `classes-novas/<identificador>.yaml`:
+
+```yaml
+img: icons/...
+cor: "#6b7f8e"                     # cor da pasta no compêndio
+escalas: [{id: quebra-guarda, nome: Quebra-Guarda, tipo: number, valores: {13: 2}}]   # @scale.<classe>.<id>
+caracteristicas:                   # mesmo formato das subclasses, mais:
+  Nome:
+    exige_escudo: true             # o módulo bloqueia o uso sem escudo empunhado
+    maestria: {1: 2, 4: 1}         # Trait de Maestria em Armas por nível
+    escolha_estilo: true           # ItemChoice de Estilo de Luta (os estilos da classe + qualquer talento do tipo)
+    resistencias: {3: 1}           # Trait de resistência a um tipo de dano mágico por nível
+    imunidades: {18: 1}            # idem, imunidade
+subclasses:
+  <id da subclasse>: {img, escalas, caracteristicas}   # escalas: @scale.<identificador da subclasse>.<id>
+estilos: {Nome: {...}}             # talentos de Estilo de Luta
+escudos: {Nome: {img, cobertura: meia|total, bloqueio, aparar, fincar}}
+```
+
+Extensões de efeito (valem em qualquer arquivo):
+
+```yaml
+efeitos:
+  - nome: Pele Blindada
+    passivo: true
+    requer: {escudo: qualquer}     # qualquer|leve|medio|pesado; armadura: true; nivel: 12 (da classe)
+    dae: [isAttacked, turnStartSource]   # flags.dae.specialDuration
+    proprio: true                  # flags.dae.selfTarget: aplica em quem usou
+    origem: true                   # @ resolvido com a ficha de quem aplicou (o DAE faz; o script cobre sem DAE)
+    aura: {raio: 5, disposicao: aliado}  # vira aura do Aura Effects (ou aura do script sem o módulo)
+```
+
+Extensões de atividade (MidiQOL):
+
+```yaml
+midi:
+  condicao: 'reaction === "isHit"'     # useCondition: gatilho de reação; "false" = só uso manual
+  dispara: Impacto do Escudo           # atividade do mesmo item disparada depois desta
+  dispara_alvos: hitTargets
+  dispara_condicao: '...'
+  escolher_efeitos: true
+```

@@ -1,0 +1,337 @@
+{
+ "_id": "rE8Z7vbYtJfFGOKH",
+ "name": "Mão de Malenia",
+ "type": "weapon",
+ "img": "icons/weapons/swords/greatsword-guard.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Arma, lendário (requer sintonia True)</em></p><blockquote class=\"shv-epigrafe\"><p><em>Katana protética da Lâmina de Miquella, que nunca conheceu a derrota.</em></p></blockquote><p>Espada longa +2 com acuidade. Dança da Ave Aquática (1 por descanso curto): cone de 15 pés, Destreza CD 18, 6d8 cortante, metade em sucesso; repita no próximo turno como ação bônus.</p><p><strong>Dano:</strong> 1d8+2 cortante</p><p class=\"shv-fonte\"><small>Original: Hand of Malenia · Jogo: ER</small></p>",
+   "chat": ""
+  },
+  "price": {
+   "value": 200000,
+   "denomination": "gp"
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "identified": true,
+  "unidentified": {
+   "description": ""
+  },
+  "container": null,
+  "quantity": 1,
+  "weight": {
+   "value": 3,
+   "units": "lb"
+  },
+  "rarity": "legendary",
+  "attunement": "required",
+  "attuned": false,
+  "equipped": false,
+  "cover": null,
+  "crewed": false,
+  "range": {
+   "value": null,
+   "long": null,
+   "units": "ft",
+   "reach": null
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [
+    {
+     "period": "sr",
+     "type": "recoverAll"
+    },
+    {
+     "period": "lr",
+     "type": "recoverAll"
+    }
+   ],
+   "max": "1"
+  },
+  "damage": {
+   "versatile": {
+    "number": 1,
+    "denomination": 10,
+    "bonus": "",
+    "types": [],
+    "custom": {
+     "enabled": false,
+     "formula": ""
+    },
+    "scaling": {
+     "mode": "",
+     "number": null,
+     "formula": ""
+    }
+   },
+   "base": {
+    "number": 1,
+    "denomination": 8,
+    "types": [
+     "slashing"
+    ],
+    "custom": {
+     "enabled": false
+    },
+    "scaling": {
+     "number": 1
+    },
+    "bonus": ""
+   }
+  },
+  "armor": {
+   "value": null
+  },
+  "hp": {
+   "value": null,
+   "max": null,
+   "dt": null,
+   "conditions": ""
+  },
+  "type": {
+   "value": "martialM",
+   "baseItem": "longsword"
+  },
+  "magicalBonus": 2,
+  "properties": [
+   "ver",
+   "fin",
+   "mgc"
+  ],
+  "proficient": null,
+  "activities": {
+   "2l66GtIP0v12VJxT": {
+    "type": "attack",
+    "activation": {
+     "type": "action",
+     "value": 1,
+     "condition": "",
+     "override": false
+    },
+    "consumption": {
+     "targets": [],
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "concentration": false,
+     "value": "",
+     "units": "inst",
+     "special": "",
+     "override": false
+    },
+    "effects": [],
+    "range": {
+     "value": "5",
+     "units": "ft",
+     "special": "",
+     "override": false
+    },
+    "target": {
+     "template": {
+      "count": "",
+      "contiguous": false,
+      "type": "",
+      "size": "",
+      "width": "",
+      "height": "",
+      "units": ""
+     },
+     "affects": {
+      "count": "",
+      "type": "",
+      "choice": false,
+      "special": ""
+     },
+     "prompt": false,
+     "override": false
+    },
+    "attack": {
+     "ability": "",
+     "bonus": "",
+     "critical": {
+      "threshold": null
+     },
+     "flat": false,
+     "type": {
+      "value": "melee",
+      "classification": "weapon"
+     }
+    },
+    "damage": {
+     "critical": {
+      "bonus": ""
+     },
+     "includeBase": true,
+     "parts": []
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 0,
+    "_id": "2l66GtIP0v12VJxT",
+    "name": "",
+    "img": "",
+    "appliedEffects": []
+   },
+   "8dXHX8K19Z6WLR3w": {
+    "type": "save",
+    "name": "Dança da Ave Aquática",
+    "activation": {
+     "type": "action",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": [
+      {
+       "type": "itemUses",
+       "value": "1",
+       "target": "",
+       "scaling": {}
+      }
+     ]
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "cone",
+      "stationary": false,
+      "size": "15",
+      "count": "1",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 100000,
+    "img": null,
+    "save": {
+     "ability": [
+      "dex"
+     ],
+     "dc": {
+      "calculation": "",
+      "formula": "18"
+     },
+     "bonus": "",
+     "visible": true
+    },
+    "behaviors": [],
+    "flags": {},
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "damage": {
+     "onSave": "half",
+     "parts": [
+      {
+       "number": 6,
+       "denomination": 8,
+       "bonus": "",
+       "custom": {
+        "enabled": false,
+        "formula": ""
+       },
+       "types": [
+        "slashing"
+       ],
+       "modifiers": [],
+       "scaling": {
+        "number": 1,
+        "mode": "",
+        "formula": ""
+       }
+      }
+     ]
+    },
+    "_id": "8dXHX8K19Z6WLR3w"
+   }
+  },
+  "ammunition": {},
+  "mastery": "sap",
+  "identifier": "mao-de-malenia"
+ },
+ "effects": [],
+ "folder": "FaTX1s4HfWqlng1F",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "er-item-mao-malenia"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!rE8Z7vbYtJfFGOKH"
+}

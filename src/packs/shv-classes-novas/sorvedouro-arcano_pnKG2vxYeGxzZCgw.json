@@ -1,0 +1,170 @@
+{
+ "_id": "pnKG2vxYeGxzZCgw",
+ "name": "Sorvedouro Arcano",
+ "type": "feat",
+ "img": "icons/magic/defensive/barrier-shield-dome-deflect-teal.webp",
+ "system": {
+  "description": {
+   "value": "<p>A magia que bate no seu escudo vira força. Quando você sofre dano de um tipo escolhido na Tolerância Mágica, ou passa num teste de resistência contra uma magia, você pode usar a reação para ganhar PV temporários iguais ao seu nível de Mestre do Escudo. Você pode usar esta característica um número de vezes igual ao seu bônus de proficiência e recupera os usos ao terminar um descanso longo.</p>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [
+    {
+     "period": "lr",
+     "type": "recoverAll"
+    }
+   ],
+   "max": "@prof"
+  },
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "level": 6,
+   "items": [],
+   "repeatable": false
+  },
+  "properties": [],
+  "requirements": "Mestre do Escudo: Assolador de Magia",
+  "identifier": "sorvedouro-arcano",
+  "activities": {
+   "jwiRpayzoKuR9ict": {
+    "type": "heal",
+    "_id": "jwiRpayzoKuR9ict",
+    "activation": {
+     "type": "reaction",
+     "value": null,
+     "override": false,
+     "condition": "Ao sofrer dano de um tipo da Tolerância Mágica ou passar num teste contra magia."
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": [
+      {
+       "type": "itemUses",
+       "value": "1",
+       "target": "",
+       "scaling": {}
+      }
+     ]
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "self",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 100000,
+    "healing": {
+     "number": null,
+     "denomination": null,
+     "bonus": "",
+     "custom": {
+      "enabled": true,
+      "formula": "@classes.mestre-do-escudo.levels"
+     },
+     "types": [
+      "temphp"
+     ],
+     "modifiers": [],
+     "scaling": {
+      "number": 1,
+      "mode": "",
+      "formula": ""
+     }
+    },
+    "name": "Sorvedouro Arcano",
+    "img": null,
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {},
+    "useConditionText": "(reaction === \"isDamaged\" || reaction === \"isSaveSuccess\") && workflow.item?.type === \"spell\""
+   }
+  },
+  "advancement": {},
+  "enchant": {}
+ },
+ "effects": [],
+ "folder": "arz71hkX1KCzNqqq",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "cn-mestre-do-escudo-assolador:sorvedouro-arcano"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!pnKG2vxYeGxzZCgw"
+}

@@ -1,0 +1,194 @@
+{
+ "_id": "xyLnrfLhVTkaaYck",
+ "name": "Contra-ataque Esmagador",
+ "type": "feat",
+ "img": "icons/skills/melee/shield-block-fire-orange.webp",
+ "system": {
+  "description": {
+   "value": "<p>Quando uma criatura que você pode ver acerta você com um ataque corpo a corpo, você pode usar a reação para fazer uma Pancada com Escudo contra ela. Se o total do seu ataque for igual ou maior que o total do ataque dela, o ataque dela erra e a sua Pancada acerta automaticamente.</p><p>Você pode usar esta característica um número de vezes igual ao seu modificador de Força (mínimo 1) e recupera os usos ao terminar um descanso longo.</p><section class=\"secret\" id=\"secret-MsTuq9OM9Ay41zP0\"><p><strong>Nota do Foundry</strong></p><p>O MidiQOL oferece a reação quando um ataque corpo a corpo acerta você. Se o seu total igualar ou passar o do atacante, o ataque dele erra (o Mestre desfaz o dano) e a sua Pancada acerta.</p></section>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [
+    {
+     "period": "lr",
+     "type": "recoverAll"
+    }
+   ],
+   "max": "max(1, @abilities.str.mod)"
+  },
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "level": 14,
+   "items": [],
+   "repeatable": false
+  },
+  "properties": [],
+  "requirements": "Mestre do Escudo: Audaz",
+  "identifier": "contra-ataque-esmagador",
+  "activities": {
+   "JBKoC32OXrEqftg9": {
+    "type": "attack",
+    "name": "Contra-ataque Esmagador",
+    "_id": "JBKoC32OXrEqftg9",
+    "sort": 100000,
+    "activation": {
+     "type": "reaction",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": [
+      {
+       "type": "itemUses",
+       "value": "1",
+       "target": "",
+       "scaling": {}
+      }
+     ]
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [],
+    "range": {
+     "override": false,
+     "units": "ft",
+     "special": "",
+     "value": "5"
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "1",
+      "type": "creature",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "attack": {
+     "ability": "str",
+     "bonus": "",
+     "critical": {
+      "threshold": null
+     },
+     "flat": false,
+     "type": {
+      "value": "melee",
+      "classification": "weapon"
+     }
+    },
+    "damage": {
+     "critical": {
+      "bonus": ""
+     },
+     "includeBase": false,
+     "parts": [
+      {
+       "number": null,
+       "denomination": null,
+       "bonus": "",
+       "custom": {
+        "enabled": true,
+        "formula": "@flags.souls-hollow-verse.escudo.dado+@mod"
+       },
+       "types": [
+        "bludgeoning"
+       ],
+       "modifiers": [],
+       "scaling": {
+        "number": 1,
+        "mode": "",
+        "formula": ""
+       }
+      }
+     ]
+    },
+    "img": null,
+    "appliedEffects": [
+     "4awBYMh85YMXFJDS"
+    ],
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "flags": {},
+    "behaviors": [],
+    "useConditionText": "reaction === \"isHit\" && workflow.activity?.actionType === \"mwak\""
+   }
+  },
+  "advancement": {},
+  "enchant": {}
+ },
+ "effects": [],
+ "folder": "PGUEETaQIEbcGRZp",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "cn-mestre-do-escudo-audaz:contra-ataque-esmagador",
+   "exigeEscudo": true
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!xyLnrfLhVTkaaYck"
+}
