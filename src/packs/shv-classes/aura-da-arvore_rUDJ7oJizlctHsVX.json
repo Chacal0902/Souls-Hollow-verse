@@ -5,7 +5,7 @@
  "img": "icons/magic/nature/tree-roots-glow-yellow.webp",
  "system": {
   "description": {
-   "value": "<p>Você e aliados a 10 pés (30 no 18º) têm resistência a dano necrótico e vantagem contra efeitos de deuses exteriores.</p><section class=\"secret\" id=\"secret-IwfdoNX5ADs6SSLP\"><p><strong>Nota do Foundry</strong></p><p>O efeito vale para você. Para os aliados na aura, use um módulo de auras ou aplique o mesmo efeito neles.</p></section>",
+   "value": "<p>Você e aliados a 10 pés (30 no 18º) têm resistência a dano necrótico e vantagem contra efeitos de deuses exteriores.</p><section class=\"secret\" id=\"secret-f49lVkj7DT6NbnU6\"><p><strong>Nota do Foundry</strong></p><p>A aura acompanha o token e vale para você e os aliados no alcance.</p></section>",
    "chat": ""
   },
   "source": {
@@ -69,8 +69,8 @@
     "conditions": "{}",
     "magical": false
    },
-   "disabled": false,
-   "transfer": true,
+   "disabled": true,
+   "transfer": false,
    "duration": {
     "value": null,
     "units": "seconds",
@@ -82,7 +82,15 @@
    "tint": "#ffffff",
    "statuses": [],
    "sort": 0,
-   "flags": {},
+   "flags": {
+    "souls-hollow-verse": {
+     "aura": {
+      "raio": "10 + 20 * floor(@classes.paladin.levels / 18)",
+      "disposicao": 1,
+      "aplicaASi": true
+     }
+    }
+   },
    "start": null,
    "showIcon": 1,
    "folder": null,

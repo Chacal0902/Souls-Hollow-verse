@@ -5,7 +5,7 @@
  "img": "icons/weapons/swords/greatsword-guard.webp",
  "system": {
   "description": {
-   "value": "<p><em>Arma de truque, muito raro (requer sintonia)</em></p><blockquote class=\"shv-epigrafe\"><p><em>Katana de Cainhurst que se alimenta do sangue de quem a usa.</em></p></blockquote><p>Forma 1: katana +1 (1d8). Forma 2 (sangue): a cada turno você perde 1d4 PV; acertos causam +2d6 de necrótico e Acúmulo de Sangramento (1).</p><p><strong>Dano:</strong> 1d8+1 (+2d6)</p><p><strong>Veja também:</strong> @UUID[Compendium.souls-hollow-verse.shv-lore.JournalEntry.6fH3M5nR4CHS7yea.JournalEntryPage.oZ7atxWXX81Ua6Lv]{Sangue-Vil de Cainhurst}</p><p class=\"shv-fonte\"><small>Original: Chikage · Jogo: BB</small></p><section class=\"secret\" id=\"secret-r7m7SbL94weTqHy6\"><p><strong>Nota do Foundry</strong></p><p>Na forma de sangue você perde 1d4 PV no início de cada turno.</p></section>",
+   "value": "<p><em>Arma de truque, muito raro (requer sintonia)</em></p><blockquote class=\"shv-epigrafe\"><p><em>Katana de Cainhurst que se alimenta do sangue de quem a usa.</em></p></blockquote><p>Forma 1: katana +1 (1d8). Forma 2 (sangue): a cada turno você perde 1d4 PV; acertos causam +2d6 de necrótico e Acúmulo de Sangramento (1).</p><p><strong>Dano:</strong> 1d8+1 (+2d6)</p><p><strong>Veja também:</strong> @UUID[Compendium.souls-hollow-verse.shv-lore.JournalEntry.6fH3M5nR4CHS7yea.JournalEntryPage.oZ7atxWXX81Ua6Lv]{Sangue-Vil de Cainhurst}</p><p class=\"shv-fonte\"><small>Original: Chikage · Jogo: BB</small></p><section class=\"secret\" id=\"secret-N34y40Bw3b5Nyxlp\"><p><strong>Nota do Foundry</strong></p><p>Na forma de sangue, o módulo tira 1d4 PV no início de cada turno seu.</p></section>",
    "chat": ""
   },
   "price": {
@@ -293,105 +293,6 @@
     },
     "flags": {},
     "behaviors": []
-   },
-   "iXWYJmlXTtI4baR1": {
-    "type": "damage",
-    "name": "Custo de sangue (início do turno)",
-    "_id": "iXWYJmlXTtI4baR1",
-    "sort": 200000,
-    "activation": {
-     "type": "",
-     "value": null,
-     "override": false,
-     "condition": ""
-    },
-    "consumption": {
-     "scaling": {
-      "allowed": false,
-      "max": ""
-     },
-     "spellSlot": true,
-     "targets": []
-    },
-    "description": {
-     "chatFlavor": ""
-    },
-    "duration": {
-     "units": "inst",
-     "concentration": false,
-     "override": false,
-     "value": "",
-     "special": ""
-    },
-    "effects": [],
-    "range": {
-     "override": false,
-     "units": "self",
-     "special": "",
-     "value": ""
-    },
-    "target": {
-     "template": {
-      "contiguous": false,
-      "units": "ft",
-      "type": "",
-      "stationary": false,
-      "size": "",
-      "count": "",
-      "width": "",
-      "height": ""
-     },
-     "affects": {
-      "choice": false,
-      "count": "",
-      "type": "self",
-      "special": ""
-     },
-     "override": false,
-     "prompt": true
-    },
-    "uses": {
-     "spent": 0,
-     "recovery": [],
-     "max": ""
-    },
-    "damage": {
-     "critical": {
-      "allow": false,
-      "bonus": ""
-     },
-     "parts": [
-      {
-       "number": 1,
-       "denomination": 4,
-       "bonus": "",
-       "custom": {
-        "enabled": false,
-        "formula": ""
-       },
-       "types": [],
-       "modifiers": [],
-       "scaling": {
-        "number": 1,
-        "mode": "",
-        "formula": ""
-       }
-      }
-     ]
-    },
-    "img": null,
-    "visibility": {
-     "identifier": "",
-     "level": {
-      "min": null,
-      "max": null
-     },
-     "requireAttunement": false,
-     "requireIdentification": false,
-     "requireMagic": false
-    },
-    "behaviors": [],
-    "flags": {}
    }
   },
   "ammunition": {},
@@ -470,7 +371,14 @@
    "tint": "#ffffff",
    "statuses": [],
    "sort": 0,
-   "flags": {},
+   "flags": {
+    "souls-hollow-verse": {
+     "perTurno": {
+      "dano": "1d4",
+      "momento": "inicio"
+     }
+    }
+   },
    "start": null,
    "showIcon": 1,
    "folder": null,

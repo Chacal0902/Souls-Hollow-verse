@@ -1638,7 +1638,7 @@
    "img": "icons/magic/light/beam-rays-blue-large.webp",
    "system": {
     "description": {
-     "value": "<p>Uma lança de cristal que atravessa inimigos.</p><p>Destreza: 8d10 de força, metade em sucesso; ignora resistência a força.</p><p><strong><em>Usando um Espaço de Magia de Nível Superior.</em></strong> +1d10 por nível acima do 5º.</p><p><strong>Tradição:</strong> Feitiçaria (Cristal). <strong>Listas:</strong> Mago, Feiticeiro.</p><section class=\"secret\" id=\"secret-OdU7ZEhkEYlKlbTv\"><p><strong>Nota do Foundry</strong></p><p>Ignora resistência a força.</p></section><p class=\"shv-fonte\"><small>Original: Crystal Soul Spear · Jogo: DS</small></p>",
+     "value": "<p>Uma lança de cristal que atravessa inimigos.</p><p>Destreza: 8d10 de força, metade em sucesso; ignora resistência a força.</p><p><strong><em>Usando um Espaço de Magia de Nível Superior.</em></strong> +1d10 por nível acima do 5º.</p><p><strong>Tradição:</strong> Feitiçaria (Cristal). <strong>Listas:</strong> Mago, Feiticeiro.</p><p class=\"shv-fonte\"><small>Original: Crystal Soul Spear · Jogo: DS</small></p>",
      "chat": ""
     },
     "source": {
@@ -1782,7 +1782,15 @@
        "visible": true
       },
       "behaviors": [],
-      "flags": {},
+      "flags": {
+       "souls-hollow-verse": {
+        "auto": {
+         "ignoraResistencia": [
+          "force"
+         ]
+        }
+       }
+      },
       "visibility": {
        "identifier": "",
        "level": {
@@ -1816,7 +1824,12 @@
         }
        ]
       },
-      "_id": "m3LZdIHnrzHd80HX"
+      "_id": "m3LZdIHnrzHd80HX",
+      "midiProperties": {
+       "ignoreTraits": [
+        "idr.force"
+       ]
+      }
      }
     },
     "sourceClass": ""

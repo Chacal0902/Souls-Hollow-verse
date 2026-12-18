@@ -11,8 +11,9 @@ caracteristicas:
         consome: [1]
         magia: encontrar montaria
     nota: >-
-      Você também conhece a magia e pode conjurá-la com espaço normalmente. Montado, cada Destruição Divina deixa a
-      montaria andar no ar por 1 rodada.
+      Montado, cada Destruição Divina deixa a montaria andar no ar por 1 rodada.
+    magias_concedidas:
+      - encontrar montaria
   "Canalizar Divindade: Cura da Térvore":
     id: cura-da-tervore
     img: icons/magic/nature/tree-bare-glow-yellow.webp
@@ -25,17 +26,20 @@ caracteristicas:
         area: {emanacao: 30}
         alvo: {tipo: aliado}
         cura: "2d8 + @classes.paladin.levels"
-        acumulo: {remover: 1}
-    nota: Cada criatura curada também remove um Acúmulo de status.
+        acumulo:
+          remover: 1
   Aura da Árvore:
     id: aura-da-arvore
     img: icons/magic/nature/tree-roots-glow-yellow.webp
     efeitos:
       - nome: Aura da Árvore
-        passivo: true
         mudancas: [[system.traits.dr.value, necrotic, add]]
         desc: Você e aliados a 10 pés (30 no 18º) têm resistência a necrótico e vantagem contra efeitos de deuses exteriores.
-    nota: O efeito vale para você. Para os aliados na aura, use um módulo de auras ou aplique o mesmo efeito neles.
+        aura:
+          raio: 10 + 20 * floor(@classes.paladin.levels / 18)
+          disposicao: aliado
+          a_si: true
+    nota: A aura acompanha o token e vale para você e os aliados no alcance.
   Raízes Profundas:
     id: raizes-profundas
     img: icons/magic/nature/root-vines-grow-brown.webp

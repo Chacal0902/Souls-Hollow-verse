@@ -22,7 +22,19 @@ caracteristicas:
   Aura da Coroa:
     id: aura-da-coroa
     img: icons/magic/holy/barrier-shield-winged-blue.webp
-    nota: Você e aliados a 10 pés (30 no 18º) têm vantagem em testes contra doenças e encantamento, incluindo a Infecção.
+    nota: A aura acompanha o token. Com o MidiQOL, a vantagem sai sozinha.
+    efeitos:
+      - nome: Aura da Coroa
+        img: icons/magic/holy/meditation-chi-focus-blue.webp
+        aura:
+          raio: 10 + 20 * floor(@classes.paladin.levels / 18)
+          disposicao: aliado
+          a_si: true
+        mudancas:
+          -   - flags.midi-qol.advantage.save.all
+              - riderStatuses.charmed || riderStatuses.diseased || riderStatuses.poisoned || /infec/i.test(item?.name ?? "")
+              - override
+        desc: Vantagem nos testes contra doenças e encantamento, incluindo a Infecção.
   Selo Real:
     id: selo-real
     img: icons/magic/symbols/rune-sigil-rough-white-teal.webp

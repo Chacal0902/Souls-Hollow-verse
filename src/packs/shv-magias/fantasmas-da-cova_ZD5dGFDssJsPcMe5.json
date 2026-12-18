@@ -5,7 +5,7 @@
  "img": "icons/magic/death/undead-ghosts-trio-blue.webp",
  "system": {
   "description": {
-   "value": "<p>Almas de executados saem do chão e perseguem inimigos.</p><p>4 almas, cada uma ataque mágico (+ataque de magia), 3d6 necrótico; elas perseguem e ignoram cobertura.</p><p><strong><em>Usando um Espaço de Magia de Nível Superior.</em></strong> +1 alma por nível acima do 5º.</p><p><strong>Tradição:</strong> Instrumento de Caçador. <strong>Listas:</strong> Mago, Bruxo, Paladino.</p><section class=\"secret\" id=\"secret-vcvxojhIJLu8Vzhg\"><p><strong>Nota do Foundry</strong></p><p>Faça um ataque por alma (4, +1 por nível de espaço acima do 5º). As almas ignoram cobertura.</p></section><p class=\"shv-fonte\"><small>Original: Executioner's Gloves · Jogo: BB</small></p>",
+   "value": "<p>Almas de executados saem do chão e perseguem inimigos.</p><p>4 almas, cada uma ataque mágico (+ataque de magia), 3d6 necrótico; elas perseguem e ignoram cobertura.</p><p><strong><em>Usando um Espaço de Magia de Nível Superior.</em></strong> +1 alma por nível acima do 5º.</p><p><strong>Tradição:</strong> Instrumento de Caçador. <strong>Listas:</strong> Mago, Bruxo, Paladino.</p><section class=\"secret\" id=\"secret-0jbE6JNpUacHT6BM\"><p><strong>Nota do Foundry</strong></p><p>O módulo faz um ataque por alma sozinho (4, +1 por nível de espaço acima do 5º). As almas ignoram cobertura.</p></section><p class=\"shv-fonte\"><small>Original: Executioner's Gloves · Jogo: BB</small></p>",
    "chat": ""
   },
   "source": {
@@ -184,7 +184,13 @@
      "requireIdentification": false,
      "requireMagic": false
     },
-    "flags": {},
+    "flags": {
+     "souls-hollow-verse": {
+      "auto": {
+       "repetir": "4 + @nivelAcima"
+      }
+     }
+    },
     "behaviors": []
    }
   },

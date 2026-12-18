@@ -5,7 +5,7 @@
  "img": "icons/magic/control/debuff-chains-shackles-movement-blue.webp",
  "system": {
   "description": {
-   "value": "<p>Criaturas hostis a 10 pés (30 no 18º) não podem fazer a ação Desengajar.</p><section class=\"secret\" id=\"secret-QHs9olGAr7jDqXHF\"><p><strong>Nota do Foundry</strong></p><p>Criaturas hostis a 10 pés (30 no 18º nível) não podem usar a ação Desengajar.</p></section>",
+   "value": "<p>Criaturas hostis a 10 pés (30 no 18º) não podem fazer a ação Desengajar.</p><section class=\"secret\" id=\"secret-o2cTnW7howsbGCVA\"><p><strong>Nota do Foundry</strong></p><p>A aura marca as criaturas hostis no alcance; elas não podem usar Desengajar.</p></section>",
    "chat": ""
   },
   "source": {
@@ -37,7 +37,66 @@
   "advancement": {},
   "enchant": {}
  },
- "effects": [],
+ "effects": [
+  {
+   "_id": "GqJd5DdQZ07XWoG6",
+   "name": "Aura da Caçada",
+   "img": "icons/magic/perception/eye-ringed-glow-angry-red.webp",
+   "type": "base",
+   "system": {
+    "changes": [],
+    "rider": {
+     "statuses": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": false
+   },
+   "disabled": true,
+   "transfer": false,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "Não pode usar a ação Desengajar.",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {
+    "souls-hollow-verse": {
+     "aura": {
+      "raio": "10 + 20 * floor(@classes.paladin.levels / 18)",
+      "disposicao": -1,
+      "aplicaASi": false
+     }
+    }
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!QOzZq7SbQ9qUZNhD.GqJd5DdQZ07XWoG6"
+  }
+ ],
  "folder": "5DEWmcc0cUDKtuhd",
  "sort": 0,
  "ownership": {

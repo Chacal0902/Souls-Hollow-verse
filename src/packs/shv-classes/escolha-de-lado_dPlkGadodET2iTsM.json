@@ -5,7 +5,7 @@
  "img": "icons/magic/holy/yin-yang-balance-symbol.webp",
  "system": {
   "description": {
-   "value": "<p>Escolha Luz (Frampt) ou Escuridão (Kaathe). Luz: uma vez por descanso curto, um aliado a 30 pés soma 1d6 a um teste de resistência. Escuridão: uma vez por descanso curto, ao acertar, você rouba 1d6 + mod. de Car PV do alvo (necrótico).</p><section class=\"secret\" id=\"secret-YpAJmMQtiUNKF25A\"><p><strong>Nota do Foundry</strong></p><p>Escolha um lado e apague a atividade do outro. Na Escuridão, você recupera PV iguais ao dano roubado.</p></section>",
+   "value": "<p>Escolha Luz (Frampt) ou Escuridão (Kaathe). Luz: uma vez por descanso curto, um aliado a 30 pés soma 1d6 a um teste de resistência. Escuridão: uma vez por descanso curto, ao acertar, você rouba 1d6 + mod. de Car PV do alvo (necrótico).</p><section class=\"secret\" id=\"secret-GM6EhZ6tmA2sl5IY\"><p><strong>Nota do Foundry</strong></p><p>Escolha um lado e apague a atividade do outro. Na Escuridão, a cura do roubo de vida é aplicada sozinha.</p></section>",
    "chat": ""
   },
   "source": {
@@ -237,7 +237,13 @@
      "requireMagic": false
     },
     "behaviors": [],
-    "flags": {}
+    "flags": {
+     "souls-hollow-verse": {
+      "auto": {
+       "drenar": 1
+      }
+     }
+    }
    }
   },
   "advancement": {},

@@ -5,7 +5,7 @@
  "img": "icons/magic/unholy/strike-beam-blood-red-purple.webp",
  "system": {
   "description": {
-   "value": "<p>Você tem vantagem em testes de resistência contra Frenesi e Bestialidade. Uma vez por descanso longo, por 1 minuto, entra em êxtase da caçada: todos os seus ataques ganham +2d6 e cada acerto recupera 5 PV.</p><section class=\"secret\" id=\"secret-hCQVX6b4MYIrayJN\"><p><strong>Nota do Foundry</strong></p><p>Vantagem nos testes contra Frenesi e Bestialidade: marque na hora do teste.</p></section>",
+   "value": "<p>Você tem vantagem em testes de resistência contra Frenesi e Bestialidade. Uma vez por descanso longo, por 1 minuto, entra em êxtase da caçada: todos os seus ataques ganham +2d6 e cada acerto recupera 5 PV.</p><section class=\"secret\" id=\"secret-IJliacpfXAfxivSr\"><p><strong>Nota do Foundry</strong></p><p>Com o MidiQOL, a vantagem contra Frenesi é marcada sozinha. Cada acerto em Êxtase cura 5 PV sozinho.</p></section>",
    "chat": ""
   },
   "source": {
@@ -130,99 +130,6 @@
     },
     "behaviors": [],
     "flags": {}
-   },
-   "PFPMKWSrMT74DEEG": {
-    "type": "heal",
-    "_id": "PFPMKWSrMT74DEEG",
-    "activation": {
-     "type": "",
-     "value": null,
-     "override": false,
-     "condition": ""
-    },
-    "consumption": {
-     "scaling": {
-      "allowed": false,
-      "max": ""
-     },
-     "spellSlot": true,
-     "targets": []
-    },
-    "description": {
-     "chatFlavor": ""
-    },
-    "duration": {
-     "units": "inst",
-     "concentration": false,
-     "override": false,
-     "value": "",
-     "special": ""
-    },
-    "effects": [],
-    "range": {
-     "override": false,
-     "units": "self",
-     "special": "",
-     "value": ""
-    },
-    "target": {
-     "template": {
-      "contiguous": false,
-      "units": "ft",
-      "type": "",
-      "stationary": false,
-      "size": "",
-      "count": "",
-      "width": "",
-      "height": ""
-     },
-     "affects": {
-      "choice": false,
-      "count": "",
-      "type": "self",
-      "special": ""
-     },
-     "override": false,
-     "prompt": true
-    },
-    "uses": {
-     "spent": 0,
-     "recovery": [],
-     "max": ""
-    },
-    "sort": 200000,
-    "healing": {
-     "number": null,
-     "denomination": null,
-     "bonus": "",
-     "custom": {
-      "enabled": true,
-      "formula": "5"
-     },
-     "types": [
-      "healing"
-     ],
-     "modifiers": [],
-     "scaling": {
-      "number": 1,
-      "mode": "",
-      "formula": ""
-     }
-    },
-    "name": "Acerto em Êxtase (5 PV)",
-    "img": null,
-    "visibility": {
-     "identifier": "",
-     "level": {
-      "min": null,
-      "max": null
-     },
-     "requireAttunement": false,
-     "requireIdentification": false,
-     "requireMagic": false
-    },
-    "behaviors": [],
-    "flags": {}
    }
   },
   "advancement": {},
@@ -283,7 +190,14 @@
    "tint": "#ffffff",
    "statuses": [],
    "sort": 0,
-   "flags": {},
+   "flags": {
+    "souls-hollow-verse": {
+     "curaAcerto": {
+      "formula": "5",
+      "quando": "acerto"
+     }
+    }
+   },
    "start": null,
    "showIcon": 1,
    "folder": null,
@@ -299,6 +213,67 @@
     "compendiumSource": null
    },
    "_key": "!items.effects!IZiPsZWyKw5u49Kh.52aq7Cm93SCFMO9R"
+  },
+  {
+   "_id": "KhYUfdXxWuYbJZsM",
+   "name": "Sangue de Caçador",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "flags.midi-qol.advantage.save.all",
+      "value": "/loucura|frenesi|bestial/i.test(JSON.stringify(activity?.flags?.[\"souls-hollow-verse\"]?.acumulo ?? \"\") + \" \" + (item?.name ?? \"\"))",
+      "type": "override",
+      "phase": "initial",
+      "priority": null,
+      "_id": "nNqfeKxyBYBDc5Pa",
+      "conditions": "{}",
+      "replacement": ""
+     }
+    ],
+    "rider": {
+     "statuses": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": false
+   },
+   "disabled": false,
+   "transfer": true,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "Vantagem nos testes contra Frenesi e Bestialidade.",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!IZiPsZWyKw5u49Kh.KhYUfdXxWuYbJZsM"
   }
  ],
  "folder": "Ny8o6kvGNpKn4jHe",

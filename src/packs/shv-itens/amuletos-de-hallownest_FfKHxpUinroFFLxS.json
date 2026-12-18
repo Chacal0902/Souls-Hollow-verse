@@ -4,14 +4,105 @@
  "type": "equipment",
  "img": "icons/equipment/neck/amulet-carved-stone-spiral-blue.webp",
  "system": {
-  "activities": {},
+  "activities": {
+   "DQjze0S68TsoD2UK": {
+    "type": "utility",
+    "name": "Escolher",
+    "_id": "DQjze0S68TsoD2UK",
+    "activation": {
+     "type": "",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": []
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "self",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 100000,
+    "roll": {
+     "prompt": false,
+     "visible": false,
+     "name": "",
+     "formula": ""
+    },
+    "img": null,
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {
+     "souls-hollow-verse": {
+      "auto": {
+       "escolher": {
+        "grupo": "amuletos",
+        "max": 6
+       }
+      }
+     }
+    }
+   }
+  },
   "uses": {
    "spent": 0,
    "recovery": [],
    "max": ""
   },
   "description": {
-   "value": "<p><em>Item maravilhoso, incomum a raro</em></p><blockquote class=\"shv-epigrafe\"><p><em>Pequenos amuletos que se encaixam em entalhes no corpo.</em></p></blockquote><p>Exigem o talento Portador de Amuletos. Exemplos (custo de entalhe): Coletor de Alma (2): +1 ALMA por acerto. Foco Rápido (3): Focar como ação livre 1/turno. Concha Robusta (2): +1 CA. Coração Firme (2): +1d8 PV máximos por 5 níveis. Marca de Orgulho (3): +5 pés de alcance. Força Frágil (3): +1d6 dano, quebra ao morrer. Mestre da Parede (1): salta de paredes. Forma de Unn (2): move-se enquanto foca. Filho de Grimm (2): companheiro de fogo 1d6/turno. Amuleto Leal (2): quando um aliado cai, +2 dano até o fim do combate.</p><p><strong>Veja também:</strong> @UUID[Compendium.souls-hollow-verse.shv-talentos.Item.DBR5KjusyRpqn0kj]{Portador de Amuletos}</p><p class=\"shv-fonte\"><small>Original: Charms · Jogo: HK</small></p><section class=\"secret\" id=\"secret-TEm6CkwhxeJEeuUz\"><p><strong>Nota do Foundry</strong></p><p>Ligue os amuletos equipados, respeitando os Entalhes do talento Portador de Amuletos.</p></section>",
+   "value": "<p><em>Item maravilhoso, incomum a raro</em></p><blockquote class=\"shv-epigrafe\"><p><em>Pequenos amuletos que se encaixam em entalhes no corpo.</em></p></blockquote><p>Exigem o talento Portador de Amuletos. Exemplos (custo de entalhe): Coletor de Alma (2): +1 ALMA por acerto. Foco Rápido (3): Focar como ação livre 1/turno. Concha Robusta (2): +1 CA. Coração Firme (2): +1d8 PV máximos por 5 níveis. Marca de Orgulho (3): +5 pés de alcance. Força Frágil (3): +1d6 dano, quebra ao morrer. Mestre da Parede (1): salta de paredes. Forma de Unn (2): move-se enquanto foca. Filho de Grimm (2): companheiro de fogo 1d6/turno. Amuleto Leal (2): quando um aliado cai, +2 dano até o fim do combate.</p><p><strong>Veja também:</strong> @UUID[Compendium.souls-hollow-verse.shv-talentos.Item.DBR5KjusyRpqn0kj]{Portador de Amuletos}</p><p class=\"shv-fonte\"><small>Original: Charms · Jogo: HK</small></p><section class=\"secret\" id=\"secret-ydaB8Wod6RLeQkUv\"><p><strong>Nota do Foundry</strong></p><p>Respeite os Entalhes do talento Portador de Amuletos ao escolher.</p></section>",
    "chat": ""
   },
   "identifier": "amuletos-de-hallownest",
@@ -109,7 +200,11 @@
    "tint": "#ffffff",
    "statuses": [],
    "sort": 0,
-   "flags": {},
+   "flags": {
+    "souls-hollow-verse": {
+     "escolha": "amuletos"
+    }
+   },
    "start": null,
    "showIcon": 1,
    "folder": null,
@@ -170,7 +265,11 @@
    "tint": "#ffffff",
    "statuses": [],
    "sort": 0,
-   "flags": {},
+   "flags": {
+    "souls-hollow-verse": {
+     "escolha": "amuletos"
+    }
+   },
    "start": null,
    "showIcon": 1,
    "folder": null,
@@ -220,7 +319,11 @@
    "tint": "#ffffff",
    "statuses": [],
    "sort": 0,
-   "flags": {},
+   "flags": {
+    "souls-hollow-verse": {
+     "escolha": "amuletos"
+    }
+   },
    "start": null,
    "showIcon": 1,
    "folder": null,
@@ -270,7 +373,11 @@
    "tint": "#ffffff",
    "statuses": [],
    "sort": 0,
-   "flags": {},
+   "flags": {
+    "souls-hollow-verse": {
+     "escolha": "amuletos"
+    }
+   },
    "start": null,
    "showIcon": 1,
    "folder": null,
@@ -320,7 +427,11 @@
    "tint": "#ffffff",
    "statuses": [],
    "sort": 0,
-   "flags": {},
+   "flags": {
+    "souls-hollow-verse": {
+     "escolha": "amuletos"
+    }
+   },
    "start": null,
    "showIcon": 1,
    "folder": null,
@@ -370,7 +481,11 @@
    "tint": "#ffffff",
    "statuses": [],
    "sort": 0,
-   "flags": {},
+   "flags": {
+    "souls-hollow-verse": {
+     "escolha": "amuletos"
+    }
+   },
    "start": null,
    "showIcon": 1,
    "folder": null,

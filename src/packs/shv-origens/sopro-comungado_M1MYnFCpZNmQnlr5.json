@@ -5,7 +5,7 @@
  "img": "icons/magic/symbols/rune-sigil-white-pink.webp",
  "system": {
   "description": {
-   "value": "<p>Como ação, você exala um cone de 15 pés de fogo, raio, frio ou podridão (veneno), escolhido ao criar o personagem. Criaturas fazem teste de Destreza (CD 8 + proficiência + mod. de Constituição) e sofrem 2d6 de dano, metade em sucesso. O dano sobe para 3d6 no 6º, 4d6 no 11º e 5d6 no 16º nível. Usos iguais ao seu bônus de proficiência por descanso longo.</p><section class=\"secret\" id=\"secret-EnX67EEgop1BgmwN\"><p><strong>Nota do Foundry</strong></p><p>Troque o tipo de dano para o escolhido na criação (fogo, relâmpago, frio ou veneno).</p></section>",
+   "value": "<p>Como ação, você exala um cone de 15 pés de fogo, raio, frio ou podridão (veneno), escolhido ao criar o personagem. Criaturas fazem teste de Destreza (CD 8 + proficiência + mod. de Constituição) e sofrem 2d6 de dano, metade em sucesso. O dano sobe para 3d6 no 6º, 4d6 no 11º e 5d6 no 16º nível. Usos iguais ao seu bônus de proficiência por descanso longo.</p><section class=\"secret\" id=\"secret-VUWGqwRlPa7aLrlD\"><p><strong>Nota do Foundry</strong></p><p>Escolha o tipo de dano (fogo, relâmpago, frio ou veneno) na janela de dano.</p></section>",
    "chat": ""
   },
   "source": {
@@ -142,7 +142,10 @@
         "formula": "(1+floor((@details.level+4)/5))d6"
        },
        "types": [
-        "fire"
+        "fire",
+        "lightning",
+        "cold",
+        "poison"
        ],
        "modifiers": [],
        "scaling": {

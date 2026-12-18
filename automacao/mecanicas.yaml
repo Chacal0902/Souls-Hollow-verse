@@ -137,15 +137,21 @@ mec-esvaziamento:
       passivo: true
       desativado: true
       mudancas: [[system.skills.per.roll.mode, -1, add]]
+      por_usos:
+        min: 1
     - nome: "Esvaziamento 2: Mente Turva"
       passivo: true
       desativado: true
       mudancas: [[system.abilities.wis.check.roll.bonus, "-1", add]]
+      por_usos:
+        min: 2
     - nome: "Esvaziamento 4: Memória Rasgada"
       passivo: true
       desativado: true
       mudancas: [[system.abilities.int.check.roll.mode, -1, add]]
-  nota: Ligue os efeitos de cada nível na aba Efeitos conforme os níveis acumulados.
+      por_usos:
+        min: 4
+  nota: Os efeitos de cada nível ligam sozinhos conforme os níveis acumulados.
 
 mec-frasco-estus:
   nome: Frasco de Estus
@@ -202,7 +208,9 @@ mec-frasco-ceruleo:
       ativacao: bonus
       consome: [1]
       alcance: self
-  nota: Recupere o espaço na aba Magias. Ajuste o máximo de cargas conforme a divisão feita com o frasco de vida.
+      auto:
+        recuperarEspaco: ceil(@prof / 2)
+  nota: Ao beber, escolha o espaço de magia a recuperar na janela. Ajuste o máximo de cargas conforme a divisão feita com o frasco de vida.
 
 mec-frasco-sangue:
   nome: Frasco de Sangue
@@ -244,15 +252,12 @@ mec-acumulos:
     deslocamento e vulnerável ao próximo golpe. Loucura: 3d6 psíquico e atordoado até o fim do próximo turno.
     Sono: incapacitado e caído. Morte: CON CD 18 ou cai a 0 PV. Maldição: petrificado.
   atividades:
-    - {tipo: damage, nome: "Disparo: Sangramento", ativacao: nenhuma, alcance: self,
-       dano: ["min(50, floor(@attributes.hp.max / 10) + 2d6) slashing"]}
+    - {tipo: damage, nome: "Disparo: Sangramento", ativacao: nenhuma, alcance: self, dano: ["min(50, floor(@attributes.hp.max / 10) + 2d6) slashing"]}
     - {tipo: utility, nome: "Disparo: Veneno", ativacao: nenhuma, alcance: self, efeitos: [Envenenado (acúmulo)]}
     - {tipo: utility, nome: "Disparo: Toxina", ativacao: nenhuma, alcance: self, efeitos: [Intoxicado (acúmulo)]}
     - {tipo: utility, nome: "Disparo: Podridão Escarlate", ativacao: nenhuma, alcance: self, efeitos: [Podridão Escarlate]}
-    - {tipo: damage, nome: "Disparo: Congelamento", ativacao: nenhuma, alcance: self, dano: ["2d8 cold"],
-       efeitos: [Congelado]}
-    - {tipo: damage, nome: "Disparo: Loucura", ativacao: nenhuma, alcance: self, dano: ["3d6 psychic"],
-       efeitos: [Enlouquecido]}
+    - {tipo: damage, nome: "Disparo: Congelamento", ativacao: nenhuma, alcance: self, dano: ["2d8 cold"], efeitos: [Congelado]}
+    - {tipo: damage, nome: "Disparo: Loucura", ativacao: nenhuma, alcance: self, dano: ["3d6 psychic"], efeitos: [Enlouquecido]}
     - {tipo: utility, nome: "Disparo: Sono", ativacao: nenhuma, alcance: self, efeitos: [Sono (acúmulo)]}
     - {tipo: save, nome: "Disparo: Morte", ativacao: nenhuma, alcance: self, save: {atr: con, cd: "18", sucesso: nada}}
     - {tipo: utility, nome: "Disparo: Maldição", ativacao: nenhuma, alcance: self, efeitos: [Amaldiçoado (petrificado)]}
@@ -270,3 +275,14 @@ mec-acumulos:
   nota: >-
     O script do módulo conta os pontos em cada criatura e dispara sozinho quando um ataque marcado com acúmulo
     acerta. Este item serve para disparar à mão ou em criaturas criadas fora do módulo.
+
+mec-usos-cinzas:
+  nome: Usos das Cinzas de Guerra
+  universo: elden-ring
+  id: cinzas-de-guerra
+  img: icons/skills/melee/strike-sword-steel-yellow.webp
+  desc: >-
+    Todas as Cinzas de Guerra que você carrega dividem estes usos: um número igual ao seu bônus de proficiência,
+    que voltam no descanso curto ou longo. O módulo põe este item na ficha sozinho quando você recebe a primeira
+    cinza (quem tem a subclasse Mestre das Cinzas de Guerra usa os pontos da própria característica).
+  usos: {max: "@prof", rec: [sr, lr]}

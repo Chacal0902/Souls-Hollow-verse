@@ -4,14 +4,105 @@
  "type": "equipment",
  "img": "icons/magic/light/orb-container-orange.webp",
  "system": {
-  "activities": {},
+  "activities": {
+   "z336TzCG6xy58C6e": {
+    "type": "utility",
+    "name": "Escolher",
+    "_id": "z336TzCG6xy58C6e",
+    "activation": {
+     "type": "",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": []
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "self",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 100000,
+    "roll": {
+     "prompt": false,
+     "visible": false,
+     "name": "",
+     "formula": ""
+    },
+    "img": null,
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {
+     "souls-hollow-verse": {
+      "auto": {
+       "escolher": {
+        "grupo": "lorde",
+        "max": 1
+       }
+      }
+     }
+    }
+   }
+  },
   "uses": {
    "spent": 0,
    "recovery": [],
    "max": ""
   },
   "description": {
-   "value": "<p><em>Artefato, artefato (requer sintonia)</em></p><blockquote class=\"shv-epigrafe\"><p><em>Uma das almas originais achadas na Primeira Chama.</em></p></blockquote><p>Uma alma de lorde dá +2 em um atributo (máx. 22) e uma resistência ligada ao lorde (Gwyn: relâmpago; Bruxa: fogo; Nito: necrótico; Pigmeu: psíquico). Pode ser oferecida ao Vaso do Lorde.</p><p class=\"shv-fonte\"><small>Original: Lord Soul · Jogo: DS</small></p><section class=\"secret\" id=\"secret-7lrOC77JNGoUSqR7\"><p><strong>Nota do Foundry</strong></p><p>Ligue o efeito do lorde e aplique o +2 em atributo na ficha (máx. 22).</p></section>",
+   "value": "<p><em>Artefato, artefato (requer sintonia)</em></p><blockquote class=\"shv-epigrafe\"><p><em>Uma das almas originais achadas na Primeira Chama.</em></p></blockquote><p>Uma alma de lorde dá +2 em um atributo (máx. 22) e uma resistência ligada ao lorde (Gwyn: relâmpago; Bruxa: fogo; Nito: necrótico; Pigmeu: psíquico). Pode ser oferecida ao Vaso do Lorde.</p><p class=\"shv-fonte\"><small>Original: Lord Soul · Jogo: DS</small></p><section class=\"secret\" id=\"secret-tkttsavQXLyfFebc\"><p><strong>Nota do Foundry</strong></p><p>Aplique o +2 em atributo na ficha (máx. 22).</p></section>",
    "chat": ""
   },
   "identifier": "alma-de-lorde",
@@ -109,7 +200,11 @@
    "tint": "#ffffff",
    "statuses": [],
    "sort": 0,
-   "flags": {},
+   "flags": {
+    "souls-hollow-verse": {
+     "escolha": "lorde"
+    }
+   },
    "start": null,
    "showIcon": 1,
    "folder": null,
@@ -170,7 +265,11 @@
    "tint": "#ffffff",
    "statuses": [],
    "sort": 0,
-   "flags": {},
+   "flags": {
+    "souls-hollow-verse": {
+     "escolha": "lorde"
+    }
+   },
    "start": null,
    "showIcon": 1,
    "folder": null,
@@ -231,7 +330,11 @@
    "tint": "#ffffff",
    "statuses": [],
    "sort": 0,
-   "flags": {},
+   "flags": {
+    "souls-hollow-verse": {
+     "escolha": "lorde"
+    }
+   },
    "start": null,
    "showIcon": 1,
    "folder": null,
@@ -292,7 +395,11 @@
    "tint": "#ffffff",
    "statuses": [],
    "sort": 0,
-   "flags": {},
+   "flags": {
+    "souls-hollow-verse": {
+     "escolha": "lorde"
+    }
+   },
    "start": null,
    "showIcon": 1,
    "folder": null,

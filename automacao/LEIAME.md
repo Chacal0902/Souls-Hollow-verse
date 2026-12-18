@@ -97,3 +97,24 @@ midi:
   dispara_condicao: '...'
   escolher_efeitos: true
 ```
+
+## Motor de automação (0.6.0)
+
+Chaves novas, lidas por `scripts/automacao.js`:
+
+- Na atividade, `auto:` com `custoPV`, `definirPV`, `exaustao`, `acumuloProprio`, `acumuloAlvo` ("tipo:n"),
+  `recurso` ({item, qtd, alvo: self|alvos}), `quantidade`, `escolher` ({grupo, max}), `repetir` (fórmula com
+  `@nivelAcima` e `@nivelMagia`), `porAlvo`, `empurrar` (pés; negativo puxa), `aoCritico` ({status, acumulo}),
+  `removerStatus`, `statusAlvo`, `alvosUso` ({status, remover, empurrar}), `drenar` (fração), `recuperarEspaco`
+  (círculo máximo), `proximaMagiaGratis`, `ignoraResistencia` (lista de tipos; vira `midiProperties.ignoreTraits`).
+- No efeito: `escolha` (grupo da janela; começa desligado salvo `escolha_ligado`), `por_turno` ({dano|cura, tipo,
+  momento: inicio|fim}), `ganho` ({item, qtd, quando: acerto|acertoCorpo|critico|iniciativa, durante: rage}),
+  `cura_acerto` ({formula, quando}), `escala_quantidade` ({divisor, valor, mudanca}), `por_usos` ({min}) e
+  `requer.atributo` ({wis: 18, cha: 18}; qualquer um basta, `todos: true` exige todos, `tambem` soma outros).
+  Mudanças em `flags.souls-hollow-verse.danoMinimo.<tipo>`, `rerrolar.<tipo>`, `ignoraResistencia.<tipo>` e
+  `rebaixaImunidade.<tipo>` ("magia" ou "tudo") valem para quem tem o efeito. Em `aura`, `raio` aceita fórmula.
+- Na característica ou item: `ao_receber` ({recurso: {item, qtd}, recuperacao: {item, rec}}), `ao_zerar_pv`
+  ({atividade}), `ao_conjurar` ({atividade, escola, nivelMin, cura, tipoDano}), `magias_concedidas` (lista de
+  nomes; vira concessão da subclasse, sempre preparada), `acumulo_critico` (arma) e `recurso_compartilhado` +
+  `recurso_ident` (item de usos que entra na ficha junto).
+- Consumo `"@identificador"` ou `"@identificador=N"` gasta usos de outro item da ficha (vínculo resolvido pelo script).

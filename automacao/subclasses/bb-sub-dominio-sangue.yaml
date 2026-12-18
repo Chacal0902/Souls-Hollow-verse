@@ -4,19 +4,21 @@ caracteristicas:
     id: transfusao
     img: icons/skills/wounds/blood-cells-vessel-red.webp
     atividades:
-      - tipo: damage
+      - tipo: heal
         nome: Doar Sangue
         ativacao: nenhuma
         condicao: Ao conjurar magia de cura; até seu nível de clérigo.
-        alcance: self
-        dano: ["@classes.cleric.levels"]
-      - tipo: heal
-        nome: Cura Extra
-        ativacao: nenhuma
         alcance: 60
-        alvo: {tipo: criatura, qtd: 1}
-        cura: "@classes.cleric.levels"
-    nota: Diminua os dois valores na janela se quiser doar menos que o máximo.
+        alvo:
+          tipo: criatura
+          qtd: 1
+        cura: '@classes.cleric.levels'
+        auto:
+          custoPV: '@classes.cleric.levels'
+    nota: 'Ao conjurar uma magia de cura, o módulo oferece a doação: o alvo recupera PV iguais ao seu nível de clérigo e você perde o mesmo valor.'
+    ao_conjurar:
+      atividade: Doar Sangue
+      cura: true
   "Canalizar Divindade: Sangue Santo":
     id: sangue-santo
     img: icons/magic/life/heart-cross-strong-flame-purple-orange.webp
@@ -60,4 +62,8 @@ caracteristicas:
         ativacao: acao
         consome: [1]
         magia: cura completa
-    nota: O alvo ganha 1 Discernimento.
+        auto:
+          recurso:
+            item: discernimento
+            qtd: 1
+            alvo: alvos

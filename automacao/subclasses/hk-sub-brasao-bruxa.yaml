@@ -28,7 +28,19 @@ caracteristicas:
   Laço Vivo:
     id: laco-vivo
     img: icons/magic/nature/root-vine-entangle-foot-green.webp
-    nota: Ao acertar com o chicote, puxe o alvo 10 pés ou puxe-se até ele.
+    nota: Marque o alvo e use "Puxar 10 pés" depois do acerto. Para puxar-se até ele, mova o seu token.
+    atividades:
+      - tipo: utility
+        nome: Puxar 10 pés
+        ativacao: nenhuma
+        condicao: Ao acertar com o chicote.
+        alcance: 10
+        alvo:
+          tipo: criatura
+          qtd: 1
+        auto:
+          alvosUso:
+            empurrar: -10
   Maldição Partilhada:
     id: maldicao-partilhada
     img: icons/magic/control/voodoo-doll-pain-damage-green.webp

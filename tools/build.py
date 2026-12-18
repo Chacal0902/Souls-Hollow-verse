@@ -207,11 +207,15 @@ def build_effects(owner_key, specs):
             e["flags"].setdefault(core.MODULE_ID, {})["acumulo"] = sp["acumulo"]
         # extensões das classes novas: DAE, exigências (escudo/armadura/nível), auras e valores da origem
         mf = e["flags"].setdefault(core.MODULE_ID, {})
-        for chave in ("requer", "origem", "penalidadePesado"):
-            if sp.get(chave if chave != "penalidadePesado" else "penalidade_pesado"):
-                mf[chave] = sp[chave if chave != "penalidadePesado" else "penalidade_pesado"]
+        for chave, yk in (("requer", "requer"), ("origem", "origem"), ("penalidadePesado", "penalidade_pesado"),
+                          ("escolha", "escolha"), ("perTurno", "por_turno"), ("ganho", "ganho"),
+                          ("escalaQuantidade", "escala_quantidade"), ("curaAcerto", "cura_acerto"), ("porUsos", "por_usos")):
+            if sp.get(yk):
+                mf[chave] = sp[yk]
         if sp.get("requer"):
             e["disabled"] = True  # o script liga quando a exigência é cumprida
+        if sp.get("escolha") and not sp.get("escolha_ligado"):
+            e["disabled"] = True  # ligado pela janela de escolha
         if sp.get("aura"):
             au = sp["aura"]
             mf["aura"] = {"raio": au.get("raio", 5),
@@ -274,6 +278,12 @@ def build_activities(owner_key, specs, eff_ids, links_out, classe=""):
             a["flags"][core.MODULE_ID] = {"acumulo": sp["acumulo"]}
         for ln in a.pop("_links", []):
             links_out.append({"activity": a["_id"], **ln})
+        if sp.get("auto"):
+            a["flags"].setdefault(core.MODULE_ID, {})["auto"] = sp["auto"]
+            ign = sp["auto"].get("ignoraResistencia")
+            if ign:
+                # MidiQOL lê a lista na atividade; sem ele, o motor do módulo faz o mesmo
+                a.setdefault("midiProperties", {})["ignoreTraits"] = [f"idr.{t}" for t in ign]
         if sp.get("midi"):
             mi = sp["midi"]
             if mi.get("condicao") is not None:
@@ -290,7 +300,7 @@ def build_activities(owner_key, specs, eff_ids, links_out, classe=""):
             if mi.get("magico"):
                 mp["magicEffect"] = mp["magicDamage"] = True
             if mp:
-                a["midiProperties"] = mp
+                a["midiProperties"] = {**a.get("midiProperties", {}), **mp}
         acts.append(a)
     # MidiQOL: atividade disparada pelo nome -> id
     by_name = {a["name"]: a["_id"] for a in acts}
@@ -316,6 +326,17 @@ def resolve_spell_ref(name):
     return s[0] if s else None
 
 
+GATILHOS = (("aoReceber", "ao_receber"), ("aoZerarPV", "ao_zerar_pv"), ("aoConjurar", "ao_conjurar"))
+
+
+def gatilhos(spec, flags):
+    """Gatilhos do motor de automação no item (ao entrar na ficha, ao zerar PV, ao conjurar)."""
+    for chave, yk in GATILHOS:
+        if (spec or {}).get(yk):
+            flags[chave] = spec[yk]
+    return flags
+
+
 def feature_doc(key, nome, desc_html, spec, *, ftype="class", subtype="", requirements="", level=None,
                 img_default="icons/svg/book.svg", folder_id=None, extra_html="", classe=""):
     spec = spec or {}
@@ -328,7 +349,7 @@ def feature_doc(key, nome, desc_html, spec, *, ftype="class", subtype="", requir
         spec.get("id") or slug(nome), html, ftype=ftype, subtype=subtype, requirements=requirements,
         uses_spec=spec.get("usos"), activities=acts, prereq_level=level,
     )
-    flags = {}
+    flags = gatilhos(spec, {})
     if links:
         flags["links"] = links
     doc = item(key, nome, "feat", system, img=spec.get("img") or img_default, effects=effs,
@@ -413,6 +434,7 @@ def build_subclasses():
             PACKS[pack].append(sub_folder)
 
             grants = {}  # nível -> [uuid]
+            magias_conc = {}  # nível -> [uuid] (magias que a característica concede, sempre preparadas)
             seen = set()
             for lvl, feats in sorted(e["niveis"].items(), key=lambda x: int(x[0])):
                 for ft in feats:
@@ -428,6 +450,12 @@ def build_subclasses():
                                       folder_id=sub_folder["_id"], classe=cls)
                     add(pack, doc, key)
                     grants.setdefault(int(lvl), []).append(uuid(pack, doc["_id"]))
+                    for nm_mag in (fs or {}).get("magias_concedidas", []):
+                        ref = resolve_spell_ref(nm_mag)
+                        if ref:
+                            magias_conc.setdefault(int(lvl), []).append(ref)
+                        else:
+                            WARN.append(f"{e['id']}: magia concedida '{nm_mag}' não encontrada")
             for extra in set(car_spec) - seen:
                 WARN.append(f"{e['id']}: automação para '{extra}' não bate com nenhum nome do database")
 
@@ -479,6 +507,9 @@ def build_subclasses():
             advs = []
             for lvl, uu in sorted(grants.items()):
                 advs.append(core.adv_item_grant(sk, lvl, uu, title="Características da Subclasse"))
+            for lvl, uu in sorted(magias_conc.items()):
+                advs.append(core.adv_item_grant(f"{sk}:magias-concedidas", lvl, uu, title="Magias Concedidas",
+                                                spell={"prepared": 2, "method": "pact" if cls == "warlock" else "spell"}))
             for sc in spec.get("escalas", []):
                 advs.append(core.adv_scale(sk, sc["id"], sc["nome"], sc.get("tipo", "number"),
                                            sc["valores"], hint=sc.get("dica", "")))
@@ -606,7 +637,7 @@ def spell_doc(key, e, sp, folder_id):
         "method": "spell", "prepared": 0, "identifier": slug(e["nome"]),
         "activities": {a["_id"]: a for a in acts}, "sourceClass": "",
     }
-    flags = {"classes": classes, "tradicao": e.get("tradicao", "")}
+    flags = gatilhos(sp, {"classes": classes, "tradicao": e.get("tradicao", "")})
     if links:
         flags["links"] = links
     return item(key, e["nome"], "spell", system, img=sp.get("img", "icons/magic/symbols/runes-star-orange-purple.webp"),
@@ -1066,9 +1097,18 @@ def build_itens():
                 usos_sp = dict(usos_sp)
                 usos_sp.setdefault("rec", [])
             magic = rar != "common" or bool(sp.get("bonus")) or bool(att)
-            flags = {"links": links} if links else {}
+            flags = gatilhos(sp, {"links": links} if links else {})
+            if sp.get("recurso_compartilhado"):
+                ref = INDEX.get(sp["recurso_compartilhado"])
+                if ref:
+                    flags["recursoCompartilhado"] = {"pack": ref[0], "id": ref[1],
+                                                     "identificador": sp.get("recurso_ident", "")}
+                elif INDEX:
+                    WARN.append(f"{key}: recurso compartilhado '{sp['recurso_compartilhado']}' não existe")
             if sp.get("acumulo"):
                 flags["acumulo"] = sp["acumulo"]
+            if sp.get("acumulo_critico"):
+                flags["acumuloCritico"] = sp["acumulo_critico"]
 
             if sp.get("base"):
                 b = copy.deepcopy(base_db[sp["base"]])

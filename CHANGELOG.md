@@ -1,5 +1,25 @@
 # Changelog
 
+## 0.6.0
+
+Automação quase completa e modo celular.
+
+- **Motor de automação novo.** Cerca de 200 notas que pediam ação do Mestre viraram automação: custo em PV,
+  empurrar e puxar com checagem de parede, condições e acúmulos no alvo (inclusive só no crítico), repetição de
+  ataques por nível do espaço, janela de escolha de efeitos (runas, amuletos, relíquias, almas de lorde, escamas),
+  dano e cura por turno, cura e recursos ao acertar, gatilhos ao cair a 0 PV e ao conjurar, recuperar espaço de
+  magia, próxima magia sem espaço, mínimo e rerrolagem nos dados de dano, magias que ignoram resistência ou
+  rebaixam imunidade, auras com raio que cresce no 18º nível e magias concedidas pela subclasse.
+- **Cinzas de Guerra** (120) dividem os mesmos usos, num item que entra na ficha sozinho.
+- **Selos e cajados** (23) só dão bônus quando o atributo mínimo é cumprido.
+- **Correção importante**: habilidades que gastam Seda, Fôlego, Fúria, Foco, Pontos de Feitiçaria, Canalizar
+  Divindade e outros recursos não estavam ligadas ao item do recurso. Agora estão.
+- **Modo celular**: painel de tela cheia com abas (Ficha, Ações, Magias, Itens, Chat, Dados, Mapa), alvos por
+  lista, setas para mover o token, janelas do Foundry em tela cheia e interface completa a um toque.
+- **Desempenho no celular**: o mapa só desenha na aba Mapa, resolução e FPS reduzidos, sem animações e sombras
+  caras, montagem só da aba visível e uma atualização por quadro.
+- Opções novas: Motor de automação (mundo), Modo celular e Qualidade do mapa no celular (por aparelho).
+
 ## 0.5.0
 
 Classes novas: o Mestre do Escudo. Inclui tudo da 0.4.0, que não chegou a ser lançada.

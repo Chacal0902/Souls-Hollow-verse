@@ -56,6 +56,7 @@ caracteristicas:
       - nome: Indomável
         passivo: true
         desc: Vantagem em testes de resistência contra amedrontado e encantado.
+        mudancas: [[flags.midi-qol.advantage.save.all, "riderStatuses.frightened || riderStatuses.charmed", override]]
     atividades:
       - tipo: utility
         nome: Recuperar 1 Foco
@@ -63,7 +64,7 @@ caracteristicas:
         condicao: Na primeira vez no combate em que você cai à metade dos PV.
         consome: ["@foco=-1"]
         alcance: self
-    nota: Marque a vantagem contra amedrontado e encantado na hora do teste (o dnd5e não separa vantagem por condição).
+    nota: Com o MidiQOL, a vantagem contra amedrontado e encantado sai sozinha.
   Desabrochar:
     id: desabrochar
     img: icons/magic/nature/lotus-glow-pink.webp

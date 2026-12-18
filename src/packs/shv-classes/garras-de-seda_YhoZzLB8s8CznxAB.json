@@ -5,7 +5,7 @@
  "img": "icons/creatures/claws/claw-talons-glowing-orange.webp",
  "system": {
   "description": {
-   "value": "<p>Durante a Fúria, sua arma ou mãos ganham garras de seda: +1d6 de dano cortante e cada acerto gera 1 Seda.</p><section class=\"secret\" id=\"secret-Dm8IZOphW1qO3BYY\"><p><strong>Nota do Foundry</strong></p><p>Na Fúria, cada acerto corpo a corpo gera 1 Seda.</p></section>",
+   "value": "<p>Durante a Fúria, sua arma ou mãos ganham garras de seda: +1d6 de dano cortante e cada acerto gera 1 Seda.</p><section class=\"secret\" id=\"secret-Lr1fcMDaGWT7dr7G\"><p><strong>Nota do Foundry</strong></p><p>Na Fúria, cada acerto corpo a corpo gera 1 Seda sozinho.</p></section>",
    "chat": ""
   },
   "source": {
@@ -33,96 +33,7 @@
   "properties": [],
   "requirements": "Brasão da Fera",
   "identifier": "garras-de-seda",
-  "activities": {
-   "kmAky72ICDcmI9OE": {
-    "type": "utility",
-    "name": "Ganhar 1 Seda (acerto)",
-    "_id": "kmAky72ICDcmI9OE",
-    "activation": {
-     "type": "",
-     "value": null,
-     "override": false,
-     "condition": ""
-    },
-    "consumption": {
-     "scaling": {
-      "allowed": false,
-      "max": ""
-     },
-     "spellSlot": true,
-     "targets": [
-      {
-       "type": "itemUses",
-       "value": "@seda=-1",
-       "target": "",
-       "scaling": {}
-      }
-     ]
-    },
-    "description": {
-     "chatFlavor": ""
-    },
-    "duration": {
-     "units": "inst",
-     "concentration": false,
-     "override": false,
-     "value": "",
-     "special": ""
-    },
-    "effects": [],
-    "range": {
-     "override": false,
-     "units": "self",
-     "special": "",
-     "value": ""
-    },
-    "target": {
-     "template": {
-      "contiguous": false,
-      "units": "ft",
-      "type": "",
-      "stationary": false,
-      "size": "",
-      "count": "",
-      "width": "",
-      "height": ""
-     },
-     "affects": {
-      "choice": false,
-      "count": "",
-      "type": "self",
-      "special": ""
-     },
-     "override": false,
-     "prompt": true
-    },
-    "uses": {
-     "spent": 0,
-     "recovery": [],
-     "max": ""
-    },
-    "sort": 100000,
-    "roll": {
-     "prompt": false,
-     "visible": false,
-     "name": "",
-     "formula": ""
-    },
-    "img": null,
-    "visibility": {
-     "identifier": "",
-     "level": {
-      "min": null,
-      "max": null
-     },
-     "requireAttunement": false,
-     "requireIdentification": false,
-     "requireMagic": false
-    },
-    "behaviors": [],
-    "flags": {}
-   }
-  },
+  "activities": {},
   "advancement": {},
   "enchant": {}
  },
@@ -173,7 +84,13 @@
    "sort": 0,
    "flags": {
     "souls-hollow-verse": {
-     "durante": "rage"
+     "durante": "rage",
+     "ganho": {
+      "item": "seda",
+      "qtd": 1,
+      "quando": "acertoCorpo",
+      "durante": "rage"
+     }
     }
    },
    "start": null,

@@ -35,7 +35,20 @@ caracteristicas:
         condicao: Uma vez por turno, quando a criatura empurrada bate numa superfície sólida.
         alcance: 60
         dano: ["1d8 bludgeoning"]
-    nota: Ao causar dano a uma única criatura com magia de 1º nível ou maior, empurre-a 10 pés em linha reta.
+      - tipo: utility
+        nome: Cometa Contido (empurrar 10 pés)
+        ativacao: nenhuma
+        alcance: qualquer
+        alvo:
+          tipo: criatura
+          qtd: 1
+        auto:
+          alvosUso:
+            empurrar: 10
+    nota: Ao conjurar magia de 1º círculo ou maior, o módulo oferece o empurrão no alvo marcado.
+    ao_conjurar:
+      atividade: Cometa Contido (empurrar 10 pés)
+      nivelMin: 1
   Corpo de Cristal:
     id: corpo-de-cristal
     img: icons/magic/defensive/armor-stone-skin.webp
@@ -76,4 +89,6 @@ caracteristicas:
         ativacao: acao
         consome: [1]
         magia: cometa de azur
-    nota: Depois de conjurar, aplique 1 nível de exaustão (um Frasco Cerúleo o remove).
+        auto:
+          exaustao: 1
+    nota: O nível de exaustão entra sozinho; um Frasco Cerúleo o remove.

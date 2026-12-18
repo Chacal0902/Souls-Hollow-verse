@@ -5,7 +5,7 @@
  "img": "icons/magic/holy/chalice-glowing-gold.webp",
  "system": {
   "description": {
-   "value": "<p>Uma vez por descanso longo, conjure <em>cura completa</em> sem espaço; o alvo ganha 1 Discernimento.</p><section class=\"secret\" id=\"secret-BaF4qLAPduedS6MH\"><p><strong>Nota do Foundry</strong></p><p>O alvo ganha 1 Discernimento.</p></section>",
+   "value": "<p>Uma vez por descanso longo, conjure <em>cura completa</em> sem espaço; o alvo ganha 1 Discernimento.</p>",
    "chat": ""
   },
   "source": {
@@ -92,7 +92,17 @@
      "value": "",
      "special": ""
     },
-    "flags": {},
+    "flags": {
+     "souls-hollow-verse": {
+      "auto": {
+       "recurso": {
+        "item": "discernimento",
+        "qtd": 1,
+        "alvo": "alvos"
+       }
+      }
+     }
+    },
     "range": {
      "override": false,
      "units": "self",

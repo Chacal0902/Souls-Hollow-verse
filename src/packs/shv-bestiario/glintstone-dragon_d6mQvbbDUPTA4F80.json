@@ -1267,7 +1267,7 @@
    "img": "icons/magic/earth/projectile-stone-boulder-purple.webp",
    "system": {
     "description": {
-     "value": "<p>Arremessa rochas com gravidade.</p><p>Três rochas: cada uma faz ataque mágico à distância, 2d6 de concussão.</p><p><strong><em>Usando um Espaço de Magia de Nível Superior.</em></strong> +1 rocha por nível acima do 2º.</p><p><strong>Tradição:</strong> Feitiçaria (Gravidade). <strong>Listas:</strong> Mago, Feiticeiro.</p><section class=\"secret\" id=\"secret-M3aH5p4dKa2spoOC\"><p><strong>Nota do Foundry</strong></p><p>Um ataque por rocha (3, +1 por nível de espaço acima do 2º).</p></section><p class=\"shv-fonte\"><small>Original: Rock Sling · Jogo: ER</small></p>",
+     "value": "<p>Arremessa rochas com gravidade.</p><p>Três rochas: cada uma faz ataque mágico à distância, 2d6 de concussão.</p><p><strong><em>Usando um Espaço de Magia de Nível Superior.</em></strong> +1 rocha por nível acima do 2º.</p><p><strong>Tradição:</strong> Feitiçaria (Gravidade). <strong>Listas:</strong> Mago, Feiticeiro.</p><section class=\"secret\" id=\"secret-fe6eCpNA4Sc9ymxR\"><p><strong>Nota do Foundry</strong></p><p>O módulo faz um ataque por rocha sozinho (3, +1 por nível de espaço acima do 2º).</p></section><p class=\"shv-fonte\"><small>Original: Rock Sling · Jogo: ER</small></p>",
      "chat": ""
     },
     "source": {
@@ -1445,7 +1445,13 @@
        "requireIdentification": false,
        "requireMagic": false
       },
-      "flags": {},
+      "flags": {
+       "souls-hollow-verse": {
+        "auto": {
+         "repetir": "3 + @nivelAcima"
+        }
+       }
+      },
       "behaviors": []
      }
     },

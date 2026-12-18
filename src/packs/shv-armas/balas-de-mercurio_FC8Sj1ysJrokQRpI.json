@@ -5,7 +5,7 @@
  "img": "icons/commodities/metal/fragments-steel-barbed.webp",
  "system": {
   "description": {
-   "value": "<p><em>Munição, comum</em></p><blockquote class=\"shv-epigrafe\"><p><em>Balas misturadas com sangue do caçador.</em></p></blockquote><p>Munição de pistola de caçador. Você pode criar 5 balas perdendo 1d6 PV (ação bônus).</p><p class=\"shv-fonte\"><small>Original: Quicksilver Bullets · Jogo: BB</small></p><section class=\"secret\" id=\"secret-4lDSydOJ2eNFYD1n\"><p><strong>Nota do Foundry</strong></p><p>Aplique o dano a você e some 5 à quantidade.</p></section>",
+   "value": "<p><em>Munição, comum</em></p><blockquote class=\"shv-epigrafe\"><p><em>Balas misturadas com sangue do caçador.</em></p></blockquote><p>Munição de pistola de caçador. Você pode criar 5 balas perdendo 1d6 PV (ação bônus).</p><p class=\"shv-fonte\"><small>Original: Quicksilver Bullets · Jogo: BB</small></p>",
    "chat": ""
   },
   "source": {
@@ -42,11 +42,10 @@
   },
   "properties": [],
   "activities": {
-   "kaBL9KIfy8RKfDFO": {
-    "type": "damage",
+   "3vsnOFqBhptQausX": {
+    "type": "utility",
     "name": "Fabricar 5 balas (1d6 PV)",
-    "_id": "kaBL9KIfy8RKfDFO",
-    "sort": 100000,
+    "_id": "3vsnOFqBhptQausX",
     "activation": {
      "type": "bonus",
      "value": null,
@@ -103,29 +102,12 @@
      "recovery": [],
      "max": ""
     },
-    "damage": {
-     "critical": {
-      "allow": false,
-      "bonus": ""
-     },
-     "parts": [
-      {
-       "number": 1,
-       "denomination": 6,
-       "bonus": "",
-       "custom": {
-        "enabled": false,
-        "formula": ""
-       },
-       "types": [],
-       "modifiers": [],
-       "scaling": {
-        "number": 1,
-        "mode": "",
-        "formula": ""
-       }
-      }
-     ]
+    "sort": 100000,
+    "roll": {
+     "prompt": false,
+     "visible": false,
+     "name": "",
+     "formula": ""
     },
     "img": null,
     "visibility": {
@@ -139,7 +121,14 @@
      "requireMagic": false
     },
     "behaviors": [],
-    "flags": {}
+    "flags": {
+     "souls-hollow-verse": {
+      "auto": {
+       "custoPV": "1d6",
+       "quantidade": 5
+      }
+     }
+    }
    }
   },
   "identifier": "balas-de-mercurio",

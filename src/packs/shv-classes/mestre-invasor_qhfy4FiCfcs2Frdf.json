@@ -5,7 +5,7 @@
  "img": "icons/magic/perception/eye-ringed-glow-angry-red.webp",
  "system": {
   "description": {
-   "value": "<p>Você pode usar Orbe do Olho Vermelho uma vez por descanso curto, levar até três aliados e, ao chegar, todos ganham uma rodada surpresa se não forem notados.</p><section class=\"secret\" id=\"secret-cOWD9wBYPlaUznyA\"><p><strong>Nota do Foundry</strong></p><p>No Orbe do Olho Vermelho, mude a recuperação para descanso curto. Leve até três aliados; ao chegar, todos ganham uma rodada surpresa se não forem notados.</p></section>",
+   "value": "<p>Você pode usar Orbe do Olho Vermelho uma vez por descanso curto, levar até três aliados e, ao chegar, todos ganham uma rodada surpresa se não forem notados.</p><section class=\"secret\" id=\"secret-a58pjxUSrp3BPxRp\"><p><strong>Nota do Foundry</strong></p><p>O Orbe do Olho Vermelho passa a voltar no descanso curto sozinho. Leve até três aliados; ao chegar, todos ganham uma rodada surpresa se não forem notados.</p></section>",
    "chat": ""
   },
   "source": {
@@ -45,7 +45,16 @@
  },
  "flags": {
   "souls-hollow-verse": {
-   "dbId": "ds-sub-espirito-invasor:mestre-invasor"
+   "dbId": "ds-sub-espirito-invasor:mestre-invasor",
+   "aoReceber": {
+    "recuperacao": {
+     "item": "orbe-do-olho-vermelho",
+     "rec": [
+      "sr",
+      "lr"
+     ]
+    }
+   }
   }
  },
  "_stats": {

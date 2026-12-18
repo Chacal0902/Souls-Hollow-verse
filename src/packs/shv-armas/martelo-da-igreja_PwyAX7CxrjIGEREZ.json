@@ -5,7 +5,7 @@
  "img": "icons/weapons/swords/greatsword-guard.webp",
  "system": {
   "description": {
-   "value": "<p><em>Arma de truque, incomum</em></p><blockquote class=\"shv-epigrafe\"><p><em>Espada de prata que se encaixa num martelo de pedra enorme.</em></p></blockquote><p>Forma 1 (espada): 1d8 cortante, versátil. Forma 2 (martelo): 2d8 concussão, pesada, duas mãos; um acerto crítico deixa o alvo caído.</p><p><strong>Dano:</strong> 1d8 cortante / 2d8 concussão</p><p class=\"shv-fonte\"><small>Original: Kirkhammer · Jogo: BB</small></p><section class=\"secret\" id=\"secret-8EdRfBI61GyAsxYL\"><p><strong>Nota do Foundry</strong></p><p>Na forma de martelo, um crítico deixa o alvo caído.</p></section>",
+   "value": "<p><em>Arma de truque, incomum</em></p><blockquote class=\"shv-epigrafe\"><p><em>Espada de prata que se encaixa num martelo de pedra enorme.</em></p></blockquote><p>Forma 1 (espada): 1d8 cortante, versátil. Forma 2 (martelo): 2d8 concussão, pesada, duas mãos; um acerto crítico deixa o alvo caído.</p><p><strong>Dano:</strong> 1d8 cortante / 2d8 concussão</p><p class=\"shv-fonte\"><small>Original: Kirkhammer · Jogo: BB</small></p>",
    "chat": ""
   },
   "price": {
@@ -293,7 +293,17 @@
      "requireIdentification": false,
      "requireMagic": false
     },
-    "flags": {},
+    "flags": {
+     "souls-hollow-verse": {
+      "auto": {
+       "aoCritico": {
+        "status": [
+         "prone"
+        ]
+       }
+      }
+     }
+    },
     "behaviors": []
    }
   },

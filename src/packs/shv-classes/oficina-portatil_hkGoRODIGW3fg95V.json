@@ -5,7 +5,7 @@
  "img": "icons/environment/settlement/blacksmith.webp",
  "system": {
   "description": {
-   "value": "<p>Suas Ferramentas (regras de Seda) recarregam em descanso curto, e você pode gastar Seda em vez de cargas de ferramenta (1 Seda = 1 carga).</p><section class=\"secret\" id=\"secret-hsbvl3L46eY9gBWq\"><p><strong>Nota do Foundry</strong></p><p>Suas Ferramentas recarregam no descanso curto e você pode gastar Seda no lugar das cargas (1 Seda = 1 carga). Se tiver Ferramentas da Caça, mude a recuperação delas para descanso curto.</p></section>",
+   "value": "<p>Suas Ferramentas (regras de Seda) recarregam em descanso curto, e você pode gastar Seda em vez de cargas de ferramenta (1 Seda = 1 carga).</p><section class=\"secret\" id=\"secret-RYfVEYanbdTNq07M\"><p><strong>Nota do Foundry</strong></p><p>As Ferramentas da Caça passam a voltar no descanso curto sozinhas. Você pode gastar Seda no lugar das cargas (1 Seda = 1 carga).</p></section>",
    "chat": ""
   },
   "source": {
@@ -45,7 +45,16 @@
  },
  "flags": {
   "souls-hollow-verse": {
-   "dbId": "hk-sub-brasao-arquiteto:oficina-portatil"
+   "dbId": "hk-sub-brasao-arquiteto:oficina-portatil",
+   "aoReceber": {
+    "recuperacao": {
+     "item": "ferramentas-da-caca",
+     "rec": [
+      "sr",
+      "lr"
+     ]
+    }
+   }
   }
  },
  "_stats": {

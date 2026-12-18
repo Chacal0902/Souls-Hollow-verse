@@ -277,7 +277,7 @@
   },
   {
    "_id": "dAKEWhVlinvTlzZv",
-   "name": "Configurações",
+   "name": "Motor de automação",
    "type": "text",
    "title": {
     "show": true,
@@ -286,7 +286,7 @@
    "image": {},
    "text": {
     "format": 1,
-    "content": "<p>Em <em>Configurar Módulos</em>, o módulo tem opções para ligar ou desligar: acúmulos automáticos, limite de acúmulo, decaimento, crítico dobrando acúmulo, Exposto automático, ganho de Seda/ALMA, vínculos entre itens, efeitos durante a Fúria, modo das fases de chefe, anúncio de fase no chat, escudo das classes novas, exigir escudo e auras sem o Aura Effects.</p> <h2>Para desenvolvedores</h2> <p><code>game.modules.get(\"souls-hollow-verse\").api</code> expõe: <code>acumular(actor, tipo, valor)</code>, <code>removerAcumulo(actor, pontos)</code>, <code>alternarStatus(actor, status, ativo)</code>, <code>resolverVinculos(actor)</code>, <code>sincronizarDurante(actor)</code>, <code>emFuria(actor)</code>, <code>gerador()</code>, <code>gerar(opcoes)</code> e <code>fases</code> (iniciar, desfazer, reiniciar e abrir o editor de fases de um ator) e <code>escudo</code> (estado, categoria, sincronizar, auras e resolverOrigem).</p>",
+    "content": "<p>Desde a versão 0.6.0, quase tudo que antes ficava numa nota (\"aplique o dano a você\", \"empurre 10 pés\", \"ligue o efeito escolhido\") acontece sozinho. O que o motor faz:</p> <ul> <li><strong>Custo em PV</strong>: Balas de Sangue, Queimar Sangue, Fabricar balas de mercúrio, Transfusão.</li> <li><strong>Empurrar e puxar</strong> respeitando paredes: Chicote do Caos, Laço Vivo, Cometa Contido.</li> <li><strong>Condições e acúmulos no alvo</strong>: o Golpe Visceral tira o Exposto, o martelo da Igreja derruba no crítico, a Uchigatana só sangra no crítico, o Filho do Cosmos dá 3 pontos de Frenesi a quem falha.</li> <li><strong>Repetições</strong>: um ataque por alma, rocha, chama ou orbe, já contando o nível do espaço; os três cortes da Katana dos Rios.</li> <li><strong>Escolhas</strong>: runas de Caryll, Grande Runa, relíquias, amuletos, almas de lorde e as Escamas do Malnascido abrem uma janela para ligar os efeitos certos.</li> <li><strong>Por turno e por acerto</strong>: Fluxo de Poder e a Chikage tiram PV no início do turno; Êxtase da Caçada, Lenda do Lobo e Frenesi de Seda curam a cada acerto; Fôlego Firme devolve Fôlego na iniciativa e no crítico; Garras de Seda geram Seda na Fúria.</li> <li><strong>Gatilhos</strong>: ao cair a 0 PV, o módulo oferece Resiliência do Esvaziado e Imortalidade Primordial; ao conjurar, oferece Transfusão, Escamas de Cristal, Lança Cristalina e Cometa Contido.</li> <li><strong>Espaços de magia</strong>: Frasco Cerúleo e Sangue Real recuperam um espaço pela janela; Sinapse Cósmica deixa a próxima magia de graça.</li> <li><strong>Dados e resistências</strong>: mínimo 3 nos dados de força e frio (Catalisador de Cristal), rerrolar 1 no fogo (Chama na Palma), magias de fogo que ignoram resistência e rebaixam imunidade (Filho da Bruxa, Senhor da Chama Frenética), Lança de Alma Cristalina ignora resistência a força.</li> <li><strong>Requisitos</strong>: selos e cajados só dão bônus com o atributo mínimo; as 120 Cinzas de Guerra dividem os mesmos usos (o item de usos entra na ficha sozinho).</li> <li><strong>Auras com raio por nível</strong>: Aura do Julgamento, Aura da Caçada, Aura da Árvore e Aura da Coroa (10 pés, 30 no 18º nível).</li> <li><strong>Magias concedidas</strong> entram na ficha com a subclasse, sempre preparadas.</li> </ul> <p>Com o MidiQOL, os empurrões e acúmulos saem quando o alvo é atingido ou falha no teste. Sem ele, o cartão no chat traz botões (\"Curar 6 PV\", \"Lobo falhou\"). Tudo pode ser desligado na opção <em>Motor de automação</em>.</p>",
     "markdown": ""
    },
    "video": {
@@ -313,6 +313,84 @@
     "compendiumSource": null
    },
    "_key": "!journal.pages!z6a2hgoVC2JFZToM.dAKEWhVlinvTlzZv"
+  },
+  {
+   "_id": "y2luXTSuyyWPiz1B",
+   "name": "Modo celular",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "image": {},
+   "text": {
+    "format": 1,
+    "content": "<p>Quem joga pelo telefone recebe um painel feito para o polegar, com abas embaixo:</p> <ul> <li><strong>Ficha</strong>: PV com botões de dano, cura e PV temporários, CA, iniciativa, condições (toque para tirar ou pôr), atributos e testes de resistência, perícias, inspiração, exaustão, testes contra a morte e descansos.</li> <li><strong>Ações</strong>: tudo que dá para usar, separado em ação, ação bônus, reação e outras, com usos restantes; alvos escolhidos numa lista dos tokens mais próximos; botão de encerrar turno e rolar iniciativa.</li> <li><strong>Magias</strong>: espaços em bolinhas, concentração, magias por círculo e a opção de preparar.</li> <li><strong>Itens</strong>: moedas, carga, busca, equipar, usar e mudar quantidade; a descrição abre no toque.</li> <li><strong>Chat</strong>: as últimas mensagens com os botões de dano e de teste funcionando, e o campo para escrever ou rolar (<code>/r 1d20+5</code>).</li> <li><strong>Dados</strong>: monte a rolagem tocando nos dados, com modificador e vantagem ou desvantagem.</li> <li><strong>Mapa</strong>: o mapa do Foundry com setas para andar uma casa (paredes e regras de movimento valem), zoom, centralizar no seu token e escolher alvos.</li> </ul> <p>As janelas do Foundry (testes, rolagens, fichas, diários) abrem em tela cheia ou como gaveta de baixo. O botão de monitor no topo abre a interface completa; o botão redondo volta ao painel.</p> <h2>Desempenho</h2> <p>O mapa só é desenhado quando a aba Mapa está aberta. No modo celular o canvas usa menos pixels, sem antialias e com a GPU em modo econômico; FPS máximo, modo de desempenho e animação de luz são ajustados só naquele aparelho (e voltam ao normal se o modo for desligado). A interface perde transições, sombras e desfoques, e cada aba monta só o que está na tela, atualizando uma vez por quadro. Em teste num telefone simulado com processador 6 vezes mais lento, trocar de aba levou entre 25 e 150 ms, aplicar dano 50 ms, e rolar a lista de itens não travou nenhuma vez.</p> <p>Nas configurações (só do aparelho): <em>Modo celular</em> (automático, sempre ligado ou desligado) e <em>Qualidade do mapa no celular</em> (leve, equilibrada ou bonita).</p>",
+    "markdown": ""
+   },
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "sort": 900000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "category": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!journal.pages!z6a2hgoVC2JFZToM.y2luXTSuyyWPiz1B"
+  },
+  {
+   "_id": "SQJCcqUO9zSFJYbt",
+   "name": "Configurações",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "image": {},
+   "text": {
+    "format": 1,
+    "content": "<p>Em <em>Configurar Módulos</em>, o módulo tem opções para ligar ou desligar: acúmulos automáticos, limite de acúmulo, decaimento, crítico dobrando acúmulo, Exposto automático, ganho de Seda/ALMA, vínculos entre itens, efeitos durante a Fúria, modo das fases de chefe, anúncio de fase no chat, escudo das classes novas, exigir escudo, auras sem o Aura Effects e o motor de automação. Cada jogador escolhe no próprio aparelho o modo celular e a qualidade do mapa.</p> <h2>Para desenvolvedores</h2> <p><code>game.modules.get(\"souls-hollow-verse\").api</code> expõe: <code>acumular(actor, tipo, valor)</code>, <code>removerAcumulo(actor, pontos)</code>, <code>alternarStatus(actor, status, ativo)</code>, <code>resolverVinculos(actor)</code>, <code>sincronizarDurante(actor)</code>, <code>emFuria(actor)</code>, <code>gerador()</code>, <code>gerar(opcoes)</code> e <code>fases</code> (iniciar, desfazer, reiniciar e abrir o editor de fases de um ator), <code>escudo</code> (estado, categoria, sincronizar, auras e resolverOrigem), <code>automacao</code> (empurrar, escolherEfeitos, ajustarUsos, recuperarEspaco...) e <code>celular</code> (abrir uma aba, alternar a interface completa).</p>",
+    "markdown": ""
+   },
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "sort": 1000000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "category": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!journal.pages!z6a2hgoVC2JFZToM.SQJCcqUO9zSFJYbt"
   }
  ],
  "folder": "hgEpnKzgWC5pcicz",

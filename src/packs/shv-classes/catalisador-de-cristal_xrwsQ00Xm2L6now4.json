@@ -5,7 +5,7 @@
  "img": "icons/commodities/gems/gem-rough-cushion-blue.webp",
  "system": {
   "description": {
-   "value": "<p>Suas magias de dano de força ou frio causam +1 de dano por dado de dano de 1 ou 2 (reroll limitado: trate 1 e 2 como 3). Você aprende <em>Flecha da Alma</em> (ver magias) sem que conte no limite de truques.</p><section class=\"secret\" id=\"secret-uYJhru0Sk09sKpqo\"><p><strong>Nota do Foundry</strong></p><p>Em magias de dano de força ou frio, trate resultados 1 e 2 nos dados de dano como 3 (na janela de dano, acrescente o modificador \"min3\" aos dados, ex.: 3d10min3). A magia Flecha da Alma está no compêndio de Magias; ela não conta no limite de truques.</p></section>",
+   "value": "<p>Suas magias de dano de força ou frio causam +1 de dano por dado de dano de 1 ou 2 (reroll limitado: trate 1 e 2 como 3). Você aprende <em>Flecha da Alma</em> (ver magias) sem que conte no limite de truques.</p><section class=\"secret\" id=\"secret-GWJ4FSXLstd9UW9Q\"><p><strong>Nota do Foundry</strong></p><p>O mínimo 3 nos dados de força e frio entra sozinho na rolagem. Flecha da Alma é concedida e não conta no limite de truques.</p></section>",
    "chat": ""
   },
   "source": {
@@ -37,7 +37,79 @@
   "advancement": {},
   "enchant": {}
  },
- "effects": [],
+ "effects": [
+  {
+   "_id": "pH6IhuugRDaemcYS",
+   "name": "Catalisador de Cristal",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "flags.souls-hollow-verse.danoMinimo.force",
+      "value": "3",
+      "type": "override",
+      "phase": "initial",
+      "priority": null,
+      "_id": "pWXVkAVtmdpPflMT",
+      "conditions": "{}",
+      "replacement": ""
+     },
+     {
+      "key": "flags.souls-hollow-verse.danoMinimo.cold",
+      "value": "3",
+      "type": "override",
+      "phase": "initial",
+      "priority": null,
+      "_id": "ov8WyxN9pV2WKYdF",
+      "conditions": "{}",
+      "replacement": ""
+     }
+    ],
+    "rider": {
+     "statuses": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": false
+   },
+   "disabled": false,
+   "transfer": true,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "Nos dados de dano de força ou frio, resultados 1 e 2 contam como 3.",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!xrwsQ00Xm2L6now4.pH6IhuugRDaemcYS"
+  }
+ ],
  "folder": "gAIJct9vJRlWL8pv",
  "sort": 0,
  "ownership": {

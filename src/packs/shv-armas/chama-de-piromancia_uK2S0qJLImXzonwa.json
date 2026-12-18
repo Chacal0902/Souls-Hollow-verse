@@ -4,14 +4,105 @@
  "type": "equipment",
  "img": "icons/magic/fire/flame-burning-hand-orange.webp",
  "system": {
-  "activities": {},
+  "activities": {
+   "deZDXSdEdD0a7JRB": {
+    "type": "utility",
+    "name": "Escolher",
+    "_id": "deZDXSdEdD0a7JRB",
+    "activation": {
+     "type": "",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": []
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "self",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 100000,
+    "roll": {
+     "prompt": false,
+     "visible": false,
+     "name": "",
+     "formula": ""
+    },
+    "img": null,
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {
+     "souls-hollow-verse": {
+      "auto": {
+       "escolher": {
+        "grupo": "chama",
+        "max": 1
+       }
+      }
+     }
+    }
+   }
+  },
   "uses": {
    "spent": 0,
    "recovery": [],
    "max": ""
   },
   "description": {
-   "value": "<p><em>Foco arcano, incomum (requer sintonia)</em></p><blockquote class=\"shv-epigrafe\"><p><em>Uma chama que vive na palma.</em></p></blockquote><p>Foco para piromancias. Pode ser reforçada: +1 (raro) e +2 (muito raro) em ataques e CD de magias de fogo.</p><p class=\"shv-fonte\"><small>Original: Pyromancy Flame · Jogo: DS</small></p><section class=\"secret\" id=\"secret-Kx1L4TmHTI9KbCvf\"><p><strong>Nota do Foundry</strong></p><p>O bônus vale só para magias de fogo; ligue o efeito ao conjurá-las se quiser rigor.</p></section>",
+   "value": "<p><em>Foco arcano, incomum (requer sintonia)</em></p><blockquote class=\"shv-epigrafe\"><p><em>Uma chama que vive na palma.</em></p></blockquote><p>Foco para piromancias. Pode ser reforçada: +1 (raro) e +2 (muito raro) em ataques e CD de magias de fogo.</p><p class=\"shv-fonte\"><small>Original: Pyromancy Flame · Jogo: DS</small></p><section class=\"secret\" id=\"secret-8bV9fjWnslCiq7XN\"><p><strong>Nota do Foundry</strong></p><p>O bônus vale só para magias de fogo.</p></section>",
    "chat": ""
   },
   "identifier": "chama-de-piromancia",
@@ -129,7 +220,11 @@
    "tint": "#ffffff",
    "statuses": [],
    "sort": 0,
-   "flags": {},
+   "flags": {
+    "souls-hollow-verse": {
+     "escolha": "chama"
+    }
+   },
    "start": null,
    "showIcon": 1,
    "folder": null,
@@ -210,7 +305,11 @@
    "tint": "#ffffff",
    "statuses": [],
    "sort": 0,
-   "flags": {},
+   "flags": {
+    "souls-hollow-verse": {
+     "escolha": "chama"
+    }
+   },
    "start": null,
    "showIcon": 1,
    "folder": null,

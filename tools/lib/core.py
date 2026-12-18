@@ -243,7 +243,7 @@ def activity(owner_key, kind, spec):
     cons = spec.get("consome")
     if cons is not None:
         for c in (cons if isinstance(cons, list) else [cons]):
-            if isinstance(c, (int, str)) and not (isinstance(c, str) and ":" in c):
+            if isinstance(c, int) or (isinstance(c, str) and not c.startswith("@")):
                 targets.append({"type": "itemUses", "value": str(c), "target": "", "scaling": {}})
             elif isinstance(c, str):  # "@seda" ou "@seda=2": usos de outro item, pelo identificador
                 tgt, _, val = c.lstrip("@").partition("=")

@@ -18,7 +18,7 @@ EXTRA_OK = {"Activity:*": {"consumption.scaling.max", "target.template.size", "t
 
 MIDI_ACT_OK = {"useConditionText", "effectConditionText", "midiProperties", "triggeredActivityId",
                "triggeredActivityTargets", "triggeredActivityConditionText", "triggeredActivityConsume",
-               "triggeredActivityConfigure", "chooseEffects", "magicEffect", "magicDamage"}
+               "triggeredActivityConfigure", "chooseEffects", "magicEffect", "magicDamage", "ignoreTraits"}
 # chaves de efeito do MidiQOL usadas pelo módulo (conferidas no FLAGS.md do MidiQOL 14)
 MIDI_FLAGS = [
     r"optional\.\w+\.(label|count|countAlt|activation|force|acOnHit|acOnAttack|criticalDamage)",
@@ -28,7 +28,7 @@ MIDI_FLAGS = [
     r"(advantage|disadvantage)\.concentration",
     r"grants\.(advantage|disadvantage)\.attack\.(all|mwak|rwak|msak|rsak)",
     r"(semiSuperSaver|superSaver|magicResistance)\.(all|str|dex|con|int|wis|cha)",
-    r"uncanny-dodge", r"actions\.reactionsMax",
+    r"uncanny-dodge", r"actions\.reactionsMax", r"range\.(mwak|rwak|msak|rsak)",
 ]
 
 
@@ -50,7 +50,7 @@ def check(kind, obj, errs, where):
         # campos do MidiQOL nas atividades (o dnd5e descarta quando o MidiQOL não está ativo)
         if kind.startswith("Activity:") and (path in ("useConditionText", "effectConditionText") or
                                              path.split(".")[0] == "midiProperties"):
-            if path.split(".")[-1] in MIDI_ACT_OK:
+            if path.split(".")[-1].rstrip("[]") in MIDI_ACT_OK:
                 continue
         # escalas de dado em qualquer nível
         if re.fullmatch(r"configuration\.scale\.\d+\.(number|faces|modifiers|value)", path) and kind == "Advancement:ScaleValue":

@@ -5,7 +5,7 @@
  "img": "icons/skills/melee/strike-sword-blood-red.webp",
  "system": {
   "description": {
-   "value": "<p>Como ação bônus, você corta a si mesmo (perde 1d4 PV) e forma uma lâmina de sangue coagulado: arma corpo a corpo com acuidade, 1d8 cortante + Acúmulo de Sangramento (1). Ela conta como mágica e usa Carisma para ataque e dano.</p><section class=\"secret\" id=\"secret-21oqKbYTHXv8PMVC\"><p><strong>Nota do Foundry</strong></p><p>A lâmina conta como mágica e tem acuidade (o ataque já usa Carisma). Aplique o dano de \"Cortar-se\" a você mesmo.</p></section>",
+   "value": "<p>Como ação bônus, você corta a si mesmo (perde 1d4 PV) e forma uma lâmina de sangue coagulado: arma corpo a corpo com acuidade, 1d8 cortante + Acúmulo de Sangramento (1). Ela conta como mágica e usa Carisma para ataque e dano.</p><section class=\"secret\" id=\"secret-bh2QN0a8LMK7lBwk\"><p><strong>Nota do Foundry</strong></p><p>A lâmina conta como mágica e tem acuidade (o ataque já usa Carisma).</p></section>",
    "chat": ""
   },
   "source": {
@@ -34,11 +34,10 @@
   "requirements": "Patrono: A Mãe Formless",
   "identifier": "lamina-de-sangue",
   "activities": {
-   "TAvxnJ4MjZwRD525": {
-    "type": "damage",
+   "8UCPtWVBT4j5aSVa": {
+    "type": "utility",
     "name": "Cortar-se (1d4)",
-    "_id": "TAvxnJ4MjZwRD525",
-    "sort": 100000,
+    "_id": "8UCPtWVBT4j5aSVa",
     "activation": {
      "type": "bonus",
      "value": null,
@@ -95,29 +94,12 @@
      "recovery": [],
      "max": ""
     },
-    "damage": {
-     "critical": {
-      "allow": false,
-      "bonus": ""
-     },
-     "parts": [
-      {
-       "number": 1,
-       "denomination": 4,
-       "bonus": "",
-       "custom": {
-        "enabled": false,
-        "formula": ""
-       },
-       "types": [],
-       "modifiers": [],
-       "scaling": {
-        "number": 1,
-        "mode": "",
-        "formula": ""
-       }
-      }
-     ]
+    "sort": 100000,
+    "roll": {
+     "prompt": false,
+     "visible": false,
+     "name": "",
+     "formula": ""
     },
     "img": null,
     "visibility": {
@@ -131,7 +113,13 @@
      "requireMagic": false
     },
     "behaviors": [],
-    "flags": {}
+    "flags": {
+     "souls-hollow-verse": {
+      "auto": {
+       "custoPV": "1d4"
+      }
+     }
+    }
    },
    "MbcjVXPmea5s7ugz": {
     "type": "attack",

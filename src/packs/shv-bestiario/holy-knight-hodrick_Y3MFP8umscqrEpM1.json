@@ -1653,7 +1653,7 @@
    "img": "icons/magic/fire/flame-burning-fist-strike.webp",
    "system": {
     "description": {
-     "value": "<p>Você queima a própria vida para lutar mais forte.</p><p>Seus ataques e magias causam +1d6 de dano, mas você perde 1d4 PV no início de cada turno.</p><p><strong>Tradição:</strong> Piromancia. <strong>Listas:</strong> Feiticeiro, Bruxo, Paladino.</p><section class=\"secret\" id=\"secret-vmsDW628u5V1nU1o\"><p><strong>Nota do Foundry</strong></p><p>Tire 1d4 PV no início de cada turno.</p></section><p class=\"shv-fonte\"><small>Original: Power Within · Jogo: DS</small></p>",
+     "value": "<p>Você queima a própria vida para lutar mais forte.</p><p>Seus ataques e magias causam +1d6 de dano, mas você perde 1d4 PV no início de cada turno.</p><p><strong>Tradição:</strong> Piromancia. <strong>Listas:</strong> Feiticeiro, Bruxo, Paladino.</p><p class=\"shv-fonte\"><small>Original: Power Within · Jogo: DS</small></p>",
      "chat": ""
     },
     "source": {
@@ -1887,7 +1887,14 @@
      "tint": "#ffffff",
      "statuses": [],
      "sort": 0,
-     "flags": {},
+     "flags": {
+      "souls-hollow-verse": {
+       "perTurno": {
+        "dano": "1d4",
+        "momento": "inicio"
+       }
+      }
+     },
      "start": null,
      "showIcon": 1,
      "folder": null,

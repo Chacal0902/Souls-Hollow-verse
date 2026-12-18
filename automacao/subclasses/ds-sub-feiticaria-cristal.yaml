@@ -4,9 +4,20 @@ caracteristicas:
     id: catalisador-de-cristal
     img: icons/commodities/gems/gem-rough-cushion-blue.webp
     nota: >-
-      Em magias de dano de força ou frio, trate resultados 1 e 2 nos dados de dano como 3 (na janela de dano,
-      acrescente o modificador "min3" aos dados, ex.: 3d10min3). A magia Flecha da Alma está no compêndio de
-      Magias; ela não conta no limite de truques.
+      O mínimo 3 nos dados de força e frio entra sozinho na rolagem. Flecha da Alma é concedida e não conta no limite de truques.
+    efeitos:
+      - nome: Catalisador de Cristal
+        passivo: true
+        mudancas:
+          -   - flags.souls-hollow-verse.danoMinimo.force
+              - '3'
+              - override
+          -   - flags.souls-hollow-verse.danoMinimo.cold
+              - '3'
+              - override
+        desc: Nos dados de dano de força ou frio, resultados 1 e 2 contam como 3.
+    magias_concedidas:
+      - flecha da alma
   Escamas de Cristal:
     id: escamas-de-cristal
     img: icons/magic/defensive/shield-barrier-glowing-triangle-blue.webp
@@ -19,7 +30,11 @@ caracteristicas:
         cura: "2 + @abilities.int.mod ^2"
         temporario: true
         escalonavel: 9
-    nota: A cura em PV temporários vale 2 × nível da magia + mod. de Int. Ajuste o nível na janela (a fórmula começa no 1º).
+    nota: 'O módulo oferece as escamas ao conjurar abjuração. Escolha o nível do espaço na janela: a cura vale 2 × nível + mod. de Int.'
+    ao_conjurar:
+      atividade: Escamas de Cristal
+      escola: abj
+      nivelMin: 1
   Lança Cristalina:
     id: lanca-cristalina
     img: icons/magic/light/beam-rays-blue-small.webp
@@ -35,7 +50,10 @@ caracteristicas:
       - nome: Cristal Cravado
         duracao: [rodada, 1]
         mudancas: [[system.attributes.ac.bonus, "-1", add]]
-    nota: O dano dessa magia ignora resistência.
+    nota: O módulo oferece o cristal ao conjurar magia de 1º círculo ou maior. O dano dessa magia ignora resistência.
+    ao_conjurar:
+      atividade: Perfurar Defesas
+      nivelMin: 1
   Cristal Vivo:
     id: cristal-vivo
     img: icons/creatures/magical/construct-golem-stone-blue.webp
@@ -60,6 +78,10 @@ caracteristicas:
         consome: [1]
         alcance: self
         efeitos: [Forma de Cristal]
+        auto:
+          recurso:
+            item: esvaziamento
+            qtd: -1
       - tipo: heal
         nome: Despertar do Cristal
         ativacao: nenhuma
@@ -83,4 +105,6 @@ caracteristicas:
           - [system.traits.di.value, slashing, add]
           - [system.traits.di.value, thunder, add]
         desc: Fica com 1 PV e imune a dano até o fim do próximo turno; depois recupera 4d10 PV.
-    nota: Com a regra de Esvaziamento, ganhe 1 nível ao usar.
+    nota: Ao cair a 0 PV, o módulo oferece a forma de cristal. Com a regra de Esvaziamento, o nível é somado sozinho.
+    ao_zerar_pv:
+      atividade: Virar Cristal

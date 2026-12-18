@@ -3,7 +3,7 @@
  *
  * O script cuida do que os dados sozinhos não fazem: condições novas, acúmulos de status, Exposto,
  * ganho de Seda/ALMA, vínculos de consumo entre itens, efeitos "durante a Fúria", fases de chefe, o escudo das classes
- * novas (Mestre do Escudo) e o gerador de NPC.
+ * novas (Mestre do Escudo), o motor de automação das características, o modo celular e o gerador de NPC.
  */
 import { ACUMULOS, CONDICOES, MODULE_ID, loc } from "./constantes.js";
 import { acumular, alternarStatus, efeitosAcumulo, registrarQueries, removerAcumulo } from "./acumulos.js";
@@ -12,6 +12,8 @@ import { emFuria, registrarVinculos, resolverVinculos, sincronizarDurante } from
 import { GeradorNPC, abrirGerador, gerar } from "./gerador.js";
 import { apiFases, registrarFases } from "./fases.js";
 import { apiEscudo, prepararEscudos, registrarEscudo } from "./escudo.js";
+import { apiAutomacao, registrarAutomacao } from "./automacao.js";
+import { apiCelular, registrarCelular, registrarConfigCelular } from "./celular.js";
 
 function registrarConfiguracoes() {
   const s = (key, type, def, extra = {}) => game.settings.register(MODULE_ID, key, {
@@ -33,6 +35,8 @@ function registrarConfiguracoes() {
   s("escudoAutomatico", Boolean, true);
   s("escudoExigido", Boolean, true);
   s("aurasSemModulo", Boolean, true);
+  s("motorAutomacao", Boolean, true);
+  registrarConfigCelular();
 }
 
 function registrarCondicoes() {
@@ -52,6 +56,8 @@ Hooks.once("init", () => {
   registrarVinculos();
   registrarFases();
   registrarEscudo();
+  registrarAutomacao();
+  registrarCelular();
 });
 
 Hooks.once("ready", () => {
@@ -61,7 +67,9 @@ Hooks.once("ready", () => {
     resolverVinculos, sincronizarDurante, emFuria,
     gerador: abrirGerador, gerar, GeradorNPC,
     fases: apiFases,
-    escudo: apiEscudo
+    escudo: apiEscudo,
+    automacao: apiAutomacao,
+    celular: apiCelular
   };
   prepararEscudos();
 });

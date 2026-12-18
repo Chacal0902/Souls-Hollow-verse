@@ -5,7 +5,7 @@
  "img": "icons/magic/nature/root-vine-entangle-foot-green.webp",
  "system": {
   "description": {
-   "value": "<p>Ao acertar com o chicote, você pode puxar o alvo 10 pés ou se puxar até ele.</p><section class=\"secret\" id=\"secret-6iB98m0HXEIC1Wcs\"><p><strong>Nota do Foundry</strong></p><p>Ao acertar com o chicote, puxe o alvo 10 pés ou puxe-se até ele.</p></section>",
+   "value": "<p>Ao acertar com o chicote, você pode puxar o alvo 10 pés ou se puxar até ele.</p><section class=\"secret\" id=\"secret-XP7VzsBnLUGzZell\"><p><strong>Nota do Foundry</strong></p><p>Marque o alvo e use \"Puxar 10 pés\" depois do acerto. Para puxar-se até ele, mova o seu token.</p></section>",
    "chat": ""
   },
   "source": {
@@ -33,7 +33,97 @@
   "properties": [],
   "requirements": "Brasão da Bruxa",
   "identifier": "laco-vivo",
-  "activities": {},
+  "activities": {
+   "zlXWGV2eEslUnHeg": {
+    "type": "utility",
+    "name": "Puxar 10 pés",
+    "_id": "zlXWGV2eEslUnHeg",
+    "activation": {
+     "type": "",
+     "value": null,
+     "override": false,
+     "condition": "Ao acertar com o chicote."
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": []
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [],
+    "range": {
+     "override": false,
+     "units": "ft",
+     "special": "",
+     "value": "10"
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "1",
+      "type": "creature",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 100000,
+    "roll": {
+     "prompt": false,
+     "visible": false,
+     "name": "",
+     "formula": ""
+    },
+    "img": null,
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {
+     "souls-hollow-verse": {
+      "auto": {
+       "alvosUso": {
+        "empurrar": -10
+       }
+      }
+     }
+    }
+   }
+  },
   "advancement": {},
   "enchant": {}
  },

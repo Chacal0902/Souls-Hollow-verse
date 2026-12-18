@@ -5,7 +5,7 @@
  "img": "icons/magic/perception/third-eye-blue-red.webp",
  "system": {
   "description": {
-   "value": "<p>Você ganha 2 de Discernimento e telepatia de 30 pés. Você pode gastar 1 Discernimento para rolar novamente uma rolagem de ataque de magia ou um teste de resistência de Sabedoria.</p><section class=\"secret\" id=\"secret-B7ZuEiJ5AGOM5rgw\"><p><strong>Nota do Foundry</strong></p><p>Use \"Ganhar 2 Discernimento\" uma vez ao receber esta característica.</p></section>",
+   "value": "<p>Você ganha 2 de Discernimento e telepatia de 30 pés. Você pode gastar 1 Discernimento para rolar novamente uma rolagem de ataque de magia ou um teste de resistência de Sabedoria.</p>",
    "chat": ""
   },
   "source": {
@@ -53,7 +53,7 @@
      "targets": [
       {
        "type": "itemUses",
-       "value": "@discernimento",
+       "value": "1",
        "target": "",
        "scaling": {}
       }
@@ -102,94 +102,6 @@
      "max": ""
     },
     "sort": 100000,
-    "roll": {
-     "prompt": false,
-     "visible": false,
-     "name": "",
-     "formula": ""
-    },
-    "img": null,
-    "visibility": {
-     "identifier": "",
-     "level": {
-      "min": null,
-      "max": null
-     },
-     "requireAttunement": false,
-     "requireIdentification": false,
-     "requireMagic": false
-    },
-    "behaviors": [],
-    "flags": {}
-   },
-   "02wClCfqDc3MJABz": {
-    "type": "utility",
-    "name": "Ganhar 2 Discernimento (uma vez)",
-    "_id": "02wClCfqDc3MJABz",
-    "activation": {
-     "type": "",
-     "value": null,
-     "override": false,
-     "condition": ""
-    },
-    "consumption": {
-     "scaling": {
-      "allowed": false,
-      "max": ""
-     },
-     "spellSlot": true,
-     "targets": [
-      {
-       "type": "itemUses",
-       "value": "@discernimento=-2",
-       "target": "",
-       "scaling": {}
-      }
-     ]
-    },
-    "description": {
-     "chatFlavor": ""
-    },
-    "duration": {
-     "units": "inst",
-     "concentration": false,
-     "override": false,
-     "value": "",
-     "special": ""
-    },
-    "effects": [],
-    "range": {
-     "override": false,
-     "units": "self",
-     "special": "",
-     "value": ""
-    },
-    "target": {
-     "template": {
-      "contiguous": false,
-      "units": "ft",
-      "type": "",
-      "stationary": false,
-      "size": "",
-      "count": "",
-      "width": "",
-      "height": ""
-     },
-     "affects": {
-      "choice": false,
-      "count": "",
-      "type": "self",
-      "special": ""
-     },
-     "override": false,
-     "prompt": true
-    },
-    "uses": {
-     "spent": 0,
-     "recovery": [],
-     "max": ""
-    },
-    "sort": 200000,
     "roll": {
      "prompt": false,
      "visible": false,
@@ -284,7 +196,20 @@
  },
  "flags": {
   "souls-hollow-verse": {
-   "dbId": "bb-sub-grande-ser:olhos-por-dentro"
+   "dbId": "bb-sub-grande-ser:olhos-por-dentro",
+   "aoReceber": {
+    "recurso": {
+     "item": "discernimento",
+     "qtd": 2
+    }
+   },
+   "links": [
+    {
+     "activity": "f7GGwJvKkY5ChiUs",
+     "index": 0,
+     "identifier": "discernimento"
+    }
+   ]
   }
  },
  "_stats": {

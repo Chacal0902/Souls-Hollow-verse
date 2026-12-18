@@ -5,7 +5,7 @@
  "img": "icons/magic/fire/projectile-meteor-salvo-strong-blue.webp",
  "system": {
   "description": {
-   "value": "<p>Quando conjura uma magia de 1º nível ou maior que causa dano a uma única criatura, você pode empurrá-la 10 pés em linha reta. Uma vez por turno, se a criatura bater em uma superfície sólida, sofre 1d8 de dano de concussão extra.</p><section class=\"secret\" id=\"secret-My8uuaGRkSTroGDh\"><p><strong>Nota do Foundry</strong></p><p>Ao causar dano a uma única criatura com magia de 1º nível ou maior, empurre-a 10 pés em linha reta.</p></section>",
+   "value": "<p>Quando conjura uma magia de 1º nível ou maior que causa dano a uma única criatura, você pode empurrá-la 10 pés em linha reta. Uma vez por turno, se a criatura bater em uma superfície sólida, sofre 1d8 de dano de concussão extra.</p><section class=\"secret\" id=\"secret-WvlurjDP0mFJKzuV\"><p><strong>Nota do Foundry</strong></p><p>Ao conjurar magia de 1º círculo ou maior, o módulo oferece o empurrão no alvo marcado.</p></section>",
    "chat": ""
   },
   "source": {
@@ -134,6 +134,95 @@
     },
     "behaviors": [],
     "flags": {}
+   },
+   "nEfVFstSAVn3FwCQ": {
+    "type": "utility",
+    "name": "Cometa Contido (empurrar 10 pés)",
+    "_id": "nEfVFstSAVn3FwCQ",
+    "activation": {
+     "type": "",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": []
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [],
+    "range": {
+     "override": false,
+     "units": "any",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "1",
+      "type": "creature",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 200000,
+    "roll": {
+     "prompt": false,
+     "visible": false,
+     "name": "",
+     "formula": ""
+    },
+    "img": null,
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {
+     "souls-hollow-verse": {
+      "auto": {
+       "alvosUso": {
+        "empurrar": 10
+       }
+      }
+     }
+    }
    }
   },
   "advancement": {},
@@ -147,7 +236,11 @@
  },
  "flags": {
   "souls-hollow-verse": {
-   "dbId": "er-sub-pedra-brilhante:cometa-contido"
+   "dbId": "er-sub-pedra-brilhante:cometa-contido",
+   "aoConjurar": {
+    "atividade": "Cometa Contido (empurrar 10 pés)",
+    "nivelMin": 1
+   }
   }
  },
  "_stats": {

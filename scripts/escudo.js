@@ -77,7 +77,28 @@ export function requisitoOk(actor, req, estado = estadoEscudo(actor)) {
   }
   if (req.armadura && !actor?.system?.attributes?.ac?.equippedArmor) return false;
   if (req.nivel && nivelClasse(actor, req.classe ?? CLASSE_ESCUDO) < Number(req.nivel)) return false;
+  if (req.atributo) {
+    // basta um dos atributos chegar ao mínimo (Sabedoria OU Carisma 18), ou todos com req.todos
+    const abil = actor?.system?.abilities ?? {};
+    const teste = ([k, min]) => Number(abil[k]?.value ?? 0) >= Number(min);
+    const pares = Object.entries(req.atributo);
+    const ok = req.todos ? pares.every(teste) : pares.some(teste);
+    if (!ok) return false;
+    if (req.tambem && !Object.entries(req.tambem).every(teste)) return false;
+  }
   return true;
+}
+
+/** Raio de aura: número ou fórmula com dados da ficha (ex.: "10 + 20 * floor(@classes.paladin.levels / 18)"). */
+export function raioAura(actor, raio) {
+  if (typeof raio === "number") return raio;
+  const txt = resolverValor(String(raio ?? 5), actor?.getRollData?.() ?? {});
+  try {
+    const v = Roll.safeEval(txt);
+    return Number.isFinite(v) ? v : 5;
+  } catch {
+    return Number(txt) || 5;
+  }
 }
 
 /** Braço Incansável com Força 15+ ou Mestre Diamante: escudos pesados não reduzem o deslocamento. */
@@ -252,7 +273,7 @@ export async function atualizarAurasManuais() {
         for (const alvo of tokens) {
           if (alvo === fonte && !f.aura.aplicaASi) continue;
           if (alvo !== fonte && (!dispOk(fonte, alvo, Number(f.aura.disposicao ?? 1)) ||
-            distancia(fonte, alvo) > Number(f.aura.raio ?? 5))) continue;
+            distancia(fonte, alvo) > raioAura(fonte.actor, f.aura.raio))) continue;
           const chave = `${fonte.id}.${item.id}.${e.id}`;
           const mapa = desejadas.get(alvo.id) ?? new Map();
           mapa.set(chave, {
