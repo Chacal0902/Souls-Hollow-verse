@@ -131,6 +131,7 @@ body.shv-celular-painel #shv-celular {
 #shv-celular button[disabled] { opacity: 0.45; }
 #shv-celular button.mini { min-height: 32px; min-width: 32px; padding: 0 8px; font-size: 14px; }
 #shv-celular input, #shv-celular select, #shv-celular textarea {
+  box-sizing: border-box;
   font-size: 16px; /* 16px evita o zoom automático do iOS */
   min-height: var(--shv-toque);
   background: var(--shv-card);
@@ -223,7 +224,7 @@ body.shv-celular-painel #shv-celular {
 .shv-cel-hp-num { font-size: 22px; }
 .shv-cel-hp-num b { font-size: 30px; }
 .shv-cel-hp-num .temp { color: #7fb2e5; }
-.shv-cel-hp-valor { width: 100%; text-align: center; }
+.shv-cel-hp-valor { width: 100%; min-width: 0; box-sizing: border-box; text-align: center; }
 .shv-cel-hp-bts { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
 .shv-cel-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; margin-bottom: 10px; }
 .shv-cel-stats > * {
