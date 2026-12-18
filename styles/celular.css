@@ -417,6 +417,140 @@ body.shv-celular-classico #shv-celular-voltar {
   font-size: 22px;
 }
 
+/* ---------- aba Ações (v0.7): painéis por tipo de ação, no estilo do Argon Combat HUD ---------- */
+#shv-celular {
+  --shv-p-acao: #3f7a52;
+  --shv-p-bonus: #b8742e;
+  --shv-p-reacao: #7b4fa3;
+  --shv-p-outras: #5d564d;
+  --shv-p-enigma: #2f7f86;
+}
+/* com o Argon ativo, o painel usa as cores do tema escolhido no Argon */
+body.shv-cel-argon #shv-celular {
+  --shv-p-acao: var(--ech-mainAction-base-background, #3f7a52);
+  --shv-p-bonus: var(--ech-bonusAction-base-background, #b8742e);
+  --shv-p-reacao: var(--ech-reaction-base-background, #7b4fa3);
+  --shv-p-outras: var(--ech-freeAction-base-background, #5d564d);
+  --shv-card: var(--ech-portrait-base-background, #201b17);
+  --shv-borda: var(--ech-mainAction-base-border, #3b332b);
+}
+.shv-cel-combate .rodada { font-weight: 600; }
+.shv-cel-eco { display: inline-flex; gap: 6px; }
+.shv-cel-eco .pip { width: 14px; height: 14px; border-radius: 50%; display: inline-block; border: 2px solid rgba(255,255,255,.6); }
+.shv-cel-eco .pip.action { background: var(--shv-p-acao); }
+.shv-cel-eco .pip.bonus { background: var(--shv-p-bonus); transform: rotate(45deg); border-radius: 2px; }
+.shv-cel-eco .pip.reaction { background: var(--shv-p-reacao); }
+.shv-cel-eco .pip.usada { opacity: .25; }
+
+.shv-cel-souls { margin-bottom: 8px; }
+.shv-cel-recs { display: grid; grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); gap: 6px; margin-bottom: 6px; }
+#shv-celular .shv-cel-rec {
+  display: flex; align-items: center; gap: 8px; padding: 4px 8px; min-height: 48px;
+  background: var(--shv-card); border: 1px solid var(--shv-borda); border-left: 4px solid var(--cor, var(--shv-ouro));
+  border-radius: 10px; text-align: left; color: var(--shv-txt);
+}
+.shv-cel-rec span { display: flex; flex-direction: column; min-width: 0; }
+.shv-cel-rec small { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.shv-cel-rec b { font-size: 18px; color: var(--cor, var(--shv-ouro)); }
+.shv-cel-rec b em { font-style: normal; font-size: 13px; color: var(--shv-mudo); }
+.shv-cel-rec.vazio { opacity: .55; }
+#shv-celular .chip.acumulo { border-color: var(--shv-perigo); color: #ffb3a8; }
+
+.shv-cel-filtro-acoes { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 4px; margin-bottom: 6px; scrollbar-width: none; }
+#shv-celular .shv-cel-filtro-acoes button { flex: 0 0 auto; min-height: 36px; padding: 0 12px; border-radius: 18px; font-size: 14px; }
+#shv-celular .shv-cel-filtro-acoes button.ligado { color: #fff; border-color: transparent; background: var(--shv-ouro); }
+#shv-celular .shv-cel-filtro-acoes button.action.ligado { background: var(--shv-p-acao); }
+#shv-celular .shv-cel-filtro-acoes button.bonus.ligado { background: var(--shv-p-bonus); }
+#shv-celular .shv-cel-filtro-acoes button.reaction.ligado { background: var(--shv-p-reacao); }
+#shv-celular .shv-cel-filtro-acoes button.outras.ligado { background: var(--shv-p-outras); }
+#shv-celular .shv-cel-filtro-acoes button.enigmas.ligado { background: var(--shv-p-enigma); }
+
+.shv-cel-painel-acao {
+  --cor: var(--shv-p-outras);
+  margin: 10px 0 12px;
+  border-radius: 12px;
+  background: var(--shv-card);
+  border: 1px solid var(--shv-borda);
+  border-top: 4px solid var(--cor);
+  padding: 0 8px 8px;
+  content-visibility: auto;
+  contain-intrinsic-size: auto 240px;
+}
+.shv-cel-painel-acao.action { --cor: var(--shv-p-acao); }
+.shv-cel-painel-acao.bonus { --cor: var(--shv-p-bonus); }
+.shv-cel-painel-acao.reaction { --cor: var(--shv-p-reacao); }
+.shv-cel-painel-acao.enigmas { --cor: var(--shv-p-enigma); }
+.shv-cel-painel-tit {
+  display: flex; align-items: center; justify-content: space-between; margin: 0 -8px 8px; padding: 6px 10px;
+  border: 0; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: #fff;
+  background: linear-gradient(90deg, var(--cor), transparent 85%);
+}
+.shv-cel-painel-tit small { color: rgba(255,255,255,.75); }
+.shv-cel-grade { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; }
+#shv-celular .shv-cel-carta {
+  position: relative;
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr);
+  grid-template-rows: auto 1fr;
+  gap: 4px 8px;
+  align-items: start;
+  padding: 8px;
+  min-height: 72px;
+  text-align: left;
+  background: var(--shv-card2);
+  border: 1px solid var(--shv-borda);
+  border-left: 3px solid var(--cor, var(--shv-borda));
+  border-radius: 10px;
+  color: var(--shv-txt);
+}
+#shv-celular .shv-cel-carta:active { background: var(--shv-borda); }
+.shv-cel-carta .ico { position: relative; grid-row: 1 / 3; width: 44px; height: 44px; }
+.shv-cel-carta .ico img { width: 44px; height: 44px; border-radius: 8px; border: 1px solid rgba(255,255,255,.12); object-fit: cover; }
+.shv-cel-carta .qtd {
+  position: absolute; left: -4px; bottom: -4px; font-size: 11px; font-weight: 700; line-height: 1;
+  padding: 2px 4px; border-radius: 6px; background: var(--shv-bg); border: 1px solid var(--shv-borda);
+}
+.shv-cel-carta .txt { display: flex; flex-direction: column; min-width: 0; }
+.shv-cel-carta.com-usos .txt { padding-right: 30px; }
+.shv-cel-carta .txt b {
+  font-weight: 600; font-size: 14px; line-height: 1.2;
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+}
+.shv-cel-carta .txt small { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.shv-cel-carta .usos {
+  position: absolute; top: 6px; right: 6px; font-size: 12px; font-weight: 700; color: var(--shv-ouro);
+  background: var(--shv-bg); border-radius: 8px; padding: 1px 5px;
+}
+.shv-cel-carta .rots { grid-column: 2; display: flex; flex-wrap: wrap; gap: 4px; align-self: end; }
+.shv-cel-carta .rot {
+  font-style: normal; font-size: 12px; line-height: 1; padding: 3px 6px; border-radius: 6px;
+  background: var(--shv-bg); border: 1px solid var(--shv-borda); max-width: 100%;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.shv-cel-carta .rot.acerto { color: #9fd3a6; }
+.shv-cel-carta .rot.dano { color: #f0a58f; }
+.shv-cel-carta .rot.cura { color: #9fe0c4; }
+.shv-cel-carta .rot.cd { color: #d8c27a; }
+.shv-cel-carta .rot.enigma { color: #8fd6dc; }
+#shv-celular .shv-cel-grimorio { width: 100%; margin-bottom: 8px; gap: 8px; }
+
+/* telefone em pé: os rótulos (acerto, dano, CD) ocupam a largura toda da carta */
+@media (max-width: 599px) {
+  #shv-celular .shv-cel-carta { grid-template-rows: auto auto; }
+  .shv-cel-carta .ico { grid-row: 1; }
+  .shv-cel-carta .rots { grid-column: 1 / -1; }
+}
+
+/* o HUD do Argon fica por baixo do painel; só aparece na interface completa */
+body.shv-celular-painel .extended-combat-hud { display: none !important; }
+
+/* tela larga (painel ligado num computador ou tablet): conteúdo centralizado, sem esticar */
+@media (min-width: 900px) {
+  .shv-cel-conteudo { padding-inline: max(10px, calc((100% - 1100px) / 2)); }
+  .shv-cel-grade { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
+  .shv-cel-abas { padding-inline: max(0px, calc((100% - 900px) / 2)); }
+}
+
 /* telas um pouco maiores (celular deitado, tablet pequeno) */
 @media (min-width: 600px) {
   .shv-cel-atrs { grid-template-columns: repeat(6, minmax(0, 1fr)); }

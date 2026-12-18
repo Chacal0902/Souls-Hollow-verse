@@ -1,5 +1,24 @@
 # Changelog
 
+## 0.7.0
+
+Correções no celular e integração com Argon Combat HUD, Story Flow, Spell Book e Forja de Enigmas.
+
+- **Correção**: a aba Ações do modo celular mostrava "[object Object]" no dano e "CD undefined" nos testes de
+  resistência. Agora mostra acerto, dano com o tipo (ex.: "2d6 + 4 Cortante") e "CD 15 FOR/DES".
+- **Aba Ações refeita**: painéis coloridos por tipo de ação no estilo do Argon, cartas com ícone, rótulos e usos,
+  cópias iguais juntas ("Lança +1 ×4"), filtro no topo, frascos e recursos soulslike a um toque, acúmulos em
+  andamento e pontos de ação do turno (MidiQOL). Em tela larga o painel fica centralizado e em colunas.
+- **Argon Combat HUD**: recursos soulslike e acúmulos no retrato, painel Souls (frascos, recursos, enigmas) e HUD
+  atualizado quando eles mudam. O painel do celular usa as cores do tema do Argon.
+- **Story Flow (Dungeons Lab)**: 5 nós novos (acúmulo, recurso, condição, fase de chefe e enigma da Forja) e campo
+  de fluxo em cada fase de chefe, que roda um fluxo quando a fase começa.
+- **Spell Book**: compêndio novo *SHV: Listas de Magias* (uma lista por classe, juntada às do SRD pelo dnd5e), botão
+  do grimório na aba Magias do celular e atualização quando a preparação muda.
+- **Forja de Enigmas**: itens de enigma no painel Souls do Argon, na aba Ações e na aba Itens do celular.
+- Opções novas: Argon Combat HUD: integração, Argon Combat HUD: painel Souls, Listas de magias do módulo (mundo) e
+  Modo celular: cores (por aparelho).
+
 ## 0.6.0
 
 Automação quase completa e modo celular.

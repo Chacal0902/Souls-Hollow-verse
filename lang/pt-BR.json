@@ -106,6 +106,22 @@
       "celularQualidade": {
         "Nome": "Qualidade do mapa no celular",
         "Dica": "Resolução e quadros por segundo do mapa no modo celular. Leve economiza bateria e funciona em aparelhos simples."
+      },
+      "argonIntegracao": {
+        "Nome": "Argon Combat HUD: integração",
+        "Dica": "Mostra recursos soulslike (Estus, Seda, ALMA...) e acúmulos no retrato do Argon e atualiza o HUD quando eles mudam."
+      },
+      "argonPainelSouls": {
+        "Nome": "Argon Combat HUD: painel Souls",
+        "Dica": "Acrescenta ao Argon um painel com os frascos, recursos que se usam e itens de enigma da Forja de Enigmas."
+      },
+      "listasMagias": {
+        "Nome": "Listas de magias do módulo",
+        "Dica": "Junta as magias soulslike às listas das classes no dnd5e (avanço de nível, navegador de compêndios e Spell Book)."
+      },
+      "celularVisual": {
+        "Nome": "Modo celular: cores",
+        "Dica": "Automático usa as cores do tema do Argon Combat HUD quando ele está ativo."
       }
     },
     "Gerador": {
@@ -230,7 +246,10 @@
       "ResumoAtor": "troca pela ficha de outro ator",
       "ResumoFicha": "troca pela ficha guardada",
       "SoAtores": "Solte um ator.",
-      "HUD": "Fases ({atual}/{total}). Clique: editor. Shift+clique: próxima fase."
+      "HUD": "Fases ({atual}/{total}). Clique: editor. Shift+clique: próxima fase.",
+      "Fluxo": "Fluxo do Story Flow (UUID da página)",
+      "FluxoDica": "Quando esta fase começar, o Story Flow roda este fluxo com o chefe como ator. Solte a página aqui.",
+      "FluxoSoltar": "Solte a página do Story Flow no campo de fluxo da fase."
     },
     "Escudo": {
       "SemEscudo": "{nome}: é preciso empunhar um escudo.",
@@ -327,7 +346,125 @@
       "Normal": "Normal",
       "Vantagem": "Vantagem",
       "Limpar": "Limpar",
-      "SemToken": "Seu personagem não tem token nesta cena."
+      "SemToken": "Seu personagem não tem token nesta cena.",
+      "CD": "CD",
+      "Resistencia": "Resistência",
+      "Todas": "Todas",
+      "Enigmas": "Enigmas",
+      "Enigma": "Enigma",
+      "Examinar": "Examinar",
+      "Grimorio": "Abrir o grimório (Spell Book)",
+      "Visual_auto": "Automático (cores do Argon se ele estiver ativo)",
+      "Visual_souls": "Souls (paleta do módulo)",
+      "Visual_argon": "Argon Combat HUD"
+    },
+    "Recurso": {
+      "Estus": "Estus",
+      "Lagrimas": "Lágrimas",
+      "Ceruleo": "Cerúleo",
+      "Sangue": "Frasco de Sangue",
+      "Seda": "Seda",
+      "Alma": "ALMA",
+      "Discernimento": "Discernimento",
+      "Frenesi": "Frenesi",
+      "Esvaziamento": "Esvaziamento",
+      "Cinzas": "Cinzas de Guerra"
+    },
+    "Integra": {
+      "ForjaInativa": "Ative a Forja de Enigmas para abrir este enigma."
+    },
+    "Argon": {
+      "Painel": "Souls"
+    }
+  },
+  "STORYFLOW_DUNGEONS_LAB": {
+    "NodeType": {
+      "shv": {
+        "acumulo": "Souls: acúmulo de status",
+        "recurso": "Souls: recurso",
+        "condicao": "Souls: condição",
+        "fase": "Souls: fase de chefe",
+        "enigma": "Forja de Enigmas: enigma"
+      }
+    },
+    "NodeDesc": {
+      "shv": {
+        "acumulo": "Acumula ou remove pontos de um acúmulo de status (sangramento, veneno...) do Souls-Hollow-verse.",
+        "recurso": "Ganha, gasta ou enche um recurso soulslike (Estus, Seda, ALMA...). Falha se faltar o recurso.",
+        "condicao": "Confere recurso, acúmulo, % de PV ou fase de chefe e segue por verdadeiro ou falso.",
+        "fase": "Passa um chefe para a próxima fase (ou uma fase escolhida), desfaz ou reinicia as fases.",
+        "enigma": "Mostra um enigma da Forja de Enigmas aos jogadores e, se quiser, espera alguém resolver."
+      }
+    },
+    "Fields": {
+      "shvModo": "Modo",
+      "shvTipo": "Acúmulo",
+      "shvPontos": "Pontos",
+      "shvAtor": "Ator (nome ou UUID, opcional)",
+      "shvRecurso": "Recurso",
+      "shvChecar": "Conferir",
+      "shvComparar": "Comparação",
+      "shvValor": "Valor",
+      "shvAcao": "Ação",
+      "shvFase": "Fase",
+      "shvEnigma": "Id do enigma",
+      "shvTempo": "Tempo limite (minutos, 0 = sem limite)",
+      "shvQuem": "Para quem"
+    },
+    "FieldOption": {
+      "shvModo": {
+        "acumular": "Acumular",
+        "remover": "Remover",
+        "ganhar": "Ganhar",
+        "gastar": "Gastar",
+        "encher": "Encher"
+      },
+      "shvTipo": {
+        "sangramento": "Sangramento",
+        "veneno": "Veneno",
+        "toxina": "Toxina",
+        "podridao": "Podridão Escarlate",
+        "congelamento": "Congelamento",
+        "loucura": "Loucura",
+        "sono": "Sono",
+        "morte": "Maldição de Morte",
+        "maldicao": "Maldição"
+      },
+      "shvRecurso": {
+        "frasco-estus": "Frasco de Estus",
+        "frasco-lagrimas-carmesins": "Lágrimas Carmesins",
+        "frasco-ceruleo": "Frasco Cerúleo",
+        "frasco-sangue": "Frasco de Sangue",
+        "seda": "Seda",
+        "alma": "ALMA",
+        "discernimento": "Discernimento",
+        "frenesi": "Frenesi",
+        "esvaziamento": "Esvaziamento",
+        "cinzas-de-guerra": "Cinzas de Guerra"
+      },
+      "shvChecar": {
+        "recurso": "Recurso",
+        "acumulo": "Acúmulo",
+        "pv": "% de PV",
+        "fase": "Fase do chefe"
+      },
+      "shvComparar": {
+        ">=": "maior ou igual",
+        "<=": "menor ou igual",
+        "=": "igual"
+      },
+      "shvAcao": {
+        "proxima": "Próxima fase",
+        "iniciar": "Fase escolhida",
+        "desfazer": "Desfazer",
+        "reiniciar": "Reiniciar",
+        "mostrar": "Só mostrar",
+        "aguardar": "Mostrar e esperar"
+      },
+      "shvQuem": {
+        "todos": "Todos os jogadores",
+        "gatilho": "Quem disparou"
+      }
     }
   }
 }

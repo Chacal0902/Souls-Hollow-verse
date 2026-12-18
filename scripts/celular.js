@@ -9,6 +9,10 @@
  *   atualização agrupada por quadro).
  */
 import { MODULE_ID, loc, setting } from "./constantes.js";
+import {
+  abrirEnigmaDoItem, acumulosDoAtor, alcanceAtividade, enigmaDoItem, itensEnigma, moduloAtivo, recursosDoAtor, rotulosAtividade
+} from "./integracoes/comum.js";
+import { abrirGrimorio, ganchosSpellbook, spellbookAtivo } from "./integracoes/spellbook.js";
 
 const ABAS = [
   { id: "ficha", icone: "fa-user" },
@@ -58,8 +62,20 @@ export function registrarConfigCelular() {
     auto: "SHV.Cel.Modo_auto", ligado: "SHV.Cel.Modo_ligado", desligado: "SHV.Cel.Modo_desligado" } });
   c("celularQualidade", String, "media", { requiresReload: true, choices: {
     baixa: "SHV.Cel.Qualidade_baixa", media: "SHV.Cel.Qualidade_media", alta: "SHV.Cel.Qualidade_alta" } });
+  c("celularVisual", String, "auto", { onChange: () => aplicarVisual(), choices: {
+    auto: "SHV.Cel.Visual_auto", souls: "SHV.Cel.Visual_souls", argon: "SHV.Cel.Visual_argon" } });
   game.settings.register(MODULE_ID, "celularAtor", { scope: "client", config: false, type: String, default: "" });
   game.settings.register(MODULE_ID, "celularBackup", { scope: "client", config: false, type: Object, default: {} });
+}
+
+/** Cores do painel: as do Argon Combat HUD (quando ativo, ou escolhido) ou a paleta soulslike. */
+export function visualArgon() {
+  const v = setting("celularVisual") ?? "auto";
+  return v === "argon" || (v === "auto" && moduloAtivo("enhancedcombathud"));
+}
+
+export function aplicarVisual() {
+  document.body?.classList.toggle("shv-cel-argon", visualArgon());
 }
 
 /* -------------------------------------------- */
@@ -140,6 +156,7 @@ export function atividadesDe(item) {
 }
 
 const GRUPOS = ["action", "bonus", "reaction", "outras"];
+const TITULOS_GRUPO = { action: "SHV.Cel.Acao", bonus: "SHV.Cel.AcaoBonus", reaction: "SHV.Cel.Reacao", outras: "SHV.Cel.Outras" };
 const grupoDe = t => (["action", "bonus", "reaction"].includes(t) ? t : "outras");
 
 /** Ações agrupadas por tipo de ativação; armas só quando empunhadas. */
@@ -148,6 +165,7 @@ export function acoesDoAtor(actor) {
   for (const item of actor.items) {
     if (item.type === "spell" || item.type === "class" || item.type === "subclass" || item.type === "background") continue;
     if (item.type === "weapon" && item.system.equipped === false) continue;
+    if (enigmaDoItem(item)) continue;
     const acts = atividadesDe(item);
     for (const a of acts) {
       grupos[grupoDe(a.activation?.type)].push({ item, activity: a, varias: acts.length > 1 });
@@ -156,6 +174,23 @@ export function acoesDoAtor(actor) {
   for (const g of GRUPOS) grupos[g].sort((x, y) => (x.item.type === "weapon" ? -1 : 0) - (y.item.type === "weapon" ? -1 : 0)
     || x.item.name.localeCompare(y.item.name));
   return grupos;
+}
+
+/** Junta cópias iguais (três Lanças +1 com a mesma atividade viram uma carta "×3"). */
+export function agruparIguais(lista) {
+  const qtdItem = item => (["weapon", "consumable"].includes(item.type) ? Math.max(1, Number(item.system?.quantity ?? 1) || 1) : 1);
+  const out = new Map();
+  for (const x of lista) {
+    const rotulos = rotulosAtividade(x.activity);
+    const chave = `${x.item.type}|${x.item.name}|${x.activity.name}|${rotulos.map(r => r.txt).join("|")}`;
+    const ja = out.get(chave);
+    if (!ja) out.set(chave, { ...x, rotulos, itens: new Set([x.item]), qtd: qtdItem(x.item) });
+    else if (!ja.itens.has(x.item)) {
+      ja.itens.add(x.item);
+      ja.qtd += qtdItem(x.item);
+    }
+  }
+  return [...out.values()];
 }
 
 export function magiasDoAtor(actor, todas = false) {
@@ -191,6 +226,7 @@ export class PainelCelular {
     this.filtroItens = "";
     this.tipoItens = "todos";
     this.todasMagias = false;
+    this.filtroAcoes = "todas";
     this.abertos = new Set();
     this.dados = { 4: 0, 6: 0, 8: 0, 10: 0, 12: 0, 20: 0, 100: 0, mod: 0, modo: 0 };
     this.chatNos = new Map();
@@ -386,31 +422,80 @@ export class PainelCelular {
     return actor?.getActiveTokens?.(true)?.[0] ?? canvas?.tokens?.controlled?.[0] ?? null;
   }
 
+  /** Pontos de ação usados neste turno (MidiQOL marca em flags.midi-qol.actions). */
+  _economia(actor) {
+    if (!moduloAtivo("midi-qol")) return null;
+    const f = actor.getFlag?.("midi-qol", "actions") ?? {};
+    return { action: !!f.action, bonus: !!f.bonus, reaction: !!f.reactionsUsed || !!f.reaction };
+  }
+
   _htmlCombate(actor) {
     const c = game.combat;
     if (!c?.started) return "";
     const atual = c.combatant;
     const meu = c.combatants.find(x => x.actor?.id === actor.id);
     const minhaVez = atual && meu && atual.id === meu.id;
+    const eco = this._economia(actor);
+    const pips = eco ? `<span class="shv-cel-eco">${["action", "bonus", "reaction"].map(k =>
+      `<i class="pip ${k} ${eco[k] ? "usada" : ""}" title="${esc(loc(TITULOS_GRUPO[k]))}"></i>`).join("")}</span>` : "";
     return `<div class="shv-cel-cartao shv-cel-combate ${minhaVez ? "vez" : ""}">
-      <span>${esc(loc("SHV.Cel.Rodada", { n: c.round }))} · ${esc(atual?.name ?? "")}</span>
+      <span class="rodada"><i class="fa-solid fa-swords"></i> ${esc(loc("SHV.Cel.Rodada", { n: c.round }))} · ${esc(atual?.name ?? "")}</span>
+      ${pips}
       ${meu && meu.initiative == null ? `<button type="button" data-acao="iniciativa">${esc(loc("SHV.Cel.RolarIniciativa"))}</button>` : ""}
-      ${minhaVez ? `<button type="button" data-acao="fim-turno" class="bom">${esc(loc("SHV.Cel.EncerrarTurno"))}</button>` : ""}</div>`;
+      ${minhaVez ? `<button type="button" data-acao="fim-turno" class="bom"><i class="fa-solid fa-hourglass-end"></i> ${esc(loc("SHV.Cel.EncerrarTurno"))}</button>` : ""}</div>`;
+  }
+
+  /** Recursos soulslike (frascos, Seda, ALMA...) e acúmulos em andamento, no topo da aba Ações. */
+  _htmlSouls(actor) {
+    const recs = recursosDoAtor(actor);
+    const acs = acumulosDoAtor(actor);
+    if (!recs.length && !acs.length) return "";
+    const lim = Number(setting("acumuloLimite")) || 3;
+    const rec = recs.map(r => {
+      const usar = (r.item.system.activities?.size ?? 0) > 0;
+      const tag = usar ? "button" : "div";
+      return `<${tag} ${usar ? `type="button" data-acao="usar" data-item="${r.item.id}"` : ""} class="shv-cel-rec ${r.valor ? "" : "vazio"}" style="--cor:${r.cor}">
+        <img src="${esc(r.item.img)}" alt="" width="28" height="28" loading="lazy" decoding="async">
+        <span><small>${esc(loc(r.nome))}</small><b>${r.valor}<em>/${r.max}</em></b></span></${tag}>`;
+    }).join("");
+    const ac = acs.map(a => `<span class="chip acumulo" title="${esc(a.nome)}"><img src="${esc(a.img)}" alt="" width="18" height="18">
+      ${esc(String(a.nome).replace(/\s*\d+\/\d+\s*$/, ""))} <b>${a.pontos}/${lim}</b></span>`).join("");
+    return `<div class="shv-cel-souls">${rec ? `<div class="shv-cel-recs">${rec}</div>` : ""}${ac ? `<div class="shv-cel-chips">${ac}</div>` : ""}</div>`;
+  }
+
+  _cartaAcao({ item, activity, varias, qtd, rotulos }) {
+    const usos = usosTxt(activity.uses?.max ? activity.uses : item.system.uses);
+    const rot = rotulos ?? rotulosAtividade(activity);
+    const alc = alcanceAtividade(activity);
+    const titulo = [item.name, varias ? activity.name : "", alc].filter(Boolean).join(" · ");
+    return `<button type="button" class="shv-cel-carta ${usos ? "com-usos" : ""}" data-acao="usar" data-item="${item.id}" data-ativ="${activity.id}" title="${esc(titulo)}">
+      <span class="ico"><img src="${esc(activity.img || item.img)}" alt="" width="44" height="44" loading="lazy" decoding="async">
+        ${qtd > 1 ? `<span class="qtd">×${qtd}</span>` : ""}</span>
+      <span class="txt"><b>${esc(item.name)}</b>${varias ? `<small>${esc(activity.name)}</small>` : alc ? `<small>${esc(alc)}</small>` : ""}</span>
+      ${usos ? `<span class="usos">${usos}</span>` : ""}
+      ${rot.length ? `<span class="rots">${rot.map(r => `<i class="rot ${r.tipo}">${esc(r.txt)}</i>`).join("")}</span>` : ""}
+    </button>`;
   }
 
   _html_acoes(actor) {
     const grupos = acoesDoAtor(actor);
-    const titulos = { action: "SHV.Cel.Acao", bonus: "SHV.Cel.AcaoBonus", reaction: "SHV.Cel.Reacao", outras: "SHV.Cel.Outras" };
-    const cartas = GRUPOS.filter(g => grupos[g].length).map(g => `<h3 class="shv-cel-grupo">${esc(loc(titulos[g]))}</h3>
-      ${grupos[g].map(({ item, activity, varias }) => {
-        const usos = usosTxt(activity.uses?.max ? activity.uses : item.system.uses);
-        const det = [activity.labels?.toHit, activity.labels?.damage ?? activity.labels?.damages?.[0]?.formula, activity.labels?.save].filter(Boolean).join(" · ");
-        return `<button type="button" class="shv-cel-acao" data-acao="usar" data-item="${item.id}" data-ativ="${activity.id}">
-          <img src="${esc(activity.img || item.img)}" alt="" width="36" height="36" loading="lazy" decoding="async">
-          <span class="txt"><b>${esc(varias ? `${item.name}: ${activity.name}` : item.name)}</b><small>${esc(det)}</small></span>
-          ${usos ? `<span class="usos">${usos}</span>` : ""}</button>`;
-      }).join("")}`).join("");
-    return this._htmlAlvos() + this._htmlCombate(actor) + (cartas || `<p class="shv-cel-vazio">${esc(loc("SHV.Cel.SemAcoes"))}</p>`);
+    const presentes = GRUPOS.filter(g => grupos[g].length);
+    const enigmas = itensEnigma(actor);
+    const filtro = presentes.includes(this.filtroAcoes) || (this.filtroAcoes === "enigmas" && enigmas.length) ? this.filtroAcoes : "todas";
+    const abas = presentes.length + (enigmas.length ? 1 : 0) > 1 ? `<div class="shv-cel-filtro-acoes" role="tablist">
+      ${["todas", ...presentes, ...(enigmas.length ? ["enigmas"] : [])].map(g => `<button type="button" data-acao="filtro-acoes" data-grupo="${g}"
+        class="${g} ${filtro === g ? "ligado" : ""}">${esc(loc(g === "todas" ? "SHV.Cel.Todas" : g === "enigmas" ? "SHV.Cel.Enigmas" : TITULOS_GRUPO[g]))}</button>`).join("")}</div>` : "";
+    const paineis = presentes.filter(g => filtro === "todas" || filtro === g).map(g => `<section class="shv-cel-painel-acao ${g}">
+      <h3 class="shv-cel-painel-tit"><span>${esc(loc(TITULOS_GRUPO[g]))}</span><small>${grupos[g].length}</small></h3>
+      <div class="shv-cel-grade">${agruparIguais(grupos[g]).map(x => this._cartaAcao(x)).join("")}</div></section>`).join("");
+    const enig = enigmas.length && (filtro === "todas" || filtro === "enigmas") ? `<section class="shv-cel-painel-acao enigmas">
+      <h3 class="shv-cel-painel-tit"><span>${esc(loc("SHV.Cel.Enigmas"))}</span><small>${enigmas.length}</small></h3>
+      <div class="shv-cel-grade">${enigmas.map(i => `<button type="button" class="shv-cel-carta" data-acao="enigma" data-item="${i.id}">
+        <span class="ico"><img src="${esc(i.img)}" alt="" width="44" height="44" loading="lazy" decoding="async"></span>
+        <span class="txt"><b>${esc(i.name)}</b><small>${esc(loc("SHV.Cel.Examinar"))}</small></span>
+        <span class="rots"><i class="rot enigma"><i class="fa-solid fa-puzzle-piece"></i> ${esc(loc("SHV.Cel.Enigma"))}</i></span></button>`).join("")}</div></section>` : "";
+    const vazio = !paineis && !enig ? `<p class="shv-cel-vazio">${esc(loc("SHV.Cel.SemAcoes"))}</p>` : "";
+    return this._htmlCombate(actor) + this._htmlAlvos() + this._htmlSouls(actor) + abas + paineis + enig + vazio;
   }
 
   _html_magias(actor) {
@@ -428,6 +513,7 @@ export class PainelCelular {
     return `${slots ? `<div class="shv-cel-cartao shv-cel-slots">${slots}</div>` : ""}
       ${conc ? `<div class="shv-cel-cartao shv-cel-conc"><i class="fa-solid fa-brain"></i> ${esc(loc("SHV.Cel.Concentrando"))}<button type="button" data-acao="status" data-status="concentrating">${esc(loc("SHV.Cel.Encerrar"))}</button></div>` : ""}
       ${this._htmlAlvos()}
+      ${spellbookAtivo() ? `<button type="button" class="shv-cel-grimorio" data-acao="grimorio"><i class="fa-solid fa-book-open"></i> ${esc(loc("SHV.Cel.Grimorio"))}</button>` : ""}
       <label class="shv-cel-toggle"><input type="checkbox" data-campo="todasMagias" ${this.todasMagias ? "checked" : ""}> ${esc(loc("SHV.Cel.TodasMagias"))}</label>
       ${grupos || `<p class="shv-cel-vazio">${esc(loc("SHV.Cel.SemMagias"))}</p>`}`;
   }
@@ -454,7 +540,8 @@ export class PainelCelular {
         <div class="bts">
           ${i.type === "consumable" || i.type === "loot" ? `<button type="button" data-acao="qtd" data-item="${i.id}" data-delta="-1">−</button><button type="button" data-acao="qtd" data-item="${i.id}" data-delta="1">+</button>` : ""}
           ${equipavel ? `<button type="button" data-acao="equipar" data-item="${i.id}" class="${sys.equipped ? "ligado" : ""}" aria-label="${esc(loc("SHV.Cel.Equipar"))}"><i class="fa-solid fa-shirt"></i></button>` : ""}
-          ${usar ? `<button type="button" data-acao="usar" data-item="${i.id}" class="bom">${esc(loc("SHV.Cel.Usar"))}</button>` : ""}
+          ${enigmaDoItem(i) ? `<button type="button" data-acao="enigma" data-item="${i.id}" class="bom"><i class="fa-solid fa-puzzle-piece"></i> ${esc(loc("SHV.Cel.Examinar"))}</button>`
+            : usar ? `<button type="button" data-acao="usar" data-item="${i.id}" class="bom">${esc(loc("SHV.Cel.Usar"))}</button>` : ""}
         </div>
         ${aberto ? `<div class="desc" data-desc="${i.id}">…</div>` : ""}</div>`;
     }).join("");
@@ -633,6 +720,9 @@ export class PainelCelular {
         }
         case "status": return actor.toggleStatusEffect(ds.status);
         case "usar": return this._usar(actor, ds.item, ds.ativ);
+        case "enigma": return abrirEnigmaDoItem(actor.items.get(ds.item));
+        case "grimorio": return abrirGrimorio(actor);
+        case "filtro-acoes": this.filtroAcoes = ds.grupo; this.conteudo.scrollTop = 0; return this.render(false);
         case "preparar": {
           const sp = actor.items.get(ds.item);
           return sp?.update({ "system.prepared": Number(sp.system.prepared ?? 0) ? 0 : 1 });
@@ -682,6 +772,7 @@ export class PainelCelular {
   async _usar(actor, itemId, ativId) {
     const item = actor.items.get(itemId);
     if (!item) return;
+    if (enigmaDoItem(item)) return abrirEnigmaDoItem(item);
     const activity = ativId ? item.system.activities?.get?.(ativId) : null;
     if (activity) return activity.use({}, {}, {});
     return item.use?.({}, {}, {}) ?? atividadesDe(item)[0]?.use({}, {}, {});
@@ -722,6 +813,7 @@ export class PainelCelular {
     on("targetToken", user => { if (user === game.user && ["acoes", "magias", "mapa"].includes(this.aba)) this.agendar(); });
     on("controlToken", () => { if (this.aba === "mapa") this.agendar(); });
     for (const h of ["updateCombat", "deleteCombat", "createCombatant"]) on(h, () => { if (this.aba === "acoes") this.agendar(); });
+    for (const h of ganchosSpellbook) on(h, () => { if (this.aba === "magias") this.agendar(true); });
     on("createChatMessage", m => this.adicionarMensagem(m));
     on("updateChatMessage", m => { if (this.chatNos.has(m.id)) this.adicionarMensagem(m, false); });
     on("deleteChatMessage", m => this.removerMensagem(m.id));
@@ -760,6 +852,7 @@ export function registrarCelular() {
     return false;
   }
   document.body.classList.add("shv-celular");
+  aplicarVisual();
   metaViewport();
   Hooks.on("canvasConfig", configurarCanvas);
   Hooks.once("ready", async () => {

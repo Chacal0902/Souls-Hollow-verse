@@ -392,6 +392,7 @@ export class EditorFases extends ApplicationV2 {
     const opt = (v, l, s) => `<option value="${v}"${s ? " selected" : ""}>${esc(l)}</option>`;
     const modos = ["padrao", "auto", "confirmar", "manual", "desligado"];
     const curas = { nenhum: loc("SHV.Fases.CurarNenhum"), total: loc("SHV.Fases.CurarTotal") };
+    const fluxo = !!game.modules.get("storyflow-dungeons-lab")?.active;
     const linhas = dados.lista.map((f, i) => {
       const g = f.gatilho ?? {};
       const gtipo = g.tipo ?? "pv";
@@ -427,6 +428,8 @@ export class EditorFases extends ApplicationV2 {
           <label class="shv-pct">% <input type="number" min="1" max="100" name="lista.${i}.curarPct" value="${curarSel === "pct" ? f.curar : 100}" ${curarSel !== "pct" ? "disabled" : ""}></label>
         </div>
         <textarea name="lista.${i}.desc" rows="2" placeholder="${loc("SHV.Fases.Descricao")}">${esc(f.desc)}</textarea>
+        ${fluxo ? `<label class="shv-fase-fluxo" data-tooltip="${loc("SHV.Fases.FluxoDica")}"><i class="fa-solid fa-diagram-project"></i>
+          <input type="text" name="lista.${i}.fluxo" value="${esc(f.fluxo ?? "")}" placeholder="${loc("SHV.Fases.Fluxo")}"></label>` : ""}
         ${resumoFase(f)}
       </li>`;
     }).join("");
@@ -458,6 +461,21 @@ export class EditorFases extends ApplicationV2 {
     const drop = this.element.querySelector(".shv-fases-drop");
     drop?.addEventListener("dragover", ev => ev.preventDefault());
     drop?.addEventListener("drop", ev => this.#aoSoltar(ev));
+    // soltar uma página do Story Flow no campo de fluxo preenche o UUID
+    for (const inp of this.element.querySelectorAll(".shv-fase-fluxo input")) {
+      inp.addEventListener("dragover", ev => ev.preventDefault());
+      inp.addEventListener("drop", ev => {
+        ev.preventDefault();
+        ev.stopPropagation();
+        try {
+          const d = JSON.parse(ev.dataTransfer.getData("text/plain"));
+          if (d?.uuid) {
+            inp.value = d.uuid;
+            inp.dispatchEvent(new Event("change", { bubbles: true }));
+          }
+        } catch { /* ignora */ }
+      });
+    }
   }
 
   async #aoSoltar(ev) {
@@ -468,6 +486,7 @@ export class EditorFases extends ApplicationV2 {
     } catch {
       return;
     }
+    if (data?.type === "JournalEntryPage" && data.uuid) return ui.notifications.info(loc("SHV.Fases.FluxoSoltar"));
     if (data?.type !== "Actor" || !data.uuid) return ui.notifications.warn(loc("SHV.Fases.SoAtores"));
     const fonte = await fromUuid(data.uuid);
     const dados = dadosFases(this.actor);
@@ -486,6 +505,11 @@ export class EditorFases extends ApplicationV2 {
       if (!alvo) continue;
       alvo.nome = f.nome ?? alvo.nome;
       alvo.desc = f.desc ?? alvo.desc;
+      if (f.fluxo !== undefined) {
+        const fl = String(f.fluxo ?? "").trim();
+        if (fl) alvo.fluxo = fl;
+        else delete alvo.fluxo;
+      }
       const tipo = f.gatilho?.tipo ?? alvo.gatilho?.tipo ?? "pv";
       alvo.gatilho = tipo === "pv" ? { tipo, pct: Number(f.gatilho?.pct ?? alvo.gatilho?.pct ?? 50) } : { tipo };
       if (f.curarModo === "pct") alvo.curar = Number(f.curarPct ?? 100);

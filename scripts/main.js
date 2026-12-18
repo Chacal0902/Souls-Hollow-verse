@@ -3,7 +3,8 @@
  *
  * O script cuida do que os dados sozinhos não fazem: condições novas, acúmulos de status, Exposto,
  * ganho de Seda/ALMA, vínculos de consumo entre itens, efeitos "durante a Fúria", fases de chefe, o escudo das classes
- * novas (Mestre do Escudo), o motor de automação das características, o modo celular e o gerador de NPC.
+ * novas (Mestre do Escudo), o motor de automação das características, o modo celular, o gerador de NPC e as
+ * integrações com Argon Combat HUD, Story Flow (Dungeons Lab), Spell Book e Forja de Enigmas.
  */
 import { ACUMULOS, CONDICOES, MODULE_ID, loc } from "./constantes.js";
 import { acumular, alternarStatus, efeitosAcumulo, registrarQueries, removerAcumulo } from "./acumulos.js";
@@ -14,6 +15,10 @@ import { apiFases, registrarFases } from "./fases.js";
 import { apiEscudo, prepararEscudos, registrarEscudo } from "./escudo.js";
 import { apiAutomacao, registrarAutomacao } from "./automacao.js";
 import { apiCelular, registrarCelular, registrarConfigCelular } from "./celular.js";
+import { apiArgon, registrarArgon } from "./integracoes/argon.js";
+import { apiStoryFlow, registrarStoryFlow } from "./integracoes/storyflow.js";
+import { apiSpellbook, registrarSpellbook } from "./integracoes/spellbook.js";
+import { abrirEnigmaDoItem, acumulosDoAtor, recursosDoAtor, rotulosAtividade } from "./integracoes/comum.js";
 
 function registrarConfiguracoes() {
   const s = (key, type, def, extra = {}) => game.settings.register(MODULE_ID, key, {
@@ -36,6 +41,9 @@ function registrarConfiguracoes() {
   s("escudoExigido", Boolean, true);
   s("aurasSemModulo", Boolean, true);
   s("motorAutomacao", Boolean, true);
+  s("argonIntegracao", Boolean, true, { requiresReload: true });
+  s("argonPainelSouls", Boolean, true, { requiresReload: true });
+  s("listasMagias", Boolean, true, { requiresReload: true });
   registrarConfigCelular();
 }
 
@@ -58,6 +66,9 @@ Hooks.once("init", () => {
   registrarEscudo();
   registrarAutomacao();
   registrarCelular();
+  registrarArgon();
+  registrarStoryFlow();
+  registrarSpellbook();
 });
 
 Hooks.once("ready", () => {
@@ -69,7 +80,11 @@ Hooks.once("ready", () => {
     fases: apiFases,
     escudo: apiEscudo,
     automacao: apiAutomacao,
-    celular: apiCelular
+    celular: apiCelular,
+    integracoes: {
+      argon: apiArgon, storyflow: apiStoryFlow, spellbook: apiSpellbook,
+      recursos: recursosDoAtor, acumulos: acumulosDoAtor, rotulos: rotulosAtividade, abrirEnigma: abrirEnigmaDoItem
+    }
   };
   prepararEscudos();
 });

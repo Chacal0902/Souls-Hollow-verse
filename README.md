@@ -1,7 +1,7 @@
 # Souls-Hollow-verse
 Repositório totalmente focado para expansões de conteúdo voltados para o sistema de D&amp;D 5.5e na plataforma do Foundry VTT. Todo o conteúdo é feito via estudos próprios e mesclas com vibe coding (estou em processo de aprendizado costante na programação, e gosto de usar a IA como uma boa ferramenta de consulta e auxílio básico)
 
-## Conteúdo da versão 0.6.0
+## Conteúdo da versão 0.7.0
 
 Módulo de Foundry VTT (v14, sistema dnd5e 6.x, regras 2024) com conteúdo inspirado em *Elden Ring*, *Dark Souls*,
 *Bloodborne* e *Hollow Knight / Silksong*. Os nomes vêm dos jogos; regras e textos são escritos para o módulo.
@@ -17,6 +17,7 @@ Módulo de Foundry VTT (v14, sistema dnd5e 6.x, regras 2024) com conteúdo inspi
 | Itens | 3.201 itens no total: armas, escudos, catalisadores, conjuntos de armadura, cinzas espirituais, grandes runas, lembranças, lágrimas de cristal, anéis, talismãs, Cinzas de Guerra, runas de Caryll, gemas de sangue, amuletos, ferramentas, brasões, trajes, consumíveis, munições e itens de missão |
 | Mecânicas | Carretel de Seda, Reserva de ALMA, Discernimento, Frenesi, Esvaziamento, frascos, Usos das Cinzas de Guerra e Acúmulos de Status |
 | Bestiário | 1.809 criaturas, chefes, PdMs e espíritos invocáveis com ataques, testes, áreas, recargas, ações bônus, reações, ações e resistências lendárias |
+| Listas de Magias | Uma lista por classe com as magias do módulo, juntada às listas do SRD (avanço de nível, navegador de compêndios, Spell Book) |
 | Lore e Regras | Guia do módulo, regras variantes (inclui 9 páginas de regras de mundo de Elden Ring) e lore de 296 regiões, 75 facções e 49 divindades |
 
 ### Automação do script
@@ -38,7 +39,11 @@ Módulo de Foundry VTT (v14, sistema dnd5e 6.x, regras 2024) com conteúdo inspi
   escolha de efeitos, dano e cura por turno ou por acerto, gatilhos ao cair a 0 PV e ao conjurar, espaços de magia,
   mínimo e rerrolagem nos dados, resistências ignoradas, requisitos de atributo e usos compartilhados.
 - **Modo celular**: painel para telefone (Ficha, Ações, Magias, Itens, Chat, Dados, Mapa) com o mapa desenhado só
-  quando aberto, resolução e FPS reduzidos e janelas do Foundry em tela cheia.
+  quando aberto, resolução e FPS reduzidos e janelas do Foundry em tela cheia; aba Ações em painéis no estilo do
+  Argon Combat HUD.
+- **Integrações** (ligam sozinhas se o outro módulo estiver ativo): **Argon Combat HUD** (recursos e acúmulos no
+  retrato, painel Souls), **Story Flow (Dungeons Lab)** (5 nós próprios e fluxos nas fases de chefe), **Spell Book**
+  (listas de magias por classe, grimório no celular) e **Forja de Enigmas** (itens de enigma no HUD e no celular).
 - Funciona com e sem **MidiQOL**. Recomendados para as classes novas: **MidiQOL**, **DAE** e **Aura Effects**.
 
 ## Instalação

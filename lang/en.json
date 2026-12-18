@@ -106,6 +106,22 @@
       "celularQualidade": {
         "Nome": "Map quality on phone",
         "Dica": "Map resolution and frame rate in phone mode. Light saves battery and runs on basic phones."
+      },
+      "argonIntegracao": {
+        "Nome": "Argon Combat HUD: integration",
+        "Dica": "Shows soulslike resources (Estus, Silk, SOUL...) and buildups on the Argon portrait and refreshes the HUD when they change."
+      },
+      "argonPainelSouls": {
+        "Nome": "Argon Combat HUD: Souls panel",
+        "Dica": "Adds an Argon panel with flasks, usable resources and Enigma Forge puzzle items."
+      },
+      "listasMagias": {
+        "Nome": "Module spell lists",
+        "Dica": "Merges the soulslike spells into dnd5e class spell lists (level up, compendium browser and Spell Book)."
+      },
+      "celularVisual": {
+        "Nome": "Phone mode: colors",
+        "Dica": "Automatic uses the Argon Combat HUD theme colors when Argon is active."
       }
     },
     "Gerador": {
@@ -230,7 +246,10 @@
       "ResumoAtor": "swaps to another actor's sheet",
       "ResumoFicha": "swaps to the saved sheet",
       "SoAtores": "Drop an actor.",
-      "HUD": "Phases ({atual}/{total}). Click: editor. Shift+click: next phase."
+      "HUD": "Phases ({atual}/{total}). Click: editor. Shift+click: next phase.",
+      "Fluxo": "Story Flow flow (page UUID)",
+      "FluxoDica": "When this phase starts, Story Flow runs this flow with the boss as actor. Drop the page here.",
+      "FluxoSoltar": "Drop the Story Flow page on the phase's flow field."
     },
     "Escudo": {
       "SemEscudo": "{nome}: you must wield a shield.",
@@ -327,7 +346,125 @@
       "Normal": "Normal",
       "Vantagem": "Advantage",
       "Limpar": "Clear",
-      "SemToken": "Your character has no token in this scene."
+      "SemToken": "Your character has no token in this scene.",
+      "CD": "DC",
+      "Resistencia": "Save",
+      "Todas": "All",
+      "Enigmas": "Puzzles",
+      "Enigma": "Puzzle",
+      "Examinar": "Examine",
+      "Grimorio": "Open spell book (Spell Book)",
+      "Visual_auto": "Automatic (Argon colors when active)",
+      "Visual_souls": "Souls (module palette)",
+      "Visual_argon": "Argon Combat HUD"
+    },
+    "Recurso": {
+      "Estus": "Estus",
+      "Lagrimas": "Tears",
+      "Ceruleo": "Cerulean",
+      "Sangue": "Blood Vial",
+      "Seda": "Silk",
+      "Alma": "SOUL",
+      "Discernimento": "Insight",
+      "Frenesi": "Frenzy",
+      "Esvaziamento": "Hollowing",
+      "Cinzas": "Ashes of War"
+    },
+    "Integra": {
+      "ForjaInativa": "Enable Enigma Forge to open this puzzle."
+    },
+    "Argon": {
+      "Painel": "Souls"
+    }
+  },
+  "STORYFLOW_DUNGEONS_LAB": {
+    "NodeType": {
+      "shv": {
+        "acumulo": "Souls: status buildup",
+        "recurso": "Souls: resource",
+        "condicao": "Souls: condition",
+        "fase": "Souls: boss phase",
+        "enigma": "Enigma Forge: puzzle"
+      }
+    },
+    "NodeDesc": {
+      "shv": {
+        "acumulo": "Adds or removes points of a Souls-Hollow-verse status buildup (bleed, poison...).",
+        "recurso": "Gains, spends or refills a soulslike resource (Estus, Silk, SOUL...). Fails when the resource is missing.",
+        "condicao": "Checks a resource, buildup, HP % or boss phase and follows true or false.",
+        "fase": "Moves a boss to its next phase (or a chosen one), undoes or resets its phases.",
+        "enigma": "Shows an Enigma Forge puzzle to the players and can wait until someone solves it."
+      }
+    },
+    "Fields": {
+      "shvModo": "Mode",
+      "shvTipo": "Buildup",
+      "shvPontos": "Points",
+      "shvAtor": "Actor (name or UUID, optional)",
+      "shvRecurso": "Resource",
+      "shvChecar": "Check",
+      "shvComparar": "Comparison",
+      "shvValor": "Value",
+      "shvAcao": "Action",
+      "shvFase": "Phase",
+      "shvEnigma": "Puzzle id",
+      "shvTempo": "Time limit (minutes, 0 = none)",
+      "shvQuem": "Show to"
+    },
+    "FieldOption": {
+      "shvModo": {
+        "acumular": "Add",
+        "remover": "Remove",
+        "ganhar": "Gain",
+        "gastar": "Spend",
+        "encher": "Refill"
+      },
+      "shvTipo": {
+        "sangramento": "Bleed",
+        "veneno": "Poison",
+        "toxina": "Toxin",
+        "podridao": "Scarlet Rot",
+        "congelamento": "Frostbite",
+        "loucura": "Madness",
+        "sono": "Sleep",
+        "morte": "Death Blight",
+        "maldicao": "Curse"
+      },
+      "shvRecurso": {
+        "frasco-estus": "Estus Flask",
+        "frasco-lagrimas-carmesins": "Crimson Tears",
+        "frasco-ceruleo": "Cerulean Flask",
+        "frasco-sangue": "Blood Vial",
+        "seda": "Silk",
+        "alma": "SOUL",
+        "discernimento": "Insight",
+        "frenesi": "Frenzy",
+        "esvaziamento": "Hollowing",
+        "cinzas-de-guerra": "Ashes of War"
+      },
+      "shvChecar": {
+        "recurso": "Resource",
+        "acumulo": "Buildup",
+        "pv": "HP %",
+        "fase": "Boss phase"
+      },
+      "shvComparar": {
+        ">=": "at least",
+        "<=": "at most",
+        "=": "equal"
+      },
+      "shvAcao": {
+        "proxima": "Next phase",
+        "iniciar": "Chosen phase",
+        "desfazer": "Undo",
+        "reiniciar": "Reset",
+        "mostrar": "Show only",
+        "aguardar": "Show and wait"
+      },
+      "shvQuem": {
+        "todos": "All players",
+        "gatilho": "Who triggered"
+      }
     }
   }
 }

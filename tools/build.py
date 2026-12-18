@@ -1730,6 +1730,60 @@ def classe_html(c, spec):
             + traits + "<h2>Tabela da classe</h2>" + tabela + escudos + auto + notas + p(f"*Fonte:* {c['fonte']}"))
 
 
+# ---------------------------------------------------------------------------
+# Listas de magias por classe (dnd5e 6 "spells" pages): o dnd5e junta com as listas do SRD pelo identificador
+# e o Spell Book lê todas as páginas de lista dos compêndios de diário.
+# ---------------------------------------------------------------------------
+
+ORDEM_CLASSES = ["artificer", "bard", "cleric", "druid", "paladin", "ranger", "sorcerer", "warlock", "wizard",
+                 "fighter", "monk", "rogue", "barbarian"]
+
+
+def build_listas_magias():
+    pack = "shv-listas-magias"
+    por_classe = {}
+    for doc in PACKS.get("shv-magias", []):
+        if doc.get("type") != "spell":
+            continue
+        for c in doc.get("flags", {}).get(core.MODULE_ID, {}).get("classes", []):
+            if c in CLASSES:
+                por_classe.setdefault(c, []).append((doc["system"].get("level", 0), doc["name"], uuid("shv-magias", doc["_id"])))
+    jkey = "listas-magias"
+    jid = make_id("journal", jkey)
+    pages = []
+    for i, c in enumerate(k for k in ORDEM_CLASSES if k in por_classe):
+        spells = [u for _, _, u in sorted(por_classe[c])]
+        pid = page_id(jkey, c)
+        pages.append({
+            "_id": pid, "name": f"{CLASSES[c]} (Souls-Hollow-verse)", "type": "spells",
+            "title": {"show": True, "level": 1}, "image": {}, "text": {"format": 1, "content": "", "markdown": ""},
+            "video": {"controls": True, "volume": 0.5}, "src": None,
+            "system": {"type": "class", "identifier": c, "grouping": "level",
+                       "description": {"value": p(f"Magias do Souls-Hollow-verse na lista de {CLASSES[c]}: "
+                                                  f"{len(spells)}. O dnd5e junta esta lista com a do SRD.")},
+                       "spells": spells, "unlinkedSpells": []},
+            "sort": (i + 1) * 100000, "ownership": {"default": -1}, "flags": {core.MODULE_ID: {"classe": c}},
+            "category": None, "_stats": core.stats(), "_key": f"!journal.pages!{jid}.{pid}",
+        })
+        LISTAS_MAGIAS.append(f"Compendium.{core.MODULE_ID}.{pack}.JournalEntry.{jid}.JournalEntryPage.{pid}")
+    doc = {"_id": jid, "name": "Listas de Magias (Souls-Hollow-verse)", "pages": pages, "folder": None, "sort": 0,
+           "categories": [], "ownership": {"default": 0}, "flags": {core.MODULE_ID: {"dbId": jkey, "listasMagias": True}},
+           "_stats": core.stats(), "_key": f"!journal!{jid}"}
+    add(pack, doc, jkey, kind="JournalEntry")
+
+
+LISTAS_MAGIAS = []
+
+
+def write_listas_js():
+    """scripts/dados/listas-magias.js: UUIDs das páginas, para o script registrar no dnd5e (com setting)."""
+    d = os.path.join(ROOT, "scripts", "dados")
+    os.makedirs(d, exist_ok=True)
+    with open(os.path.join(d, "listas-magias.js"), "w", encoding="utf-8") as fh:
+        fh.write("// Gerado por tools/build.py (build_listas_magias). Não edite à mão.\n")
+        fh.write("export const LISTAS_MAGIAS = " + json.dumps(sorted(set(LISTAS_MAGIAS)), indent=1) + ";\n")
+
+
 def write_packs():
     if os.path.isdir(OUT):
         shutil.rmtree(OUT)
@@ -1762,6 +1816,7 @@ def build_all():
     build_subclasses()
     build_classes_novas()
     build_lore()
+    build_listas_magias()
 
 
 def main():
@@ -1769,10 +1824,12 @@ def main():
     # qualquer documento consiga linkar qualquer outro na segunda
     build_all()
     PACKS.clear()
+    LISTAS_MAGIAS.clear()
     SUBPASTAS.clear()
     WARN.clear()
     build_all()
     write_packs()
+    write_listas_js()
     total = sum(len(v) for v in PACKS.values())
     print(f"{total} documentos em {len(PACKS)} packs")
     for pk, docs in PACKS.items():

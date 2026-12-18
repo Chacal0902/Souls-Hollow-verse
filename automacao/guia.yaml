@@ -192,9 +192,13 @@ paginas:
       <li><strong>Ficha</strong>: PV com botões de dano, cura e PV temporários, CA, iniciativa, condições (toque para
       tirar ou pôr), atributos e testes de resistência, perícias, inspiração, exaustão, testes contra a morte e
       descansos.</li>
-      <li><strong>Ações</strong>: tudo que dá para usar, separado em ação, ação bônus, reação e outras, com usos
-      restantes; alvos escolhidos numa lista dos tokens mais próximos; botão de encerrar turno e rolar iniciativa.</li>
-      <li><strong>Magias</strong>: espaços em bolinhas, concentração, magias por círculo e a opção de preparar.</li>
+      <li><strong>Ações</strong>: painéis coloridos de ação, ação bônus, reação e outras (as cores do Argon Combat
+      HUD quando ele está ativo), com filtro no topo; cada carta mostra acerto, dano com o tipo, CD do teste com os
+      atributos, alcance e usos restantes, e cópias iguais viram uma carta só ("×4"). Em cima ficam os frascos e
+      recursos soulslike (toque para usar), os acúmulos em andamento, os pontos de ação do turno (com MidiQOL), os
+      alvos e o botão de encerrar turno. Itens de enigma da Forja de Enigmas têm painel próprio.</li>
+      <li><strong>Magias</strong>: espaços em bolinhas, concentração, magias por círculo, a opção de preparar e, com o
+      Spell Book, o botão que abre o grimório do personagem.</li>
       <li><strong>Itens</strong>: moedas, carga, busca, equipar, usar e mudar quantidade; a descrição abre no toque.</li>
       <li><strong>Chat</strong>: as últimas mensagens com os botões de dano e de teste funcionando, e o campo para
       escrever ou rolar (<code>/r 1d20+5</code>).</li>
@@ -211,20 +215,61 @@ paginas:
       desfoques, e cada aba monta só o que está na tela, atualizando uma vez por quadro. Em teste num telefone
       simulado com processador 6 vezes mais lento, trocar de aba levou entre 25 e 150 ms, aplicar dano 50 ms, e rolar
       a lista de itens não travou nenhuma vez.</p>
-      <p>Nas configurações (só do aparelho): <em>Modo celular</em> (automático, sempre ligado ou desligado) e
-      <em>Qualidade do mapa no celular</em> (leve, equilibrada ou bonita).</p>
+      <p>Nas configurações (só do aparelho): <em>Modo celular</em> (automático, sempre ligado ou desligado),
+      <em>Qualidade do mapa no celular</em> (leve, equilibrada ou bonita) e <em>Modo celular: cores</em> (automático,
+      Souls ou Argon). Numa tela larga o painel fica centralizado e as cartas se espalham em colunas.</p>
+  - nome: Integrações com outros módulos
+    html: >-
+      <p>Nada disso é obrigatório: cada integração só liga se o outro módulo estiver ativo.</p>
+      <h2>Argon Combat HUD</h2>
+      <p>O retrato do HUD ganha linhas com os recursos soulslike do personagem (Estus, Lágrimas, Seda, ALMA,
+      Discernimento, Frenesi, Esvaziamento, Cinzas de Guerra) e com os acúmulos em andamento ("Sangramento 2/3"),
+      ao lado de PV, CA e CD. Um painel <strong>Souls</strong> entra antes de "Passar o turno" com os frascos e
+      recursos que se usam e os itens de enigma (clique usa, botão direito abre a ficha). O HUD se atualiza quando um
+      acúmulo, um recurso ou uma fase de chefe muda. Configurações: <em>Argon Combat HUD: integração</em> e
+      <em>Argon Combat HUD: painel Souls</em>. No modo celular o HUD fica escondido atrás do painel e volta na
+      interface completa.</p>
+      <h2>Story Flow (Dungeons Lab)</h2>
+      <p>O editor de fluxos ganha cinco nós do módulo (procure por "souls" ou "enigma" no catálogo):</p>
+      <ul>
+      <li><strong>Souls: acúmulo de status</strong>: acumula ou remove pontos de sangramento, veneno, loucura...</li>
+      <li><strong>Souls: recurso</strong>: ganha, gasta ou enche Estus, Seda, ALMA e os outros; sai por "falha" se
+      faltar.</li>
+      <li><strong>Souls: condição</strong>: confere recurso, acúmulo, % de PV ou fase do chefe e segue por verdadeiro
+      ou falso.</li>
+      <li><strong>Souls: fase de chefe</strong>: próxima fase, uma fase escolhida, desfazer ou reiniciar.</li>
+      <li><strong>Forja de Enigmas: enigma</strong>: mostra um enigma a todos ou só a quem disparou o fluxo e, se
+      quiser, espera alguém resolver (com tempo limite opcional) antes de seguir.</li>
+      </ul>
+      <p>Os nós agem em quem disparou o fluxo, nos tokens escolhidos no início, em todos os personagens dos jogadores
+      ou num ator pelo nome. No editor de fases do chefe, cada fase tem um campo de fluxo: solte ali uma página do
+      Story Flow e ela roda quando a fase começar, com o chefe como ator.</p>
+      <h2>Spell Book e listas de magias</h2>
+      <p>O compêndio <em>SHV: Listas de Magias</em> traz uma lista por classe com as magias do módulo. O dnd5e junta
+      cada uma com a lista da classe no SRD, então as magias soulslike aparecem para a classe certa no avanço de
+      nível, no navegador de compêndios e no Spell Book (que lê as mesmas listas). Para desligar:
+      <em>Listas de magias do módulo</em>. Com o Spell Book ativo, a aba Magias do celular tem o botão do grimório e
+      se atualiza quando a preparação é salva ou um conjunto é aplicado.</p>
+      <h2>Forja de Enigmas</h2>
+      <p>Itens que guardam um enigma aparecem no painel Souls do Argon, num painel próprio da aba Ações e com o botão
+      "Examinar" na aba Itens; tocar abre o enigma pela própria Forja (o Mestre continua validando tudo). As janelas
+      de enigma abrem em tela cheia no celular. No Story Flow, o nó de enigma liga os dois módulos.</p>
   - nome: Configurações
     html: >-
       <p>Em <em>Configurar Módulos</em>, o módulo tem opções para ligar ou desligar: acúmulos automáticos,
       limite de acúmulo, decaimento, crítico dobrando acúmulo, Exposto automático, ganho de Seda/ALMA, vínculos
       entre itens, efeitos durante a Fúria, modo das fases de chefe, anúncio de fase no chat, escudo das classes novas, exigir
-      escudo, auras sem o Aura Effects e o motor de automação. Cada jogador escolhe no próprio aparelho o modo celular e a
-      qualidade do mapa.</p>
+      escudo, auras sem o Aura Effects, o motor de automação, a integração e o painel Souls do Argon Combat HUD e as
+      listas de magias do módulo. Cada jogador escolhe no próprio aparelho o modo celular, a qualidade do mapa e as
+      cores do painel.</p>
       <h2>Para desenvolvedores</h2>
       <p><code>game.modules.get("souls-hollow-verse").api</code> expõe: <code>acumular(actor, tipo, valor)</code>,
       <code>removerAcumulo(actor, pontos)</code>, <code>alternarStatus(actor, status, ativo)</code>,
       <code>resolverVinculos(actor)</code>, <code>sincronizarDurante(actor)</code>, <code>emFuria(actor)</code>,
       <code>gerador()</code>, <code>gerar(opcoes)</code> e <code>fases</code> (iniciar, desfazer, reiniciar e abrir
       o editor de fases de um ator), <code>escudo</code> (estado, categoria, sincronizar, auras e resolverOrigem),
-      <code>automacao</code> (empurrar, escolherEfeitos, ajustarUsos, recuperarEspaco...) e <code>celular</code>
-      (abrir uma aba, alternar a interface completa).</p>
+      <code>automacao</code> (empurrar, escolherEfeitos, ajustarUsos, recuperarEspaco...), <code>celular</code>
+      (abrir uma aba, alternar a interface completa) e <code>integracoes</code> (argon, storyflow, spellbook,
+      recursos, acumulos, rotulos, abrirEnigma). No Story Flow, outros pacotes acham o módulo em
+      <code>getService("souls-hollow-verse")</code>. O gancho <code>shv.faseIniciada</code> avisa quando um chefe muda
+      de fase.</p>
