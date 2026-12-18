@@ -1,0 +1,299 @@
+{
+ "_id": "fiRm0C1R97LgzyeI",
+ "name": "Concha Fantasma Vazia",
+ "type": "spell",
+ "img": "icons/magic/light/hand-sparks-smoke-green.webp",
+ "system": {
+  "description": {
+   "value": "<p>Concha de um fantasma do Coro que cobre a arma de energia arcana.</p><p>A arma tocada causa +1d6 de força e conta como mágica.</p><p><strong><em>Usando um Espaço de Magia de Nível Superior.</em></strong> +1d6 nos níveis 3, 5 e 7.</p><p><strong>Tradição:</strong> Instrumento de Caçador. <strong>Listas:</strong> Bruxo, Mago, Paladino.</p><p class=\"shv-fonte\"><small>Original: Empty Phantasm Shell · Jogo: BB</small></p>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "activation": {
+   "type": "bonus",
+   "value": null,
+   "condition": ""
+  },
+  "duration": {
+   "value": "1",
+   "units": "minute",
+   "special": ""
+  },
+  "target": {
+   "affects": {
+    "choice": false,
+    "count": "1",
+    "type": "creature",
+    "special": ""
+   },
+   "template": {
+    "contiguous": false,
+    "units": "ft",
+    "type": "",
+    "stationary": false,
+    "size": "",
+    "count": "",
+    "width": "",
+    "height": ""
+   }
+  },
+  "range": {
+   "value": "",
+   "units": "touch",
+   "special": ""
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [],
+   "max": ""
+  },
+  "level": 1,
+  "school": "trs",
+  "properties": [
+   "vocal",
+   "material",
+   "concentration"
+  ],
+  "materials": {
+   "value": "concha",
+   "consumed": false,
+   "cost": 0,
+   "supply": 0
+  },
+  "method": "spell",
+  "prepared": 0,
+  "identifier": "concha-fantasma-vazia",
+  "activities": {
+   "gBIvMpzUHXa8bbNy": {
+    "type": "enchant",
+    "name": "Encantar Arma",
+    "_id": "gBIvMpzUHXa8bbNy",
+    "sort": 100000,
+    "activation": {
+     "type": "action",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": []
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [
+     {
+      "_id": "PGGSmbWc1DyR6Oya",
+      "level": {
+       "min": null,
+       "max": null
+      },
+      "riders": {
+       "activity": [],
+       "effect": [],
+       "item": []
+      }
+     }
+    ],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "self",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "enchant": {
+     "self": false,
+     "identifier": ""
+    },
+    "restrictions": {
+     "allowMagical": true,
+     "categories": [],
+     "properties": [],
+     "type": "weapon"
+    },
+    "img": null,
+    "appliedEffects": [
+     "4GIkMFeZQHZnfjvq",
+     "70bFeuTndNorjLBe",
+     "o4aDyFCK0ekd9w8j",
+     "AvExH8PizzJN0jSM",
+     "VRMET3XgPTjBG91L",
+     "ku2JX8rDga8GUBul",
+     "ZssaQ07jWS7jFiej",
+     "3JnW3nSByOVKu1LW",
+     "ulADMO3yope7gn5R",
+     "MKSR9zEe2s3qVILa",
+     "cFNisqoGRSTHYDI4",
+     "3mSYXVx987sezjuS",
+     "BsXM9mDyGJ1R754S",
+     "4NXhqKrNtDQjBcc8"
+    ],
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "flags": {},
+    "behaviors": []
+   }
+  },
+  "sourceClass": ""
+ },
+ "effects": [
+  {
+   "_id": "PGGSmbWc1DyR6Oya",
+   "name": "Arma Fantasma",
+   "img": "icons/svg/aura.svg",
+   "type": "enchantment",
+   "system": {
+    "changes": [
+     {
+      "key": "system.damage.parts",
+      "value": [
+       [
+        "1d6",
+        "force"
+       ]
+      ],
+      "type": "add",
+      "phase": "initial",
+      "priority": null,
+      "_id": "LmpOgoCWecJqo0g2",
+      "conditions": "{}",
+      "replacement": ""
+     },
+     {
+      "key": "system.properties",
+      "value": "mgc",
+      "type": "add",
+      "phase": "initial",
+      "priority": null,
+      "_id": "Jg4W2tASnRoHs498",
+      "conditions": "{}",
+      "replacement": ""
+     }
+    ],
+    "rider": {
+     "activities": [],
+     "effects": [],
+     "items": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": true
+   },
+   "disabled": false,
+   "transfer": false,
+   "duration": {
+    "value": 60,
+    "units": "seconds",
+    "expiry": "turnStart",
+    "expired": false
+   },
+   "description": "",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!fiRm0C1R97LgzyeI.PGGSmbWc1DyR6Oya"
+  }
+ ],
+ "folder": "BCb1SjUpWTrBKukw",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "bb-mag-concha-fantasma",
+   "classes": [
+    "warlock",
+    "wizard",
+    "paladin"
+   ],
+   "tradicao": "Instrumento de Caçador"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!fiRm0C1R97LgzyeI"
+}

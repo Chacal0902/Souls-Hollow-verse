@@ -1,0 +1,224 @@
+{
+ "_id": "6IJmbO6H9kAZQKnP",
+ "name": "Distúrbio Mágico",
+ "type": "feat",
+ "img": "icons/magic/defensive/shield-barrier-flaming-pentagon-red.webp",
+ "system": {
+  "description": {
+   "value": "<p>Quando uma criatura que você pode ver, a até 9 metros, conjura uma magia, você pode usar a reação para golpear o fluxo mágico: ela faz um teste de resistência de Constituição (CD 8 + seu bônus de proficiência + seu modificador de Constituição). Se falhar, a magia se desfaz sem efeito, mas a ação e o espaço de magia são gastos. Se ela estiver a até 1,5 metro de você, pode fazer um ataque de oportunidade contra você em resposta.</p><p>Você pode usar esta característica um número de vezes igual ao seu bônus de proficiência e recupera os usos ao terminar um descanso longo.</p><section class=\"secret\" id=\"secret-kVFPcYAVbzUVXMn9\"><p><strong>Nota do Foundry</strong></p><p>O MidiQOL oferece a reação quando uma magia mira você; contra magias que miram outras criaturas, use a atividade na hora e cancele a magia se o teste falhar.</p></section>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [
+    {
+     "period": "lr",
+     "type": "recoverAll"
+    }
+   ],
+   "max": "@prof"
+  },
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "level": 3,
+   "items": [],
+   "repeatable": false
+  },
+  "properties": [],
+  "requirements": "Mestre do Escudo: Assolador de Magia",
+  "identifier": "disturbio-magico",
+  "activities": {
+   "aBHynRm7PArVBOSD": {
+    "type": "save",
+    "name": "Distúrbio Mágico",
+    "activation": {
+     "type": "reaction",
+     "value": null,
+     "override": false,
+     "condition": "Quando uma criatura a até 9 m conjura uma magia."
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": [
+      {
+       "type": "itemUses",
+       "value": "1",
+       "target": "",
+       "scaling": {}
+      }
+     ]
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [
+     {
+      "_id": "yS6Y8xrhCBS7Coc1",
+      "onSave": false
+     }
+    ],
+    "range": {
+     "override": false,
+     "units": "ft",
+     "special": "",
+     "value": "30"
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "1",
+      "type": "creature",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 100000,
+    "img": null,
+    "save": {
+     "ability": [
+      "con"
+     ],
+     "dc": {
+      "calculation": "",
+      "formula": "8 + @prof + @abilities.con.mod"
+     },
+     "bonus": "",
+     "visible": true
+    },
+    "behaviors": [],
+    "flags": {},
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "damage": {
+     "onSave": "none",
+     "parts": []
+    },
+    "_id": "aBHynRm7PArVBOSD",
+    "useConditionText": "reaction === \"isTargeted\" && workflow.item?.type === \"spell\""
+   }
+  },
+  "advancement": {},
+  "enchant": {}
+ },
+ "effects": [
+  {
+   "_id": "yS6Y8xrhCBS7Coc1",
+   "name": "Magia Desfeita",
+   "img": "icons/magic/defensive/shield-barrier-flaming-pentagon-red.webp",
+   "type": "base",
+   "system": {
+    "changes": [],
+    "rider": {
+     "statuses": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": false
+   },
+   "disabled": false,
+   "transfer": false,
+   "duration": {
+    "value": 1,
+    "units": "turns",
+    "expiry": "turnStart",
+    "expired": false
+   },
+   "description": "A magia se desfaz sem efeito; a ação e o espaço de magia são gastos.",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!6IJmbO6H9kAZQKnP.yS6Y8xrhCBS7Coc1"
+  }
+ ],
+ "folder": "arz71hkX1KCzNqqq",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "cn-mestre-do-escudo-assolador:disturbio-magico",
+   "exigeEscudo": true
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!6IJmbO6H9kAZQKnP"
+}

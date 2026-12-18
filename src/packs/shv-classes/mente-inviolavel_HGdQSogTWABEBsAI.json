@@ -5,7 +5,7 @@
  "img": "icons/magic/perception/eye-tendrils-web-purple.webp",
  "system": {
   "description": {
-   "value": "<p>Você tem resistência a dano psíquico e vantagem contra Frenesi.</p><section class=\"secret\" id=\"secret-DilbWea95xQKJ5mp\"><p><strong>Nota do Foundry</strong></p><p>Vantagem contra Frenesi: marque na hora do teste.</p></section>",
+   "value": "<p>Você tem resistência a dano psíquico e vantagem contra Frenesi.</p>",
    "chat": ""
   },
   "source": {
@@ -52,6 +52,16 @@
       "phase": "initial",
       "priority": null,
       "_id": "yyGn93P4Tn8HDLkX",
+      "conditions": "{}",
+      "replacement": ""
+     },
+     {
+      "key": "flags.midi-qol.advantage.save.all",
+      "value": "/loucura|frenesi|bestial/i.test(JSON.stringify(activity?.flags?.[\"souls-hollow-verse\"]?.acumulo ?? \"\") + \" \" + (item?.name ?? \"\"))",
+      "type": "override",
+      "phase": "initial",
+      "priority": null,
+      "_id": "db9uyuJoyKWuLy0w",
       "conditions": "{}",
       "replacement": ""
      }

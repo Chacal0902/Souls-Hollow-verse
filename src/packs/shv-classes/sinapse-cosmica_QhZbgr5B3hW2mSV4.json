@@ -5,7 +5,7 @@
  "img": "icons/magic/light/explosion-star-small-teal-purple.webp",
  "system": {
   "description": {
-   "value": "<p>Uma vez por descanso longo, conjure uma magia de 5º nível ou menos da sua lista sem gastar espaço; ganhe 1 ponto de Frenesi.</p><section class=\"secret\" id=\"secret-lCYUZnu0fjDrQKPN\"><p><strong>Nota do Foundry</strong></p><p>Gaste o uso, conjure a magia sem consumir espaço (desmarque o consumo na janela) e ganhe 1 ponto de Frenesi.</p></section>",
+   "value": "<p>Uma vez por descanso longo, conjure uma magia de 5º nível ou menos da sua lista sem gastar espaço; ganhe 1 ponto de Frenesi.</p><section class=\"secret\" id=\"secret-eAm8JuFS2L0vVWHr\"><p><strong>Nota do Foundry</strong></p><p>Use antes de conjurar: a próxima magia sai sem gastar espaço e você ganha 1 ponto de Frenesi.</p></section>",
    "chat": ""
   },
   "source": {
@@ -64,7 +64,7 @@
       },
       {
        "type": "itemUses",
-       "value": "@frenesi",
+       "value": "1",
        "target": "",
        "scaling": {}
       }
@@ -131,7 +131,13 @@
      "requireMagic": false
     },
     "behaviors": [],
-    "flags": {}
+    "flags": {
+     "souls-hollow-verse": {
+      "auto": {
+       "proximaMagiaGratis": true
+      }
+     }
+    }
    }
   },
   "advancement": {},
@@ -145,7 +151,14 @@
  },
  "flags": {
   "souls-hollow-verse": {
-   "dbId": "bb-sub-instrumentos-cacador:sinapse-cosmica"
+   "dbId": "bb-sub-instrumentos-cacador:sinapse-cosmica",
+   "links": [
+    {
+     "activity": "ItGbLWbHESGmjewR",
+     "index": 1,
+     "identifier": "frenesi"
+    }
+   ]
   }
  },
  "_stats": {

@@ -1,0 +1,213 @@
+{
+ "_id": "SPk6XA2Ms2BfUBKy",
+ "name": "Aguaceiro Mágico",
+ "type": "spell",
+ "img": "icons/magic/light/projectiles-salvo-blue.webp",
+ "system": {
+  "description": {
+   "value": "<p>Feitiço de pedra-brilhante ensinado nas academias.</p><p>Uma chuva de projetiles cai em cone de 90 pés. Cada criatura na área faz teste de Destreza e sofre 3d4 de força (metade se passar).</p><p><strong><em>Usando um Espaço de Magia de Nível Superior.</em></strong> +1d4 por nível acima do 1º.</p><p><strong>Tradição:</strong> Feitiçaria de pedra-brilhante. <strong>Listas:</strong> Feiticeiro, Mago.</p><p class=\"shv-fonte\"><small>Original: Magic Downpour · Jogo: ER</small></p>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "activation": {
+   "type": "action",
+   "value": null,
+   "condition": ""
+  },
+  "duration": {
+   "value": "",
+   "units": "inst",
+   "special": ""
+  },
+  "target": {
+   "affects": {
+    "choice": false,
+    "count": "",
+    "type": "",
+    "special": ""
+   },
+   "template": {
+    "contiguous": false,
+    "units": "ft",
+    "type": "cone",
+    "stationary": false,
+    "size": "90",
+    "count": "1",
+    "width": "",
+    "height": ""
+   }
+  },
+  "range": {
+   "value": "",
+   "units": "self",
+   "special": ""
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [],
+   "max": ""
+  },
+  "level": 1,
+  "school": "evo",
+  "properties": [
+   "somatic",
+   "material"
+  ],
+  "materials": {
+   "value": "",
+   "consumed": false,
+   "cost": 0,
+   "supply": 0
+  },
+  "method": "spell",
+  "prepared": 0,
+  "identifier": "aguaceiro-magico",
+  "activities": {
+   "jRcG7CI1jPvO1nM0": {
+    "type": "save",
+    "name": "Aguaceiro Mágico",
+    "activation": {
+     "type": "action",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": []
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "self",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 100000,
+    "img": null,
+    "save": {
+     "ability": [
+      "dex"
+     ],
+     "dc": {
+      "calculation": "spellcasting",
+      "formula": ""
+     },
+     "bonus": "",
+     "visible": true
+    },
+    "behaviors": [],
+    "flags": {},
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "damage": {
+     "onSave": "half",
+     "parts": [
+      {
+       "number": 3,
+       "denomination": 4,
+       "bonus": "",
+       "custom": {
+        "enabled": false,
+        "formula": ""
+       },
+       "types": [
+        "force"
+       ],
+       "modifiers": [],
+       "scaling": {
+        "number": 1,
+        "mode": "whole",
+        "formula": ""
+       }
+      }
+     ]
+    },
+    "_id": "jRcG7CI1jPvO1nM0"
+   }
+  },
+  "sourceClass": ""
+ },
+ "effects": [],
+ "folder": "4aN2UVYFbjdVe2Fg",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "er-mag-aguaceiro-magico",
+   "classes": [
+    "sorcerer",
+    "wizard"
+   ],
+   "tradicao": "Feitiçaria de pedra-brilhante"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!SPk6XA2Ms2BfUBKy"
+}

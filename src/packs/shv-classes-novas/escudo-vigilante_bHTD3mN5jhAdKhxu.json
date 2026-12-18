@@ -1,0 +1,369 @@
+{
+ "_id": "bHTD3mN5jhAdKhxu",
+ "name": "Escudo Vigilante",
+ "type": "feat",
+ "img": "icons/magic/defensive/shield-barrier-glowing-blue.webp",
+ "system": {
+  "description": {
+   "value": "<p>Seu escudo está sempre pronto para quem está ao seu redor.</p><p><strong>Guarda.</strong> Quando uma criatura a até 1,5 metro de você ataca alguém que não seja você, você pode usar a reação para fazer uma Pancada com Escudo contra ela.</p><p><strong>Barreira.</strong> Criaturas provocam ataques de oportunidade seus mesmo quando usam a ação Desengajar. Quando você acerta um ataque de oportunidade, o deslocamento do alvo vira 0 pelo resto do turno.</p><section class=\"secret\" id=\"secret-hPB61GPE9VTMOBKp\"><p><strong>Nota do Foundry</strong></p><p>Desengajar não impede seus ataques de oportunidade (fica com a mesa).</p></section>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [],
+   "max": ""
+  },
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "level": 10,
+   "items": [],
+   "repeatable": false
+  },
+  "properties": [],
+  "requirements": "Mestre do Escudo: Imortal",
+  "identifier": "escudo-vigilante",
+  "activities": {
+   "zErUtU8WA9IRaGIn": {
+    "type": "attack",
+    "name": "Guarda (Pancada com Escudo)",
+    "_id": "zErUtU8WA9IRaGIn",
+    "sort": 100000,
+    "activation": {
+     "type": "reaction",
+     "value": null,
+     "override": false,
+     "condition": "Quando uma criatura a até 1"
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": []
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [],
+    "range": {
+     "override": false,
+     "units": "ft",
+     "special": "",
+     "value": "5"
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "1",
+      "type": "creature",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "attack": {
+     "ability": "str",
+     "bonus": "",
+     "critical": {
+      "threshold": null
+     },
+     "flat": false,
+     "type": {
+      "value": "melee",
+      "classification": "weapon"
+     }
+    },
+    "damage": {
+     "critical": {
+      "bonus": ""
+     },
+     "includeBase": false,
+     "parts": [
+      {
+       "number": null,
+       "denomination": null,
+       "bonus": "",
+       "custom": {
+        "enabled": true,
+        "formula": "@flags.souls-hollow-verse.escudo.dado+@mod"
+       },
+       "types": [
+        "bludgeoning"
+       ],
+       "modifiers": [],
+       "scaling": {
+        "number": 1,
+        "mode": "",
+        "formula": ""
+       }
+      }
+     ]
+    },
+    "img": null,
+    "appliedEffects": [
+     "4awBYMh85YMXFJDS"
+    ],
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "flags": {},
+    "behaviors": [],
+    "useConditionText": "false"
+   },
+   "m7ZhnbkzWU0u5mO5": {
+    "type": "utility",
+    "name": "Barreira",
+    "_id": "m7ZhnbkzWU0u5mO5",
+    "activation": {
+     "type": "",
+     "value": null,
+     "override": false,
+     "condition": "Quando você acerta um ataque de oportunidade."
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": []
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [
+     {
+      "_id": "rNAS5hnfIgqaf6lC"
+     }
+    ],
+    "range": {
+     "override": false,
+     "units": "ft",
+     "special": "",
+     "value": "5"
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "1",
+      "type": "creature",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 200000,
+    "roll": {
+     "prompt": false,
+     "visible": false,
+     "name": "",
+     "formula": ""
+    },
+    "img": null,
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {}
+   }
+  },
+  "advancement": {},
+  "enchant": {}
+ },
+ "effects": [
+  {
+   "_id": "rNAS5hnfIgqaf6lC",
+   "name": "Barrado pelo Escudo Vigilante",
+   "img": "icons/magic/defensive/shield-barrier-glowing-blue.webp",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.attributes.movement.speeds.walk",
+      "value": "0",
+      "type": "override",
+      "phase": "initial",
+      "priority": null,
+      "_id": "wIL75ABtQLVcy9kS",
+      "conditions": "{}",
+      "replacement": ""
+     },
+     {
+      "key": "system.attributes.movement.speeds.fly",
+      "value": "0",
+      "type": "override",
+      "phase": "initial",
+      "priority": null,
+      "_id": "m1wOa9ISCKGOIoAN",
+      "conditions": "{}",
+      "replacement": ""
+     },
+     {
+      "key": "system.attributes.movement.speeds.swim",
+      "value": "0",
+      "type": "override",
+      "phase": "initial",
+      "priority": null,
+      "_id": "FjkSSVPwzn1Ql7lF",
+      "conditions": "{}",
+      "replacement": ""
+     },
+     {
+      "key": "system.attributes.movement.speeds.climb",
+      "value": "0",
+      "type": "override",
+      "phase": "initial",
+      "priority": null,
+      "_id": "F9Bbk0DxO0iLzQFl",
+      "conditions": "{}",
+      "replacement": ""
+     },
+     {
+      "key": "system.attributes.movement.speeds.burrow",
+      "value": "0",
+      "type": "override",
+      "phase": "initial",
+      "priority": null,
+      "_id": "FFHyiY4bJ6IucBQo",
+      "conditions": "{}",
+      "replacement": ""
+     }
+    ],
+    "rider": {
+     "statuses": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": false
+   },
+   "disabled": false,
+   "transfer": false,
+   "duration": {
+    "value": 1,
+    "units": "turns",
+    "expiry": "turnStart",
+    "expired": false
+   },
+   "description": "Deslocamento 0 pelo resto do turno.",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!bHTD3mN5jhAdKhxu.rNAS5hnfIgqaf6lC"
+  }
+ ],
+ "folder": "6tzk6pkECaDAdG0U",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "cn-mestre-do-escudo-imortal:escudo-vigilante",
+   "exigeEscudo": true
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!bHTD3mN5jhAdKhxu"
+}

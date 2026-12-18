@@ -1,0 +1,248 @@
+{
+ "_id": "bGtDZohexOB0Ib5r",
+ "name": "Broquel",
+ "type": "equipment",
+ "img": "icons/equipment/shield/buckler-wooden-boss-steel.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Categoria:</strong> Leve &middot; <strong>CA:</strong> +1 &middot; <strong>Peso:</strong> 4 lb &middot; <strong>Preço:</strong> 20 PO</p><p>Pequeno escudo redondo, quase uma manopla grande presa ao antebraço. Feito para aparar com habilidade, não para aguentar com força.</p><p><strong>Qualidades.</strong> Com Destreza 15 ou mais, quando um ataque corpo a corpo o atinge, você pode usar a reação para aparar e reduzir o dano à metade. Deixa a mão livre para segurar uma segunda arma leve. Aceita melhorias.</p>",
+   "chat": ""
+  },
+  "price": {
+   "value": 20,
+   "denomination": "gp"
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "identified": true,
+  "unidentified": {
+   "description": ""
+  },
+  "container": null,
+  "quantity": 1,
+  "weight": {
+   "value": 4,
+   "units": "lb"
+  },
+  "rarity": "",
+  "attunement": "",
+  "attuned": false,
+  "equipped": false,
+  "cover": null,
+  "crewed": false,
+  "uses": {
+   "max": "",
+   "spent": 0,
+   "recovery": []
+  },
+  "armor": {
+   "value": 1,
+   "magicalBonus": null,
+   "dex": null
+  },
+  "hp": {
+   "value": null,
+   "max": null,
+   "dt": null,
+   "conditions": ""
+  },
+  "type": {
+   "value": "shield",
+   "baseItem": "shield"
+  },
+  "properties": [],
+  "speed": {
+   "value": null,
+   "conditions": ""
+  },
+  "strength": null,
+  "proficient": null,
+  "identifier": "broquel",
+  "activities": {
+   "QefzhFbc3ivDtlJL": {
+    "type": "utility",
+    "name": "Aparar",
+    "_id": "QefzhFbc3ivDtlJL",
+    "activation": {
+     "type": "reaction",
+     "value": null,
+     "override": false,
+     "condition": "Destreza 15 ou mais, quando um ataque corpo a corpo o atinge."
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": []
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [
+     {
+      "_id": "PppNO1VECQp3yoUR"
+     }
+    ],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "self",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 100000,
+    "roll": {
+     "prompt": false,
+     "visible": false,
+     "name": "",
+     "formula": ""
+    },
+    "img": null,
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {},
+    "useConditionText": "reaction === \"isHit\" && workflow.activity?.actionType === \"mwak\" && (target?.abilities?.dex?.value ?? 0) >= 15"
+   }
+  }
+ },
+ "effects": [
+  {
+   "_id": "PppNO1VECQp3yoUR",
+   "name": "Aparar com o broquel",
+   "img": "icons/equipment/shield/buckler-wooden-boss-steel.webp",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "flags.midi-qol.uncanny-dodge",
+      "value": "1",
+      "type": "override",
+      "phase": "initial",
+      "priority": null,
+      "_id": "3Oldiee7237ixK2g",
+      "conditions": "{}",
+      "replacement": ""
+     }
+    ],
+    "rider": {
+     "statuses": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": false
+   },
+   "disabled": false,
+   "transfer": false,
+   "duration": {
+    "value": 1,
+    "units": "turns",
+    "expiry": "turnStart",
+    "expired": false
+   },
+   "description": "O dano do ataque corpo a corpo cai à metade.",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {
+    "dae": {
+     "specialDuration": [
+      "isDamaged"
+     ]
+    }
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!bGtDZohexOB0Ib5r.PppNO1VECQp3yoUR"
+  }
+ ],
+ "folder": "byDTPk8Yn60UIiiK",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "cn-mestre-do-escudo:escudo:broquel",
+   "categoriaEscudo": "leve"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!bGtDZohexOB0Ib5r"
+}

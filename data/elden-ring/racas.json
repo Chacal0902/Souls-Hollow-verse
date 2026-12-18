@@ -88,6 +88,58 @@
               "desc": "Seu máximo de pontos de vida aumenta em 1 e aumenta em 1 sempre que você sobe de nível."
             }
           ]
+        },
+        {
+          "nome": "Draconiano",
+          "desc": "Povo esquecido do tempo dos dragões antigos, de pele cinza e escamosa.",
+          "tracos": [
+            {
+              "nome": "Perícia Antiga",
+              "desc": "Proficiência numa perícia à escolha."
+            },
+            {
+              "nome": "Resistência do Dragão",
+              "desc": "+1 PV máximo por nível."
+            },
+            {
+              "nome": "Pele de Pedra",
+              "desc": "Resistência a dano elétrico."
+            }
+          ]
+        },
+        {
+          "nome": "Povo da Noite",
+          "atributos": {
+            "sab": 1
+          },
+          "desc": "Descendentes das Cidades Eternas, de pele cinza, azul ou prata.",
+          "tracos": [
+            {
+              "nome": "Visão no Escuro",
+              "desc": "Enxerga 60 pés no escuro."
+            },
+            {
+              "nome": "Nox",
+              "desc": "Vantagem em testes de Constituição contra efeitos que drenam vida."
+            }
+          ]
+        },
+        {
+          "nome": "Nortista",
+          "atributos": {
+            "con": 1
+          },
+          "desc": "Gente pálida das terras dos gigantes, talvez com sangue deles.",
+          "tracos": [
+            {
+              "nome": "Sangue de Gigante",
+              "desc": "Frio extremo não causa exaustão."
+            },
+            {
+              "nome": "Resistência do Troll",
+              "desc": "Reação ao sofrer dano: role 1d12 + Constituição e reduza o dano nesse valor. Uma vez por descanso curto."
+            }
+          ]
         }
       ],
       "nomes": [
@@ -172,6 +224,29 @@
             {
               "nome": "Membros Longos",
               "desc": "Seu alcance com armas corpo a corpo aumenta em 5 pés no seu turno. Você precisa ser Médio para escolher esta sub-raça."
+            }
+          ]
+        },
+        {
+          "nome": "Albináurico de Primeira Geração",
+          "desc": "Aparência quase humana, mas pernas falhas; vivem juntos ou montados.",
+          "tracos": [
+            {
+              "nome": "Cavaleiro Nato",
+              "desc": "Proficiência em Lidar com Animais e vantagem para se manter montado."
+            }
+          ]
+        },
+        {
+          "nome": "Albináurico de Segunda Geração",
+          "atributos": {
+            "des": 1
+          },
+          "desc": "Cabeça de sapo e agilidade fora do normal.",
+          "tracos": [
+            {
+              "nome": "Ágil",
+              "desc": "Deslocamento 40 pés e proficiência em Acrobacia."
             }
           ]
         }
@@ -260,6 +335,37 @@
               "desc": "Escolha fogo, raio ou frio: você tem resistência a esse tipo de dano."
             }
           ]
+        },
+        {
+          "nome": "Malnascido Sem Asas",
+          "atributos": {
+            "for": 1,
+            "des": 1
+          },
+          "desc": "Os mais comuns, com asas atrofiadas nas costas.",
+          "tracos": [
+            {
+              "nome": "Adaptado ao Chão",
+              "desc": "Deslocamento de escalada 30 pés."
+            }
+          ]
+        },
+        {
+          "nome": "Malnascido Leonino",
+          "atributos": {
+            "for": 2
+          },
+          "desc": "Raros, de pelo vermelho e juba, líderes de bandos.",
+          "tracos": [
+            {
+              "nome": "Tamanho Grande",
+              "desc": "Você é Grande."
+            },
+            {
+              "nome": "Adepto de Armas Grandes",
+              "desc": "Empunha armas de duas mãos com uma só, com desvantagem no ataque."
+            }
+          ]
         }
       ],
       "nomes": [
@@ -336,7 +442,33 @@
       ],
       "foundry": {
         "tipo": "race"
-      }
+      },
+      "subracas": [
+        {
+          "nome": "Pressagiado Extirpado",
+          "desc": "Teve os chifres arrancados na infância; vive com dor e mente firme.",
+          "tracos": [
+            {
+              "nome": "Condicionado",
+              "desc": "Resistência a psíquico e vantagem em testes de Sabedoria."
+            }
+          ]
+        },
+        {
+          "nome": "Pressagiado Chifrudo",
+          "desc": "Ainda tem os chifres e os espíritos maus que moram neles.",
+          "tracos": [
+            {
+              "nome": "Couraça de Chifres",
+              "desc": "Resistência a corte não mágico."
+            },
+            {
+              "nome": "Espectros Internos",
+              "desc": "Ação: solte os espíritos para deixar uma arma necrótica por 1 minuto ou disparar até três raios espirituais (ataque mágico com Constituição) a 30 pés. Uma vez por descanso longo."
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "er-raca-semi-humano",
@@ -758,6 +890,149 @@
         "er-fac-comunhao-dragao",
         "er-div-dragoes"
       ],
+      "foundry": {
+        "tipo": "race"
+      }
+    },
+    {
+      "id": "er-raca-jarro-vivo",
+      "nome": "Jarro Vivo",
+      "nome_original": "Living Jar",
+      "jogo": "ER",
+      "tags": [
+        "constructo",
+        "cerâmica",
+        "geoh"
+      ],
+      "resumo": "Jarros de barro com braços e pernas, cheios por dentro da carne de quem já morreu.",
+      "lore": "Ninguém sabe quem fez o primeiro jarro vivo. De longe parecem só cerâmica, mas por dentro carregam vísceras de criaturas mortas, e com elas lembranças vagas de outras vidas. Quando um jarro morre, passa o que tem dentro para a geração seguinte. Caçadores quebram jarros para vender os cacos mágicos, por isso eles vivem à margem. Os que guardam restos de grandes guerreiros viram jarros guerreiros e procuram restos ainda mais fortes.",
+      "atributos": {
+        "for": 2,
+        "int": 1
+      },
+      "idade": "Não envelhecem; a cerâmica racha com os séculos e precisa de reparo.",
+      "tendencia": "Costumam ser Neutros e gentis com quem não quer quebrá-los.",
+      "tamanho": "Pequeno, Médio ou Grande (à escolha)",
+      "tipo_criatura": "Constructo",
+      "deslocamento": {
+        "caminhada": 30
+      },
+      "sentidos": "Percepção às cegas 10 pés",
+      "idiomas": "Comum e mais um à escolha",
+      "tracos": [
+        {
+          "nome": "Restos",
+          "desc": "Você tem proficiência numa arma, perícia ou ferramenta à escolha. Ao fim de um descanso longo, pode acrescentar a carne de um humanoide morto ao seu interior para trocar essa proficiência por uma que ele tinha em vida."
+        },
+        {
+          "nome": "Pote",
+          "desc": "Vantagem contra doenças e envenenamento, resistência a veneno. Não precisa comer, beber, respirar nem dormir, e magia não te põe para dormir. O descanso longo leva 4 horas imóvel e consciente."
+        },
+        {
+          "nome": "Autorreparo",
+          "desc": "Proficiência com ferramentas de oleiro. Para gastar dados de vida num descanso curto, precisa tê-las com você."
+        },
+        {
+          "nome": "Giro",
+          "desc": "Se você se mover 20 pés ou mais girando, pode terminar o movimento colidindo com uma criatura: 1d4 de concussão."
+        },
+        {
+          "nome": "Sentidos Estranhos",
+          "desc": "Mesmo sem olhos, nariz ou ouvidos, você percebe tudo normalmente e tem percepção às cegas de 10 pés."
+        }
+      ],
+      "subracas": [],
+      "fonte": "Adaptado de Geoh (Elden Ring 5e)",
+      "foundry": {
+        "tipo": "race"
+      }
+    },
+    {
+      "id": "er-raca-homem-serpente",
+      "nome": "Homem-Serpente",
+      "nome_original": "Man-Serpent",
+      "jogo": "ER",
+      "tags": [
+        "serpente",
+        "gelmir",
+        "geoh"
+      ],
+      "resumo": "Corpo humanoide com cabeça e pescoço de serpente, nascidos quando uma grande serpente devorou um semideus.",
+      "lore": "Os homens-serpente do Monte Gelmir servem ao senhor do vulcão e são aceitos ali. Quem sai do monte costuma esconder o rosto para não ser visto como criatura sem graça. O pescoço cresce a vida inteira e, esticado, tem quase três vezes o tamanho do corpo.",
+      "atributos": {
+        "des": 2,
+        "con": 1
+      },
+      "idade": "Vivem como humanos; o pescoço cresce até parar de vez.",
+      "tendencia": "Leais ao vulcão ou desgarrados e desconfiados.",
+      "tamanho": "Médio",
+      "tipo_criatura": "Humanoide",
+      "deslocamento": {
+        "caminhada": 35
+      },
+      "sentidos": "Visão no escuro 60 pés",
+      "idiomas": "Comum e Serpentino",
+      "tracos": [
+        {
+          "nome": "Mordida",
+          "desc": "Suas presas são arma natural: ataques desarmados causam 1d6 + Força de dano perfurante."
+        },
+        {
+          "nome": "Resiliência Reptiliana",
+          "desc": "Resistência a fogo e veneno e vantagem contra envenenamento."
+        },
+        {
+          "nome": "Longo",
+          "desc": "Você estica o pescoço até 15 pés em qualquer direção, e seus ataques desarmados alcançam essa distância."
+        }
+      ],
+      "subracas": [],
+      "fonte": "Adaptado de Geoh (Elden Ring 5e)",
+      "foundry": {
+        "tipo": "race"
+      }
+    },
+    {
+      "id": "er-raca-numen",
+      "nome": "Númen",
+      "nome_original": "Numen",
+      "jogo": "ER",
+      "tags": [
+        "marika",
+        "longevo",
+        "geoh"
+      ],
+      "resumo": "Raros e longevos, do mesmo sangue da Rainha Marika, mais altos que os outros povos.",
+      "lore": "Dizem que os ancestrais dos númens vieram de outro mundo. Nascem pouco, vivem muito e quase todos abandonaram a terra natal pelas Entre-Terras. O idioma númen ainda existe, mas quase ninguém fala.",
+      "atributos": {
+        "car": 2,
+        "con": 1
+      },
+      "idade": "Adultos no fim da adolescência, não envelhecem por séculos e vivem até meio milênio.",
+      "tendencia": "Costumam se ver como herdeiros de algo maior.",
+      "tamanho": "Médio (2,1 a 2,4 m)",
+      "tipo_criatura": "Humanoide",
+      "deslocamento": {
+        "caminhada": 30
+      },
+      "sentidos": "—",
+      "idiomas": "Comum e mais um à escolha",
+      "tracos": [
+        {
+          "nome": "Presença Imponente",
+          "desc": "Proficiência em Intimidação e Persuasão."
+        },
+        {
+          "nome": "Descendente Divino",
+          "desc": "Quando falha num teste de resistência ou erra um ataque, role 1d4 e some ao total. Se isso mudar o resultado, só volta a usar após um descanso longo."
+        },
+        {
+          "nome": "Força Imutável",
+          "desc": "Vantagem em testes de resistência de Carisma."
+        }
+      ],
+      "subracas": [],
+      "fonte": "Adaptado de Geoh (Elden Ring 5e)",
       "foundry": {
         "tipo": "race"
       }

@@ -1,0 +1,267 @@
+{
+ "_id": "lqVHE4jYg7aQK4y1",
+ "name": "Inspiração Homérica",
+ "type": "feat",
+ "img": "icons/skills/social/wave-halt-stop.webp",
+ "system": {
+  "description": {
+   "value": "<p>Com uma ação bônus, você escolhe um aliado a até 18 metros que possa ouvi-lo e lhe dá um dado Homérico, um d8. Nos próximos 10 minutos, uma vez, o aliado pode rolar o dado e somar o resultado a uma jogada de dano, a um teste de atributo ou a um teste de perícia, antes ou depois da rolagem, mas antes de o Mestre dizer o resultado. Uma criatura só pode ter um dado Homérico por vez.</p><p>Você pode usar esta característica um número de vezes igual ao seu modificador de Carisma (mínimo 1) e recupera os usos ao terminar um descanso longo. O dado vira d10 no 7º nível e d12 no 11º nível.</p><section class=\"secret\" id=\"secret-7ZJof0PkfpKuWZGz\"><p><strong>Nota do Foundry</strong></p><p>Com o MidiQOL, o aliado vê o botão do Dado Homérico na rolagem e o efeito some depois de usado. O valor do dado vem da sua ficha (DAE ou o script do módulo resolvem).</p></section>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [
+    {
+     "period": "lr",
+     "type": "recoverAll"
+    }
+   ],
+   "max": "max(1, @abilities.cha.mod)"
+  },
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "level": 3,
+   "items": [],
+   "repeatable": false
+  },
+  "properties": [],
+  "requirements": "Mestre do Escudo: Audaz",
+  "identifier": "inspiracao-homerica",
+  "activities": {
+   "PfFGAAfDnOvEmEfG": {
+    "type": "utility",
+    "name": "Dar um Dado Homérico",
+    "_id": "PfFGAAfDnOvEmEfG",
+    "activation": {
+     "type": "bonus",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": [
+      {
+       "type": "itemUses",
+       "value": "1",
+       "target": "",
+       "scaling": {}
+      }
+     ]
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "minute",
+     "concentration": false,
+     "override": false,
+     "value": "10",
+     "special": ""
+    },
+    "effects": [
+     {
+      "_id": "Q50H7LkXg3M1N5ac"
+     }
+    ],
+    "range": {
+     "override": false,
+     "units": "ft",
+     "special": "",
+     "value": "60"
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "1",
+      "type": "ally",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 100000,
+    "roll": {
+     "prompt": false,
+     "visible": false,
+     "name": "",
+     "formula": ""
+    },
+    "img": null,
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {}
+   }
+  },
+  "advancement": {},
+  "enchant": {}
+ },
+ "effects": [
+  {
+   "_id": "Q50H7LkXg3M1N5ac",
+   "name": "Dado Homérico",
+   "img": "icons/skills/social/wave-halt-stop.webp",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "flags.midi-qol.optional.homerico.label",
+      "value": "Dado Homérico",
+      "type": "override",
+      "phase": "initial",
+      "priority": null,
+      "_id": "T60VoTcdVfIXl6x9",
+      "conditions": "{}",
+      "replacement": ""
+     },
+     {
+      "key": "flags.midi-qol.optional.homerico.damage.all",
+      "value": "+@scale.audaz.inspiracao-homerica",
+      "type": "override",
+      "phase": "initial",
+      "priority": null,
+      "_id": "g72VnxMSWMcViTXh",
+      "conditions": "{}",
+      "replacement": ""
+     },
+     {
+      "key": "flags.midi-qol.optional.homerico.check.all",
+      "value": "+@scale.audaz.inspiracao-homerica",
+      "type": "override",
+      "phase": "initial",
+      "priority": null,
+      "_id": "0Y0t62dTTFpofUPa",
+      "conditions": "{}",
+      "replacement": ""
+     },
+     {
+      "key": "flags.midi-qol.optional.homerico.skill.all",
+      "value": "+@scale.audaz.inspiracao-homerica",
+      "type": "override",
+      "phase": "initial",
+      "priority": null,
+      "_id": "HxLerjoWVJLj77Yp",
+      "conditions": "{}",
+      "replacement": ""
+     },
+     {
+      "key": "flags.midi-qol.optional.homerico.count",
+      "value": "1",
+      "type": "override",
+      "phase": "initial",
+      "priority": null,
+      "_id": "6NPS9NEY6Nmf7U5w",
+      "conditions": "{}",
+      "replacement": ""
+     }
+    ],
+    "rider": {
+     "statuses": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": false
+   },
+   "disabled": false,
+   "transfer": false,
+   "duration": {
+    "value": 600,
+    "units": "seconds",
+    "expiry": "turnStart",
+    "expired": false
+   },
+   "description": "Uma vez, some o dado a uma jogada de dano, a um teste de atributo ou a um teste de perícia.",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {
+    "souls-hollow-verse": {
+     "origem": true
+    }
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!lqVHE4jYg7aQK4y1.Q50H7LkXg3M1N5ac"
+  }
+ ],
+ "folder": "PGUEETaQIEbcGRZp",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "cn-mestre-do-escudo-audaz:inspiracao-homerica"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!lqVHE4jYg7aQK4y1"
+}

@@ -1,0 +1,219 @@
+{
+ "_id": "Fpc9RDjDBM6fBPc8",
+ "name": "Proteção",
+ "type": "feat",
+ "img": "icons/magic/defensive/shield-barrier-blue.webp",
+ "system": {
+  "description": {
+   "value": "<p>Quando uma criatura que você pode ver ataca um alvo que não seja você, a até 1,5 metro de você, você pode usar a reação para impor desvantagem à jogada de ataque. Você precisa estar empunhando um escudo.</p><section class=\"secret\" id=\"secret-F9KFYV2U7fwW03v6\"><p><strong>Nota do Foundry</strong></p><p>Mire o atacante antes de usar.</p></section>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [],
+   "max": ""
+  },
+  "type": {
+   "value": "feat",
+   "subtype": "fightingStyle"
+  },
+  "prerequisites": {
+   "level": null,
+   "items": [],
+   "repeatable": false
+  },
+  "properties": [],
+  "requirements": "Estilo de Luta",
+  "identifier": "protecao-escudo",
+  "activities": {
+   "0mEHDi5c7N3h6V3M": {
+    "type": "utility",
+    "name": "Proteção",
+    "_id": "0mEHDi5c7N3h6V3M",
+    "activation": {
+     "type": "reaction",
+     "value": null,
+     "override": false,
+     "condition": "Quando uma criatura ataca um alvo que não seja você a até 1"
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": []
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [
+     {
+      "_id": "m6kuEEH9DQj6fVLI"
+     }
+    ],
+    "range": {
+     "override": false,
+     "units": "ft",
+     "special": "",
+     "value": "5"
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "1",
+      "type": "creature",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 100000,
+    "roll": {
+     "prompt": false,
+     "visible": false,
+     "name": "",
+     "formula": ""
+    },
+    "img": null,
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {},
+    "useConditionText": "false"
+   }
+  },
+  "advancement": {},
+  "enchant": {}
+ },
+ "effects": [
+  {
+   "_id": "m6kuEEH9DQj6fVLI",
+   "name": "Ataque Atrapalhado",
+   "img": "icons/magic/defensive/shield-barrier-blue.webp",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "flags.midi-qol.disadvantage.attack.all",
+      "value": "1",
+      "type": "override",
+      "phase": "initial",
+      "priority": null,
+      "_id": "PH7RmOUaAH2gBAGP",
+      "conditions": "{}",
+      "replacement": ""
+     }
+    ],
+    "rider": {
+     "statuses": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": false
+   },
+   "disabled": false,
+   "transfer": false,
+   "duration": {
+    "value": 1,
+    "units": "turns",
+    "expiry": "turnStart",
+    "expired": false
+   },
+   "description": "Desvantagem na próxima jogada de ataque.",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {
+    "dae": {
+     "specialDuration": [
+      "1Attack"
+     ]
+    }
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!Fpc9RDjDBM6fBPc8.m6kuEEH9DQj6fVLI"
+  }
+ ],
+ "folder": "bkNke6yQrXEP20Fl",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "cn-mestre-do-escudo:estilo:protecao",
+   "exigeEscudo": true
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!Fpc9RDjDBM6fBPc8"
+}

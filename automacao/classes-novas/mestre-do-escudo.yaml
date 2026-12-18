@@ -1,0 +1,735 @@
+# Automação do Mestre do Escudo (classe nova). Formato em automacao/LEIAME.md, seção "Classes novas".
+# Fórmulas com @flags.souls-hollow-verse.escudo.* são mantidas pelo script do módulo (scripts/escudo.js):
+#   escudo.ca (bônus do escudo empunhado), escudo.categoria (leve/medio/pesado), escudo.pesado (0/1),
+#   escudo.dado (dado da Pancada: 1d6, 1d8, 2d6 ou 2d8 com Força Bruta) e escudo.infusao (dado da Infusão Mágica).
+img: icons/skills/melee/shield-block-bash-blue.webp
+cor: "#6b7f8e"
+escalas:
+  - {id: quebra-guarda, nome: Quebra-Guarda, tipo: number, valores: {13: 2, 17: 3, 20: 4}}
+
+caracteristicas:
+  Braço Incansável:
+    id: braco-incansavel
+    img: icons/equipment/shield/heater-steel-spiral.webp
+    nota: >-
+      O script desliga sozinho a redução de deslocamento dos escudos pesados quando sua Força é 15 ou mais.
+      Vestir ou tirar o escudo durante a ação de Ataque e o limite de carga ficam com a mesa.
+
+  Pancada com Escudo:
+    id: pancada-com-escudo
+    img: icons/skills/melee/shield-block-bash-blue.webp
+    exige_escudo: true
+    atividades:
+      - tipo: attack
+        nome: Pancada com Escudo
+        ativacao: {tipo: acao, condicao: Substitui um dos ataques da ação Ataque.}
+        alcance: 5
+        alvo: {tipo: criatura, qtd: 1}
+        ataque: {atr: for, tipo: melee, classe: weapon}
+        dano: ["@flags.souls-hollow-verse.escudo.dado + @mod bludgeoning"]
+        midi:
+          dispara: Impacto do Escudo
+          dispara_alvos: hitTargets
+          dispara_condicao: >-
+            (flags?.["souls-hollow-verse"]?.escudo?.pesado ?? 0) > 0 || (classes?.["mestre-do-escudo"]?.levels ?? 0) >= 11
+      - tipo: save
+        nome: Impacto do Escudo
+        chave: impacto
+        ativacao: {tipo: especial, condicao: Quando a Pancada acerta (escudo pesado ou Força Bruta).}
+        alcance: 5
+        alvo: {tipo: criatura, qtd: 1}
+        save: {atr: for, cd: "8 + @prof + @abilities.str.mod", sucesso: nada}
+        efeitos: [Derrubado pela Pancada, Desarmado pela Pancada, Empurrado pela Pancada]
+        midi: {escolher_efeitos: true}
+    efeitos:
+      - nome: Derrubado pela Pancada
+        img: icons/skills/melee/shield-block-bash-blue.webp
+        status: [prone]
+        desc: Força Bruta (11º nível). O alvo cai derrubado.
+      - nome: Desarmado pela Pancada
+        img: icons/skills/melee/shield-damaged-broken-blue.webp
+        duracao: [turno, 1]
+        desc: Força Bruta (11º nível). O alvo larga um objeto que esteja segurando.
+      - nome: Empurrado pela Pancada
+        img: icons/skills/melee/shield-block-gray-orange.webp
+        duracao: [turno, 1]
+        desc: O alvo é empurrado para longe de você (1,5 m com escudo pesado; 3 m com Força Bruta).
+    nota: >-
+      Com o MidiQOL, o Impacto do Escudo dispara sozinho quando a Pancada acerta com escudo pesado ou a partir do
+      11º nível, e você escolhe os efeitos (antes do 11º nível, só o empurrão). Sem escudo empunhado o módulo
+      bloqueia o uso.
+
+  Maestria em Armas:
+    id: maestria-em-armas
+    img: icons/skills/melee/weapons-crossed-swords-yellow.webp
+    maestria: {1: 2, 4: 1, 10: 1}
+
+  Estilo de Luta:
+    id: estilo-de-luta
+    img: icons/skills/melee/sword-shield-stylized-white.webp
+    escolha_estilo: true
+
+  Caminho do Mestre do Escudo:
+    id: caminho-do-mestre-do-escudo
+    img: icons/equipment/shield/heater-embossed-gold.webp
+
+  Aumento no Valor de Atributo:
+    id: aumento-no-valor-de-atributo
+    img: icons/sundries/books/book-embossed-clasp-gold-brown.webp
+
+  Ataque Extra:
+    id: ataque-extra
+    img: icons/skills/melee/strike-sword-steel-yellow.webp
+
+  Pele Blindada:
+    id: pele-blindada
+    img: icons/magic/defensive/armor-shield-barrier-steel.webp
+    efeitos:
+      - nome: Pele Blindada
+        passivo: true
+        requer: {escudo: qualquer}
+        img: icons/magic/defensive/armor-shield-barrier-steel.webp
+        mudancas:
+          - [system.traits.dm.amount.bludgeoning, "-@prof", add]
+          - [system.traits.dm.amount.piercing, "-@prof", add]
+          - [system.traits.dm.amount.slashing, "-@prof", add]
+        desc: Dano de concussão, cortante e perfurante reduzido pelo seu bônus de proficiência enquanto empunha um escudo.
+
+  Discípulo do Escudo:
+    id: discipulo-do-escudo
+    img: icons/equipment/shield/kite-steel-boss-gold.webp
+    efeitos:
+      - nome: Discípulo do Escudo
+        passivo: true
+        requer: {escudo: qualquer}
+        img: icons/equipment/shield/kite-steel-boss-gold.webp
+        mudancas: [[system.abilities.dex.bonuses.save, "+@attributes.ac.shield", add]]
+        desc: Soma o bônus de CA do escudo aos testes de resistência de Destreza.
+      - nome: Discípulo do Escudo (escudo pesado)
+        passivo: true
+        requer: {escudo: pesado}
+        img: icons/equipment/shield/wardoor-wooden-boss-brown.webp
+        mudancas: [[flags.midi-qol.semiSuperSaver.dex, "1", override]]
+        desc: Passar num teste de Destreza para metade do dano anula todo o dano.
+    nota: O MidiQOL aplica a evasão do escudo pesado; sem ele, o Mestre ajusta o dano.
+
+  Mente de Aço:
+    id: mente-de-aco
+    img: icons/magic/control/buff-strength-muscle-damage-red.webp
+    efeitos:
+      - nome: Mente de Aço
+        passivo: true
+        img: icons/magic/control/buff-strength-muscle-damage-red.webp
+        mudancas: [[flags.midi-qol.advantage.save.all, "riderStatuses.charmed || riderStatuses.frightened", override]]
+        desc: Vantagem em testes de resistência contra Enfeitiçado e Amedrontado.
+    nota: O MidiQOL dá a vantagem sozinho quando o efeito aplica Enfeitiçado ou Amedrontado; contra outros efeitos de controle, marque a vantagem na rolagem.
+
+  Força Bruta:
+    id: forca-bruta
+    img: icons/skills/melee/shield-block-gray-yellow.webp
+    nota: >-
+      O script soma o dado extra à Pancada com Escudo (2d6, ou 2d8 com escudo pesado) e o Impacto do Escudo passa a
+      disparar em todo acerto, com a escolha entre derrubar, desarmar e empurrar (os três com escudo pesado).
+
+  Quebra-Guarda:
+    id: quebra-guarda
+    img: icons/skills/melee/shield-damaged-broken-orange.webp
+    atividades:
+      - tipo: utility
+        nome: Quebra-Guarda
+        ativacao: bonus
+        alcance: 60
+        alvo: {tipo: criatura, qtd: 1}
+        duracao: {unidade: turno, valor: 1}
+        efeitos: [Guarda Aberta, Guarda Quebrada]
+    efeitos:
+      - nome: Guarda Aberta
+        proprio: true
+        duracao: [turno, 1]
+        dae: [1Attack]
+        img: icons/skills/melee/shield-damaged-broken-orange.webp
+        mudancas:
+          - [system.rolls.attack.mwak.bonus, "+@scale.mestre-do-escudo.quebra-guarda", add]
+          - [system.rolls.attack.rwak.bonus, "+@scale.mestre-do-escudo.quebra-guarda", add]
+        desc: O próximo ataque deste turno ignora parte da CA do alvo marcado.
+      - nome: Guarda Quebrada
+        duracao: [rodada, 1]
+        dae: [isAttacked, turnStartSource]
+        img: icons/skills/melee/shield-damaged-broken-blue.webp
+        mudancas: [[flags.midi-qol.grants.advantage.attack.all, "1", override]]
+        desc: O próximo ataque contra esta criatura tem vantagem.
+    nota: O bônus vale para o próximo ataque contra o alvo marcado; se esse ataque errar, remova a Guarda Quebrada.
+
+  Inquebrável:
+    id: inquebravel
+    img: icons/magic/defensive/shield-barrier-deflect-gold.webp
+    usos: {max: "1", rec: lr}
+    efeitos:
+      - nome: Inquebrável
+        passivo: true
+        img: icons/magic/defensive/shield-barrier-deflect-gold.webp
+        mudancas:
+          - [flags.midi-qol.optional.inquebravel.label, "Inquebrável: rolar de novo", override]
+          - [flags.midi-qol.optional.inquebravel.save.fail.all, "reroll-withBonus @attributes.ac.shield", override]
+          - [flags.midi-qol.optional.inquebravel.count, "ItemUses.identifier.inquebravel", override]
+    atividades:
+      - tipo: utility
+        nome: Inquebrável (sem MidiQOL)
+        ativacao: {tipo: especial, condicao: Ao falhar num teste de resistência.}
+        consome: [1]
+        rolagem: {nome: Novo teste, formula: "1d20 + @attributes.ac.shield"}
+    nota: Com o MidiQOL, a nova rolagem é oferecida sozinha quando você falha num teste de resistência. Sem ele, use a atividade e some o modificador do teste.
+
+  Barreira Hostil:
+    id: barreira-hostil
+    img: icons/magic/defensive/shield-barrier-blades-teal.webp
+    exige_escudo: true
+    atividades:
+      - tipo: attack
+        nome: Pancada (Barreira Hostil)
+        ativacao: {tipo: especial, condicao: Uma vez por turno, quando uma criatura hostil entra no seu alcance.}
+        alcance: 5
+        alvo: {tipo: criatura, qtd: 1}
+        ataque: {atr: for, tipo: melee, classe: weapon}
+        dano: ["@flags.souls-hollow-verse.escudo.dado + @mod bludgeoning"]
+        efeitos: [Barrado]
+    efeitos:
+      - nome: Barrado
+        duracao: [rodada, 1]
+        dae: [turnStartSource]
+        img: icons/magic/defensive/shield-barrier-blades-teal.webp
+        mudancas:
+          - [system.attributes.movement.speeds.walk, "0", override]
+          - [system.attributes.movement.speeds.fly, "0", override]
+          - [system.attributes.movement.speeds.swim, "0", override]
+          - [system.attributes.movement.speeds.climb, "0", override]
+          - [system.attributes.movement.speeds.burrow, "0", override]
+        desc: Deslocamento 0 até o início do próximo turno do Mestre do Escudo.
+
+  Dádiva Épica:
+    id: dadiva-epica
+    img: icons/magic/symbols/star-solid-gold.webp
+
+  Mestre Diamante:
+    id: mestre-diamante
+    img: icons/commodities/gems/gem-faceted-teardrop-blue.webp
+    efeitos:
+      - nome: Mestre Diamante
+        passivo: true
+        img: icons/commodities/gems/gem-faceted-teardrop-blue.webp
+        mudancas:
+          - [system.abilities.con.max, "24", override]
+          - [system.abilities.con.value, "4", add]
+          - [system.attributes.hp.bonuses.level, "+2", add]
+    nota: O script também desliga a redução de deslocamento de qualquer escudo.
+
+subclasses:
+  cn-mestre-do-escudo-audaz:
+    img: icons/magic/control/fear-fright-monster-red.webp
+    escalas:
+      - {id: inspiracao-homerica, nome: Dado Homérico, tipo: dice, valores: {3: d8, 7: d10, 11: d12}}
+      - {id: investida, nome: Investida Superior, tipo: dice, valores: {10: 3d8, 14: 5d8, 16: 8d8}}
+    caracteristicas:
+      Inspiração Homérica:
+        id: inspiracao-homerica
+        img: icons/skills/social/wave-halt-stop.webp
+        usos: {max: "max(1, @abilities.cha.mod)", rec: lr}
+        atividades:
+          - tipo: utility
+            nome: Dar um Dado Homérico
+            ativacao: bonus
+            consome: [1]
+            alcance: 60
+            alvo: {tipo: aliado, qtd: 1}
+            duracao: {unidade: minuto, valor: 10}
+            efeitos: [Dado Homérico]
+        efeitos:
+          - nome: Dado Homérico
+            origem: true
+            duracao: [minuto, 10]
+            img: icons/skills/social/wave-halt-stop.webp
+            mudancas:
+              - [flags.midi-qol.optional.homerico.label, "Dado Homérico", override]
+              - [flags.midi-qol.optional.homerico.damage.all, "+@scale.audaz.inspiracao-homerica", override]
+              - [flags.midi-qol.optional.homerico.check.all, "+@scale.audaz.inspiracao-homerica", override]
+              - [flags.midi-qol.optional.homerico.skill.all, "+@scale.audaz.inspiracao-homerica", override]
+              - [flags.midi-qol.optional.homerico.count, "1", override]
+            desc: Uma vez, some o dado a uma jogada de dano, a um teste de atributo ou a um teste de perícia.
+        nota: Com o MidiQOL, o aliado vê o botão do Dado Homérico na rolagem e o efeito some depois de usado. O valor do dado vem da sua ficha (DAE ou o script do módulo resolvem).
+
+      Corajoso:
+        id: corajoso
+        img: icons/magic/control/fear-fright-monster-red.webp
+        atividades:
+          - tipo: save
+            nome: Devolver o Medo
+            ativacao: {tipo: reacao, condicao: Quando uma criatura tentaria deixá-lo amedrontado.}
+            alcance: 60
+            alvo: {tipo: criatura, qtd: 1}
+            save: {atr: sab, cd: "8 + @prof + @abilities.cha.mod", sucesso: nada}
+            efeitos: [Medo Devolvido]
+            midi: {condicao: "false"}
+        efeitos:
+          - nome: Medo Devolvido
+            status: [frightened]
+            duracao: [rodada, 2]
+            dae: [turnEndSource]
+            img: icons/magic/control/fear-fright-monster-red.webp
+            desc: Amedrontado pelo Mestre do Escudo até o fim do próximo turno dele.
+          - nome: Coragem Inabalável
+            passivo: true
+            requer: {nivel: 12}
+            img: icons/magic/control/buff-flight-wings-runes-red.webp
+            mudancas: [[system.traits.ci.value, frightened, add]]
+            desc: A partir do 12º nível, imune a Amedrontado.
+        nota: A imunidade liga sozinha no 12º nível de Mestre do Escudo.
+
+      Investida Superior:
+        id: investida-superior
+        img: icons/skills/movement/arrow-upward-yellow.webp
+        exige_escudo: true
+        usos: {max: "1", rec: [sr, lr]}
+        atividades:
+          - tipo: attack
+            nome: Investida Superior
+            ativacao: acao
+            consome: [1]
+            alcance: 5
+            alvo: {tipo: criatura, qtd: 1}
+            ataque: {atr: for, tipo: melee, classe: weapon}
+            dano: ["@flags.souls-hollow-verse.escudo.dado + @mod bludgeoning", "@scale.audaz.investida bludgeoning"]
+            efeitos: [Derrubado pela Investida]
+          - tipo: save
+            nome: Grito da Investida
+            ativacao: {tipo: especial, condicao: Logo depois da Investida.}
+            alcance: self
+            area: {emanacao: 5}
+            alvo: {tipo: inimigo}
+            save: {atr: sab, cd: "8 + @prof + @abilities.cha.mod", sucesso: nada}
+            efeitos: [Amedrontado pela Investida]
+        efeitos:
+          - nome: Derrubado pela Investida
+            status: [prone]
+            img: icons/skills/movement/arrow-upward-yellow.webp
+            desc: Empurrado 4,5 m (6 m a partir do 14º nível; 1,5 m a menos se for maior que você) e derrubado.
+          - nome: Amedrontado pela Investida
+            status: [frightened]
+            duracao: [rodada, 2]
+            dae: [turnEndSource]
+            img: icons/magic/control/fear-fright-monster-grin-red-orange.webp
+        nota: O dano extra sobe sozinho (3d8, 5d8 no 14º e 8d8 no 16º nível). Aliados que acompanham a Investida Heroica usam a própria reação e um ataque normal.
+
+      Contra-ataque Esmagador:
+        id: contra-ataque-esmagador
+        img: icons/skills/melee/shield-block-fire-orange.webp
+        exige_escudo: true
+        usos: {max: "max(1, @abilities.str.mod)", rec: lr}
+        atividades:
+          - tipo: attack
+            nome: Contra-ataque Esmagador
+            ativacao: reacao
+            consome: [1]
+            alcance: 5
+            alvo: {tipo: criatura, qtd: 1}
+            ataque: {atr: for, tipo: melee, classe: weapon}
+            dano: ["@flags.souls-hollow-verse.escudo.dado + @mod bludgeoning"]
+            midi: {condicao: 'reaction === "isHit" && workflow.activity?.actionType === "mwak"'}
+        nota: O MidiQOL oferece a reação quando um ataque corpo a corpo acerta você. Se o seu total igualar ou passar o do atacante, o ataque dele erra (o Mestre desfaz o dano) e a sua Pancada acerta.
+
+      Sem Misericórdia:
+        id: sem-misericordia
+        img: icons/skills/targeting/crosshair-triple-strike-orange.webp
+        usos: {max: "1", rec: lr}
+        atividades:
+          - tipo: utility
+            nome: Marcar sem Misericórdia
+            ativacao: {tipo: bonus, condicao: Quando um aliado cai a 0 PV, derrubado ou inconsciente por causa de uma criatura.}
+            consome: [1]
+            alcance: 120
+            alvo: {tipo: criatura, qtd: 1}
+            duracao: {unidade: minuto, valor: 1}
+            efeitos: [Marcado sem Misericórdia, Caçada sem Misericórdia]
+          - tipo: utility
+            nome: Dado Homérico para os aliados
+            ativacao: {tipo: especial, condicao: Ao marcar a criatura (sem gastar usos).}
+            alcance: self
+            area: {emanacao: 30}
+            alvo: {tipo: aliado}
+            duracao: {unidade: minuto, valor: 10}
+            efeitos: [Dado Homérico]
+        efeitos:
+          - nome: Marcado sem Misericórdia
+            duracao: [minuto, 1]
+            status: [shvSemMisericordia]
+            img: icons/skills/targeting/crosshair-triple-strike-orange.webp
+            mudancas: [[flags.midi-qol.disadvantage.attack.all, "1", override]]
+            desc: Desvantagem nas jogadas de ataque.
+          - nome: Caçada sem Misericórdia
+            proprio: true
+            duracao: [minuto, 1]
+            img: icons/skills/targeting/crosshair-bars-yellow.webp
+            mudancas:
+              - [flags.midi-qol.advantage.attack.all, 'hasCondition(targetUuid, "shvSemMisericordia")', override]
+              - [flags.midi-qol.optional.semMisericordia.label, "Sem Misericórdia: dado extra da arma", override]
+              - [flags.midi-qol.optional.semMisericordia.damage.mwak, "+1d8", override]
+              - [flags.midi-qol.optional.semMisericordia.damage.rwak, "+1d8", override]
+              - [flags.midi-qol.optional.semMisericordia.activation, 'hasCondition(targetUuid, "shvSemMisericordia")', override]
+              - [flags.midi-qol.optional.semMisericordia.count, "every", override]
+            desc: Vantagem e um dado de dano extra da arma contra a criatura marcada.
+          - nome: Dado Homérico
+            origem: true
+            duracao: [minuto, 10]
+            img: icons/skills/social/wave-halt-stop.webp
+            mudancas:
+              - [flags.midi-qol.optional.homerico.label, "Dado Homérico", override]
+              - [flags.midi-qol.optional.homerico.damage.all, "+@scale.audaz.inspiracao-homerica", override]
+              - [flags.midi-qol.optional.homerico.check.all, "+@scale.audaz.inspiracao-homerica", override]
+              - [flags.midi-qol.optional.homerico.skill.all, "+@scale.audaz.inspiracao-homerica", override]
+              - [flags.midi-qol.optional.homerico.count, "1", override]
+        nota: O dado extra vem como bônus opcional de +1d8 no MidiQOL; se a sua arma usa outro dado, troque o valor no efeito. Aliados que já têm um Dado Homérico não recebem outro.
+
+  cn-mestre-do-escudo-imortal:
+    img: icons/equipment/shield/wardoor-wooden-boss-brown.webp
+    escalas:
+      - {id: protecao-superior, nome: Proteção Superior, tipo: number, valores: {14: 1, 17: 2, 20: 3}}
+    caracteristicas:
+      Discípulo do Escudo Pesado:
+        id: discipulo-do-escudo-pesado
+        img: icons/equipment/shield/pavise-wooden-wings-blue-white.webp
+        nota: Com esta característica o script não avisa sobre falta de treino ao equipar um escudo pesado.
+
+      Força Indomável:
+        id: forca-indomavel
+        img: icons/skills/melee/shield-block-gray-orange.webp
+        exige_escudo: true
+        atividades:
+          - tipo: save
+            nome: Força Indomável
+            ativacao: {tipo: especial, condicao: Uma vez por turno, quando a Pancada com Escudo acerta.}
+            alcance: 5
+            alvo: {tipo: criatura, qtd: 1}
+            save: {atr: for, cd: "8 + @prof + @abilities.str.mod", sucesso: nada}
+            efeitos: [Derrubado e sem reação]
+        efeitos:
+          - nome: Derrubado e sem reação
+            status: [prone]
+            duracao: [rodada, 1]
+            dae: [turnStartSource]
+            img: icons/skills/melee/shield-block-gray-orange.webp
+            mudancas: [[flags.midi-qol.actions.reactionsMax, "0", override]]
+            desc: Derrubado e sem reações até o início do próximo turno do Mestre do Escudo (com escudo pesado, empurrado 3 m antes de cair).
+        nota: Se o alvo passar, ainda cai derrubado quando for do seu tamanho ou menor (aplique Derrubado pelo HUD).
+
+      Paredão:
+        id: paredao
+        img: icons/equipment/shield/pavise-wooden-wings-blue-white.webp
+        efeitos:
+          - nome: Paredão
+            aura: {raio: 5, disposicao: aliado}
+            requer: {escudo: qualquer}
+            img: icons/equipment/shield/pavise-wooden-wings-blue-white.webp
+            mudancas: [[system.attributes.ac.bonus, "+min(2, @attributes.ac.shield)", add]]
+            desc: Aliados a até 1,5 m ganham o bônus de CA do escudo, até +2.
+          - nome: Paredão (escudo pesado)
+            aura: {raio: 5, disposicao: aliado}
+            requer: {escudo: pesado}
+            img: icons/equipment/shield/wardoor-wooden-boss-brown.webp
+            mudancas: [[system.abilities.dex.bonuses.save, "+2", add]]
+            desc: Aliados a até 1,5 m ganham +2 nos testes de resistência de Destreza.
+        nota: Com o Aura Effects as auras seguem o token sozinhas. Sem ele, o script do módulo aplica e remove o efeito dos aliados quando os tokens se movem (precisa de um Mestre conectado).
+
+      Escudo Vigilante:
+        id: escudo-vigilante
+        img: icons/magic/defensive/shield-barrier-glowing-blue.webp
+        exige_escudo: true
+        atividades:
+          - tipo: attack
+            nome: Guarda (Pancada com Escudo)
+            ativacao: {tipo: reacao, condicao: Quando uma criatura a até 1,5 m ataca alguém que não seja você.}
+            alcance: 5
+            alvo: {tipo: criatura, qtd: 1}
+            ataque: {atr: for, tipo: melee, classe: weapon}
+            dano: ["@flags.souls-hollow-verse.escudo.dado + @mod bludgeoning"]
+            midi: {condicao: "false"}
+          - tipo: utility
+            nome: Barreira
+            ativacao: {tipo: nenhuma, condicao: Quando você acerta um ataque de oportunidade.}
+            alcance: 5
+            alvo: {tipo: criatura, qtd: 1}
+            efeitos: [Barrado pelo Escudo Vigilante]
+        efeitos:
+          - nome: Barrado pelo Escudo Vigilante
+            duracao: [turno, 1]
+            img: icons/magic/defensive/shield-barrier-glowing-blue.webp
+            mudancas:
+              - [system.attributes.movement.speeds.walk, "0", override]
+              - [system.attributes.movement.speeds.fly, "0", override]
+              - [system.attributes.movement.speeds.swim, "0", override]
+              - [system.attributes.movement.speeds.climb, "0", override]
+              - [system.attributes.movement.speeds.burrow, "0", override]
+            desc: Deslocamento 0 pelo resto do turno.
+        nota: Desengajar não impede seus ataques de oportunidade (fica com a mesa).
+
+      Proteção Superior:
+        id: protecao-superior
+        img: icons/magic/defensive/shield-barrier-deflect-teal.webp
+        exige_escudo: true
+        usos: {max: "@scale.imortal.protecao-superior", rec: lr}
+        efeitos:
+          - nome: Proteção Superior
+            passivo: true
+            requer: {escudo: qualquer}
+            img: icons/magic/defensive/shield-barrier-deflect-teal.webp
+            mudancas:
+              - [flags.midi-qol.optional.protecaoSuperior.label, "Proteção Superior: fazer o ataque errar", override]
+              - [flags.midi-qol.optional.protecaoSuperior.acOnHit, "+99", override]
+              - [flags.midi-qol.optional.protecaoSuperior.count, "ItemUses.identifier.protecao-superior", override]
+        atividades:
+          - tipo: utility
+            nome: Proteção Superior (sem MidiQOL)
+            ativacao: {tipo: reacao, condicao: Quando um ataque acertaria você.}
+            consome: [1]
+            midi: {condicao: "false"}
+        nota: Com o MidiQOL, quando um ataque acerta você aparece a opção de erguer o escudo; o ataque é conferido de novo e erra. Isso usa a sua reação.
+
+      Castelo de Pedra:
+        id: castelo-de-pedra
+        img: icons/magic/earth/strike-body-stone-crumble.webp
+        usos: {max: "1", rec: lr}
+        atividades:
+          - tipo: utility
+            nome: Castelo de Pedra
+            ativacao: {tipo: reacao, condicao: Quando você sofreria dano.}
+            consome: [1]
+            alcance: self
+            efeitos: [Castelo de Pedra]
+            midi: {condicao: 'reaction === "isDamaged"'}
+        efeitos:
+          - nome: Castelo de Pedra
+            duracao: [rodada, 1]
+            dae: [turnStart]
+            img: icons/magic/earth/strike-body-stone-crumble.webp
+            mudancas:
+              - [system.traits.di.value, acid, add]
+              - [system.traits.di.value, bludgeoning, add]
+              - [system.traits.di.value, cold, add]
+              - [system.traits.di.value, fire, add]
+              - [system.traits.di.value, force, add]
+              - [system.traits.di.value, lightning, add]
+              - [system.traits.di.value, necrotic, add]
+              - [system.traits.di.value, piercing, add]
+              - [system.traits.di.value, poison, add]
+              - [system.traits.di.value, psychic, add]
+              - [system.traits.di.value, radiant, add]
+              - [system.traits.di.value, slashing, add]
+              - [system.traits.di.value, thunder, add]
+            desc: Imune a todo dano até o início do seu próximo turno.
+
+  cn-mestre-do-escudo-assolador:
+    img: icons/magic/defensive/shield-barrier-flaming-pentagon-purple-orange.webp
+    escalas:
+      - {id: projecao-arcana, nome: Projeção Arcana, tipo: dice, valores: {3: 1d8, 5: 2d8, 11: 3d8, 17: 4d8}}
+    caracteristicas:
+      Discípulo do Escudo Pesado:
+        id: discipulo-do-escudo-pesado
+        img: icons/equipment/shield/pavise-wooden-wings-blue-white.webp
+        nota: Com esta característica o script não avisa sobre falta de treino ao equipar um escudo pesado.
+
+      Tolerância Mágica:
+        id: tolerancia-magica
+        img: icons/magic/defensive/shield-barrier-flaming-diamond-blue-yellow.webp
+        resistencias: {3: 1, 7: 1, 15: 1}
+        atividades:
+          - tipo: attack
+            nome: Projeção Arcana
+            ativacao: acao
+            alcance: 40
+            alvo: {tipo: criatura, qtd: 1}
+            ataque: {atr: con, tipo: ranged, classe: spell}
+            dano: ["@scale.assolador-de-magia.projecao-arcana acid lightning force fire cold poison necrotic psychic radiant thunder"]
+        nota: Na rolagem de dano, escolha um dos tipos que você marcou na Tolerância Mágica.
+
+      Distúrbio Mágico:
+        id: disturbio-magico
+        img: icons/magic/defensive/shield-barrier-flaming-pentagon-red.webp
+        exige_escudo: true
+        usos: {max: "@prof", rec: lr}
+        atividades:
+          - tipo: save
+            nome: Distúrbio Mágico
+            ativacao: {tipo: reacao, condicao: Quando uma criatura a até 9 m conjura uma magia.}
+            consome: [1]
+            alcance: 30
+            alvo: {tipo: criatura, qtd: 1}
+            save: {atr: con, cd: "8 + @prof + @abilities.con.mod", sucesso: nada}
+            efeitos: [Magia Desfeita]
+            midi: {condicao: 'reaction === "isTargeted" && workflow.item?.type === "spell"'}
+        efeitos:
+          - nome: Magia Desfeita
+            duracao: [turno, 1]
+            img: icons/magic/defensive/shield-barrier-flaming-pentagon-red.webp
+            desc: A magia se desfaz sem efeito; a ação e o espaço de magia são gastos.
+        nota: O MidiQOL oferece a reação quando uma magia mira você; contra magias que miram outras criaturas, use a atividade na hora e cancele a magia se o teste falhar.
+
+      Sorvedouro Arcano:
+        id: sorvedouro-arcano
+        img: icons/magic/defensive/barrier-shield-dome-deflect-teal.webp
+        usos: {max: "@prof", rec: lr}
+        atividades:
+          - tipo: heal
+            nome: Sorvedouro Arcano
+            ativacao: {tipo: reacao, condicao: Ao sofrer dano de um tipo da Tolerância Mágica ou passar num teste contra magia.}
+            consome: [1]
+            alcance: self
+            cura: "@classes.mestre-do-escudo.levels"
+            temporario: true
+            midi: {condicao: '(reaction === "isDamaged" || reaction === "isSaveSuccess") && workflow.item?.type === "spell"'}
+
+      Infusão Mágica:
+        id: infusao-magica
+        img: icons/magic/defensive/shield-barrier-flaming-diamond-orange.webp
+        exige_escudo: true
+        atividades:
+          - tipo: attack
+            nome: Pancada com Infusão
+            ativacao: {tipo: acao, condicao: Substitui um dos ataques da ação Ataque.}
+            alcance: 5
+            alvo: {tipo: criatura, qtd: 1}
+            ataque: {atr: for, tipo: melee, classe: weapon}
+            dano:
+              - "@flags.souls-hollow-verse.escudo.dado + @mod bludgeoning"
+              - "@flags.souls-hollow-verse.escudo.infusao acid lightning force fire cold poison necrotic psychic radiant thunder"
+            efeitos: [Concentração Abalada]
+        efeitos:
+          - nome: Concentração Abalada
+            duracao: [turno, 1]
+            dae: [isConcentrationSave]
+            img: icons/magic/defensive/shield-barrier-flaming-diamond-orange.webp
+            mudancas: [[flags.midi-qol.disadvantage.concentration, "1", override]]
+            desc: Desvantagem no próximo teste de concentração.
+        nota: Use esta Pancada no lugar da comum. O dado extra (1d6, 1d10 com escudo pesado, dobrando no 16º nível) é calculado pelo script; escolha o tipo da infusão na rolagem.
+
+      Escudo Refletor:
+        id: escudo-refletor
+        img: icons/magic/defensive/shield-barrier-deflect-gold.webp
+        exige_escudo: true
+        atividades:
+          - tipo: utility
+            nome: Refletir Magia
+            ativacao: {tipo: reacao, condicao: Quando você ou um aliado a até 1,5 m é o único alvo de uma magia.}
+            alcance: 5
+            rolagem: {nome: Reflexão, formula: "1d20 + @abilities.str.mod + @prof"}
+            midi: {condicao: 'reaction === "isTargeted" && workflow.item?.type === "spell" && workflow.targets?.size === 1'}
+          - tipo: utility
+            nome: Escudo Abaixado
+            ativacao: {tipo: nenhuma, condicao: Depois de refletir uma magia que mirava um aliado.}
+            alcance: self
+            efeitos: [Escudo Abaixado]
+        efeitos:
+          - nome: Escudo Abaixado
+            proprio: true
+            duracao: [rodada, 1]
+            dae: [turnStart]
+            img: icons/skills/melee/shield-damaged-broken-blue.webp
+            mudancas: [[system.attributes.ac.bonus, "-@attributes.ac.shield", add]]
+            desc: Sem o bônus de CA do escudo até o início do seu próximo turno.
+        nota: Compare a Reflexão com a CD de magia do conjurador (ou 10 + o nível da magia). Se igualar ou passar, a magia é anulada e o Mestre a usa contra o conjurador.
+
+      Mestre Antimagia:
+        id: mestre-antimagia
+        img: icons/magic/defensive/shield-barrier-glowing-triangle-magenta.webp
+        imunidades: {18: 1}
+        efeitos:
+          - nome: Mestre Antimagia
+            passivo: true
+            img: icons/magic/defensive/shield-barrier-glowing-triangle-magenta.webp
+            mudancas:
+              - [flags.midi-qol.magicResistance.all, "1", override]
+              - [flags.midi-qol.grants.disadvantage.attack.msak, "1", override]
+              - [flags.midi-qol.grants.disadvantage.attack.rsak, "1", override]
+            desc: Ataques mágicos contra você têm desvantagem; vantagem em testes de resistência contra magia.
+
+estilos:
+  Defesa:
+    id: defesa-escudo
+    img: icons/equipment/shield/heater-steel-spiral.webp
+    efeitos:
+      - nome: Defesa
+        passivo: true
+        requer: {armadura: true}
+        img: icons/equipment/shield/heater-steel-spiral.webp
+        mudancas: [[system.attributes.ac.bonus, "+1", add]]
+  Duelismo:
+    id: duelismo-escudo
+    img: icons/skills/melee/weapons-crossed-swords-yellow.webp
+    efeitos:
+      - nome: Duelismo
+        passivo: true
+        img: icons/skills/melee/weapons-crossed-swords-yellow.webp
+        mudancas: [[system.rolls.damage.mwak.bonus, "+2", add]]
+    nota: Desligue o efeito se estiver usando uma arma de duas mãos ou duas armas.
+  Resguardo:
+    id: resguardo
+    img: icons/skills/melee/shield-block-gray-yellow.webp
+    exige_escudo: true
+    usos: {max: "@prof", rec: lr}
+    atividades:
+      - tipo: utility
+        nome: Resguardo
+        ativacao: {tipo: reacao, condicao: Quando um ataque o atinge enquanto empunha um escudo.}
+        consome: [1]
+        alcance: self
+        efeitos: [Resguardo]
+        midi: {condicao: 'reaction === "isHit"'}
+    efeitos:
+      - nome: Resguardo
+        duracao: [rodada, 1]
+        dae: [turnStart]
+        img: icons/skills/melee/shield-block-gray-yellow.webp
+        mudancas: [[system.attributes.ac.bonus, "+3", add]]
+        desc: +3 na CA até o início do seu próximo turno.
+    nota: Com o MidiQOL, o ataque é conferido de novo com a CA nova e pode errar.
+  Proteção:
+    id: protecao-escudo
+    img: icons/magic/defensive/shield-barrier-blue.webp
+    exige_escudo: true
+    atividades:
+      - tipo: utility
+        nome: Proteção
+        ativacao: {tipo: reacao, condicao: Quando uma criatura ataca um alvo que não seja você a até 1,5 m.}
+        alcance: 5
+        alvo: {tipo: criatura, qtd: 1}
+        efeitos: [Ataque Atrapalhado]
+        midi: {condicao: "false"}
+    efeitos:
+      - nome: Ataque Atrapalhado
+        duracao: [turno, 1]
+        dae: [1Attack]
+        img: icons/magic/defensive/shield-barrier-blue.webp
+        mudancas: [[flags.midi-qol.disadvantage.attack.all, "1", override]]
+        desc: Desvantagem na próxima jogada de ataque.
+    nota: Mire o atacante antes de usar.
+
+escudos:
+  Targe:
+    img: icons/equipment/shield/targe-steel-blue.webp
+  Escudo Gota:
+    img: icons/equipment/shield/kite-wooden-oak-glow.webp
+    cobertura: meia
+  Broquel:
+    img: icons/equipment/shield/buckler-wooden-boss-steel.webp
+    aparar: true
+  Escudo Gota Reforçado:
+    img: icons/equipment/shield/kite-steel-boss-gold.webp
+    cobertura: meia
+    bloqueio: true
+  Escudo Heater:
+    img: icons/equipment/shield/heater-steel-sword-yellow-black.webp
+    cobertura: meia
+  Escudo Torre:
+    img: icons/equipment/shield/pavise-wooden-wings-blue-white.webp
+    cobertura: total
+  Baluarte:
+    img: icons/equipment/shield/wardoor-wooden-boss-brown.webp
+    cobertura: total
+    fincar: true

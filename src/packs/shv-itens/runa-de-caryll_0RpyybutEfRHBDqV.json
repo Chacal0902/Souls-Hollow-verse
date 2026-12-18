@@ -4,14 +4,105 @@
  "type": "equipment",
  "img": "icons/magic/symbols/rune-sigil-horned-white-purple.webp",
  "system": {
-  "activities": {},
+  "activities": {
+   "ww4orzAg7N0bsuFw": {
+    "type": "utility",
+    "name": "Escolher",
+    "_id": "ww4orzAg7N0bsuFw",
+    "activation": {
+     "type": "",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": []
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "self",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 100000,
+    "roll": {
+     "prompt": false,
+     "visible": false,
+     "name": "",
+     "formula": ""
+    },
+    "img": null,
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {
+     "souls-hollow-verse": {
+      "auto": {
+       "escolher": {
+        "grupo": "runas",
+        "max": 3
+       }
+      }
+     }
+    }
+   }
+  },
   "uses": {
    "spent": 0,
    "recovery": [],
    "max": ""
   },
   "description": {
-   "value": "<p><em>Item maravilhoso, raro (requer sintonia)</em></p><blockquote class=\"shv-epigrafe\"><p><em>Runas transcritas da língua dos Grandes Seres, gravadas na mente.</em></p></blockquote><p>Até 3 runas sintonizadas como um único item. Exemplos: Lua (+10% Ecos), Oedon (balas recuperam 1d4 PV), Abraço (+1 em testes de resistência), Olho (+1 Discernimento).</p><p class=\"shv-fonte\"><small>Original: Caryll Rune · Jogo: BB</small></p><section class=\"secret\" id=\"secret-Pt13d8Zy9RuffHdz\"><p><strong>Nota do Foundry</strong></p><p>Ligue os efeitos das runas gravadas (até três).</p></section>",
+   "value": "<p><em>Item maravilhoso, raro (requer sintonia)</em></p><blockquote class=\"shv-epigrafe\"><p><em>Runas transcritas da língua dos Grandes Seres, gravadas na mente.</em></p></blockquote><p>Até 3 runas sintonizadas como um único item. Exemplos: Lua (+10% Ecos), Oedon (balas recuperam 1d4 PV), Abraço (+1 em testes de resistência), Olho (+1 Discernimento).</p><p class=\"shv-fonte\"><small>Original: Caryll Rune · Jogo: BB</small></p>",
    "chat": ""
   },
   "identifier": "runa-de-caryll",
@@ -109,7 +200,11 @@
    "tint": "#ffffff",
    "statuses": [],
    "sort": 0,
-   "flags": {},
+   "flags": {
+    "souls-hollow-verse": {
+     "escolha": "runas"
+    }
+   },
    "start": null,
    "showIcon": 1,
    "folder": null,
@@ -159,7 +254,11 @@
    "tint": "#ffffff",
    "statuses": [],
    "sort": 0,
-   "flags": {},
+   "flags": {
+    "souls-hollow-verse": {
+     "escolha": "runas"
+    }
+   },
    "start": null,
    "showIcon": 1,
    "folder": null,
@@ -209,7 +308,11 @@
    "tint": "#ffffff",
    "statuses": [],
    "sort": 0,
-   "flags": {},
+   "flags": {
+    "souls-hollow-verse": {
+     "escolha": "runas"
+    }
+   },
    "start": null,
    "showIcon": 1,
    "folder": null,
@@ -259,7 +362,11 @@
    "tint": "#ffffff",
    "statuses": [],
    "sort": 0,
-   "flags": {},
+   "flags": {
+    "souls-hollow-verse": {
+     "escolha": "runas"
+    }
+   },
    "start": null,
    "showIcon": 1,
    "folder": null,
@@ -277,7 +384,7 @@
    "_key": "!items.effects!0RpyybutEfRHBDqV.maEBKNvGS2ytr8hw"
   }
  ],
- "folder": "LYHTeD8LEUiiuHc3",
+ "folder": "HTfA920b5dac7Zeg",
  "sort": 0,
  "ownership": {
   "default": 0

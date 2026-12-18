@@ -1,0 +1,559 @@
+/* ==========================================================================
+   Souls-Hollow-verse: modo celular
+   Só vale com body.shv-celular (posto pelo script quando o modo está ativo).
+   Desempenho: nada de sombras grandes, desfoque, transições ou animações;
+   listas com content-visibility; um único painel fixo, sem rolagem da página.
+   ========================================================================== */
+
+body.shv-celular {
+  --shv-bg: #14110f;
+  --shv-card: #201b17;
+  --shv-card2: #2a241f;
+  --shv-borda: #3b332b;
+  --shv-txt: #ece4d4;
+  --shv-mudo: #a99d8b;
+  --shv-ouro: #c9a34b;
+  --shv-perigo: #b8433b;
+  --shv-bom: #4e8f55;
+  --shv-toque: 44px;
+  --shv-abas: calc(58px + env(safe-area-inset-bottom));
+  -webkit-text-size-adjust: 100%;
+  touch-action: manipulation;
+  overscroll-behavior: none;
+}
+
+/* ---------- desempenho: corta o que custa GPU/CPU no telefone ---------- */
+body.shv-celular *,
+body.shv-celular *::before,
+body.shv-celular *::after {
+  transition: none !important;
+  animation-duration: 0.001s !important;
+  animation-iteration-count: 1 !important;
+  scroll-behavior: auto !important;
+}
+body.shv-celular .application,
+body.shv-celular .app,
+body.shv-celular #interface,
+body.shv-celular #ui-left,
+body.shv-celular #ui-right,
+body.shv-celular #sidebar,
+body.shv-celular .window-app {
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  box-shadow: none !important;
+  filter: none !important;
+}
+
+/* ---------- janelas do Foundry (fichas, diálogos de rolagem, diários) em tela cheia ---------- */
+body.shv-celular .application:not(.minimized),
+body.shv-celular .app.window-app:not(.minimized) {
+  left: 0 !important;
+  top: env(safe-area-inset-top) !important;
+  width: 100vw !important;
+  max-width: 100vw !important;
+  max-height: calc(100dvh - env(safe-area-inset-top)) !important;
+  border-radius: 0 !important;
+}
+body.shv-celular .application.dialog:not(.minimized),
+body.shv-celular .application.roll-configuration:not(.minimized),
+body.shv-celular .application.activity-usage:not(.minimized),
+body.shv-celular .app.dialog:not(.minimized) {
+  top: auto !important;
+  bottom: 0 !important;
+  height: auto !important;
+  max-height: 85dvh !important;
+  padding-bottom: env(safe-area-inset-bottom);
+  border-radius: 14px 14px 0 0 !important;
+}
+body.shv-celular .application .window-content { overflow-y: auto; -webkit-overflow-scrolling: touch; }
+body.shv-celular .application button,
+body.shv-celular .application select,
+body.shv-celular .application input:not([type=checkbox]):not([type=radio]) { min-height: var(--shv-toque); font-size: 16px; }
+body.shv-celular .application .window-header { min-height: var(--shv-toque); }
+body.shv-celular .application .window-header button { min-width: var(--shv-toque); }
+body.shv-celular #notifications { z-index: 1000 !important; max-width: 100vw; }
+
+/* interface completa no telefone: alvos de toque maiores */
+body.shv-celular.shv-celular-classico #scene-controls button,
+body.shv-celular.shv-celular-classico #controls .scene-control,
+body.shv-celular.shv-celular-classico #controls .control-tool { min-width: var(--shv-toque); min-height: var(--shv-toque); }
+
+/* ---------- com o painel aberto, some a interface de mesa (não precisa ser desenhada) ---------- */
+body.shv-celular-painel #ui-left,
+body.shv-celular-painel #ui-right,
+body.shv-celular-painel #ui-bottom,
+body.shv-celular-painel #hotbar,
+body.shv-celular-painel #players,
+body.shv-celular-painel #navigation,
+body.shv-celular-painel #scene-navigation,
+body.shv-celular-painel #controls,
+body.shv-celular-painel #scene-controls,
+body.shv-celular-painel #sidebar,
+body.shv-celular-painel #camera-views,
+body.shv-celular-painel #pause,
+body.shv-celular-painel #fps { display: none !important; }
+body.shv-celular-painel:not(.shv-cel-mapa) #board { visibility: hidden; }
+
+/* ---------- painel ---------- */
+#shv-celular { display: none; }
+body.shv-celular-painel #shv-celular {
+  position: fixed;
+  inset: 0;
+  z-index: 35;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto auto;
+  grid-template-columns: minmax(0, 1fr);
+  overflow: hidden;
+  background: var(--shv-bg);
+  color: var(--shv-txt);
+  font: 16px/1.35 var(--font-primary, system-ui, sans-serif);
+  padding-top: env(safe-area-inset-top);
+  contain: strict;
+}
+#shv-celular button {
+  font: inherit;
+  color: inherit;
+  background: var(--shv-card2);
+  border: 1px solid var(--shv-borda);
+  border-radius: 10px;
+  min-height: var(--shv-toque);
+  min-width: var(--shv-toque);
+  padding: 0 10px;
+  line-height: 1.1;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+#shv-celular button:active { background: var(--shv-borda); }
+#shv-celular button.ligado { border-color: var(--shv-ouro); color: var(--shv-ouro); }
+#shv-celular button.bom { background: var(--shv-bom); border-color: transparent; color: #fff; }
+#shv-celular button.perigo { background: var(--shv-perigo); border-color: transparent; color: #fff; }
+#shv-celular button[disabled] { opacity: 0.45; }
+#shv-celular button.mini { min-height: 32px; min-width: 32px; padding: 0 8px; font-size: 14px; }
+#shv-celular input, #shv-celular select, #shv-celular textarea {
+  box-sizing: border-box;
+  font-size: 16px; /* 16px evita o zoom automático do iOS */
+  min-height: var(--shv-toque);
+  background: var(--shv-card);
+  color: var(--shv-txt);
+  border: 1px solid var(--shv-borda);
+  border-radius: 10px;
+  padding: 0 10px;
+}
+#shv-celular small { color: var(--shv-mudo); font-size: 12px; }
+#shv-celular img { object-fit: cover; border-radius: 6px; flex: none; }
+
+.shv-cel-topo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px;
+  background: var(--shv-card);
+  border-bottom: 1px solid var(--shv-borda);
+}
+.shv-cel-id { flex: 1; min-width: 0; }
+.shv-cel-nome { font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.shv-cel-sub { font-size: 12px; color: var(--shv-mudo); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.shv-cel-pv {
+  position: relative;
+  width: 92px;
+  height: 26px;
+  border-radius: 13px;
+  background: linear-gradient(90deg, var(--shv-perigo) var(--pct), #3a1c1a var(--pct));
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  font-size: 14px;
+}
+.shv-cel-ca { display: flex; gap: 4px; align-items: center; font-weight: 700; color: var(--shv-ouro); }
+
+.shv-cel-conteudo {
+  overflow-y: auto;
+  overflow-x: hidden;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  padding: 10px 10px 16px;
+  contain: content;
+}
+.shv-cel-vazio { text-align: center; color: var(--shv-mudo); margin-top: 30px; }
+.shv-cel-cartao {
+  background: var(--shv-card);
+  border: 1px solid var(--shv-borda);
+  border-radius: 12px;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+.shv-cel-titulo { display: flex; justify-content: space-between; align-items: center; font-weight: 700; margin-bottom: 6px; }
+.shv-cel-grupo {
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--shv-ouro);
+  margin: 14px 2px 6px;
+  border: 0;
+}
+
+/* abas */
+.shv-cel-abas {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  background: var(--shv-card);
+  border-top: 1px solid var(--shv-borda);
+  padding-bottom: env(safe-area-inset-bottom);
+  height: var(--shv-abas);
+}
+#shv-celular .shv-cel-abas button {
+  border: 0;
+  border-radius: 0;
+  background: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  padding: 0;
+  min-width: 0;
+  color: var(--shv-mudo);
+}
+#shv-celular .shv-cel-abas button i { font-size: 18px; }
+#shv-celular .shv-cel-abas button span { font-size: 10px; }
+#shv-celular .shv-cel-abas button[aria-selected=true] { color: var(--shv-ouro); }
+
+/* ficha */
+.shv-cel-hp { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px; align-items: center; }
+.shv-cel-hp-num { font-size: 22px; }
+.shv-cel-hp-num b { font-size: 30px; }
+.shv-cel-hp-num .temp { color: #7fb2e5; }
+.shv-cel-hp-valor { width: 100%; min-width: 0; box-sizing: border-box; text-align: center; }
+.shv-cel-hp-bts { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+.shv-cel-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; margin-bottom: 10px; }
+.shv-cel-stats > * {
+  background: var(--shv-card);
+  border: 1px solid var(--shv-borda);
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 2px;
+  min-height: 56px;
+}
+.shv-cel-stats b { font-size: 20px; }
+.shv-cel-stats small, .shv-cel-atr small { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+#shv-celular .shv-cel-hp-bts button, #shv-celular .shv-cel-modo button, #shv-celular .shv-cel-combate button { padding: 0 6px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.shv-cel-exaustao span { display: flex; align-items: center; gap: 4px; }
+#shv-celular .shv-cel-exaustao button { min-width: 30px; min-height: 30px; padding: 0; }
+.shv-cel-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.shv-cel-chips.todas { margin-top: 8px; max-height: 40vh; overflow-y: auto; }
+#shv-celular .chip, .shv-cel-chips .chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 36px;
+  padding: 0 10px;
+  border-radius: 18px;
+  background: var(--shv-card2);
+  border: 1px solid var(--shv-borda);
+  font-size: 14px;
+}
+.shv-cel-chips .chip.efeito { color: var(--shv-mudo); }
+.shv-cel-atrs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; margin-bottom: 10px; }
+.shv-cel-atr { display: grid; gap: 4px; }
+#shv-celular .shv-cel-atr button:first-child { display: flex; flex-direction: column; align-items: center; padding: 6px 0; gap: 2px; }
+#shv-celular .shv-cel-atr button:first-child b { font-size: 22px; }
+#shv-celular .shv-cel-atr button.prof { border-color: var(--shv-ouro); }
+.shv-cel-lista { padding: 4px; }
+#shv-celular .shv-cel-linha {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  gap: 8px;
+  background: none;
+  border: 0;
+  border-bottom: 1px solid var(--shv-borda);
+  border-radius: 0;
+  text-align: left;
+  content-visibility: auto;
+  contain-intrinsic-size: auto 44px;
+}
+.shv-cel-linha span:nth-child(2) { flex: 1; }
+.shv-cel-linha [class^=prof-] { width: 10px; height: 10px; border-radius: 50%; border: 1px solid var(--shv-mudo); }
+.shv-cel-linha .prof-2, .shv-cel-linha .prof-1 { background: var(--shv-mudo); }
+.shv-cel-linha .prof-4 { background: var(--shv-ouro); border-color: var(--shv-ouro); }
+.shv-cel-descansos { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 8px; margin: 10px 0; }
+.shv-cel-morte { display: flex; gap: 10px; align-items: center; justify-content: space-between; border-color: var(--shv-perigo); }
+.shv-cel-morte .ok { color: var(--shv-bom); letter-spacing: 2px; }
+.shv-cel-morte .falha { color: var(--shv-perigo); letter-spacing: 2px; }
+
+/* ações, magias, itens */
+.shv-cel-alvos { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-bottom: 8px; }
+.shv-cel-combate { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between; }
+.shv-cel-combate.vez { border-color: var(--shv-ouro); }
+#shv-celular .shv-cel-acao {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 10px;
+  margin-bottom: 6px;
+  text-align: left;
+  background: var(--shv-card);
+  min-height: 52px;
+  content-visibility: auto;
+  contain-intrinsic-size: auto 52px;
+}
+.shv-cel-acao .txt, .shv-cel-item .txt { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.shv-cel-acao .txt b, .shv-cel-item .txt b { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-weight: 600; }
+.shv-cel-acao .usos { font-weight: 700; color: var(--shv-ouro); }
+.shv-cel-slots { display: flex; flex-wrap: wrap; gap: 10px; }
+.shv-cel-slots .slot { display: flex; flex-direction: column; align-items: center; }
+.shv-cel-slots .slot span { color: var(--shv-ouro); letter-spacing: 1px; }
+.shv-cel-slots .slot.pacto span { color: #a98bdc; }
+.shv-cel-conc { display: flex; align-items: center; gap: 8px; justify-content: space-between; }
+.shv-cel-toggle { display: flex; align-items: center; gap: 8px; min-height: var(--shv-toque); }
+.shv-cel-toggle input { min-height: 0; width: 22px; height: 22px; }
+.shv-cel-magia { display: flex; gap: 6px; align-items: flex-start; }
+.shv-cel-magia .shv-cel-acao { flex: 1; }
+.shv-cel-moedas { display: flex; justify-content: space-between; text-align: center; }
+.shv-cel-moedas span { display: flex; flex-direction: column; }
+.shv-cel-moedas .carga b { color: var(--shv-ouro); }
+.shv-cel-filtro { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 6px; margin-bottom: 10px; }
+.shv-cel-item {
+  background: var(--shv-card);
+  border: 1px solid var(--shv-borda);
+  border-radius: 10px;
+  margin-bottom: 6px;
+  content-visibility: auto;
+  contain-intrinsic-size: auto 96px;
+}
+.shv-cel-item.equipado { border-color: var(--shv-ouro); }
+#shv-celular .shv-cel-item .topo { display: flex; width: 100%; align-items: center; gap: 10px; background: none; border: 0; text-align: left; padding: 6px 10px; }
+.shv-cel-item .qtd { font-weight: 700; }
+.shv-cel-item .bts { display: flex; gap: 6px; justify-content: flex-end; padding: 0 8px 8px; }
+.shv-cel-item .desc { padding: 0 10px 10px; font-size: 14px; color: var(--shv-mudo); }
+.shv-cel-item .desc img { max-width: 100%; height: auto; }
+
+/* chat */
+body.shv-celular-painel #shv-celular[data-aba=chat] .shv-cel-conteudo { display: flex; flex-direction: column; padding-bottom: 0; }
+.shv-cel-chat { list-style: none; margin: 0; padding: 0; flex: 1; }
+.shv-cel-chat > li {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 120px;
+  margin: 0 0 8px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+.shv-cel-enviar {
+  position: sticky;
+  bottom: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 6px;
+  padding: 8px 0;
+  background: var(--shv-bg);
+}
+.shv-cel-enviar textarea { resize: none; padding: 10px; }
+
+/* dados */
+.shv-cel-dados { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin-bottom: 10px; }
+#shv-celular .shv-cel-dados button { position: relative; flex-direction: column; display: flex; align-items: center; justify-content: center; min-height: 64px; gap: 2px; }
+#shv-celular .shv-cel-dados button i { font-size: 20px; }
+.shv-cel-dados .n {
+  position: absolute;
+  top: 4px;
+  right: 6px;
+  background: var(--shv-ouro);
+  color: #000;
+  border-radius: 9px;
+  min-width: 18px;
+  font-size: 12px;
+  font-weight: 700;
+}
+.shv-cel-mod { display: grid; grid-template-columns: 1fr auto auto auto; align-items: center; gap: 8px; }
+.shv-cel-mod b { min-width: 36px; text-align: center; font-size: 20px; }
+.shv-cel-modo { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; margin-bottom: 10px; }
+.shv-cel-formula { text-align: center; font-size: 20px; padding: 8px; }
+
+/* mapa: o painel fica transparente e só os controles recebem toque */
+body.shv-cel-mapa #shv-celular { background: transparent; pointer-events: none; }
+body.shv-cel-mapa #shv-celular > * { pointer-events: auto; }
+body.shv-cel-mapa #shv-celular .shv-cel-conteudo { visibility: hidden; pointer-events: none; }
+.shv-cel-mapa-ctrl:empty { display: none; }
+.shv-cel-mapa-ctrl {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 6px 10px;
+  background: rgba(20, 17, 15, 0.92);
+}
+.shv-cel-mapa-linha { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
+.shv-cel-dpad {
+  display: grid;
+  grid-template-columns: repeat(3, 52px);
+  grid-template-rows: repeat(3, 44px);
+  gap: 4px;
+  justify-content: center;
+}
+#shv-celular .shv-cel-dpad .diag i { transform: rotate(-45deg); }
+#shv-celular .shv-cel-dpad button[data-dx="1"].diag i { transform: rotate(45deg); }
+#shv-celular .shv-cel-dpad button[data-dy="1"][data-dx="-1"].diag i { transform: rotate(45deg); }
+#shv-celular .shv-cel-dpad button[data-dy="1"][data-dx="1"].diag i { transform: rotate(-45deg); }
+
+/* botão para voltar ao painel quando a interface completa está aberta */
+#shv-celular-voltar { display: none; }
+body.shv-celular-classico #shv-celular-voltar {
+  display: grid;
+  place-items: center;
+  position: fixed;
+  right: 12px;
+  bottom: calc(12px + env(safe-area-inset-bottom));
+  width: 52px;
+  height: 52px;
+  border-radius: 26px;
+  z-index: 90;
+  background: var(--shv-ouro);
+  color: #000;
+  border: 0;
+  font-size: 22px;
+}
+
+/* ---------- aba Ações (v0.7): painéis por tipo de ação, no estilo do Argon Combat HUD ---------- */
+#shv-celular {
+  --shv-p-acao: #3f7a52;
+  --shv-p-bonus: #b8742e;
+  --shv-p-reacao: #7b4fa3;
+  --shv-p-outras: #5d564d;
+  --shv-p-enigma: #2f7f86;
+}
+/* com o Argon ativo, o painel usa as cores do tema escolhido no Argon */
+body.shv-cel-argon #shv-celular {
+  --shv-p-acao: var(--ech-mainAction-base-background, #3f7a52);
+  --shv-p-bonus: var(--ech-bonusAction-base-background, #b8742e);
+  --shv-p-reacao: var(--ech-reaction-base-background, #7b4fa3);
+  --shv-p-outras: var(--ech-freeAction-base-background, #5d564d);
+  --shv-card: var(--ech-portrait-base-background, #201b17);
+  --shv-borda: var(--ech-mainAction-base-border, #3b332b);
+}
+.shv-cel-combate .rodada { font-weight: 600; }
+.shv-cel-eco { display: inline-flex; gap: 6px; }
+.shv-cel-eco .pip { width: 14px; height: 14px; border-radius: 50%; display: inline-block; border: 2px solid rgba(255,255,255,.6); }
+.shv-cel-eco .pip.action { background: var(--shv-p-acao); }
+.shv-cel-eco .pip.bonus { background: var(--shv-p-bonus); transform: rotate(45deg); border-radius: 2px; }
+.shv-cel-eco .pip.reaction { background: var(--shv-p-reacao); }
+.shv-cel-eco .pip.usada { opacity: .25; }
+
+.shv-cel-souls { margin-bottom: 8px; }
+.shv-cel-recs { display: grid; grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); gap: 6px; margin-bottom: 6px; }
+#shv-celular .shv-cel-rec {
+  display: flex; align-items: center; gap: 8px; padding: 4px 8px; min-height: 48px;
+  background: var(--shv-card); border: 1px solid var(--shv-borda); border-left: 4px solid var(--cor, var(--shv-ouro));
+  border-radius: 10px; text-align: left; color: var(--shv-txt);
+}
+.shv-cel-rec span { display: flex; flex-direction: column; min-width: 0; }
+.shv-cel-rec small { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.shv-cel-rec b { font-size: 18px; color: var(--cor, var(--shv-ouro)); }
+.shv-cel-rec b em { font-style: normal; font-size: 13px; color: var(--shv-mudo); }
+.shv-cel-rec.vazio { opacity: .55; }
+#shv-celular .chip.acumulo { border-color: var(--shv-perigo); color: #ffb3a8; }
+
+.shv-cel-filtro-acoes { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 4px; margin-bottom: 6px; scrollbar-width: none; }
+#shv-celular .shv-cel-filtro-acoes button { flex: 0 0 auto; min-height: 36px; padding: 0 12px; border-radius: 18px; font-size: 14px; }
+#shv-celular .shv-cel-filtro-acoes button.ligado { color: #fff; border-color: transparent; background: var(--shv-ouro); }
+#shv-celular .shv-cel-filtro-acoes button.action.ligado { background: var(--shv-p-acao); }
+#shv-celular .shv-cel-filtro-acoes button.bonus.ligado { background: var(--shv-p-bonus); }
+#shv-celular .shv-cel-filtro-acoes button.reaction.ligado { background: var(--shv-p-reacao); }
+#shv-celular .shv-cel-filtro-acoes button.outras.ligado { background: var(--shv-p-outras); }
+#shv-celular .shv-cel-filtro-acoes button.enigmas.ligado { background: var(--shv-p-enigma); }
+
+.shv-cel-painel-acao {
+  --cor: var(--shv-p-outras);
+  margin: 10px 0 12px;
+  border-radius: 12px;
+  background: var(--shv-card);
+  border: 1px solid var(--shv-borda);
+  border-top: 4px solid var(--cor);
+  padding: 0 8px 8px;
+  content-visibility: auto;
+  contain-intrinsic-size: auto 240px;
+}
+.shv-cel-painel-acao.action { --cor: var(--shv-p-acao); }
+.shv-cel-painel-acao.bonus { --cor: var(--shv-p-bonus); }
+.shv-cel-painel-acao.reaction { --cor: var(--shv-p-reacao); }
+.shv-cel-painel-acao.enigmas { --cor: var(--shv-p-enigma); }
+.shv-cel-painel-tit {
+  display: flex; align-items: center; justify-content: space-between; margin: 0 -8px 8px; padding: 6px 10px;
+  border: 0; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: #fff;
+  background: linear-gradient(90deg, var(--cor), transparent 85%);
+}
+.shv-cel-painel-tit small { color: rgba(255,255,255,.75); }
+.shv-cel-grade { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; }
+#shv-celular .shv-cel-carta {
+  position: relative;
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr);
+  grid-template-rows: auto 1fr;
+  gap: 4px 8px;
+  align-items: start;
+  padding: 8px;
+  min-height: 72px;
+  text-align: left;
+  background: var(--shv-card2);
+  border: 1px solid var(--shv-borda);
+  border-left: 3px solid var(--cor, var(--shv-borda));
+  border-radius: 10px;
+  color: var(--shv-txt);
+}
+#shv-celular .shv-cel-carta:active { background: var(--shv-borda); }
+.shv-cel-carta .ico { position: relative; grid-row: 1 / 3; width: 44px; height: 44px; }
+.shv-cel-carta .ico img { width: 44px; height: 44px; border-radius: 8px; border: 1px solid rgba(255,255,255,.12); object-fit: cover; }
+.shv-cel-carta .qtd {
+  position: absolute; left: -4px; bottom: -4px; font-size: 11px; font-weight: 700; line-height: 1;
+  padding: 2px 4px; border-radius: 6px; background: var(--shv-bg); border: 1px solid var(--shv-borda);
+}
+.shv-cel-carta .txt { display: flex; flex-direction: column; min-width: 0; }
+.shv-cel-carta.com-usos .txt { padding-right: 30px; }
+.shv-cel-carta .txt b {
+  font-weight: 600; font-size: 14px; line-height: 1.2;
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+}
+.shv-cel-carta .txt small { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.shv-cel-carta .usos {
+  position: absolute; top: 6px; right: 6px; font-size: 12px; font-weight: 700; color: var(--shv-ouro);
+  background: var(--shv-bg); border-radius: 8px; padding: 1px 5px;
+}
+.shv-cel-carta .rots { grid-column: 2; display: flex; flex-wrap: wrap; gap: 4px; align-self: end; }
+.shv-cel-carta .rot {
+  font-style: normal; font-size: 12px; line-height: 1; padding: 3px 6px; border-radius: 6px;
+  background: var(--shv-bg); border: 1px solid var(--shv-borda); max-width: 100%;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.shv-cel-carta .rot.acerto { color: #9fd3a6; }
+.shv-cel-carta .rot.dano { color: #f0a58f; }
+.shv-cel-carta .rot.cura { color: #9fe0c4; }
+.shv-cel-carta .rot.cd { color: #d8c27a; }
+.shv-cel-carta .rot.enigma { color: #8fd6dc; }
+#shv-celular .shv-cel-grimorio { width: 100%; margin-bottom: 8px; gap: 8px; }
+
+/* telefone em pé: os rótulos (acerto, dano, CD) ocupam a largura toda da carta */
+@media (max-width: 599px) {
+  #shv-celular .shv-cel-carta { grid-template-rows: auto auto; }
+  .shv-cel-carta .ico { grid-row: 1; }
+  .shv-cel-carta .rots { grid-column: 1 / -1; }
+}
+
+/* o HUD do Argon fica por baixo do painel; só aparece na interface completa */
+body.shv-celular-painel .extended-combat-hud { display: none !important; }
+
+/* tela larga (painel ligado num computador ou tablet): conteúdo centralizado, sem esticar */
+@media (min-width: 900px) {
+  .shv-cel-conteudo { padding-inline: max(10px, calc((100% - 1100px) / 2)); }
+  .shv-cel-grade { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
+  .shv-cel-abas { padding-inline: max(0px, calc((100% - 900px) / 2)); }
+}
+
+/* telas um pouco maiores (celular deitado, tablet pequeno) */
+@media (min-width: 600px) {
+  .shv-cel-atrs { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .shv-cel-stats { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .shv-cel-dados { grid-template-columns: repeat(7, minmax(0, 1fr)); }
+}

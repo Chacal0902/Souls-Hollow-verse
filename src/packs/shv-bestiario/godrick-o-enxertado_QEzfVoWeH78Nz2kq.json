@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Semideus fraco que compensa com braços e cabeças roubados dos seus próprios parentes.</em></p></blockquote><p>Senhor de Stormveil. Na segunda fase, enxerta a cabeça de um dragão no braço.</p><h3>Fases</h3><p><strong>Fase 2 — Braço de Dragão.</strong> Com metade dos PV, Godrick enxerta uma cabeça de dragão no braço. Ganha a ação Sopro de Dragão (Recarga 5-6): cone de 30 pés, 35 (10d6) de fogo, Destreza CD 17 para metade.</p><p><strong>Recompensa:</strong> 20.000 runas, Grande Runa de Godrick</p><p class=\"shv-fonte\"><small>Original: Godrick the Grafted · Jogo: ER</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Semideus fraco que compensa com braços e cabeças roubados dos seus próprios parentes.</em></p></blockquote><p>Senhor de Stormveil. Na segunda fase, enxerta a cabeça de um dragão no braço.</p><h3>Fases</h3><p><strong>Fase 2 — Braço de Dragão.</strong> Godrick decepa o próprio braço e enxerta uma cabeça de dragão no lugar.</p><p><strong>Recompensa:</strong> 20.000 runas, Grande Runa de Godrick</p><p class=\"shv-fonte\"><small>Original: Godrick the Grafted · Jogo: ER</small></p>",
     "public": ""
    },
    "alignment": "Neutro Mau",
@@ -839,73 +839,6 @@
    "folder": null
   },
   {
-   "_id": "2H83yCWvE4JSXPin",
-   "name": "Fase: Fase 2 — Braço de Dragão",
-   "type": "feat",
-   "img": "icons/svg/aura.svg",
-   "system": {
-    "description": {
-     "value": "<p>Com metade dos PV, Godrick enxerta uma cabeça de dragão no braço. Ganha a ação Sopro de Dragão (Recarga 5-6): cone de 30 pés, 35 (10d6) de fogo, Destreza CD 17 para metade.</p>",
-     "chat": ""
-    },
-    "source": {
-     "custom": "",
-     "rules": "2024",
-     "book": "Souls Hollow Verse",
-     "page": "",
-     "license": "",
-     "revision": 1
-    },
-    "uses": {
-     "max": "1",
-     "recovery": [
-      {
-       "period": "recharge",
-       "formula": "5",
-       "type": "recoverAll"
-      }
-     ],
-     "spent": 0
-    },
-    "type": {
-     "value": "monster",
-     "subtype": ""
-    },
-    "prerequisites": {
-     "level": null,
-     "items": [],
-     "repeatable": false
-    },
-    "properties": [
-     "trait"
-    ],
-    "requirements": "",
-    "identifier": "fase-fase-2-braco-de-dragao",
-    "activities": {},
-    "advancement": {},
-    "enchant": {}
-   },
-   "effects": [],
-   "sort": 300000,
-   "ownership": {
-    "default": 0
-   },
-   "flags": {},
-   "_stats": {
-    "duplicateSource": null,
-    "coreVersion": "14.369",
-    "systemId": "dnd5e",
-    "systemVersion": "6.1.2",
-    "createdTime": 1796083200000,
-    "modifiedTime": 1796083200000,
-    "lastModifiedBy": "shvbuilder000000",
-    "exportSource": null,
-    "compendiumSource": null
-   },
-   "_key": "!actors.items!QEzfVoWeH78Nz2kq.2H83yCWvE4JSXPin",
-   "folder": null
-  },
-  {
    "_id": "jrRtL5mH9w8gqHej",
    "name": "Ataques Múltiplos",
    "type": "feat",
@@ -1027,7 +960,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 400000,
+   "sort": 300000,
    "ownership": {
     "default": 0
    },
@@ -1265,7 +1198,7 @@
     }
    },
    "effects": [],
-   "sort": 500000,
+   "sort": 400000,
    "ownership": {
     "default": 0
    },
@@ -1505,7 +1438,7 @@
      "_key": "!actors.items.effects!QEzfVoWeH78Nz2kq.Fd2K8ZL6GNIczj57.DdyYpkVzpB8dwHBN"
     }
    ],
-   "sort": 600000,
+   "sort": 500000,
    "ownership": {
     "default": 0
    },
@@ -1653,7 +1586,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 700000,
+   "sort": 600000,
    "ownership": {
     "default": 0
    },
@@ -1829,7 +1762,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 800000,
+   "sort": 700000,
    "ownership": {
     "default": 0
    },
@@ -1850,7 +1783,7 @@
   }
  ],
  "effects": [],
- "folder": "8ZIeJiDBUAb37fNf",
+ "folder": "s1PyMesq87mW6Eqj",
  "sort": 0,
  "ownership": {
   "default": 0
@@ -1954,7 +1887,439 @@
     "semideus",
     "chefe",
     "enxerto"
-   ]
+   ],
+   "fases": {
+    "modo": "padrao",
+    "lista": [
+     {
+      "id": "bBCt5bJaQLxb6YMW",
+      "nome": "Fase 2 — Braço de Dragão",
+      "desc": "Godrick decepa o próprio braço e enxerta uma cabeça de dragão no lugar.",
+      "gatilho": {
+       "tipo": "pv",
+       "pct": 50
+      },
+      "anuncio": "\"Contemplem: um verdadeiro dragão!\" A cabeça enxertada cospe fogo.",
+      "tipo": "alterar",
+      "update": {},
+      "criar": [
+       {
+        "_id": "U2SOKm233L5AIqVB",
+        "name": "Sopro de Dragão",
+        "type": "feat",
+        "img": "icons/creatures/abilities/dragon-fire-breath-orange.webp",
+        "system": {
+         "description": {
+          "value": "<p>Cone de 30 pés. Cada criatura na área faz teste de Destreza CD 17. Falha: 35 (10d6) fogo; sucesso: metade. (Recarga 5-6)</p>",
+          "chat": ""
+         },
+         "source": {
+          "custom": "",
+          "rules": "2024",
+          "book": "Souls Hollow Verse",
+          "page": "",
+          "license": "",
+          "revision": 1
+         },
+         "uses": {
+          "max": "1",
+          "recovery": [
+           {
+            "period": "recharge",
+            "formula": "5",
+            "type": "recoverAll"
+           }
+          ],
+          "spent": 0
+         },
+         "type": {
+          "value": "monster",
+          "subtype": ""
+         },
+         "prerequisites": {
+          "level": null,
+          "items": [],
+          "repeatable": false
+         },
+         "properties": [],
+         "requirements": "",
+         "identifier": "sopro-de-dragao",
+         "activities": {
+          "MG7EoMpSm7JraV2w": {
+           "type": "save",
+           "name": "",
+           "activation": {
+            "type": "action",
+            "value": null,
+            "override": false,
+            "condition": ""
+           },
+           "consumption": {
+            "scaling": {
+             "allowed": false,
+             "max": ""
+            },
+            "spellSlot": true,
+            "targets": [
+             {
+              "type": "itemUses",
+              "value": "1",
+              "target": "",
+              "scaling": {}
+             }
+            ]
+           },
+           "description": {
+            "chatFlavor": ""
+           },
+           "duration": {
+            "units": "inst",
+            "concentration": false,
+            "override": false,
+            "value": "",
+            "special": ""
+           },
+           "effects": [],
+           "range": {
+            "override": false,
+            "units": "self",
+            "special": "",
+            "value": ""
+           },
+           "target": {
+            "template": {
+             "contiguous": false,
+             "units": "ft",
+             "type": "cone",
+             "stationary": false,
+             "size": "30",
+             "count": "1",
+             "width": "",
+             "height": ""
+            },
+            "affects": {
+             "choice": false,
+             "count": "",
+             "type": "",
+             "special": ""
+            },
+            "override": false,
+            "prompt": true
+           },
+           "uses": {
+            "spent": 0,
+            "recovery": [],
+            "max": ""
+           },
+           "sort": 100000,
+           "img": null,
+           "save": {
+            "ability": [
+             "dex"
+            ],
+            "dc": {
+             "calculation": "",
+             "formula": "17"
+            },
+            "bonus": "",
+            "visible": true
+           },
+           "behaviors": [],
+           "flags": {},
+           "visibility": {
+            "identifier": "",
+            "level": {
+             "min": null,
+             "max": null
+            },
+            "requireAttunement": false,
+            "requireIdentification": false,
+            "requireMagic": false
+           },
+           "damage": {
+            "onSave": "half",
+            "parts": [
+             {
+              "number": 10,
+              "denomination": 6,
+              "bonus": "",
+              "custom": {
+               "enabled": false,
+               "formula": ""
+              },
+              "types": [
+               "fire"
+              ],
+              "modifiers": [],
+              "scaling": {
+               "number": 1,
+               "mode": "",
+               "formula": ""
+              }
+             }
+            ]
+           },
+           "_id": "MG7EoMpSm7JraV2w"
+          }
+         },
+         "advancement": {},
+         "enchant": {}
+        },
+        "effects": [],
+        "sort": 910000,
+        "ownership": {
+         "default": 0
+        },
+        "flags": {}
+       },
+       {
+        "_id": "DzUYCrcX2nRDF3fq",
+        "name": "Mordida do Braço",
+        "type": "weapon",
+        "img": "icons/creatures/abilities/fangs-teeth-bite.webp",
+        "system": {
+         "description": {
+          "value": "<p>+10, 15 pés. Acerto: 19 (2d12+6) perfurante + 7 (2d6) fogo.</p>",
+          "chat": ""
+         },
+         "source": {
+          "custom": "",
+          "rules": "2024",
+          "book": "Souls Hollow Verse",
+          "page": "",
+          "license": "",
+          "revision": 1
+         },
+         "identified": true,
+         "unidentified": {
+          "description": ""
+         },
+         "container": null,
+         "quantity": 1,
+         "weight": {
+          "value": 0,
+          "units": "lb"
+         },
+         "price": {
+          "value": 0,
+          "denomination": "gp"
+         },
+         "rarity": "",
+         "attunement": "",
+         "attuned": false,
+         "equipped": true,
+         "cover": null,
+         "crewed": false,
+         "range": {
+          "value": null,
+          "long": null,
+          "units": "ft",
+          "reach": 15
+         },
+         "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+         },
+         "damage": {
+          "base": {
+           "number": null,
+           "denomination": 0,
+           "types": [],
+           "custom": {
+            "enabled": false
+           },
+           "scaling": {
+            "number": 1
+           },
+           "bonus": ""
+          },
+          "versatile": {
+           "number": null,
+           "denomination": null,
+           "bonus": "",
+           "types": [],
+           "custom": {
+            "enabled": false,
+            "formula": ""
+           },
+           "scaling": {
+            "mode": "",
+            "number": null,
+            "formula": ""
+           }
+          }
+         },
+         "armor": {
+          "value": null
+         },
+         "hp": {
+          "value": null,
+          "max": null,
+          "dt": null,
+          "conditions": ""
+         },
+         "type": {
+          "value": "natural",
+          "baseItem": ""
+         },
+         "magicalBonus": null,
+         "properties": [],
+         "proficient": null,
+         "activities": {
+          "GY7FZnJLRpAuxnOm": {
+           "type": "attack",
+           "name": "",
+           "_id": "GY7FZnJLRpAuxnOm",
+           "sort": 100000,
+           "activation": {
+            "type": "action",
+            "value": null,
+            "override": false,
+            "condition": ""
+           },
+           "consumption": {
+            "scaling": {
+             "allowed": false,
+             "max": ""
+            },
+            "spellSlot": true,
+            "targets": []
+           },
+           "description": {
+            "chatFlavor": ""
+           },
+           "duration": {
+            "units": "inst",
+            "concentration": false,
+            "override": false,
+            "value": "",
+            "special": ""
+           },
+           "effects": [],
+           "range": {
+            "override": false,
+            "units": "self",
+            "special": "",
+            "value": ""
+           },
+           "target": {
+            "template": {
+             "contiguous": false,
+             "units": "ft",
+             "type": "",
+             "stationary": false,
+             "size": "",
+             "count": "",
+             "width": "",
+             "height": ""
+            },
+            "affects": {
+             "choice": false,
+             "count": "",
+             "type": "self",
+             "special": ""
+            },
+            "override": false,
+            "prompt": true
+           },
+           "uses": {
+            "spent": 0,
+            "recovery": [],
+            "max": ""
+           },
+           "attack": {
+            "ability": "",
+            "bonus": "10",
+            "critical": {
+             "threshold": null
+            },
+            "flat": true,
+            "type": {
+             "value": "",
+             "classification": ""
+            }
+           },
+           "damage": {
+            "critical": {
+             "bonus": ""
+            },
+            "includeBase": false,
+            "parts": [
+             {
+              "number": 2,
+              "denomination": 12,
+              "bonus": "6",
+              "custom": {
+               "enabled": false,
+               "formula": ""
+              },
+              "types": [
+               "piercing"
+              ],
+              "modifiers": [],
+              "scaling": {
+               "number": 1,
+               "mode": "",
+               "formula": ""
+              }
+             },
+             {
+              "number": 2,
+              "denomination": 6,
+              "bonus": "",
+              "custom": {
+               "enabled": false,
+               "formula": ""
+              },
+              "types": [
+               "fire"
+              ],
+              "modifiers": [],
+              "scaling": {
+               "number": 1,
+               "mode": "",
+               "formula": ""
+              }
+             }
+            ]
+           },
+           "img": null,
+           "appliedEffects": [
+            "4awBYMh85YMXFJDS"
+           ],
+           "visibility": {
+            "identifier": "",
+            "level": {
+             "min": null,
+             "max": null
+            },
+            "requireAttunement": false,
+            "requireIdentification": false,
+            "requireMagic": false
+           },
+           "flags": {},
+           "behaviors": []
+          }
+         },
+         "identifier": "mordida-do-braco",
+         "mastery": "",
+         "ammunition": {
+          "type": ""
+         }
+        },
+        "effects": [],
+        "sort": 910100,
+        "ownership": {
+         "default": 0
+        },
+        "flags": {}
+       }
+      ],
+      "remover": []
+     }
+    ]
+   }
   }
  },
  "_stats": {

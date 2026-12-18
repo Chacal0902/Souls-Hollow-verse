@@ -1,0 +1,355 @@
+{
+ "_id": "baWAV6gFogiqXc6J",
+ "name": "Death Knight's Twin Axes",
+ "type": "weapon",
+ "img": "icons/weapons/axes/axe-battle-black.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Arma (machado), raro</em></p><blockquote class=\"shv-epigrafe\"><p><em>Machado com o frio da morte que não descansa.</em></p></blockquote><p>Cada acerto causa +1d8 de dano elétrico. Habilidade única — <strong>Blinkbolt: Twinaxe.</strong> Ação: a arma solta uma onda em linha de 60 pés. Cada criatura na linha faz teste de Destreza (CD 8 + proficiência + Força ou Destreza): 3d8 de dano elétrico, metade se passar. Usos: 1 por descanso curto ou longo. Onde achar: catacumbas.</p><p class=\"shv-fonte\"><small>Original: Death Knight's Twin Axes · Jogo: SOTE</small></p>",
+   "chat": ""
+  },
+  "price": {
+   "value": 4000,
+   "denomination": "gp"
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "identified": true,
+  "unidentified": {
+   "description": ""
+  },
+  "container": null,
+  "quantity": 1,
+  "weight": {
+   "value": 4,
+   "units": "lb"
+  },
+  "rarity": "rare",
+  "attunement": "",
+  "attuned": false,
+  "equipped": false,
+  "cover": null,
+  "crewed": false,
+  "range": {
+   "value": null,
+   "long": null,
+   "units": "ft",
+   "reach": null
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [
+    {
+     "period": "sr",
+     "type": "recoverAll"
+    },
+    {
+     "period": "lr",
+     "type": "recoverAll"
+    }
+   ],
+   "max": "1"
+  },
+  "damage": {
+   "versatile": {
+    "number": 1,
+    "denomination": 10,
+    "bonus": "",
+    "types": [],
+    "custom": {
+     "enabled": false,
+     "formula": ""
+    },
+    "scaling": {
+     "mode": "",
+     "number": null,
+     "formula": ""
+    }
+   },
+   "base": {
+    "number": 1,
+    "denomination": 8,
+    "types": [
+     "slashing"
+    ],
+    "custom": {
+     "enabled": false
+    },
+    "scaling": {
+     "number": 1
+    },
+    "bonus": ""
+   }
+  },
+  "armor": {
+   "value": null
+  },
+  "hp": {
+   "value": null,
+   "max": null,
+   "dt": null,
+   "conditions": ""
+  },
+  "type": {
+   "value": "martialM",
+   "baseItem": "battleaxe"
+  },
+  "magicalBonus": 1,
+  "properties": [
+   "ver",
+   "mgc"
+  ],
+  "proficient": null,
+  "activities": {
+   "245bseTfYJyAOVrW": {
+    "type": "attack",
+    "activation": {
+     "type": "action",
+     "value": 1,
+     "condition": "",
+     "override": false
+    },
+    "consumption": {
+     "targets": [],
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "concentration": false,
+     "value": "",
+     "units": "inst",
+     "special": "",
+     "override": false
+    },
+    "effects": [],
+    "range": {
+     "value": "5",
+     "units": "ft",
+     "special": "",
+     "override": false
+    },
+    "target": {
+     "template": {
+      "count": "",
+      "contiguous": false,
+      "type": "",
+      "size": "",
+      "width": "",
+      "height": "",
+      "units": ""
+     },
+     "affects": {
+      "count": "",
+      "type": "",
+      "choice": false,
+      "special": ""
+     },
+     "prompt": false,
+     "override": false
+    },
+    "attack": {
+     "ability": "",
+     "bonus": "",
+     "critical": {
+      "threshold": null
+     },
+     "flat": false,
+     "type": {
+      "value": "melee",
+      "classification": "weapon"
+     }
+    },
+    "damage": {
+     "critical": {
+      "bonus": ""
+     },
+     "includeBase": true,
+     "parts": [
+      {
+       "number": 1,
+       "denomination": 8,
+       "bonus": "",
+       "custom": {
+        "enabled": false,
+        "formula": ""
+       },
+       "types": [
+        "lightning"
+       ],
+       "modifiers": [],
+       "scaling": {
+        "number": 1,
+        "mode": "",
+        "formula": ""
+       }
+      }
+     ]
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 0,
+    "_id": "245bseTfYJyAOVrW",
+    "name": "",
+    "img": "",
+    "appliedEffects": []
+   },
+   "e2CKUUDNm8619vmm": {
+    "type": "save",
+    "name": "Blinkbolt: Twinaxe",
+    "activation": {
+     "type": "action",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": [
+      {
+       "type": "itemUses",
+       "value": "1",
+       "target": "",
+       "scaling": {}
+      }
+     ]
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "line",
+      "stationary": false,
+      "size": "60",
+      "count": "1",
+      "width": "5",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 100000,
+    "img": null,
+    "save": {
+     "ability": [
+      "dex"
+     ],
+     "dc": {
+      "calculation": "",
+      "formula": "8 + @prof + max(@abilities.str.mod, @abilities.dex.mod)"
+     },
+     "bonus": "",
+     "visible": true
+    },
+    "behaviors": [],
+    "flags": {},
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "damage": {
+     "onSave": "half",
+     "parts": [
+      {
+       "number": 3,
+       "denomination": 8,
+       "bonus": "",
+       "custom": {
+        "enabled": false,
+        "formula": ""
+       },
+       "types": [
+        "lightning"
+       ],
+       "modifiers": [],
+       "scaling": {
+        "number": 1,
+        "mode": "",
+        "formula": ""
+       }
+      }
+     ]
+    },
+    "_id": "e2CKUUDNm8619vmm"
+   }
+  },
+  "ammunition": {},
+  "mastery": "topple",
+  "identifier": "death-knight-s-twin-axes"
+ },
+ "effects": [],
+ "folder": "kotz8JMNzhyGGWQL",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "er-item-death-knight-s-twin-axes"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!baWAV6gFogiqXc6J"
+}

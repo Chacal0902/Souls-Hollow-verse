@@ -69,11 +69,6 @@ caracteristicas:
         alcance: self
         duracao: {unidade: minuto, valor: 1}
         efeitos: [Lenda do Lobo]
-      - tipo: heal
-        nome: Acerto Sombrio (5 PV)
-        ativacao: nenhuma
-        alcance: self
-        cura: "5"
     efeitos:
       - nome: Lenda do Lobo
         duracao: [minuto, 1]
@@ -82,4 +77,7 @@ caracteristicas:
           - [system.rolls.damage.mwak.bonus, "+2d8[necrotic]", add]
           - [system.rolls.damage.rwak.bonus, "+2d8[necrotic]", add]
         desc: Cada acerto recupera 5 PV e você pode usar o Salto do Lobo em todos os ataques.
-    nota: O texto não diz o tipo de ação para ativar; o módulo usa ação bônus.
+        cura_acerto:
+          formula: '5'
+          quando: acerto
+    nota: O texto não diz o tipo de ação para ativar; o módulo usa ação bônus. A cura de cada acerto é aplicada sozinha.

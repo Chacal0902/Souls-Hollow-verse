@@ -5,7 +5,7 @@
  "img": "icons/skills/wounds/blood-drip-droplet-red.webp",
  "system": {
   "description": {
-   "value": "<p>Você pode perder PV para conjurar: 2d4 PV por ponto de feitiçaria (no máximo seu bônus de proficiência pontos por descanso longo).</p><section class=\"secret\" id=\"secret-tPPUkPBxDDpJmy2L\"><p><strong>Nota do Foundry</strong></p><p>Cada uso troca 2d4 PV (aplique a você) por 1 ponto de feitiçaria.</p></section>",
+   "value": "<p>Você pode perder PV para conjurar: 2d4 PV por ponto de feitiçaria (no máximo seu bônus de proficiência pontos por descanso longo).</p>",
    "chat": ""
   },
   "source": {
@@ -39,11 +39,10 @@
   "requirements": "Origem: Sangue-Vil",
   "identifier": "sangue-como-combustivel",
   "activities": {
-   "EHXYZBsncp6sXMgE": {
-    "type": "damage",
+   "EipzA4yxLwdCnKrm": {
+    "type": "utility",
     "name": "Queimar Sangue",
-    "_id": "EHXYZBsncp6sXMgE",
-    "sort": 100000,
+    "_id": "EipzA4yxLwdCnKrm",
     "activation": {
      "type": "",
      "value": null,
@@ -65,7 +64,7 @@
       },
       {
        "type": "itemUses",
-       "value": "@feiticaria=-1",
+       "value": "-1",
        "target": "",
        "scaling": {}
       }
@@ -113,29 +112,12 @@
      "recovery": [],
      "max": ""
     },
-    "damage": {
-     "critical": {
-      "allow": false,
-      "bonus": ""
-     },
-     "parts": [
-      {
-       "number": 2,
-       "denomination": 4,
-       "bonus": "",
-       "custom": {
-        "enabled": false,
-        "formula": ""
-       },
-       "types": [],
-       "modifiers": [],
-       "scaling": {
-        "number": 1,
-        "mode": "",
-        "formula": ""
-       }
-      }
-     ]
+    "sort": 100000,
+    "roll": {
+     "prompt": false,
+     "visible": false,
+     "name": "",
+     "formula": ""
     },
     "img": null,
     "visibility": {
@@ -149,7 +131,13 @@
      "requireMagic": false
     },
     "behaviors": [],
-    "flags": {}
+    "flags": {
+     "souls-hollow-verse": {
+      "auto": {
+       "custoPV": "2d4"
+      }
+     }
+    }
    }
   },
   "advancement": {},
@@ -163,7 +151,14 @@
  },
  "flags": {
   "souls-hollow-verse": {
-   "dbId": "bb-sub-hemomante:sangue-como-combustivel"
+   "dbId": "bb-sub-hemomante:sangue-como-combustivel",
+   "links": [
+    {
+     "activity": "EipzA4yxLwdCnKrm",
+     "index": 1,
+     "identifier": "feiticaria"
+    }
+   ]
   }
  },
  "_stats": {

@@ -1,0 +1,344 @@
+{
+ "_id": "WUU6Nhqo2prHgD3O",
+ "name": "Tooth Whip",
+ "type": "weapon",
+ "img": "icons/sundries/survival/leather-strap-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Arma (chicote), raro</em></p><blockquote class=\"shv-epigrafe\"><p><em>Chicote com o calor das brasas.</em></p></blockquote><p>Habilidade única — <strong>Painful Strike.</strong> Ação: uma sequência de golpes com esta arma; faça um ataque que, se acertar, causa 3d8 de dano cortante extra. Usos: 1 por descanso curto ou longo.</p><p class=\"shv-fonte\"><small>Original: Tooth Whip · Jogo: SOTE</small></p>",
+   "chat": ""
+  },
+  "price": {
+   "value": 4000,
+   "denomination": "gp"
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "identified": true,
+  "unidentified": {
+   "description": ""
+  },
+  "container": null,
+  "quantity": 1,
+  "weight": {
+   "value": 3,
+   "units": "lb"
+  },
+  "rarity": "rare",
+  "attunement": "",
+  "attuned": false,
+  "equipped": false,
+  "cover": null,
+  "crewed": false,
+  "range": {
+   "value": null,
+   "long": null,
+   "units": "ft",
+   "reach": null
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [
+    {
+     "period": "sr",
+     "type": "recoverAll"
+    },
+    {
+     "period": "lr",
+     "type": "recoverAll"
+    }
+   ],
+   "max": "1"
+  },
+  "damage": {
+   "versatile": {
+    "number": null,
+    "denomination": null,
+    "bonus": "",
+    "types": [],
+    "custom": {
+     "enabled": true,
+     "formula": ""
+    },
+    "scaling": {
+     "mode": "",
+     "number": null,
+     "formula": ""
+    }
+   },
+   "base": {
+    "number": 1,
+    "denomination": 4,
+    "types": [
+     "slashing"
+    ],
+    "custom": {
+     "enabled": false
+    },
+    "scaling": {
+     "number": 1
+    },
+    "bonus": ""
+   }
+  },
+  "armor": {
+   "value": null
+  },
+  "hp": {
+   "value": null,
+   "max": null,
+   "dt": null,
+   "conditions": ""
+  },
+  "type": {
+   "value": "martialM",
+   "baseItem": "whip"
+  },
+  "magicalBonus": 1,
+  "properties": [
+   "fin",
+   "rch",
+   "mgc"
+  ],
+  "proficient": null,
+  "activities": {
+   "wZTuNY8zFQEnrsFe": {
+    "type": "attack",
+    "activation": {
+     "type": "action",
+     "value": 1,
+     "condition": "",
+     "override": false
+    },
+    "consumption": {
+     "targets": [],
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "concentration": false,
+     "value": "",
+     "units": "inst",
+     "special": "",
+     "override": false
+    },
+    "effects": [],
+    "range": {
+     "value": "10",
+     "units": "ft",
+     "special": "",
+     "override": false
+    },
+    "target": {
+     "template": {
+      "count": "",
+      "contiguous": false,
+      "type": "",
+      "size": "",
+      "width": "",
+      "height": "",
+      "units": ""
+     },
+     "affects": {
+      "count": "",
+      "type": "",
+      "choice": false,
+      "special": ""
+     },
+     "prompt": false,
+     "override": false
+    },
+    "attack": {
+     "ability": "",
+     "bonus": "",
+     "critical": {
+      "threshold": null
+     },
+     "flat": false,
+     "type": {
+      "value": "melee",
+      "classification": "weapon"
+     }
+    },
+    "damage": {
+     "critical": {
+      "bonus": ""
+     },
+     "includeBase": true,
+     "parts": []
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 0,
+    "_id": "wZTuNY8zFQEnrsFe",
+    "name": "",
+    "img": "",
+    "appliedEffects": []
+   },
+   "J8uAi4qGdcnoSNmF": {
+    "type": "attack",
+    "name": "Painful Strike",
+    "_id": "J8uAi4qGdcnoSNmF",
+    "sort": 100000,
+    "activation": {
+     "type": "action",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": [
+      {
+       "type": "itemUses",
+       "value": "1",
+       "target": "",
+       "scaling": {}
+      }
+     ]
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "self",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "attack": {
+     "ability": "",
+     "bonus": "",
+     "critical": {
+      "threshold": null
+     },
+     "flat": false,
+     "type": {
+      "value": "melee",
+      "classification": "weapon"
+     }
+    },
+    "damage": {
+     "critical": {
+      "bonus": ""
+     },
+     "includeBase": true,
+     "parts": [
+      {
+       "number": 3,
+       "denomination": 8,
+       "bonus": "",
+       "custom": {
+        "enabled": false,
+        "formula": ""
+       },
+       "types": [
+        "slashing"
+       ],
+       "modifiers": [],
+       "scaling": {
+        "number": 1,
+        "mode": "",
+        "formula": ""
+       }
+      }
+     ]
+    },
+    "img": null,
+    "appliedEffects": [
+     "4awBYMh85YMXFJDS"
+    ],
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "flags": {},
+    "behaviors": []
+   }
+  },
+  "ammunition": {},
+  "mastery": "slow",
+  "identifier": "tooth-whip"
+ },
+ "effects": [],
+ "folder": "xdbyUVLj5TsUSFZa",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "er-item-tooth-whip"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!WUU6Nhqo2prHgD3O"
+}

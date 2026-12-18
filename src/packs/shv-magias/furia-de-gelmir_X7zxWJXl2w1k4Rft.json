@@ -1,0 +1,215 @@
+{
+ "_id": "X7zxWJXl2w1k4Rft",
+ "name": "Fúria de Gelmir",
+ "type": "spell",
+ "img": "icons/magic/fire/projectile-fireball-smoke-orange.webp",
+ "system": {
+  "description": {
+   "value": "<p>Fogo vulcânico dos devotos do Monte Gelmir.</p><p>Magma brota num raio de 20 pés ao seu redor: teste de Destreza, 4d6 de fogo (metade se passar). Nos turnos seguintes você pode manter o magma com sua ação; se se mover ou fizer outra coisa, acaba.</p><p><strong>Tradição:</strong> Feitiçaria de magma. <strong>Listas:</strong> Clérigo, Druida, Feiticeiro, Mago.</p><p class=\"shv-fonte\"><small>Original: Gelmir's Fury · Jogo: ER</small></p>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "activation": {
+   "type": "action",
+   "value": null,
+   "condition": ""
+  },
+  "duration": {
+   "value": "",
+   "units": "inst",
+   "special": ""
+  },
+  "target": {
+   "affects": {
+    "choice": false,
+    "count": "",
+    "type": "",
+    "special": ""
+   },
+   "template": {
+    "contiguous": false,
+    "units": "ft",
+    "type": "sphere",
+    "stationary": false,
+    "size": "20",
+    "count": "1",
+    "width": "",
+    "height": ""
+   }
+  },
+  "range": {
+   "value": "",
+   "units": "self",
+   "special": ""
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [],
+   "max": ""
+  },
+  "level": 4,
+  "school": "evo",
+  "properties": [
+   "somatic",
+   "material"
+  ],
+  "materials": {
+   "value": "",
+   "consumed": false,
+   "cost": 0,
+   "supply": 0
+  },
+  "method": "spell",
+  "prepared": 0,
+  "identifier": "furia-de-gelmir",
+  "activities": {
+   "frDKEjGhyxwtOUmy": {
+    "type": "save",
+    "name": "Fúria de Gelmir",
+    "activation": {
+     "type": "action",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": []
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "self",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 100000,
+    "img": null,
+    "save": {
+     "ability": [
+      "dex"
+     ],
+     "dc": {
+      "calculation": "spellcasting",
+      "formula": ""
+     },
+     "bonus": "",
+     "visible": true
+    },
+    "behaviors": [],
+    "flags": {},
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "damage": {
+     "onSave": "half",
+     "parts": [
+      {
+       "number": 4,
+       "denomination": 6,
+       "bonus": "",
+       "custom": {
+        "enabled": false,
+        "formula": ""
+       },
+       "types": [
+        "fire"
+       ],
+       "modifiers": [],
+       "scaling": {
+        "number": 1,
+        "mode": "",
+        "formula": ""
+       }
+      }
+     ]
+    },
+    "_id": "frDKEjGhyxwtOUmy"
+   }
+  },
+  "sourceClass": ""
+ },
+ "effects": [],
+ "folder": "ERORt5Ig9QmrkCwX",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "er-mag-furia-gelmir",
+   "classes": [
+    "cleric",
+    "druid",
+    "sorcerer",
+    "wizard"
+   ],
+   "tradicao": "Feitiçaria de magma"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!X7zxWJXl2w1k4Rft"
+}

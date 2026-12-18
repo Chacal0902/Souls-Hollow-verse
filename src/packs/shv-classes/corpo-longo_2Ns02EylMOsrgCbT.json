@@ -5,7 +5,7 @@
  "img": "icons/creatures/reptiles/serpent-horned-green.webp",
  "system": {
   "description": {
-   "value": "<p>Como ação bônus, por 1 minuto, seu alcance aumenta em 10 pés e você pode atravessar espaços de 1 pé de largura. Uma vez por descanso curto.</p><section class=\"secret\" id=\"secret-iv4jQg0XQrtfHTNE\"><p><strong>Nota do Foundry</strong></p><p>Aumente o alcance das suas armas corpo a corpo em 10 pés enquanto durar.</p></section>",
+   "value": "<p>Como ação bônus, por 1 minuto, seu alcance aumenta em 10 pés e você pode atravessar espaços de 1 pé de largura. Uma vez por descanso curto.</p><section class=\"secret\" id=\"secret-G9UOwt68wiPbyjSV\"><p><strong>Nota do Foundry</strong></p><p>Com o MidiQOL, o alcance extra vale sozinho nos ataques corpo a corpo.</p></section>",
    "chat": ""
   },
   "source": {
@@ -146,7 +146,18 @@
    "img": "icons/svg/aura.svg",
    "type": "base",
    "system": {
-    "changes": [],
+    "changes": [
+     {
+      "key": "flags.midi-qol.range.mwak",
+      "value": "10",
+      "type": "add",
+      "phase": "initial",
+      "priority": null,
+      "_id": "DmeoMdBDconzoUJb",
+      "conditions": "{}",
+      "replacement": ""
+     }
+    ],
     "rider": {
      "statuses": []
     },

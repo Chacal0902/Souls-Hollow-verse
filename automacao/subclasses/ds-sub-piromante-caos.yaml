@@ -6,8 +6,7 @@ caracteristicas:
     efeitos:
       - nome: Chama na Palma
         passivo: true
-        mudancas: [[system.traits.dr.value, fire, add]]
-    nota: "Ao rolar dano de magia de fogo, use \"r1\" nos dados (ex.: 8d6r1) para rerrolar os 1."
+        mudancas: [[system.traits.dr.value, fire, add], [flags.souls-hollow-verse.rerrolar.fire, '1', override]]
   Brasa do Caos:
     id: brasa-do-caos
     img: icons/magic/earth/explosion-lava-orange.webp
@@ -33,15 +32,15 @@ caracteristicas:
         area: {linha: 30}
         save: {atr: des, cd: spellcasting, sucesso: metade}
         dano: ["3d8 fire"]
-    nota: Quem falhar é puxado 10 pés na sua direção.
+        auto:
+          empurrar: -10
   Filho da Bruxa:
     id: filho-da-bruxa
     img: icons/magic/fire/elemental-fire-flying.webp
     efeitos:
       - nome: Filho da Bruxa
         passivo: true
-        mudancas: [[system.traits.di.value, fire, add]]
-    nota: Suas magias de fogo ignoram resistência a fogo e tratam imunidade como resistência.
+        mudancas: [[system.traits.di.value, fire, add], [flags.souls-hollow-verse.ignoraResistencia.fire, magia, override], [flags.souls-hollow-verse.rebaixaImunidade.fire, magia, override]]
   Tempestade do Caos:
     id: tempestade-do-caos
     img: icons/magic/earth/volcano-explosion-lava-yellow.webp

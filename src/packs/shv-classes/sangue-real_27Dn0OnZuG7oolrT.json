@@ -5,7 +5,7 @@
  "img": "icons/magic/unholy/strike-beam-blood-large-red-purple.webp",
  "system": {
   "description": {
-   "value": "<p>Uma vez por turno, quando uma criatura a 30 pés sangra (o efeito dispara), você recupera um espaço de magia de 1º nível ou 2 pontos de feitiçaria.</p><section class=\"secret\" id=\"secret-ylGbzimCvHDMKTPp\"><p><strong>Nota do Foundry</strong></p><p>Em vez dos pontos, você pode recuperar um espaço de magia de 1º nível (na aba Magias).</p></section>",
+   "value": "<p>Uma vez por turno, quando uma criatura a 30 pés sangra (o efeito dispara), você recupera um espaço de magia de 1º nível ou 2 pontos de feitiçaria.</p>",
    "chat": ""
   },
   "source": {
@@ -53,7 +53,7 @@
      "targets": [
       {
        "type": "itemUses",
-       "value": "@feiticaria=-2",
+       "value": "-2",
        "target": "",
        "scaling": {}
       }
@@ -121,6 +121,93 @@
     },
     "behaviors": [],
     "flags": {}
+   },
+   "8ydWC6ksfbpyhLdu": {
+    "type": "utility",
+    "name": "Recuperar espaço de 1º círculo",
+    "_id": "8ydWC6ksfbpyhLdu",
+    "activation": {
+     "type": "",
+     "value": null,
+     "override": false,
+     "condition": "No lugar dos 2 pontos."
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": []
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "self",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 200000,
+    "roll": {
+     "prompt": false,
+     "visible": false,
+     "name": "",
+     "formula": ""
+    },
+    "img": null,
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {
+     "souls-hollow-verse": {
+      "auto": {
+       "recuperarEspaco": 1
+      }
+     }
+    }
    }
   },
   "advancement": {},
@@ -134,7 +221,14 @@
  },
  "flags": {
   "souls-hollow-verse": {
-   "dbId": "bb-sub-hemomante:sangue-real"
+   "dbId": "bb-sub-hemomante:sangue-real",
+   "links": [
+    {
+     "activity": "jszu6aukdUbuZS2G",
+     "index": 0,
+     "identifier": "feiticaria"
+    }
+   ]
   }
  },
  "_stats": {

@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>A deusa da luz em pleno poder, num céu de plataformas de luz.</em></p></blockquote><p>Se derrotada, o Vazio a consome.</p><p><strong>Recompensa:</strong> Final do Lorde Sombrio</p><p class=\"shv-fonte\"><small>Original: Absolute Radiance · Jogo: HK</small></p><p><strong>Veja também:</strong> @UUID[Compendium.souls-hollow-verse.shv-lore.JournalEntry.Y1ecYXqtEoZH4T6l.JournalEntryPage.9ChUjKRjozaZFyaz]{A Radiância}</p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>A deusa da luz em pleno poder, num céu de plataformas de luz.</em></p></blockquote><p>Se derrotada, o Vazio a consome.</p><h3>Fases</h3><p><strong>Fase 2 — Ascensão.</strong> A Radiância sobe ao céu do sonho; espadas de luz caem por toda parte.</p><p><strong>Recompensa:</strong> Final do Lorde Sombrio</p><p class=\"shv-fonte\"><small>Original: Absolute Radiance · Jogo: HK</small></p><p><strong>Veja também:</strong> @UUID[Compendium.souls-hollow-verse.shv-lore.JournalEntry.Y1ecYXqtEoZH4T6l.JournalEntryPage.9ChUjKRjozaZFyaz]{A Radiância}</p>",
     "public": ""
    },
    "alignment": "Leal Mau",
@@ -1845,7 +1845,7 @@
   }
  ],
  "effects": [],
- "folder": "FZNBIBa6SqmiJT5P",
+ "folder": "WN2ngWvQDBlXayj8",
  "sort": 0,
  "ownership": {
   "default": 0
@@ -1950,7 +1950,195 @@
     "luz",
     "deusa",
     "sonho"
-   ]
+   ],
+   "fases": {
+    "modo": "padrao",
+    "lista": [
+     {
+      "id": "r6nTLTf70rjP2qti",
+      "nome": "Fase 2 — Ascensão",
+      "desc": "A Radiância sobe ao céu do sonho; espadas de luz caem por toda parte.",
+      "gatilho": {
+       "tipo": "pv",
+       "pct": 50
+      },
+      "tipo": "alterar",
+      "update": {},
+      "criar": [
+       {
+        "_id": "JVXUADEglIfsUPY2",
+        "name": "Chuva de Espadas de Luz",
+        "type": "feat",
+        "img": "icons/skills/melee/weapons-crossed-swords-white-blue.webp",
+        "system": {
+         "description": {
+          "value": "<p>Cada criatura num raio de 30 pés de um ponto a até 120 pés faz teste de Destreza CD 22. Falha: 54 (12d8) radiante; sucesso: metade. (Recarga 5-6)</p>",
+          "chat": ""
+         },
+         "source": {
+          "custom": "",
+          "rules": "2024",
+          "book": "Souls Hollow Verse",
+          "page": "",
+          "license": "",
+          "revision": 1
+         },
+         "uses": {
+          "max": "1",
+          "recovery": [
+           {
+            "period": "recharge",
+            "formula": "5",
+            "type": "recoverAll"
+           }
+          ],
+          "spent": 0
+         },
+         "type": {
+          "value": "monster",
+          "subtype": ""
+         },
+         "prerequisites": {
+          "level": null,
+          "items": [],
+          "repeatable": false
+         },
+         "properties": [],
+         "requirements": "",
+         "identifier": "chuva-de-espadas-de-luz",
+         "activities": {
+          "g0J6hnZzurM0OGcK": {
+           "type": "save",
+           "name": "",
+           "activation": {
+            "type": "action",
+            "value": null,
+            "override": false,
+            "condition": ""
+           },
+           "consumption": {
+            "scaling": {
+             "allowed": false,
+             "max": ""
+            },
+            "spellSlot": true,
+            "targets": [
+             {
+              "type": "itemUses",
+              "value": "1",
+              "target": "",
+              "scaling": {}
+             }
+            ]
+           },
+           "description": {
+            "chatFlavor": ""
+           },
+           "duration": {
+            "units": "inst",
+            "concentration": false,
+            "override": false,
+            "value": "",
+            "special": ""
+           },
+           "effects": [],
+           "range": {
+            "override": false,
+            "units": "ft",
+            "special": "",
+            "value": "120"
+           },
+           "target": {
+            "template": {
+             "contiguous": false,
+             "units": "ft",
+             "type": "sphere",
+             "stationary": false,
+             "size": "30",
+             "count": "1",
+             "width": "",
+             "height": ""
+            },
+            "affects": {
+             "choice": false,
+             "count": "",
+             "type": "",
+             "special": ""
+            },
+            "override": false,
+            "prompt": true
+           },
+           "uses": {
+            "spent": 0,
+            "recovery": [],
+            "max": ""
+           },
+           "sort": 100000,
+           "img": null,
+           "save": {
+            "ability": [
+             "dex"
+            ],
+            "dc": {
+             "calculation": "",
+             "formula": "22"
+            },
+            "bonus": "",
+            "visible": true
+           },
+           "behaviors": [],
+           "flags": {},
+           "visibility": {
+            "identifier": "",
+            "level": {
+             "min": null,
+             "max": null
+            },
+            "requireAttunement": false,
+            "requireIdentification": false,
+            "requireMagic": false
+           },
+           "damage": {
+            "onSave": "half",
+            "parts": [
+             {
+              "number": 12,
+              "denomination": 8,
+              "bonus": "",
+              "custom": {
+               "enabled": false,
+               "formula": ""
+              },
+              "types": [
+               "radiant"
+              ],
+              "modifiers": [],
+              "scaling": {
+               "number": 1,
+               "mode": "",
+               "formula": ""
+              }
+             }
+            ]
+           },
+           "_id": "g0J6hnZzurM0OGcK"
+          }
+         },
+         "advancement": {},
+         "enchant": {}
+        },
+        "effects": [],
+        "sort": 910000,
+        "ownership": {
+         "default": 0
+        },
+        "flags": {}
+       }
+      ],
+      "remover": []
+     }
+    ]
+   }
   }
  },
  "_stats": {

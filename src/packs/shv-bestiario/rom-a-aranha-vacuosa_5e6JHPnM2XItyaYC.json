@@ -539,7 +539,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Uma Grande Ser parecida com uma aranha enorme, guardando o segredo do Pesadelo de Mensis no Lago da Lua.</em></p></blockquote><p>Cercada de aranhas menores.</p><p><strong>Recompensa:</strong> 15.000 ecos</p><p class=\"shv-fonte\"><small>Original: Rom, the Vacuous Spider · Jogo: BB</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>Uma Grande Ser parecida com uma aranha enorme, guardando o segredo do Pesadelo de Mensis no Lago da Lua.</em></p></blockquote><p>Cercada de aranhas menores.</p><h3>Fases</h3><p><strong>Fase 2 — Chuva Arcana.</strong> Rom chama meteoros do lago e um novo bando de aranhas.</p><p><strong>Recompensa:</strong> 15.000 ecos</p><p class=\"shv-fonte\"><small>Original: Rom, the Vacuous Spider · Jogo: BB</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -1606,7 +1606,7 @@
   }
  ],
  "effects": [],
- "folder": "622AVVJ6ISBmdivQ",
+ "folder": "At5iO5f9MfPrzrSe",
  "sort": 0,
  "ownership": {
   "default": 0
@@ -1711,7 +1711,354 @@
     "chefe",
     "lago",
     "segredo"
-   ]
+   ],
+   "fases": {
+    "modo": "padrao",
+    "lista": [
+     {
+      "id": "8GEH46yVSN2OEPdj",
+      "nome": "Fase 2 — Chuva Arcana",
+      "desc": "Rom chama meteoros do lago e um novo bando de aranhas.",
+      "gatilho": {
+       "tipo": "pv",
+       "pct": 50
+      },
+      "tipo": "alterar",
+      "update": {},
+      "criar": [
+       {
+        "_id": "fL2XjbQzjSXQpIzQ",
+        "name": "Chuva Arcana",
+        "type": "feat",
+        "img": "icons/magic/light/projectile-bolts-salvo-white.webp",
+        "system": {
+         "description": {
+          "value": "<p>Cada criatura num raio de 20 pés de um ponto a até 90 pés faz teste de Destreza CD 18. Falha: 31 (7d8) força; sucesso: metade. (Recarga 5-6)</p>",
+          "chat": ""
+         },
+         "source": {
+          "custom": "",
+          "rules": "2024",
+          "book": "Souls Hollow Verse",
+          "page": "",
+          "license": "",
+          "revision": 1
+         },
+         "uses": {
+          "max": "1",
+          "recovery": [
+           {
+            "period": "recharge",
+            "formula": "5",
+            "type": "recoverAll"
+           }
+          ],
+          "spent": 0
+         },
+         "type": {
+          "value": "monster",
+          "subtype": ""
+         },
+         "prerequisites": {
+          "level": null,
+          "items": [],
+          "repeatable": false
+         },
+         "properties": [],
+         "requirements": "",
+         "identifier": "chuva-arcana",
+         "activities": {
+          "v5HUApgdpyaKnNkU": {
+           "type": "save",
+           "name": "",
+           "activation": {
+            "type": "action",
+            "value": null,
+            "override": false,
+            "condition": ""
+           },
+           "consumption": {
+            "scaling": {
+             "allowed": false,
+             "max": ""
+            },
+            "spellSlot": true,
+            "targets": [
+             {
+              "type": "itemUses",
+              "value": "1",
+              "target": "",
+              "scaling": {}
+             }
+            ]
+           },
+           "description": {
+            "chatFlavor": ""
+           },
+           "duration": {
+            "units": "inst",
+            "concentration": false,
+            "override": false,
+            "value": "",
+            "special": ""
+           },
+           "effects": [],
+           "range": {
+            "override": false,
+            "units": "ft",
+            "special": "",
+            "value": "90"
+           },
+           "target": {
+            "template": {
+             "contiguous": false,
+             "units": "ft",
+             "type": "sphere",
+             "stationary": false,
+             "size": "20",
+             "count": "1",
+             "width": "",
+             "height": ""
+            },
+            "affects": {
+             "choice": false,
+             "count": "",
+             "type": "",
+             "special": ""
+            },
+            "override": false,
+            "prompt": true
+           },
+           "uses": {
+            "spent": 0,
+            "recovery": [],
+            "max": ""
+           },
+           "sort": 100000,
+           "img": null,
+           "save": {
+            "ability": [
+             "dex"
+            ],
+            "dc": {
+             "calculation": "",
+             "formula": "18"
+            },
+            "bonus": "",
+            "visible": true
+           },
+           "behaviors": [],
+           "flags": {},
+           "visibility": {
+            "identifier": "",
+            "level": {
+             "min": null,
+             "max": null
+            },
+            "requireAttunement": false,
+            "requireIdentification": false,
+            "requireMagic": false
+           },
+           "damage": {
+            "onSave": "half",
+            "parts": [
+             {
+              "number": 7,
+              "denomination": 8,
+              "bonus": "",
+              "custom": {
+               "enabled": false,
+               "formula": ""
+              },
+              "types": [
+               "force"
+              ],
+              "modifiers": [],
+              "scaling": {
+               "number": 1,
+               "mode": "",
+               "formula": ""
+              }
+             }
+            ]
+           },
+           "_id": "v5HUApgdpyaKnNkU"
+          }
+         },
+         "advancement": {},
+         "enchant": {}
+        },
+        "effects": [],
+        "sort": 910000,
+        "ownership": {
+         "default": 0
+        },
+        "flags": {}
+       },
+       {
+        "_id": "JBaf0cQ5yQYCvk1y",
+        "name": "Chamar Aranhas",
+        "type": "feat",
+        "img": "icons/svg/book.svg",
+        "system": {
+         "description": {
+          "value": "<p>Rom chama 1d4 Crias de Rom, que surgem a até 30 pés e agem logo depois dela na iniciativa. (Recarga 6)</p>",
+          "chat": ""
+         },
+         "source": {
+          "custom": "",
+          "rules": "2024",
+          "book": "Souls Hollow Verse",
+          "page": "",
+          "license": "",
+          "revision": 1
+         },
+         "uses": {
+          "max": "1",
+          "recovery": [
+           {
+            "period": "recharge",
+            "formula": "6",
+            "type": "recoverAll"
+           }
+          ],
+          "spent": 0
+         },
+         "type": {
+          "value": "monster",
+          "subtype": ""
+         },
+         "prerequisites": {
+          "level": null,
+          "items": [],
+          "repeatable": false
+         },
+         "properties": [],
+         "requirements": "",
+         "identifier": "chamar-aranhas",
+         "activities": {
+          "MXikHj1Pf3GBxIlA": {
+           "type": "damage",
+           "name": "",
+           "_id": "MXikHj1Pf3GBxIlA",
+           "sort": 100000,
+           "activation": {
+            "type": "action",
+            "value": null,
+            "override": false,
+            "condition": ""
+           },
+           "consumption": {
+            "scaling": {
+             "allowed": false,
+             "max": ""
+            },
+            "spellSlot": true,
+            "targets": [
+             {
+              "type": "itemUses",
+              "value": "1",
+              "target": "",
+              "scaling": {}
+             }
+            ]
+           },
+           "description": {
+            "chatFlavor": ""
+           },
+           "duration": {
+            "units": "inst",
+            "concentration": false,
+            "override": false,
+            "value": "",
+            "special": ""
+           },
+           "effects": [],
+           "range": {
+            "override": false,
+            "units": "ft",
+            "special": "",
+            "value": "30"
+           },
+           "target": {
+            "template": {
+             "contiguous": false,
+             "units": "ft",
+             "type": "",
+             "stationary": false,
+             "size": "",
+             "count": "",
+             "width": "",
+             "height": ""
+            },
+            "affects": {
+             "choice": false,
+             "count": "",
+             "type": "",
+             "special": ""
+            },
+            "override": false,
+            "prompt": true
+           },
+           "uses": {
+            "spent": 0,
+            "recovery": [],
+            "max": ""
+           },
+           "damage": {
+            "critical": {
+             "allow": false,
+             "bonus": ""
+            },
+            "parts": [
+             {
+              "number": 1,
+              "denomination": 4,
+              "bonus": "",
+              "custom": {
+               "enabled": false,
+               "formula": ""
+              },
+              "types": [],
+              "modifiers": [],
+              "scaling": {
+               "number": 1,
+               "mode": "",
+               "formula": ""
+              }
+             }
+            ]
+           },
+           "img": null,
+           "visibility": {
+            "identifier": "",
+            "level": {
+             "min": null,
+             "max": null
+            },
+            "requireAttunement": false,
+            "requireIdentification": false,
+            "requireMagic": false
+           },
+           "behaviors": [],
+           "flags": {}
+          }
+         },
+         "advancement": {},
+         "enchant": {}
+        },
+        "effects": [],
+        "sort": 910100,
+        "ownership": {
+         "default": 0
+        },
+        "flags": {}
+       }
+      ],
+      "remover": []
+     }
+    ]
+   }
   }
  },
  "_stats": {

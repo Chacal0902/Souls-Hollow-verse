@@ -7,13 +7,13 @@ caracteristicas:
     img: icons/skills/wounds/blood-drip-droplet-red.webp
     usos: {max: "@prof", rec: lr}
     atividades:
-      - tipo: damage
+      - tipo: utility
         nome: Queimar Sangue
         ativacao: nenhuma
         consome: [1, "@feiticaria=-1"]
         alcance: self
-        dano: ["2d4"]
-    nota: Cada uso troca 2d4 PV (aplique a você) por 1 ponto de feitiçaria.
+        auto:
+          custoPV: 2d4
   Lâmina Escarlate:
     id: lamina-escarlate
     img: icons/skills/melee/blood-slash-foam-red.webp
@@ -35,7 +35,13 @@ caracteristicas:
         condicao: Uma vez por turno, quando uma criatura a 30 pés sangra.
         consome: ["@feiticaria=-2"]
         alcance: self
-    nota: Em vez dos pontos, você pode recuperar um espaço de magia de 1º nível (na aba Magias).
+      - tipo: utility
+        nome: Recuperar espaço de 1º círculo
+        ativacao: nenhuma
+        condicao: No lugar dos 2 pontos.
+        alcance: self
+        auto:
+          recuperarEspaco: 1
   Gelo de Cainhurst:
     id: gelo-de-cainhurst
     img: icons/magic/water/snowflake-ice-blue.webp

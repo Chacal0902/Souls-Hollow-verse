@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>A líder da Igreja, ajoelhada diante de um crânio, que vira uma fera branca e se cura com orações.</em></p></blockquote><p>Uma fera que reza.</p><p><strong>Recompensa:</strong> 8.000 ecos, Chave da Igreja Superior</p><p class=\"shv-fonte\"><small>Original: Vicar Amelia · Jogo: BB</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>A líder da Igreja, ajoelhada diante de um crânio, que vira uma fera branca e se cura com orações.</em></p></blockquote><p>Uma fera que reza.</p><h3>Fases</h3><p><strong>Fase 2 — Fera Faminta.</strong> Amelia ruge e fica mais rápida e cruel; reza menos e ataca mais.</p><p><strong>Recompensa:</strong> 8.000 ecos, Chave da Igreja Superior</p><p class=\"shv-fonte\"><small>Original: Vicar Amelia · Jogo: BB</small></p>",
     "public": ""
    },
    "alignment": "Leal Neutro",
@@ -1679,7 +1679,7 @@
   }
  ],
  "effects": [],
- "folder": "622AVVJ6ISBmdivQ",
+ "folder": "At5iO5f9MfPrzrSe",
  "sort": 0,
  "ownership": {
   "default": 0
@@ -1784,7 +1784,117 @@
     "igreja",
     "fera",
     "cura"
-   ]
+   ],
+   "fases": {
+    "modo": "padrao",
+    "lista": [
+     {
+      "id": "J9Yjfli0EvbD2YKA",
+      "nome": "Fase 2 — Fera Faminta",
+      "desc": "Amelia ruge e fica mais rápida e cruel; reza menos e ataca mais.",
+      "gatilho": {
+       "tipo": "pv",
+       "pct": 50
+      },
+      "tipo": "alterar",
+      "update": {},
+      "criar": [],
+      "remover": [],
+      "efeitos": [
+       {
+        "_id": "THqg4F8znaOyVg0G",
+        "name": "Frenesi de Amelia",
+        "img": "icons/magic/fire/flame-burning-skull-orange.webp",
+        "type": "base",
+        "system": {
+         "changes": [
+          {
+           "key": "system.bonuses.mwak.damage",
+           "value": "+1d8",
+           "type": "add",
+           "phase": "initial",
+           "priority": null,
+           "_id": "JhBDllWEjS26qdHw",
+           "conditions": "{}",
+           "replacement": ""
+          },
+          {
+           "key": "system.bonuses.rwak.damage",
+           "value": "+1d8",
+           "type": "add",
+           "phase": "initial",
+           "priority": null,
+           "_id": "xadkIKkU9SAPlkHB",
+           "conditions": "{}",
+           "replacement": ""
+          },
+          {
+           "key": "system.attributes.ac.bonus",
+           "value": "+0",
+           "type": "add",
+           "phase": "initial",
+           "priority": null,
+           "_id": "UFDwm6GrgN1ZLCC7",
+           "conditions": "{}",
+           "replacement": ""
+          },
+          {
+           "key": "system.attributes.movement.speeds.walk",
+           "value": "10",
+           "type": "add",
+           "phase": "initial",
+           "priority": null,
+           "_id": "q805qZdkkoLTTlpR",
+           "conditions": "{}",
+           "replacement": ""
+          }
+         ],
+         "rider": {
+          "statuses": []
+         },
+         "origin": {
+          "actor": null,
+          "behavior": null,
+          "effect": null,
+          "item": null,
+          "message": null
+         },
+         "conditions": "{}",
+         "magical": false
+        },
+        "disabled": false,
+        "transfer": false,
+        "duration": {
+         "value": null,
+         "units": "seconds",
+         "expiry": null,
+         "expired": false
+        },
+        "description": "<p>+1d8 de dano nos ataques com arma, +0 na CA e +10 pés de deslocamento.</p>",
+        "origin": null,
+        "tint": "#ffffff",
+        "statuses": [],
+        "sort": 0,
+        "flags": {},
+        "start": null,
+        "showIcon": 1,
+        "folder": null,
+        "_stats": {
+         "duplicateSource": null,
+         "coreVersion": "14.369",
+         "systemId": "dnd5e",
+         "systemVersion": "6.1.2",
+         "createdTime": 1796083200000,
+         "modifiedTime": 1796083200000,
+         "lastModifiedBy": "shvbuilder000000",
+         "exportSource": null,
+         "compendiumSource": null
+        }
+       }
+      ]
+     }
+    ]
+   }
   }
  },
  "_stats": {

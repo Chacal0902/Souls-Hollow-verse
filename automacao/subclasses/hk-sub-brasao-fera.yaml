@@ -8,18 +8,20 @@ caracteristicas:
       - nome: Garras de Seda (Fúria)
         durante: furia
         mudancas: [[system.rolls.damage.mwak.bonus, "+1d6[slashing]", add]]
-    atividades:
-      - {tipo: utility, nome: Ganhar 1 Seda (acerto), ativacao: nenhuma, consome: ["@seda=-1"], alcance: self}
-    nota: Na Fúria, cada acerto corpo a corpo gera 1 Seda.
+        ganho:
+          item: seda
+          qtd: 1
+          quando: acertoCorpo
+          durante: rage
+    nota: Na Fúria, cada acerto corpo a corpo gera 1 Seda sozinho.
   Atar Furioso:
     id: atar-furioso
     img: icons/magic/life/heart-glowing-red.webp
     atividades:
       - {tipo: utility, nome: Atar Furioso (3 Seda), ativacao: bonus, consome: ["@seda=3"], alcance: self, efeitos: [Frenesi de Seda]}
-      - {tipo: heal, nome: Acerto em Frenesi, ativacao: nenhuma, alcance: self, cura: "1d6 + @abilities.con.mod"}
     efeitos:
-      - {nome: Frenesi de Seda, duracao: [rodada, 3], desc: "Cada acerto recupera 1d6 + mod. de Con PV."}
-    nota: Na Fúria, use este Atar no lugar do Atar do Carretel (ele não cura na hora).
+      - {nome: Frenesi de Seda, duracao: [rodada, 3], desc: "Cada acerto recupera 1d6 + mod. de Con PV.", cura_acerto: {formula: 1d6 + @abilities.con.mod, quando: acerto}}
+    nota: Na Fúria, use este Atar no lugar do Atar do Carretel. A cura de cada acerto é aplicada sozinha.
   Investida da Fera:
     id: investida-da-fera
     img: icons/creatures/abilities/bull-head-horns-glowing.webp

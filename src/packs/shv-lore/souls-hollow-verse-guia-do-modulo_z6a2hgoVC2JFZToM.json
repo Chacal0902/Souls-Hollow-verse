@@ -13,7 +13,7 @@
    "image": {},
    "text": {
     "format": 1,
-    "content": "<p>O <strong>Souls-Hollow-verse</strong> traz para o D&amp;D 5.5e (sistema dnd5e no Foundry) conteúdo inspirado em <em>Elden Ring</em>, <em>Dark Souls</em>, <em>Bloodborne</em> e <em>Hollow Knight / Silksong</em>: 38 subclasses automatizadas, espécies e linhagens, antecedentes, talentos, magias, itens, um bestiário de 76 criaturas, regras variantes e um gerador de NPC.</p> <p>Todo o texto foi escrito para o módulo: os nomes vêm dos jogos, mas as regras e descrições são próprias. Nada é cópia de livro oficial; as regras de base usadas são as do SRD 5.2 (CC-BY-4.0).</p> <h2>Compêndios</h2> <ul> <li><strong>Classes e Subclasses</strong>: as subclasses e suas características, com atividades, efeitos, usos e escalas. Arraste a subclasse para a ficha no nível em que ela é escolhida.</li> <li><strong>Espécies e Antecedentes</strong>: espécies com linhagens, traços e idiomas; antecedentes no formato 2024 (atributos, perícias e talento de origem).</li> <li><strong>Talentos</strong> e <strong>Magias</strong>: talentos novos e magias das tradições dos jogos.</li> <li><strong>Itens</strong>: armas de truque, armas lendárias, anéis, talismãs, frascos e consumíveis.</li> <li><strong>Mecânicas</strong>: os recursos das regras variantes (Carretel de Seda, Reserva de ALMA, Discernimento, Frenesi, Esvaziamento, frascos e Acúmulos de Status).</li> <li><strong>Bestiário</strong>: criaturas e chefes prontos, com ações, recargas e ações lendárias.</li> <li><strong>Lore e Regras</strong>: este guia, as regras variantes e o lore de regiões, facções e divindades de cada universo.</li> </ul>",
+    "content": "<p>O <strong>Souls-Hollow-verse</strong> traz para o D&amp;D 5.5e (sistema dnd5e no Foundry) conteúdo inspirado em <em>Elden Ring</em>, <em>Dark Souls</em>, <em>Bloodborne</em> e <em>Hollow Knight / Silksong</em>: 38 subclasses automatizadas, espécies e linhagens, antecedentes, talentos, magias, armas e itens, um bestiário com chefes de várias fases, regras variantes e um gerador de NPC.</p> <p>Todo o texto foi escrito para o módulo: os nomes vêm dos jogos, mas as regras e descrições são próprias. Nada é cópia de livro oficial; as regras de base usadas são as do SRD 5.2 (CC-BY-4.0).</p> <h2>Compêndios</h2> <ul> <li><strong>Classes e Subclasses</strong>: as subclasses e suas características, com atividades, efeitos, usos e escalas. Arraste a subclasse para a ficha no nível em que ela é escolhida.</li> <li><strong>Classes Novas</strong>: classes completas no formato 2024. A primeira é o Mestre do Escudo, com três caminhos, estilos de luta e sete escudos.</li> <li><strong>Espécies e Antecedentes</strong>: espécies com linhagens, traços e idiomas; antecedentes no formato 2024 (atributos, perícias e talento de origem).</li> <li><strong>Talentos</strong> e <strong>Magias</strong>: talentos novos e magias das tradições dos jogos.</li> <li><strong>Armas, Escudos e Catalisadores</strong>: armas em pastas por tipo, com dano elemental, acúmulos e habilidades prontas para usar; escudos, cajados, selos e munições.</li> <li><strong>Itens</strong>: talismãs, anéis, armaduras, Cinzas de Guerra, cinzas espirituais (com invocação), grandes runas, lembranças, frascos e consumíveis.</li> <li><strong>Mecânicas</strong>: os recursos das regras variantes (Carretel de Seda, Reserva de ALMA, Discernimento, Frenesi, Esvaziamento, frascos e Acúmulos de Status).</li> <li><strong>Bestiário</strong>: criaturas e chefes prontos, com ações, recargas e ações lendárias.</li> <li><strong>Lore e Regras</strong>: este guia, as regras variantes e o lore de regiões, facções e divindades de cada universo.</li> </ul>",
     "markdown": ""
    },
    "video": {
@@ -199,7 +199,7 @@
   },
   {
    "_id": "OryNrEAyC9PKrOo4",
-   "name": "Configurações",
+   "name": "Fases de chefe",
    "type": "text",
    "title": {
     "show": true,
@@ -208,7 +208,7 @@
    "image": {},
    "text": {
     "format": 1,
-    "content": "<p>Em <em>Configurar Módulos</em>, o módulo tem opções para ligar ou desligar: acúmulos automáticos, limite de acúmulo, decaimento, crítico dobrando acúmulo, Exposto automático, ganho de Seda/ALMA, vínculos entre itens e efeitos durante a Fúria.</p> <h2>Para desenvolvedores</h2> <p><code>game.modules.get(\"souls-hollow-verse\").api</code> expõe: <code>acumular(actor, tipo, valor)</code>, <code>removerAcumulo(actor, pontos)</code>, <code>alternarStatus(actor, status, ativo)</code>, <code>resolverVinculos(actor)</code>, <code>sincronizarDurante(actor)</code>, <code>emFuria(actor)</code>, <code>gerador()</code> e <code>gerar(opcoes)</code>.</p>",
+    "content": "<p>Muitos chefes e alguns inimigos têm mais de uma fase. A fase fica guardada na própria ficha e é aplicada pelo módulo quando o <strong>gatilho</strong> é atingido: uma porcentagem dos PV (o mais comum), chegar a 0 PV ou só quando o mestre mandar.</p> <h2>O que uma fase pode fazer</h2> <ul> <li><strong>Alterar</strong>: muda atributos, CA, PV máximos, tamanho, deslocamento, resistências e imunidades; acrescenta ou remove ações, reações, traços e ações lendárias; reforça ataques com dano extra; aplica efeitos.</li> <li><strong>Substituir</strong>: troca a ficha inteira por uma cópia guardada (use \"Capturar ficha atual\" no editor depois de montar a segunda forma).</li> <li><strong>Outro ator</strong>: troca pela ficha de outro ator do mundo ou do compêndio (arraste o ator para o editor). Ex.: Radagon da Ordem Dourada vira a Fera Prístina.</li> </ul> <p>Em todas, o mestre escolhe a cura na troca (nenhuma, total ou uma porcentagem), o texto do anúncio no chat e se as ações e resistências lendárias são renovadas. Condições de morte e inconsciência são limpas.</p> <h2>Modos</h2> <ul> <li><strong>Automático</strong>: a fase começa sozinha assim que o gatilho é atingido.</li> <li><strong>Com confirmação</strong> (padrão): o mestre recebe um cartão sussurrado no chat com os botões Iniciar e Ignorar.</li> <li><strong>Manual</strong>: nada acontece sozinho; use o botão de fases no HUD do token (Shift+clique inicia a próxima fase).</li> <li><strong>Desligado</strong>: as fases ficam só como texto.</li> </ul> <p>O modo geral fica nas configurações do módulo; cada criatura pode ter o seu próprio modo no editor de fases (botão <em>Fases</em> no cabeçalho da ficha). O editor também permite iniciar, desfazer e reiniciar fases e criar fases novas para qualquer criatura.</p>",
     "markdown": ""
    },
    "video": {
@@ -235,6 +235,201 @@
     "compendiumSource": null
    },
    "_key": "!journal.pages!z6a2hgoVC2JFZToM.OryNrEAyC9PKrOo4"
+  },
+  {
+   "_id": "2Ex3zlROb8MGvtBB",
+   "name": "Classes novas e o Mestre do Escudo",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "image": {},
+   "text": {
+    "format": 1,
+    "content": "<p>O compêndio <strong>Classes Novas</strong> traz classes completas no formato 2024, prontas para arrastar para a ficha. A primeira é o <strong>Mestre do Escudo</strong>, combatente que usa o escudo como arma, com três caminhos: <strong>Audaz</strong> (inspira e lidera a carga), <strong>Imortal</strong> (protege quem está ao lado) e <strong>Assolador de Magia</strong> (absorve e devolve magia).</p> <h2>Como usar</h2> <ul> <li>Arraste a classe <em>Mestre do Escudo</em> para a ficha. No 1º nível ela pede perícias e as armas da Maestria; no 2º, o Estilo de Luta (Defesa, Duelismo, Resguardo, Proteção ou qualquer outro); no 3º, o caminho.</li> <li>Equipe um escudo. Os sete escudos da classe (Targe, Escudo Gota, Broquel, Gota Reforçado, Heater, Torre e Baluarte) estão na pasta Escudos; o escudo do SRD e os dos outros compêndios também servem (+1 conta como leve, +2 como médio, +3 ou mais como pesado).</li> <li>Use a <strong>Pancada com Escudo</strong> no lugar de um ataque. O dado (1d6, 1d8 com escudo pesado, e um dado a mais com Força Bruta) é calculado pelo módulo.</li> </ul> <h2>O que é automático</h2> <ul> <li><strong>Só o dnd5e</strong>: atividades, usos, escalas (Maestria, Quebra-Guarda, Dado Homérico, Investida, Projeção Arcana, Proteção Superior), efeitos passivos, e o script do escudo, que liga e desliga os efeitos que dependem do escudo (Pele Blindada, Discípulo do Escudo, Paredão...), da armadura (Defesa) ou do nível (imunidade a medo do Audaz no 12º), e tira a redução de deslocamento do escudo pesado com Braço Incansável e Força 15+.</li> <li><strong>MidiQOL</strong>: o Impacto do Escudo dispara quando a Pancada acerta; reações aparecem na hora certa (Resguardo, Contra-ataque Esmagador, Castelo de Pedra, Distúrbio Mágico, Sorvedouro Arcano, Escudo Refletor e as reações dos escudos); Inquebrável, Dado Homérico e Proteção Superior viram botões nas rolagens; evasão do escudo pesado, vantagem da Mente de Aço e do Mestre Antimagia.</li> <li><strong>DAE</strong>: durações especiais (até o próximo ataque, ao ser atacado, no início do turno de quem aplicou) e valores lidos da ficha de quem aplicou o efeito.</li> <li><strong>Aura Effects</strong>: o Paredão do Imortal segue o token. Sem esse módulo, o mestre conectado aplica e remove a aura quando os tokens se movem (dá para desligar nas configurações).</li> </ul> <p>Cada característica tem uma nota curta dizendo o que fica com a mesa. Nada disso exige os módulos: sem eles, as atividades continuam funcionando como botões comuns.</p>",
+    "markdown": ""
+   },
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "sort": 700000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "category": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!journal.pages!z6a2hgoVC2JFZToM.2Ex3zlROb8MGvtBB"
+  },
+  {
+   "_id": "dAKEWhVlinvTlzZv",
+   "name": "Motor de automação",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "image": {},
+   "text": {
+    "format": 1,
+    "content": "<p>Desde a versão 0.6.0, quase tudo que antes ficava numa nota (\"aplique o dano a você\", \"empurre 10 pés\", \"ligue o efeito escolhido\") acontece sozinho. O que o motor faz:</p> <ul> <li><strong>Custo em PV</strong>: Balas de Sangue, Queimar Sangue, Fabricar balas de mercúrio, Transfusão.</li> <li><strong>Empurrar e puxar</strong> respeitando paredes: Chicote do Caos, Laço Vivo, Cometa Contido.</li> <li><strong>Condições e acúmulos no alvo</strong>: o Golpe Visceral tira o Exposto, o martelo da Igreja derruba no crítico, a Uchigatana só sangra no crítico, o Filho do Cosmos dá 3 pontos de Frenesi a quem falha.</li> <li><strong>Repetições</strong>: um ataque por alma, rocha, chama ou orbe, já contando o nível do espaço; os três cortes da Katana dos Rios.</li> <li><strong>Escolhas</strong>: runas de Caryll, Grande Runa, relíquias, amuletos, almas de lorde e as Escamas do Malnascido abrem uma janela para ligar os efeitos certos.</li> <li><strong>Por turno e por acerto</strong>: Fluxo de Poder e a Chikage tiram PV no início do turno; Êxtase da Caçada, Lenda do Lobo e Frenesi de Seda curam a cada acerto; Fôlego Firme devolve Fôlego na iniciativa e no crítico; Garras de Seda geram Seda na Fúria.</li> <li><strong>Gatilhos</strong>: ao cair a 0 PV, o módulo oferece Resiliência do Esvaziado e Imortalidade Primordial; ao conjurar, oferece Transfusão, Escamas de Cristal, Lança Cristalina e Cometa Contido.</li> <li><strong>Espaços de magia</strong>: Frasco Cerúleo e Sangue Real recuperam um espaço pela janela; Sinapse Cósmica deixa a próxima magia de graça.</li> <li><strong>Dados e resistências</strong>: mínimo 3 nos dados de força e frio (Catalisador de Cristal), rerrolar 1 no fogo (Chama na Palma), magias de fogo que ignoram resistência e rebaixam imunidade (Filho da Bruxa, Senhor da Chama Frenética), Lança de Alma Cristalina ignora resistência a força.</li> <li><strong>Requisitos</strong>: selos e cajados só dão bônus com o atributo mínimo; as 120 Cinzas de Guerra dividem os mesmos usos (o item de usos entra na ficha sozinho).</li> <li><strong>Auras com raio por nível</strong>: Aura do Julgamento, Aura da Caçada, Aura da Árvore e Aura da Coroa (10 pés, 30 no 18º nível).</li> <li><strong>Magias concedidas</strong> entram na ficha com a subclasse, sempre preparadas.</li> </ul> <p>Com o MidiQOL, os empurrões e acúmulos saem quando o alvo é atingido ou falha no teste. Sem ele, o cartão no chat traz botões (\"Curar 6 PV\", \"Lobo falhou\"). Tudo pode ser desligado na opção <em>Motor de automação</em>.</p>",
+    "markdown": ""
+   },
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "sort": 800000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "category": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!journal.pages!z6a2hgoVC2JFZToM.dAKEWhVlinvTlzZv"
+  },
+  {
+   "_id": "y2luXTSuyyWPiz1B",
+   "name": "Modo celular",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "image": {},
+   "text": {
+    "format": 1,
+    "content": "<p>Quem joga pelo telefone recebe um painel feito para o polegar, com abas embaixo:</p> <ul> <li><strong>Ficha</strong>: PV com botões de dano, cura e PV temporários, CA, iniciativa, condições (toque para tirar ou pôr), atributos e testes de resistência, perícias, inspiração, exaustão, testes contra a morte e descansos.</li> <li><strong>Ações</strong>: painéis coloridos de ação, ação bônus, reação e outras (as cores do Argon Combat HUD quando ele está ativo), com filtro no topo; cada carta mostra acerto, dano com o tipo, CD do teste com os atributos, alcance e usos restantes, e cópias iguais viram uma carta só (\"×4\"). Em cima ficam os frascos e recursos soulslike (toque para usar), os acúmulos em andamento, os pontos de ação do turno (com MidiQOL), os alvos e o botão de encerrar turno. Itens de enigma da Forja de Enigmas têm painel próprio.</li> <li><strong>Magias</strong>: espaços em bolinhas, concentração, magias por círculo, a opção de preparar e, com o Spell Book, o botão que abre o grimório do personagem.</li> <li><strong>Itens</strong>: moedas, carga, busca, equipar, usar e mudar quantidade; a descrição abre no toque.</li> <li><strong>Chat</strong>: as últimas mensagens com os botões de dano e de teste funcionando, e o campo para escrever ou rolar (<code>/r 1d20+5</code>).</li> <li><strong>Dados</strong>: monte a rolagem tocando nos dados, com modificador e vantagem ou desvantagem.</li> <li><strong>Mapa</strong>: o mapa do Foundry com setas para andar uma casa (paredes e regras de movimento valem), zoom, centralizar no seu token e escolher alvos.</li> </ul> <p>As janelas do Foundry (testes, rolagens, fichas, diários) abrem em tela cheia ou como gaveta de baixo. O botão de monitor no topo abre a interface completa; o botão redondo volta ao painel.</p> <h2>Desempenho</h2> <p>O mapa só é desenhado quando a aba Mapa está aberta. No modo celular o canvas usa menos pixels, sem antialias e com a GPU em modo econômico; FPS máximo, modo de desempenho e animação de luz são ajustados só naquele aparelho (e voltam ao normal se o modo for desligado). A interface perde transições, sombras e desfoques, e cada aba monta só o que está na tela, atualizando uma vez por quadro. Em teste num telefone simulado com processador 6 vezes mais lento, trocar de aba levou entre 25 e 150 ms, aplicar dano 50 ms, e rolar a lista de itens não travou nenhuma vez.</p> <p>Nas configurações (só do aparelho): <em>Modo celular</em> (automático, sempre ligado ou desligado), <em>Qualidade do mapa no celular</em> (leve, equilibrada ou bonita) e <em>Modo celular: cores</em> (automático, Souls ou Argon). Numa tela larga o painel fica centralizado e as cartas se espalham em colunas.</p>",
+    "markdown": ""
+   },
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "sort": 900000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "category": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!journal.pages!z6a2hgoVC2JFZToM.y2luXTSuyyWPiz1B"
+  },
+  {
+   "_id": "SQJCcqUO9zSFJYbt",
+   "name": "Integrações com outros módulos",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "image": {},
+   "text": {
+    "format": 1,
+    "content": "<p>Nada disso é obrigatório: cada integração só liga se o outro módulo estiver ativo.</p> <h2>Argon Combat HUD</h2> <p>O retrato do HUD ganha linhas com os recursos soulslike do personagem (Estus, Lágrimas, Seda, ALMA, Discernimento, Frenesi, Esvaziamento, Cinzas de Guerra) e com os acúmulos em andamento (\"Sangramento 2/3\"), ao lado de PV, CA e CD. Um painel <strong>Souls</strong> entra antes de \"Passar o turno\" com os frascos e recursos que se usam e os itens de enigma (clique usa, botão direito abre a ficha). O HUD se atualiza quando um acúmulo, um recurso ou uma fase de chefe muda. Configurações: <em>Argon Combat HUD: integração</em> e <em>Argon Combat HUD: painel Souls</em>. No modo celular o HUD fica escondido atrás do painel e volta na interface completa.</p> <h2>Story Flow (Dungeons Lab)</h2> <p>O editor de fluxos ganha cinco nós do módulo (procure por \"souls\" ou \"enigma\" no catálogo):</p> <ul> <li><strong>Souls: acúmulo de status</strong>: acumula ou remove pontos de sangramento, veneno, loucura...</li> <li><strong>Souls: recurso</strong>: ganha, gasta ou enche Estus, Seda, ALMA e os outros; sai por \"falha\" se faltar.</li> <li><strong>Souls: condição</strong>: confere recurso, acúmulo, % de PV ou fase do chefe e segue por verdadeiro ou falso.</li> <li><strong>Souls: fase de chefe</strong>: próxima fase, uma fase escolhida, desfazer ou reiniciar.</li> <li><strong>Forja de Enigmas: enigma</strong>: mostra um enigma a todos ou só a quem disparou o fluxo e, se quiser, espera alguém resolver (com tempo limite opcional) antes de seguir.</li> </ul> <p>Os nós agem em quem disparou o fluxo, nos tokens escolhidos no início, em todos os personagens dos jogadores ou num ator pelo nome. No editor de fases do chefe, cada fase tem um campo de fluxo: solte ali uma página do Story Flow e ela roda quando a fase começar, com o chefe como ator.</p> <h2>Spell Book e listas de magias</h2> <p>O compêndio <em>SHV: Listas de Magias</em> traz uma lista por classe com as magias do módulo. O dnd5e junta cada uma com a lista da classe no SRD, então as magias soulslike aparecem para a classe certa no avanço de nível, no navegador de compêndios e no Spell Book (que lê as mesmas listas). Para desligar: <em>Listas de magias do módulo</em>. Com o Spell Book ativo, a aba Magias do celular tem o botão do grimório e se atualiza quando a preparação é salva ou um conjunto é aplicado.</p> <h2>Forja de Enigmas</h2> <p>Itens que guardam um enigma aparecem no painel Souls do Argon, num painel próprio da aba Ações e com o botão \"Examinar\" na aba Itens; tocar abre o enigma pela própria Forja (o Mestre continua validando tudo). As janelas de enigma abrem em tela cheia no celular. No Story Flow, o nó de enigma liga os dois módulos.</p>",
+    "markdown": ""
+   },
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "sort": 1000000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "category": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!journal.pages!z6a2hgoVC2JFZToM.SQJCcqUO9zSFJYbt"
+  },
+  {
+   "_id": "t4m5fp6n6iRmZpw1",
+   "name": "Configurações",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "image": {},
+   "text": {
+    "format": 1,
+    "content": "<p>Em <em>Configurar Módulos</em>, o módulo tem opções para ligar ou desligar: acúmulos automáticos, limite de acúmulo, decaimento, crítico dobrando acúmulo, Exposto automático, ganho de Seda/ALMA, vínculos entre itens, efeitos durante a Fúria, modo das fases de chefe, anúncio de fase no chat, escudo das classes novas, exigir escudo, auras sem o Aura Effects, o motor de automação, a integração e o painel Souls do Argon Combat HUD e as listas de magias do módulo. Cada jogador escolhe no próprio aparelho o modo celular, a qualidade do mapa e as cores do painel.</p> <h2>Para desenvolvedores</h2> <p><code>game.modules.get(\"souls-hollow-verse\").api</code> expõe: <code>acumular(actor, tipo, valor)</code>, <code>removerAcumulo(actor, pontos)</code>, <code>alternarStatus(actor, status, ativo)</code>, <code>resolverVinculos(actor)</code>, <code>sincronizarDurante(actor)</code>, <code>emFuria(actor)</code>, <code>gerador()</code>, <code>gerar(opcoes)</code> e <code>fases</code> (iniciar, desfazer, reiniciar e abrir o editor de fases de um ator), <code>escudo</code> (estado, categoria, sincronizar, auras e resolverOrigem), <code>automacao</code> (empurrar, escolherEfeitos, ajustarUsos, recuperarEspaco...), <code>celular</code> (abrir uma aba, alternar a interface completa) e <code>integracoes</code> (argon, storyflow, spellbook, recursos, acumulos, rotulos, abrirEnigma). No Story Flow, outros pacotes acham o módulo em <code>getService(\"souls-hollow-verse\")</code>. O gancho <code>shv.faseIniciada</code> avisa quando um chefe muda de fase.</p>",
+    "markdown": ""
+   },
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "sort": 1100000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "category": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!journal.pages!z6a2hgoVC2JFZToM.t4m5fp6n6iRmZpw1"
   }
  ],
  "folder": "hgEpnKzgWC5pcicz",

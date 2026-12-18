@@ -1,0 +1,301 @@
+{
+ "_id": "9Q5LRP917BLh5Hh0",
+ "name": "Escudo Refletor",
+ "type": "feat",
+ "img": "icons/magic/defensive/shield-barrier-deflect-gold.webp",
+ "system": {
+  "description": {
+   "value": "<p>Quando você ou um aliado a até 1,5 metro é o único alvo de uma magia, você pode usar a reação para tentar refleti-la: role 1d20 + seu modificador de Força + seu bônus de proficiência contra a CD de magia do conjurador (ou contra 10 + o nível da magia, se ela não tiver CD). Se igualar ou superar, a magia é anulada contra o alvo e o conjurador passa a ser o alvo dela, usando a mesma CD e jogada de ataque.</p><p>Se proteger um aliado, você perde o bônus de CA do escudo até o início do seu próximo turno.</p><section class=\"secret\" id=\"secret-2VmAiebLHh86VDYt\"><p><strong>Nota do Foundry</strong></p><p>Compare a Reflexão com a CD de magia do conjurador (ou 10 + o nível da magia). Se igualar ou passar, a magia é anulada e o Mestre a usa contra o conjurador.</p></section>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [],
+   "max": ""
+  },
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "level": 14,
+   "items": [],
+   "repeatable": false
+  },
+  "properties": [],
+  "requirements": "Mestre do Escudo: Assolador de Magia",
+  "identifier": "escudo-refletor",
+  "activities": {
+   "32O6fWisN815HYkn": {
+    "type": "utility",
+    "name": "Refletir Magia",
+    "_id": "32O6fWisN815HYkn",
+    "activation": {
+     "type": "reaction",
+     "value": null,
+     "override": false,
+     "condition": "Quando você ou um aliado a até 1"
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": []
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [],
+    "range": {
+     "override": false,
+     "units": "ft",
+     "special": "",
+     "value": "5"
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 100000,
+    "roll": {
+     "prompt": false,
+     "visible": true,
+     "name": "Reflexão",
+     "formula": "1d20 + @abilities.str.mod + @prof"
+    },
+    "img": null,
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {},
+    "useConditionText": "reaction === \"isTargeted\" && workflow.item?.type === \"spell\" && workflow.targets?.size === 1"
+   },
+   "l0tSL8bVlB94WHt3": {
+    "type": "utility",
+    "name": "Escudo Abaixado",
+    "_id": "l0tSL8bVlB94WHt3",
+    "activation": {
+     "type": "",
+     "value": null,
+     "override": false,
+     "condition": "Depois de refletir uma magia que mirava um aliado."
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": []
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [
+     {
+      "_id": "PDErR2Avgq86XG9w"
+     }
+    ],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "self",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 200000,
+    "roll": {
+     "prompt": false,
+     "visible": false,
+     "name": "",
+     "formula": ""
+    },
+    "img": null,
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {}
+   }
+  },
+  "advancement": {},
+  "enchant": {}
+ },
+ "effects": [
+  {
+   "_id": "PDErR2Avgq86XG9w",
+   "name": "Escudo Abaixado",
+   "img": "icons/skills/melee/shield-damaged-broken-blue.webp",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.attributes.ac.bonus",
+      "value": "-@attributes.ac.shield",
+      "type": "add",
+      "phase": "initial",
+      "priority": null,
+      "_id": "lWgXDOC04YaZryLC",
+      "conditions": "{}",
+      "replacement": ""
+     }
+    ],
+    "rider": {
+     "statuses": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": false
+   },
+   "disabled": false,
+   "transfer": false,
+   "duration": {
+    "value": 1,
+    "units": "rounds",
+    "expiry": "turnStart",
+    "expired": false
+   },
+   "description": "Sem o bônus de CA do escudo até o início do seu próximo turno.",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {
+    "dae": {
+     "specialDuration": [
+      "turnStart"
+     ],
+     "selfTarget": true
+    }
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!9Q5LRP917BLh5Hh0.PDErR2Avgq86XG9w"
+  }
+ ],
+ "folder": "arz71hkX1KCzNqqq",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "cn-mestre-do-escudo-assolador:escudo-refletor",
+   "exigeEscudo": true
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!9Q5LRP917BLh5Hh0"
+}

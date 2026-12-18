@@ -5,7 +5,7 @@
  "img": "icons/magic/fire/beam-strike-whip-red.webp",
  "system": {
   "description": {
-   "value": "<p>Ação bônus, 2 pontos de feitiçaria: linha de 30 pés de chamas que causa 3d8 de fogo (Destreza para metade) e puxa as criaturas que falharem 10 pés em sua direção.</p><section class=\"secret\" id=\"secret-15UODVunhDODsM07\"><p><strong>Nota do Foundry</strong></p><p>Quem falhar é puxado 10 pés na sua direção.</p></section>",
+   "value": "<p>Ação bônus, 2 pontos de feitiçaria: linha de 30 pés de chamas que causa 3d8 de fogo (Destreza para metade) e puxa as criaturas que falharem 10 pés em sua direção.</p>",
    "chat": ""
   },
   "source": {
@@ -52,7 +52,7 @@
      "targets": [
       {
        "type": "itemUses",
-       "value": "@feiticaria=2",
+       "value": "2",
        "target": "",
        "scaling": {}
       }
@@ -114,7 +114,13 @@
      "visible": true
     },
     "behaviors": [],
-    "flags": {},
+    "flags": {
+     "souls-hollow-verse": {
+      "auto": {
+       "empurrar": -10
+      }
+     }
+    },
     "visibility": {
      "identifier": "",
      "level": {
@@ -162,7 +168,14 @@
  },
  "flags": {
   "souls-hollow-verse": {
-   "dbId": "ds-sub-piromante-caos:chicote-do-caos"
+   "dbId": "ds-sub-piromante-caos:chicote-do-caos",
+   "links": [
+    {
+     "activity": "PYcyqj9pWRIpFAVp",
+     "index": 0,
+     "identifier": "feiticaria"
+    }
+   ]
   }
  },
  "_stats": {

@@ -34,7 +34,14 @@ caracteristicas:
   Aura da Caçada:
     id: aura-da-cacada
     img: icons/magic/control/debuff-chains-shackles-movement-blue.webp
-    nota: Criaturas hostis a 10 pés (30 no 18º nível) não podem usar a ação Desengajar.
+    nota: A aura marca as criaturas hostis no alcance; elas não podem usar Desengajar.
+    efeitos:
+      - nome: Aura da Caçada
+        img: icons/magic/perception/eye-ringed-glow-angry-red.webp
+        aura:
+          raio: 10 + 20 * floor(@classes.paladin.levels / 18)
+          disposicao: inimigo
+        desc: Não pode usar a ação Desengajar.
   Perseguição Implacável:
     id: perseguicao-implacavel
     img: icons/magic/movement/trail-streak-impact-blue.webp

@@ -5,7 +5,7 @@
  "img": "icons/skills/wounds/blood-spurt-spray-red.webp",
  "system": {
   "description": {
-   "value": "<p>Contra uma criatura Exposta a até 5 pés, você pode usar a ação Ataque para fazer um Golpe Visceral: acerto automático e crítico, com dano extra igual a 2 × seu nível de guerreiro. Você recupera 1d8 PV (Retomada).</p><section class=\"secret\" id=\"secret-BFhvyauRv8C0mfQc\"><p><strong>Nota do Foundry</strong></p><p>Role o dano da arma como crítico e some o dano extra. Depois, remova a condição Exposto do alvo.</p></section>",
+   "value": "<p>Contra uma criatura Exposta a até 5 pés, você pode usar a ação Ataque para fazer um Golpe Visceral: acerto automático e crítico, com dano extra igual a 2 × seu nível de guerreiro. Você recupera 1d8 PV (Retomada).</p><section class=\"secret\" id=\"secret-mR0S1rfXg8PtvYMF\"><p><strong>Nota do Foundry</strong></p><p>Role o dano da arma como crítico e some este dano extra. O Exposto sai do alvo sozinho.</p></section>",
    "chat": ""
   },
   "source": {
@@ -131,7 +131,17 @@
      "requireMagic": false
     },
     "behaviors": [],
-    "flags": {}
+    "flags": {
+     "souls-hollow-verse": {
+      "auto": {
+       "alvosUso": {
+        "remover": [
+         "shvExposto"
+        ]
+       }
+      }
+     }
+    }
    },
    "I2vTLANv8ncskPQD": {
     "type": "heal",

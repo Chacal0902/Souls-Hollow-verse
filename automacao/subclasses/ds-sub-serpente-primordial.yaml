@@ -30,7 +30,9 @@ caracteristicas:
         consome: [1]
         alcance: qualquer
         dano: ["1d6 + @abilities.cha.mod necrotic"]
-    nota: Escolha um lado e apague a atividade do outro. Na Escuridão, você recupera PV iguais ao dano roubado.
+        auto:
+          drenar: 1
+    nota: Escolha um lado e apague a atividade do outro. Na Escuridão, a cura do roubo de vida é aplicada sozinha.
   Corpo Longo:
     id: corpo-longo
     img: icons/creatures/reptiles/serpent-horned-green.webp
@@ -47,7 +49,11 @@ caracteristicas:
       - nome: Corpo Longo
         duracao: [minuto, 1]
         desc: Alcance +10 pés; atravessa espaços de 1 pé de largura.
-    nota: Aumente o alcance das suas armas corpo a corpo em 10 pés enquanto durar.
+        mudancas:
+          -   - flags.midi-qol.range.mwak
+              - '10'
+              - add
+    nota: Com o MidiQOL, o alcance extra vale sozinho nos ataques corpo a corpo.
   Sangue Frio:
     id: sangue-frio
     img: icons/creatures/abilities/fang-tooth-venomous.webp

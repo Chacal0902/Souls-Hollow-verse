@@ -1,0 +1,218 @@
+{
+ "_id": "bzp8ykHJ8fW6N0mm",
+ "name": "Armamento Congelado",
+ "type": "spell",
+ "img": "icons/magic/water/projectile-ice-snowball.webp",
+ "system": {
+  "description": {
+   "value": "<p>Feitiço de pedra-brilhante ensinado nas academias.</p><p>Uma arma não mágica que você empunha se cobre de gelo e passa a ser mágica: cada acerto causa +1d4 de frio e o alvo faz teste de Constituição; se falhar, sofre Congelamento até o fim do seu próximo turno. A magia termina se você soltar a arma.</p><p><strong><em>Usando um Espaço de Magia de Nível Superior.</em></strong> Efeito melhora com espaços de nível superior (ver descrição).</p><p><strong>Tradição:</strong> Feitiçaria de pedra-brilhante. <strong>Listas:</strong> Artífice, Druida, Paladino, Patrulheiro, Feiticeiro, Mago.</p><p class=\"shv-fonte\"><small>Original: Frozen Armament · Jogo: ER</small></p>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "activation": {
+   "type": "action",
+   "value": null,
+   "condition": ""
+  },
+  "duration": {
+   "value": "1",
+   "units": "minute",
+   "special": ""
+  },
+  "target": {
+   "affects": {
+    "choice": false,
+    "count": "1",
+    "type": "creature",
+    "special": ""
+   },
+   "template": {
+    "contiguous": false,
+    "units": "ft",
+    "type": "",
+    "stationary": false,
+    "size": "",
+    "count": "",
+    "width": "",
+    "height": ""
+   }
+  },
+  "range": {
+   "value": "",
+   "units": "self",
+   "special": ""
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [],
+   "max": ""
+  },
+  "level": 1,
+  "school": "trs",
+  "properties": [
+   "somatic",
+   "material",
+   "concentration"
+  ],
+  "materials": {
+   "value": "",
+   "consumed": false,
+   "cost": 0,
+   "supply": 0
+  },
+  "method": "spell",
+  "prepared": 0,
+  "identifier": "armamento-congelado",
+  "activities": {
+   "EeiGbAkUiLaEfw3H": {
+    "type": "save",
+    "name": "Armamento Congelado",
+    "activation": {
+     "type": "action",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": []
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "self",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 100000,
+    "img": null,
+    "save": {
+     "ability": [
+      "con"
+     ],
+     "dc": {
+      "calculation": "spellcasting",
+      "formula": ""
+     },
+     "bonus": "",
+     "visible": true
+    },
+    "behaviors": [],
+    "flags": {},
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "damage": {
+     "onSave": "half",
+     "parts": [
+      {
+       "number": 1,
+       "denomination": 4,
+       "bonus": "",
+       "custom": {
+        "enabled": false,
+        "formula": ""
+       },
+       "types": [
+        "cold"
+       ],
+       "modifiers": [],
+       "scaling": {
+        "number": 1,
+        "mode": "",
+        "formula": ""
+       }
+      }
+     ]
+    },
+    "_id": "EeiGbAkUiLaEfw3H"
+   }
+  },
+  "sourceClass": ""
+ },
+ "effects": [],
+ "folder": "4aN2UVYFbjdVe2Fg",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "er-mag-armamento-congelado",
+   "classes": [
+    "artificer",
+    "druid",
+    "paladin",
+    "ranger",
+    "sorcerer",
+    "wizard"
+   ],
+   "tradicao": "Feitiçaria de pedra-brilhante"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!bzp8ykHJ8fW6N0mm"
+}

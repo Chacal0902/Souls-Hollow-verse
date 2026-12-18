@@ -76,7 +76,17 @@ caracteristicas:
   Fôlego Firme:
     id: folego-firme
     img: icons/magic/air/air-burst-spiral-blue-gray.webp
-    nota: Use "Recuperar 1 Fôlego" (no item Carregar o Ferrão) quando rolar iniciativa e quando acertar um crítico.
+    nota: O Fôlego volta sozinho ao rolar iniciativa e ao acertar um crítico.
+    efeitos:
+      - nome: Fôlego Firme
+        passivo: true
+        ganho:
+          item: folego
+          qtd: 1
+          quando:
+            - iniciativa
+            - critico
+        desc: Recupera 1 Fôlego ao rolar iniciativa e ao acertar um crítico.
   Golpe Rápido:
     id: golpe-rapido
     img: icons/skills/movement/arrow-upward-blue.webp

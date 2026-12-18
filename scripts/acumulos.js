@@ -80,6 +80,8 @@ async function acumularLocal(actor, tipo, valor) {
   const def = ACUMULOS[tipo];
   if (!def) return;
   if (def.imune && actor.system.traits?.ci?.value?.has?.(def.imune)) return;
+  // Imunidade direta (fichas do bestiário: "imune a Sono", "imune a Loucura"...).
+  if ((actor.getFlag(MODULE_ID, "imuneAcumulos") ?? []).includes(tipo)) return;
   let efeito = actor.effects.find(e => e.getFlag(MODULE_ID, "acumulo") === tipo);
   const atual = efeito?.getFlag(MODULE_ID, "pontos") ?? 0;
   const total = atual + valor;

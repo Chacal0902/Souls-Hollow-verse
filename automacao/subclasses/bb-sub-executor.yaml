@@ -29,7 +29,18 @@ caracteristicas:
   Aura do Julgamento:
     id: aura-do-julgamento
     img: icons/magic/holy/barrier-shield-winged-cross.webp
-    nota: Criaturas hostis a 10 pés (30 no 18º) têm desvantagem nos testes contra suas magias de paladino.
+    nota: A aura acompanha o token (Aura Effects, ou o script do módulo com um Mestre conectado). A desvantagem sai sozinha com o MidiQOL.
+    efeitos:
+      - nome: Aura do Julgamento
+        img: icons/magic/holy/barrier-shield-winged-blue.webp
+        aura:
+          raio: 10 + 20 * floor(@classes.paladin.levels / 18)
+          disposicao: inimigo
+        mudancas:
+          -   - flags.midi-qol.disadvantage.save.all
+              - item?.type === "spell" && item?.system?.sourceClass === "paladin"
+              - override
+        desc: Desvantagem nos testes contra as magias de paladino de quem emana a aura.
   Fervor Fanático:
     id: fervor-fanatico
     img: icons/magic/fire/flame-burning-fist-strike.webp

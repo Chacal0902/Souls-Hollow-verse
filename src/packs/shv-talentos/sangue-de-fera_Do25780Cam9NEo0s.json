@@ -1,0 +1,251 @@
+{
+ "_id": "Do25780Cam9NEo0s",
+ "name": "Sangue de Fera",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-bound-gold-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>A fera dentro de você responde quando o sangue espirra.</p><p><em>Pré-requisito: Constituição 13</em></p><ul><li><p>+1 em Força ou Constituição.</p></li><li><p>Uma vez por descanso curto, como ação bônus, por 1 minuto: +2 no dano corpo a corpo e resistência a dano cortante, mas desvantagem em testes de Sabedoria.</p></li></ul><p class=\"shv-fonte\"><small>Original: Beast Blood · Jogo: BB</small></p>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [
+    {
+     "period": "sr",
+     "type": "recoverAll"
+    },
+    {
+     "period": "lr",
+     "type": "recoverAll"
+    }
+   ],
+   "max": "1"
+  },
+  "type": {
+   "value": "feat",
+   "subtype": "general"
+  },
+  "prerequisites": {
+   "level": null,
+   "items": [],
+   "repeatable": false
+  },
+  "properties": [],
+  "requirements": "",
+  "identifier": "sangue-de-fera",
+  "activities": {
+   "92HrPf4l8z5DWHGY": {
+    "type": "utility",
+    "name": "Sangue de Fera",
+    "_id": "92HrPf4l8z5DWHGY",
+    "activation": {
+     "type": "bonus",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": [
+      {
+       "type": "itemUses",
+       "value": "1",
+       "target": "",
+       "scaling": {}
+      }
+     ]
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "self",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 100000,
+    "roll": {
+     "prompt": false,
+     "visible": false,
+     "name": "",
+     "formula": ""
+    },
+    "img": null,
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {}
+   }
+  },
+  "advancement": {
+   "QBNzOW09jFiBs92I": {
+    "_id": "QBNzOW09jFiBs92I",
+    "type": "AbilityScoreImprovement",
+    "configuration": {
+     "cap": 1,
+     "fixed": {
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0
+     },
+     "locked": [
+      "dex",
+      "int",
+      "wis",
+      "cha"
+     ],
+     "points": 1
+    },
+    "value": {},
+    "level": 0,
+    "title": "",
+    "hint": "",
+    "flags": {}
+   }
+  },
+  "enchant": {}
+ },
+ "effects": [
+  {
+   "_id": "mgqknOPmf1BQsR96",
+   "name": "Sangue de Fera",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.traits.dr.value",
+      "value": "slashing",
+      "type": "add",
+      "phase": "initial",
+      "priority": null,
+      "_id": "UhdHbnR9NBtXU4lG",
+      "conditions": "{}",
+      "replacement": ""
+     }
+    ],
+    "rider": {
+     "statuses": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": false
+   },
+   "disabled": false,
+   "transfer": true,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {},
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!Do25780Cam9NEo0s.mgqknOPmf1BQsR96"
+  }
+ ],
+ "folder": "yEVuCKrxVqKIveuB",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "bb-tal-fera-interior"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!Do25780Cam9NEo0s"
+}

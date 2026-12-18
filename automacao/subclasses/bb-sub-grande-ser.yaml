@@ -15,12 +15,10 @@ caracteristicas:
         condicao: Rolagem de ataque de magia ou teste de resistência de Sabedoria.
         consome: ["@discernimento"]
         alcance: self
-      - tipo: utility
-        nome: Ganhar 2 Discernimento (uma vez)
-        ativacao: nenhuma
-        consome: ["@discernimento=-2"]
-        alcance: self
-    nota: Use "Ganhar 2 Discernimento" uma vez ao receber esta característica.
+    ao_receber:
+      recurso:
+        item: discernimento
+        qtd: 2
   Chamado do Além:
     id: chamado-do-alem-patrono
     img: icons/magic/light/explosion-star-glow-blue-purple.webp
@@ -31,15 +29,15 @@ caracteristicas:
         ativacao: acao
         consome: [1]
         magia: chamado do além
-    nota: Você também aprende a magia; arraste-a do compêndio de Magias para a ficha.
+    magias_concedidas:
+      - chamado do além
   Mente Inviolável:
     id: mente-inviolavel
     img: icons/magic/perception/eye-tendrils-web-purple.webp
     efeitos:
       - nome: Mente Inviolável
         passivo: true
-        mudancas: [[system.traits.dr.value, psychic, add]]
-    nota: "Vantagem contra Frenesi: marque na hora do teste."
+        mudancas: [[system.traits.dr.value, psychic, add], [flags.midi-qol.advantage.save.all, '/loucura|frenesi|bestial/i.test(JSON.stringify(activity?.flags?.["souls-hollow-verse"]?.acumulo ?? "") + " " + (item?.name ?? ""))', override]]
   Braço Cósmico:
     id: braco-cosmico
     img: icons/creatures/tentacles/tentacles-suctioncups-pink.webp
@@ -73,4 +71,6 @@ caracteristicas:
         area: {emanacao: 60}
         save: {atr: sab, cd: spellcasting, sucesso: metade}
         dano: ["10d8 psychic"]
-    nota: Em falha, a criatura ganha 3 pontos de Frenesi (que disparam na hora); em sucesso, 1 ponto.
+        auto:
+          acumuloAlvo: loucura:3
+    nota: 'Quem falha ganha 3 pontos de Frenesi sozinho. Quem passa ganha 1 ponto: aplique pelo menu do acúmulo.'

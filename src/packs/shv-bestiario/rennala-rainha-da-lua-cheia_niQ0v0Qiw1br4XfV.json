@@ -539,7 +539,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>A rainha da Academia, encantada por um ovo de âmbar e protegida por estudantes.</em></p></blockquote><p>Em sua primeira fase, está cercada por alunos que a protegem com uma barreira.</p><h3>Fases</h3><p><strong>Fase 2 — Lua Cheia.</strong> Livre dos alunos, Rennala flutua num espaço de lua estrelada.</p><p><strong>Recompensa:</strong> 40.000 runas, Grande Runa (Rennala)</p><p class=\"shv-fonte\"><small>Original: Rennala · Jogo: ER</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>A rainha da Academia, encantada por um ovo de âmbar e protegida por estudantes.</em></p></blockquote><p>Em sua primeira fase, está cercada por alunos que a protegem com uma barreira.</p><h3>Fases</h3><p><strong>Fase 2 — Lua Cheia.</strong> Sem a proteção dos alunos, Rennala abre um espaço de lua estrelada e luta de verdade.</p><p><strong>Recompensa:</strong> 40.000 runas, Grande Runa (Rennala)</p><p class=\"shv-fonte\"><small>Original: Rennala · Jogo: ER</small></p>",
     "public": ""
    },
    "alignment": "Neutro",
@@ -840,67 +840,6 @@
    "folder": null
   },
   {
-   "_id": "MgutPzZAYhVQ9FQx",
-   "name": "Fase: Fase 2 — Lua Cheia",
-   "type": "feat",
-   "img": "icons/svg/aura.svg",
-   "system": {
-    "description": {
-     "value": "<p>Livre dos alunos, Rennala flutua num espaço de lua estrelada.</p>",
-     "chat": ""
-    },
-    "source": {
-     "custom": "",
-     "rules": "2024",
-     "book": "Souls Hollow Verse",
-     "page": "",
-     "license": "",
-     "revision": 1
-    },
-    "uses": {
-     "spent": 0,
-     "recovery": [],
-     "max": ""
-    },
-    "type": {
-     "value": "monster",
-     "subtype": ""
-    },
-    "prerequisites": {
-     "level": null,
-     "items": [],
-     "repeatable": false
-    },
-    "properties": [
-     "trait"
-    ],
-    "requirements": "",
-    "identifier": "fase-fase-2-lua-cheia",
-    "activities": {},
-    "advancement": {},
-    "enchant": {}
-   },
-   "effects": [],
-   "sort": 300000,
-   "ownership": {
-    "default": 0
-   },
-   "flags": {},
-   "_stats": {
-    "duplicateSource": null,
-    "coreVersion": "14.369",
-    "systemId": "dnd5e",
-    "systemVersion": "6.1.2",
-    "createdTime": 1796083200000,
-    "modifiedTime": 1796083200000,
-    "lastModifiedBy": "shvbuilder000000",
-    "exportSource": null,
-    "compendiumSource": null
-   },
-   "_key": "!actors.items!niQ0v0Qiw1br4XfV.MgutPzZAYhVQ9FQx",
-   "folder": null
-  },
-  {
    "_id": "BJYpCZfGIpzxgo6V",
    "name": "Ataques Múltiplos",
    "type": "feat",
@@ -1022,7 +961,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 400000,
+   "sort": 300000,
    "ownership": {
     "default": 0
    },
@@ -1198,7 +1137,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 500000,
+   "sort": 400000,
    "ownership": {
     "default": 0
    },
@@ -1380,7 +1319,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 600000,
+   "sort": 500000,
    "ownership": {
     "default": 0
    },
@@ -1533,7 +1472,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 700000,
+   "sort": 600000,
    "ownership": {
     "default": 0
    },
@@ -1681,7 +1620,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 800000,
+   "sort": 700000,
    "ownership": {
     "default": 0
    },
@@ -1829,7 +1768,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 900000,
+   "sort": 800000,
    "ownership": {
     "default": 0
    },
@@ -1850,7 +1789,7 @@
   }
  ],
  "effects": [],
- "folder": "8ZIeJiDBUAb37fNf",
+ "folder": "s1PyMesq87mW6Eqj",
  "sort": 0,
  "ownership": {
   "default": 0
@@ -1955,7 +1894,79 @@
     "feiticeira",
     "chefe",
     "lua"
-   ]
+   ],
+   "fases": {
+    "modo": "padrao",
+    "lista": [
+     {
+      "id": "je4XJnyD74l7r9Qz",
+      "nome": "Fase 2 — Lua Cheia",
+      "desc": "Sem a proteção dos alunos, Rennala abre um espaço de lua estrelada e luta de verdade.",
+      "gatilho": {
+       "tipo": "zero"
+      },
+      "anuncio": "O salão some. Só resta a lua cheia e a rainha que a chama.",
+      "curar": "total",
+      "tipo": "alterar",
+      "update": {
+       "system.attributes.movement.speeds.walk": "30",
+       "system.attributes.movement.speeds.fly": "30",
+       "system.attributes.movement.hover": true
+      },
+      "criar": [
+       {
+        "_id": "eVk2EWI40Fda3Vix",
+        "name": "Espaço Lunar",
+        "type": "feat",
+        "img": "icons/svg/aura.svg",
+        "system": {
+         "description": {
+          "value": "<p>Rennala flutua e não pode ser derrubada. Uma vez por rodada pode refazer um teste de resistência de magia falho.</p>",
+          "chat": ""
+         },
+         "source": {
+          "custom": "",
+          "rules": "2024",
+          "book": "Souls Hollow Verse",
+          "page": "",
+          "license": "",
+          "revision": 1
+         },
+         "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+         },
+         "type": {
+          "value": "monster",
+          "subtype": ""
+         },
+         "prerequisites": {
+          "level": null,
+          "items": [],
+          "repeatable": false
+         },
+         "properties": [
+          "trait"
+         ],
+         "requirements": "",
+         "identifier": "espaco-lunar",
+         "activities": {},
+         "advancement": {},
+         "enchant": {}
+        },
+        "effects": [],
+        "sort": 910000,
+        "ownership": {
+         "default": 0
+        },
+        "flags": {}
+       }
+      ],
+      "remover": []
+     }
+    ]
+   }
   }
  },
  "_stats": {

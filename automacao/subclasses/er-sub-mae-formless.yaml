@@ -20,11 +20,12 @@ caracteristicas:
     id: lamina-de-sangue
     img: icons/skills/melee/strike-sword-blood-red.webp
     atividades:
-      - tipo: damage
+      - tipo: utility
         nome: Cortar-se (1d4)
         ativacao: bonus
         alcance: self
-        dano: ["1d4"]
+        auto:
+          custoPV: 1d4
       - tipo: attack
         nome: Lâmina de Sangue
         ativacao: acao
@@ -32,7 +33,7 @@ caracteristicas:
         ataque: {atr: car, tipo: melee, classe: weapon}
         dano: ["1d8 + @abilities.cha.mod slashing"]
         acumulo: {tipo: sangramento, valor: 1}
-    nota: A lâmina conta como mágica e tem acuidade (o ataque já usa Carisma). Aplique o dano de "Cortar-se" a você mesmo.
+    nota: A lâmina conta como mágica e tem acuidade (o ataque já usa Carisma).
   Banquete de Sangue:
     id: banquete-de-sangue
     img: icons/magic/death/mouth-bite-fangs-vampire.webp
@@ -71,9 +72,11 @@ caracteristicas:
         alvo: {tipo: criatura, qtd: 3}
         save: {atr: con, cd: spellcasting, sucesso: metade}
         dano: ["4d10 fire", "4d10 necrotic"]
+        auto:
+          drenar: 0.5
       - tipo: heal
         nome: Beber a Chama (metade do dano)
         ativacao: nenhuma
         alcance: self
         cura: "1"
-    nota: Você recupera metade do dano total causado às criaturas que falharam; ajuste o valor da cura na janela.
+    nota: Com o MidiQOL você recupera sozinho metade do dano causado; sem ele, use o botão de cura no chat.

@@ -38,7 +38,9 @@
       "ExpostoDesc": "O próximo ataque corpo a corpo contra a criatura tem vantagem e, se acertar, é crítico.",
       "Retomada": "Retomada",
       "RetomadaDesc": "Cada ataque corpo a corpo que acertar recupera 1d6 PV.",
-      "RetomadaCura": "Retomada: cura do acerto"
+      "RetomadaCura": "Retomada: cura do acerto",
+      "SemMisericordia": "Marcado sem Misericórdia",
+      "SemMisericordiaDesc": "Marcado por um Mestre do Escudo Audaz: desvantagem nos ataques, e ele tem vantagem e dano extra contra você."
     },
     "Config": {
       "acumuloAutomatico": {
@@ -72,6 +74,54 @@
       "duranteFuria": {
         "Nome": "Efeitos durante a Fúria",
         "Dica": "Liga e desliga sozinhos os efeitos das subclasses que só valem enquanto o bárbaro está em Fúria."
+      },
+      "fasesModo": {
+        "Nome": "Fases de chefe",
+        "Dica": "Como os chefes trocam de fase quando os PV chegam ao gatilho: automático, com aprovação do mestre (cartão no chat), só manual ou desligado. Cada ator pode ter seu próprio modo no editor de fases (ícone de caveira no cabeçalho da ficha)."
+      },
+      "fasesAnuncio": {
+        "Nome": "Anunciar troca de fase",
+        "Dica": "Mostra no chat um aviso público quando um chefe entra em nova fase."
+      },
+      "escudoAutomatico": {
+        "Nome": "Escudo das classes novas",
+        "Dica": "Acompanha o escudo empunhado (leve, médio ou pesado), calcula o dado da Pancada com Escudo e liga ou desliga os efeitos que dependem do escudo, da armadura ou do nível."
+      },
+      "escudoExigido": {
+        "Nome": "Exigir escudo",
+        "Dica": "Características marcadas como \"exige escudo\" (Pancada com Escudo, Resguardo...) não podem ser usadas sem um escudo equipado."
+      },
+      "aurasSemModulo": {
+        "Nome": "Auras sem o Aura Effects",
+        "Dica": "Sem o módulo Aura Effects, o Mestre conectado aplica e remove os efeitos de aura (como o Paredão) nos tokens próximos."
+      },
+      "motorAutomacao": {
+        "Nome": "Motor de automação",
+        "Dica": "Custos em PV, empurrões, escolhas de efeito, repetições, dano por turno, gatilhos ao cair a 0 PV e ao conjurar, recuperação de espaços, mínimos nos dados e resistências ignoradas das características, magias e itens do módulo."
+      },
+      "modoCelular": {
+        "Nome": "Modo celular (só neste aparelho)",
+        "Dica": "Troca a interface por um painel feito para o telefone, com abas embaixo e o mapa desenhado só quando você abre a aba Mapa. No automático, liga em telas de toque pequenas."
+      },
+      "celularQualidade": {
+        "Nome": "Qualidade do mapa no celular",
+        "Dica": "Resolução e quadros por segundo do mapa no modo celular. Leve economiza bateria e funciona em aparelhos simples."
+      },
+      "argonIntegracao": {
+        "Nome": "Argon Combat HUD: integração",
+        "Dica": "Mostra recursos soulslike (Estus, Seda, ALMA...) e acúmulos no retrato do Argon e atualiza o HUD quando eles mudam."
+      },
+      "argonPainelSouls": {
+        "Nome": "Argon Combat HUD: painel Souls",
+        "Dica": "Acrescenta ao Argon um painel com os frascos, recursos que se usam e itens de enigma da Forja de Enigmas."
+      },
+      "listasMagias": {
+        "Nome": "Listas de magias do módulo",
+        "Dica": "Junta as magias soulslike às listas das classes no dnd5e (avanço de nível, navegador de compêndios e Spell Book)."
+      },
+      "celularVisual": {
+        "Nome": "Modo celular: cores",
+        "Dica": "Automático usa as cores do tema do Argon Combat HUD quando ele está ativo."
       }
     },
     "Gerador": {
@@ -135,6 +185,285 @@
       "Molde": {
         "Rotulo": "Molde temático",
         "Nenhum": "Nenhum"
+      },
+      "Passos": {
+        "Titulo": "Como o gerador trabalha",
+        "Base": "Copia a criatura escolhida (ou monta uma do zero pelo papel de combate).",
+        "Escala": "Recalcula CA, PV, ataque, dano e CDs pela tabela de ND do Guia do Mestre.",
+        "Molde": "Aplica o molde temático: traços, resistências, acúmulos e ação especial.",
+        "Pasta": "Cria a ficha na pasta \"Souls-Hollow-verse: Gerados\" e abre para você revisar."
+      }
+    },
+    "Fases": {
+      "Titulo": "Fases do chefe",
+      "Pedido": "Chegou ao gatilho da fase <strong>{fase}</strong> ({pv}% dos PV). Iniciar agora?",
+      "Iniciar": "Iniciar fase",
+      "Ignorar": "Ignorar",
+      "AvisoPedido": "{nome}: pronto para a fase \"{fase}\". Confirme no chat.",
+      "SemAtor": "Ator não encontrado.",
+      "JaResolvida": "Esse pedido já foi resolvido.",
+      "Iniciada": "Fase iniciada.",
+      "Ignorada": "Fase ignorada (volta a valer se os PV subirem acima do gatilho).",
+      "SoMestre": "Só o mestre pode trocar a fase.",
+      "SemFase": "Não há próxima fase para esse ator.",
+      "NadaDesfazer": "Não há fase para desfazer.",
+      "Desfeita": "{nome} voltou à fase anterior.",
+      "NovaFase": "Nova fase",
+      "Modo": "Modo",
+      "Modo_padrao": "Padrão do mundo",
+      "Modo_auto": "Automático (troca sozinha)",
+      "Modo_confirmar": "Com aprovação do mestre",
+      "Modo_manual": "Manual (só pelos botões)",
+      "Modo_desligado": "Desligado",
+      "Estado": "Fase atual: {atual} de {total}",
+      "Pendente": "aguardando aprovação",
+      "Vazio": "Esse ator não tem fases. Crie uma, capture a ficha atual ou solte um ator aqui.",
+      "Soltar": "Solte aqui um ator (da barra lateral ou de um compêndio) para usar a ficha dele como fase",
+      "Nova": "Nova fase",
+      "NovaNome": "Segunda fase",
+      "Capturar": "Capturar ficha atual",
+      "Capturada": "A ficha atual foi guardada como uma fase. Agora você pode voltar a ficha ao normal.",
+      "Desfazer": "Desfazer última",
+      "Reiniciar": "Voltar à base",
+      "Subir": "Mover para cima",
+      "IniciarAgora": "Iniciar esta fase agora",
+      "Remover": "Remover fase",
+      "Gatilho": "Gatilho",
+      "GatilhoPV": "PV abaixo de",
+      "GatilhoZero": "Ao chegar a 0 PV",
+      "GatilhoManual": "Só manual",
+      "Curar": "PV ao trocar",
+      "CurarPadrao": "Padrão",
+      "CurarNenhum": "Manter proporção",
+      "CurarTotal": "Cura total",
+      "CurarPct": "Porcentagem",
+      "Descricao": "O que acontece (aparece no anúncio)",
+      "Tipo": {
+        "alterar": "Alteração",
+        "substituir": "Ficha guardada",
+        "ator": "Outro ator"
+      },
+      "ResumoAtor": "troca pela ficha de outro ator",
+      "ResumoFicha": "troca pela ficha guardada",
+      "SoAtores": "Solte um ator.",
+      "HUD": "Fases ({atual}/{total}). Clique: editor. Shift+clique: próxima fase.",
+      "Fluxo": "Fluxo do Story Flow (UUID da página)",
+      "FluxoDica": "Quando esta fase começar, o Story Flow roda este fluxo com o chefe como ator. Solte a página aqui.",
+      "FluxoSoltar": "Solte a página do Story Flow no campo de fluxo da fase."
+    },
+    "Escudo": {
+      "SemEscudo": "{nome}: é preciso empunhar um escudo.",
+      "SemTreinoPesado": "{nome} equipou {escudo}, um escudo pesado, sem o treino de Discípulo do Escudo Pesado."
+    },
+    "Auto": {
+      "EscolherTitulo": "{nome}: escolha",
+      "EscolherVarios": "Escolha até {max}.",
+      "EscolherUm": "Escolha um.",
+      "Aplicar": "Aplicar",
+      "CustoPV": "{nome}: você perde {valor} PV.",
+      "Repeticao": "{nome}: {n} de {total}.",
+      "Drenar": "{nome}: você recupera {valor} PV.",
+      "BotaoDrenar": "Curar {valor} PV",
+      "BotaoFalhou": "{nome} falhou",
+      "DanoTurno": "{efeito}: {valor} de dano.",
+      "CuraTurno": "{efeito}: recupera {valor} PV.",
+      "SemEspaco": "Nenhum espaço de magia gasto para recuperar.",
+      "Espaco": "{nivel}º círculo ({valor}/{max})",
+      "RecuperarEspaco": "Recuperar espaço de magia",
+      "MagiaGratis": "{nome} sai sem gastar espaço.",
+      "OferecerZerar": "Você caiu a 0 PV. Usar {nome}?",
+      "OferecerConjurar": "Usar {nome} junto com {magia}?"
+    },
+    "Cel": {
+      "Titulo": "Souls-Hollow-verse: modo celular",
+      "Aba_ficha": "Ficha",
+      "Aba_acoes": "Ações",
+      "Aba_magias": "Magias",
+      "Aba_itens": "Itens",
+      "Aba_chat": "Chat",
+      "Aba_dados": "Dados",
+      "Aba_mapa": "Mapa",
+      "Modo_auto": "Automático (liga em telefones)",
+      "Modo_ligado": "Sempre ligado",
+      "Modo_desligado": "Desligado",
+      "Qualidade_baixa": "Leve (bateria e aparelhos simples)",
+      "Qualidade_media": "Equilibrada",
+      "Qualidade_alta": "Bonita (aparelhos fortes)",
+      "SemPersonagem": "Você ainda não tem personagem. Peça ao Mestre para vincular um à sua conta.",
+      "TrocarPersonagem": "Trocar de personagem",
+      "InterfaceCompleta": "Abrir a interface completa do Foundry",
+      "VoltarPainel": "Voltar ao painel do celular",
+      "CA": "CA",
+      "Iniciativa": "Inic.",
+      "Deslocamento": "Desloc.",
+      "Prof": "Prof.",
+      "Inspiracao": "Inspiração",
+      "Exaustao": "Exaustão",
+      "TestesMorte": "Testes contra a morte",
+      "Rolar": "Rolar",
+      "Valor": "Valor",
+      "Dano": "Dano",
+      "Cura": "Cura",
+      "Temp": "PV temp.",
+      "Condicoes": "Condições e efeitos",
+      "Nenhuma": "Nenhuma",
+      "Res": "Res.",
+      "DescansoCurto": "Descanso curto",
+      "DescansoLongo": "Descanso longo",
+      "SemAlvo": "Nenhum alvo",
+      "Mirar": "Escolher alvos",
+      "Pes": "pés",
+      "NinguemVisivel": "Ninguém à vista no mapa.",
+      "Rodada": "Rodada {n}",
+      "RolarIniciativa": "Rolar iniciativa",
+      "EncerrarTurno": "Encerrar turno",
+      "Acao": "Ação",
+      "AcaoBonus": "Ação bônus",
+      "Reacao": "Reação",
+      "Outras": "Outras",
+      "SemAcoes": "Nenhuma ação disponível.",
+      "Pacto": "Pacto",
+      "Concentracao": "Concentração",
+      "Concentrando": "Concentrando",
+      "Encerrar": "Encerrar",
+      "Preparar": "Preparar",
+      "TodasMagias": "Mostrar todas (para preparar)",
+      "SemMagias": "Nenhuma magia preparada.",
+      "Carga": "Carga",
+      "Buscar": "Buscar item",
+      "SemItens": "Nenhum item.",
+      "Equipar": "Equipar",
+      "Usar": "Usar",
+      "Tipo_todos": "Todos",
+      "Tipo_weapon": "Armas",
+      "Tipo_equipment": "Equipamento",
+      "Tipo_consumable": "Consumíveis",
+      "Tipo_outros": "Outros",
+      "Mensagem": "Mensagem ou /r 1d20+5",
+      "Enviar": "Enviar",
+      "Modificador": "Modificador",
+      "Desvantagem": "Desvantagem",
+      "Normal": "Normal",
+      "Vantagem": "Vantagem",
+      "Limpar": "Limpar",
+      "SemToken": "Seu personagem não tem token nesta cena.",
+      "CD": "CD",
+      "Resistencia": "Resistência",
+      "Todas": "Todas",
+      "Enigmas": "Enigmas",
+      "Enigma": "Enigma",
+      "Examinar": "Examinar",
+      "Grimorio": "Abrir o grimório (Spell Book)",
+      "Visual_auto": "Automático (cores do Argon se ele estiver ativo)",
+      "Visual_souls": "Souls (paleta do módulo)",
+      "Visual_argon": "Argon Combat HUD"
+    },
+    "Recurso": {
+      "Estus": "Estus",
+      "Lagrimas": "Lágrimas",
+      "Ceruleo": "Cerúleo",
+      "Sangue": "Frasco de Sangue",
+      "Seda": "Seda",
+      "Alma": "ALMA",
+      "Discernimento": "Discernimento",
+      "Frenesi": "Frenesi",
+      "Esvaziamento": "Esvaziamento",
+      "Cinzas": "Cinzas de Guerra"
+    },
+    "Integra": {
+      "ForjaInativa": "Ative a Forja de Enigmas para abrir este enigma."
+    },
+    "Argon": {
+      "Painel": "Souls"
+    }
+  },
+  "STORYFLOW_DUNGEONS_LAB": {
+    "NodeType": {
+      "shv": {
+        "acumulo": "Souls: acúmulo de status",
+        "recurso": "Souls: recurso",
+        "condicao": "Souls: condição",
+        "fase": "Souls: fase de chefe",
+        "enigma": "Forja de Enigmas: enigma"
+      }
+    },
+    "NodeDesc": {
+      "shv": {
+        "acumulo": "Acumula ou remove pontos de um acúmulo de status (sangramento, veneno...) do Souls-Hollow-verse.",
+        "recurso": "Ganha, gasta ou enche um recurso soulslike (Estus, Seda, ALMA...). Falha se faltar o recurso.",
+        "condicao": "Confere recurso, acúmulo, % de PV ou fase de chefe e segue por verdadeiro ou falso.",
+        "fase": "Passa um chefe para a próxima fase (ou uma fase escolhida), desfaz ou reinicia as fases.",
+        "enigma": "Mostra um enigma da Forja de Enigmas aos jogadores e, se quiser, espera alguém resolver."
+      }
+    },
+    "Fields": {
+      "shvModo": "Modo",
+      "shvTipo": "Acúmulo",
+      "shvPontos": "Pontos",
+      "shvAtor": "Ator (nome ou UUID, opcional)",
+      "shvRecurso": "Recurso",
+      "shvChecar": "Conferir",
+      "shvComparar": "Comparação",
+      "shvValor": "Valor",
+      "shvAcao": "Ação",
+      "shvFase": "Fase",
+      "shvEnigma": "Id do enigma",
+      "shvTempo": "Tempo limite (minutos, 0 = sem limite)",
+      "shvQuem": "Para quem"
+    },
+    "FieldOption": {
+      "shvModo": {
+        "acumular": "Acumular",
+        "remover": "Remover",
+        "ganhar": "Ganhar",
+        "gastar": "Gastar",
+        "encher": "Encher"
+      },
+      "shvTipo": {
+        "sangramento": "Sangramento",
+        "veneno": "Veneno",
+        "toxina": "Toxina",
+        "podridao": "Podridão Escarlate",
+        "congelamento": "Congelamento",
+        "loucura": "Loucura",
+        "sono": "Sono",
+        "morte": "Maldição de Morte",
+        "maldicao": "Maldição"
+      },
+      "shvRecurso": {
+        "frasco-estus": "Frasco de Estus",
+        "frasco-lagrimas-carmesins": "Lágrimas Carmesins",
+        "frasco-ceruleo": "Frasco Cerúleo",
+        "frasco-sangue": "Frasco de Sangue",
+        "seda": "Seda",
+        "alma": "ALMA",
+        "discernimento": "Discernimento",
+        "frenesi": "Frenesi",
+        "esvaziamento": "Esvaziamento",
+        "cinzas-de-guerra": "Cinzas de Guerra"
+      },
+      "shvChecar": {
+        "recurso": "Recurso",
+        "acumulo": "Acúmulo",
+        "pv": "% de PV",
+        "fase": "Fase do chefe"
+      },
+      "shvComparar": {
+        ">=": "maior ou igual",
+        "<=": "menor ou igual",
+        "=": "igual"
+      },
+      "shvAcao": {
+        "proxima": "Próxima fase",
+        "iniciar": "Fase escolhida",
+        "desfazer": "Desfazer",
+        "reiniciar": "Reiniciar",
+        "mostrar": "Só mostrar",
+        "aguardar": "Mostrar e esperar"
+      },
+      "shvQuem": {
+        "todos": "Todos os jogadores",
+        "gatilho": "Quem disparou"
       }
     }
   }

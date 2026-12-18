@@ -5,7 +5,7 @@
  "img": "icons/magic/fire/projectiles-salvo-trio-orange.webp",
  "system": {
   "description": {
-   "value": "<p>Uma chama de pesadelo que segue o alvo.</p><p>Três chamas, cada uma ataque mágico, 1d10 de fogo. Se as três acertarem o mesmo alvo, ele fica marcado por 1 minuto (você tem vantagem nele).</p><p><strong><em>Usando um Espaço de Magia de Nível Superior.</em></strong> +1 chama por nível acima do 2º.</p><p><strong>Tradição:</strong> Pesadelo. <strong>Listas:</strong> Feiticeiro, Bruxo, Bardo.</p><section class=\"secret\" id=\"secret-g0VfMoxsb1YOzH5G\"><p><strong>Nota do Foundry</strong></p><p>Um ataque por chama (3, +1 por nível de espaço acima do 2º). Aplique a marca só se as três acertarem o mesmo alvo.</p></section><p class=\"shv-fonte\"><small>Original: Grimmchild Flame · Jogo: HK</small></p>",
+   "value": "<p>Uma chama de pesadelo que segue o alvo.</p><p>Três chamas, cada uma ataque mágico, 1d10 de fogo. Se as três acertarem o mesmo alvo, ele fica marcado por 1 minuto (você tem vantagem nele).</p><p><strong><em>Usando um Espaço de Magia de Nível Superior.</em></strong> +1 chama por nível acima do 2º.</p><p><strong>Tradição:</strong> Pesadelo. <strong>Listas:</strong> Feiticeiro, Bruxo, Bardo.</p><section class=\"secret\" id=\"secret-dH7GTUXSOZy0PeJB\"><p><strong>Nota do Foundry</strong></p><p>O módulo faz um ataque por chama sozinho (3, +1 por nível acima do 2º). A marca só vale se as três acertarem o mesmo alvo.</p></section><p class=\"shv-fonte\"><small>Original: Grimmchild Flame · Jogo: HK</small></p>",
    "chat": ""
   },
   "source": {
@@ -187,7 +187,13 @@
      "requireIdentification": false,
      "requireMagic": false
     },
-    "flags": {},
+    "flags": {
+     "souls-hollow-verse": {
+      "auto": {
+       "repetir": "3 + @nivelAcima"
+      }
+     }
+    },
     "behaviors": []
    }
   },
@@ -245,7 +251,7 @@
    "_key": "!items.effects!uPzWeC7GTBpp5d4A.Oqu9E23zP2zmwjGF"
   }
  ],
- "folder": "Irtd4vGHZTtFzIXF",
+ "folder": "VSFebvEgVVFIjbtR",
  "sort": 0,
  "ownership": {
   "default": 0

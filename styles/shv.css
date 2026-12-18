@@ -9,19 +9,198 @@
 .shv-fonte { opacity: 0.7; margin-top: 1em; }
 
 /* Gerador */
-.shv-gerador .shv-gerador-corpo { display: flex; flex-direction: column; gap: 0.35rem; padding: 0.25rem 0.5rem; }
-.shv-gerador .form-group .hint { flex: 0 0 100%; margin: 0; }
-.shv-gerador .shv-previa {
-  border: 1px solid var(--color-border-light-tertiary, #b5b3a4);
-  border-radius: 6px;
-  padding: 0.25rem 0.75rem;
-  margin-top: 0.25rem;
+.shv-gerador {
+  --shv-fundo: #17140f;
+  --shv-cartao: #211c15;
+  --shv-borda: #3d3427;
+  --shv-ouro: #c9a24b;
+  --shv-ouro-claro: #e8cf8a;
+  --shv-texto: #e6dccb;
+  --shv-apagado: #a39784;
+  --shv-uni: var(--shv-ouro);
 }
-.shv-gerador .shv-previa ul { display: grid; grid-template-columns: repeat(3, 1fr); list-style: none; padding: 0; margin: 0.25rem 0; gap: 0.15rem 0.75rem; }
-.shv-gerador .form-footer { display: flex; gap: 0.5rem; padding: 0.5rem; }
-.shv-gerador .form-footer button { flex: 1; }
+.shv-gerador .window-content {
+  padding: 0;
+  background: radial-gradient(ellipse at top, #2a2219 0%, var(--shv-fundo) 70%);
+  color: var(--shv-texto);
+}
+.shv-gerador[data-universo="elden-ring"] { --shv-uni: #d8b45a; }
+.shv-gerador[data-universo="dark-souls"] { --shv-uni: #e0763a; }
+.shv-gerador[data-universo="bloodborne"] { --shv-uni: #b23a3a; }
+.shv-gerador[data-universo="hollow-knight"] { --shv-uni: #8fb3d9; }
+.shv-gerador .shv-gerador-corpo {
+  display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 0.9rem; padding: 0.9rem 0.9rem 0.4rem;
+}
+.shv-gerador .shv-col { display: flex; flex-direction: column; gap: 0.6rem; min-width: 0; }
+.shv-gerador .shv-dica { margin: 0; font-size: 0.82rem; color: var(--shv-apagado); line-height: 1.35; }
+.shv-gerador .shv-dica i { color: var(--shv-uni); margin-right: 0.2rem; }
+.shv-gerador .shv-cartao {
+  margin: 0; padding: 0.45rem 0.7rem 0.65rem; border: 1px solid var(--shv-borda); border-radius: 8px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.03), transparent 60%), var(--shv-cartao);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,0.04);
+}
+.shv-gerador .shv-cartao legend {
+  padding: 0 0.35rem; font-family: var(--dnd5e-font-modesto, var(--font-primary)); font-size: 0.95rem;
+  letter-spacing: 0.04em; text-transform: uppercase; color: var(--shv-ouro-claro);
+}
+.shv-gerador .shv-cartao legend i { color: var(--shv-uni); margin-right: 0.3rem; }
+.shv-gerador input[type="text"], .shv-gerador select {
+  width: 100%; height: 2rem; background: #120f0b; color: var(--shv-texto); border: 1px solid var(--shv-borda);
+  border-radius: 5px; padding: 0 0.5rem;
+}
+.shv-gerador input[type="text"]:focus, .shv-gerador select:focus { border-color: var(--shv-uni); box-shadow: 0 0 0 2px rgba(201,162,75,0.25); outline: none; }
+.shv-gerador select option, .shv-gerador select optgroup { background: #1b1712; color: var(--shv-texto); }
+.shv-gerador .shv-linha { display: flex; gap: 0.4rem; }
+.shv-gerador button {
+  background: #2b241b; color: var(--shv-texto); border: 1px solid var(--shv-borda); border-radius: 5px; cursor: pointer;
+  transition: background 0.15s, border-color 0.15s, transform 0.1s;
+}
+.shv-gerador button:hover { background: #3a3024; border-color: var(--shv-uni); }
+.shv-gerador button:active { transform: translateY(1px); }
+.shv-gerador .shv-icone { flex: 0 0 2rem; height: 2rem; padding: 0; }
+.shv-gerador .shv-hint { margin: 0.3rem 0 0; font-size: 0.75rem; color: var(--shv-apagado); }
+.shv-gerador .shv-subtitulo { display: block; margin: 0.45rem 0 0.25rem; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--shv-apagado); }
+.shv-gerador .shv-grade2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; }
+
+/* universo */
+.shv-gerador .shv-tiles { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0.35rem; }
+.shv-gerador .shv-tile {
+  position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.2rem;
+  min-height: 3.6rem; padding: 0.3rem; border: 1px solid var(--shv-borda); border-radius: 6px; background: #16120d;
+  font-size: 0.7rem; text-align: center; line-height: 1.1; color: var(--shv-apagado); cursor: pointer; transition: all 0.15s;
+}
+.shv-gerador .shv-tile i { font-size: 1.15rem; }
+.shv-gerador .shv-tile input, .shv-gerador .shv-chip input { position: absolute; opacity: 0; pointer-events: none; }
+.shv-gerador .shv-tile:hover { color: var(--shv-texto); border-color: #5a4c37; }
+.shv-gerador .shv-tile[data-uni="elden-ring"] i { color: #d8b45a; }
+.shv-gerador .shv-tile[data-uni="dark-souls"] i { color: #e0763a; }
+.shv-gerador .shv-tile[data-uni="bloodborne"] i { color: #c0504d; }
+.shv-gerador .shv-tile[data-uni="hollow-knight"] i { color: #8fb3d9; }
+.shv-gerador .shv-tile[data-uni="todos"] i { color: var(--shv-ouro-claro); }
+.shv-gerador .shv-tile:has(input:checked) {
+  color: var(--shv-texto); border-color: var(--shv-uni); background: linear-gradient(180deg, rgba(201,162,75,0.14), #1a150f);
+  box-shadow: 0 0 10px -3px var(--shv-uni);
+}
+
+/* papéis */
+.shv-gerador .shv-chips { display: flex; flex-wrap: wrap; gap: 0.3rem; }
+.shv-gerador .shv-chip {
+  position: relative; display: inline-flex; align-items: center; gap: 0.35rem; padding: 0.25rem 0.6rem;
+  border: 1px solid var(--shv-borda); border-radius: 999px; background: #16120d; font-size: 0.8rem; cursor: pointer;
+  color: var(--shv-apagado); transition: all 0.15s;
+}
+.shv-gerador .shv-chip:hover { color: var(--shv-texto); }
+.shv-gerador .shv-chip:has(input:checked) { color: #1a140c; background: var(--shv-uni); border-color: var(--shv-uni); font-weight: bold; }
+
+/* ND */
+.shv-gerador .shv-nd { display: flex; align-items: center; gap: 0.7rem; }
+.shv-gerador .shv-nd input[type="range"] { flex: 1; accent-color: var(--shv-uni); }
+.shv-gerador .shv-nd-valor {
+  flex: 0 0 3.2rem; text-align: center; font-family: var(--dnd5e-font-modesto, var(--font-primary)); font-size: 1.6rem;
+  color: var(--shv-ouro-claro); border: 1px solid var(--shv-borda); border-radius: 6px; background: #120f0b; line-height: 2.2rem;
+}
+
+/* chefe */
+.shv-gerador .shv-chefe { display: flex; align-items: center; gap: 0.6rem; margin-top: 0.55rem; cursor: pointer; font-size: 0.82rem; }
+.shv-gerador .shv-chefe small { color: var(--shv-apagado); }
+.shv-gerador .shv-chefe input { position: absolute; opacity: 0; }
+.shv-gerador .shv-chave {
+  flex: 0 0 2.4rem; height: 1.3rem; border-radius: 999px; background: #120f0b; border: 1px solid var(--shv-borda); position: relative; transition: background 0.15s;
+}
+.shv-gerador .shv-chave::after {
+  content: ""; position: absolute; top: 2px; left: 2px; width: calc(1.3rem - 6px); height: calc(1.3rem - 6px); border-radius: 50%;
+  background: var(--shv-apagado); transition: transform 0.15s, background 0.15s;
+}
+.shv-gerador .shv-chefe input:checked + .shv-chave { background: #4a2b14; border-color: var(--shv-uni); }
+.shv-gerador .shv-chefe input:checked + .shv-chave::after { transform: translateX(1.1rem); background: var(--shv-ouro-claro); }
+
+/* prévia: bloco de estatísticas */
+.shv-gerador .shv-col-previa { position: sticky; top: 0; align-self: start; }
+.shv-gerador .shv-bloco {
+  border: 1px solid #5a4a30; border-radius: 8px; overflow: hidden;
+  background: linear-gradient(180deg, #2a2117 0%, #1c1711 100%); box-shadow: 0 6px 18px rgba(0,0,0,0.45);
+}
+.shv-gerador .shv-bloco header {
+  position: relative; padding: 0.8rem 0.9rem 0.65rem; border-bottom: 2px solid var(--shv-uni);
+  background: linear-gradient(90deg, rgba(201,162,75,0.10), transparent);
+}
+.shv-gerador .shv-bloco h3 {
+  margin: 0 4.5rem 0.15rem 0; border: none; font-family: var(--dnd5e-font-modesto, var(--font-primary)); font-size: 1.35rem;
+  color: var(--shv-ouro-claro); line-height: 1.15; word-break: break-word;
+}
+.shv-gerador .shv-bloco header p { margin: 0; font-style: italic; font-size: 0.8rem; color: var(--shv-apagado); }
+.shv-gerador .shv-selo {
+  position: absolute; top: 0.75rem; right: 0.75rem; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.8rem; font-weight: bold;
+  color: #1a140c; background: var(--shv-uni);
+}
+.shv-gerador .shv-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: #3d3427; }
+.shv-gerador .shv-stat { display: flex; flex-direction: column; align-items: center; padding: 0.55rem 0.2rem; background: #1f1a13; }
+.shv-gerador .shv-stat i { color: var(--shv-uni); font-size: 0.85rem; }
+.shv-gerador .shv-stat span { font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--shv-apagado); margin-top: 0.15rem; text-align: center; }
+.shv-gerador .shv-stat strong { font-size: 1.25rem; color: var(--shv-texto); }
+.shv-gerador .shv-tracos { padding: 0.5rem 0.9rem 0.6rem; border-top: 1px solid #3d3427; font-size: 0.8rem; }
+.shv-gerador .shv-tracos h4 { margin: 0 0 0.25rem; border: none; color: var(--shv-ouro); font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.04em; }
+.shv-gerador .shv-tracos p { margin: 0 0 0.3rem; line-height: 1.35; }
+.shv-gerador .shv-bloco-chefe { border-color: var(--shv-uni); box-shadow: 0 0 22px -6px var(--shv-uni), 0 6px 18px rgba(0,0,0,0.45); }
+
+/* rodapé */
+.shv-gerador .shv-rodape { display: flex; gap: 0.6rem; padding: 0.6rem 0.9rem 0.9rem; }
+.shv-gerador .shv-rodape button { flex: 1; height: 2.4rem; font-size: 0.95rem; }
+.shv-gerador .shv-rodape .shv-primario {
+  flex: 2; color: #1a140c; font-weight: bold; border-color: var(--shv-ouro);
+  background: linear-gradient(180deg, var(--shv-ouro-claro), var(--shv-ouro));
+}
+.shv-gerador .shv-rodape .shv-primario:hover { filter: brightness(1.08); }
+.shv-gerador .shv-passos {
+  margin-top: 0.7rem; padding: 0.6rem 0.8rem; border: 1px dashed var(--shv-borda); border-radius: 8px; background: rgba(0,0,0,0.18);
+}
+.shv-gerador .shv-passos h4 { margin: 0 0 0.4rem; border: none; color: var(--shv-ouro-claro); font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.04em; }
+.shv-gerador .shv-passos h4 i { color: var(--shv-uni); }
+.shv-gerador .shv-passos ol { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 0.4rem; }
+.shv-gerador .shv-passos li { display: flex; gap: 0.5rem; align-items: baseline; font-size: 0.8rem; color: var(--shv-apagado); line-height: 1.35; }
+.shv-gerador .shv-passos li i { flex: 0 0 1rem; color: var(--shv-uni); text-align: center; }
+@media (max-width: 760px) { .shv-gerador .shv-gerador-corpo { grid-template-columns: 1fr; } }
 .shv-abrir-gerador { flex: 0 0 100%; }
 
 /* Cartão de acúmulo */
 .shv-acumulo-card .shv-botoes { display: flex; flex-wrap: wrap; gap: 4px; }
 .shv-acumulo-card .shv-botoes button { flex: 1 1 45%; line-height: 1.6; }
+
+/* Fases de chefe: anúncio no chat */
+.shv-fase-banner {
+  display: flex; gap: 0.6rem; align-items: center; padding: 0.5rem 0.6rem; border-radius: 6px;
+  border: 1px solid #8a6d3b; color: #efe4cc;
+  background: radial-gradient(circle at 20% 50%, rgba(170, 40, 30, 0.45), transparent 70%), linear-gradient(135deg, #1b1510, #2b1d14);
+  box-shadow: inset 0 0 18px rgba(0,0,0,0.6);
+}
+.shv-fase-banner img { width: 56px; height: 56px; object-fit: cover; border: 1px solid #c9a55b; border-radius: 4px; flex: 0 0 56px; }
+.shv-fase-banner .shv-fase-kicker { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.18em; color: #e0b86a; }
+.shv-fase-banner h3 { margin: 0.1rem 0 0.2rem; border: none; color: #fff3da; font-size: 1.15rem; text-shadow: 0 0 8px rgba(255,120,60,0.6); }
+.shv-fase-banner p { margin: 0; font-size: 0.82rem; line-height: 1.35; color: #d9ccb3; }
+/* Fases: pedido ao mestre */
+.shv-fase-pedido header { font-size: 0.95rem; margin-bottom: 0.25rem; }
+.shv-fase-pedido header i { color: #a8322a; }
+.shv-fase-pedido .shv-fase-desc { font-style: italic; font-size: 0.8rem; opacity: 0.85; }
+.shv-fase-pedido .shv-fase-botoes { display: flex; gap: 4px; }
+.shv-fase-pedido .shv-fase-botoes button { flex: 1; line-height: 1.7; }
+/* Fases: editor */
+.shv-fases-editor .window-content { gap: 0.5rem; }
+.shv-fases-editor .shv-fases-cab { display: flex; justify-content: space-between; align-items: center; gap: 0.6rem; }
+.shv-fases-editor .shv-fases-cab label { display: flex; gap: 0.4rem; align-items: center; }
+.shv-fases-editor .shv-fases-estado em { margin-left: 0.4rem; color: #c0392b; }
+.shv-fases-editor .shv-fases-lista { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0.45rem; }
+.shv-fases-editor .shv-fase { border: 1px solid var(--color-border, #7a7971); border-left: 4px solid #8a6d3b; border-radius: 5px; padding: 0.4rem 0.5rem; display: flex; flex-direction: column; gap: 0.3rem; }
+.shv-fases-editor .shv-fase.feita { opacity: 0.6; border-left-color: #556b2f; }
+.shv-fases-editor .shv-fase.proxima { border-left-color: #b03a2e; box-shadow: 0 0 8px -3px #b03a2e; }
+.shv-fases-editor .shv-fase-topo { display: flex; gap: 0.4rem; align-items: center; }
+.shv-fases-editor .shv-fase-topo input { flex: 1; font-weight: bold; }
+.shv-fases-editor .shv-fase-num { width: 1.5rem; height: 1.5rem; border-radius: 50%; display: grid; place-items: center; background: #3a2a1c; color: #f1d9a6; font-size: 0.8rem; }
+.shv-fases-editor .shv-fase-tipo { font-size: 0.72rem; padding: 0 0.4rem; border-radius: 8px; background: rgba(138,109,59,0.25); }
+.shv-fases-editor .shv-fase-campos { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; font-size: 0.82rem; }
+.shv-fases-editor .shv-fase-campos label { display: flex; gap: 0.3rem; align-items: center; }
+.shv-fases-editor .shv-pct input { width: 3.5rem; }
+.shv-fases-editor .shv-fase-resumo { margin: 0; font-size: 0.75rem; opacity: 0.8; }
+.shv-fases-editor .shv-vazio { font-style: italic; opacity: 0.75; padding: 0.4rem; }
+.shv-fases-editor .shv-fases-drop { border: 2px dashed #8a6d3b; border-radius: 6px; padding: 0.6rem; text-align: center; font-size: 0.8rem; opacity: 0.85; }
+.shv-fases-editor .shv-fases-acoes { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+.shv-fases-editor .shv-fases-acoes button { flex: 1 1 45%; }

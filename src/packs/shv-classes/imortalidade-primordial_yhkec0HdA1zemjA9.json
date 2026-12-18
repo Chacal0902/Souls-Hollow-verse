@@ -5,7 +5,7 @@
  "img": "icons/commodities/gems/gem-faceted-radiant-teal.webp",
  "system": {
   "description": {
-   "value": "<p>Uma vez por descanso longo, quando cairia a 0 PV, você vira cristal: fica com 1 PV, imune a dano até o fim do seu próximo turno e então recupera 4d10 PV. Se o Mestre usar a regra de Esvaziamento, ganha 1 nível.</p><section class=\"secret\" id=\"secret-cYlYrbE2OSVAIFNm\"><p><strong>Nota do Foundry</strong></p><p>Com a regra de Esvaziamento, ganhe 1 nível ao usar.</p></section>",
+   "value": "<p>Uma vez por descanso longo, quando cairia a 0 PV, você vira cristal: fica com 1 PV, imune a dano até o fim do seu próximo turno e então recupera 4d10 PV. Se o Mestre usar a regra de Esvaziamento, ganha 1 nível.</p><section class=\"secret\" id=\"secret-Y2epB3AYzbymnHmQ\"><p><strong>Nota do Foundry</strong></p><p>Ao cair a 0 PV, o módulo oferece a forma de cristal. Com a regra de Esvaziamento, o nível é somado sozinho.</p></section>",
    "chat": ""
   },
   "source": {
@@ -129,7 +129,16 @@
      "requireMagic": false
     },
     "behaviors": [],
-    "flags": {}
+    "flags": {
+     "souls-hollow-verse": {
+      "auto": {
+       "recurso": {
+        "item": "esvaziamento",
+        "qtd": -1
+       }
+      }
+     }
+    }
    },
    "9E7aCBIDTQNwUbNM": {
     "type": "heal",
@@ -418,7 +427,10 @@
  },
  "flags": {
   "souls-hollow-verse": {
-   "dbId": "ds-sub-feiticaria-cristal:imortalidade-primordial"
+   "dbId": "ds-sub-feiticaria-cristal:imortalidade-primordial",
+   "aoZerarPV": {
+    "atividade": "Virar Cristal"
+   }
   }
  },
  "_stats": {

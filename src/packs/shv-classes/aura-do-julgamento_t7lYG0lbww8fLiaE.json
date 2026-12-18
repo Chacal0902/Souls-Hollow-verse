@@ -5,7 +5,7 @@
  "img": "icons/magic/holy/barrier-shield-winged-cross.webp",
  "system": {
   "description": {
-   "value": "<p>Criaturas hostis a 10 pés (30 no 18º) têm desvantagem em testes de resistência contra suas magias de paladino.</p><section class=\"secret\" id=\"secret-bCfcGrtl9XN9HhAq\"><p><strong>Nota do Foundry</strong></p><p>Criaturas hostis a 10 pés (30 no 18º) têm desvantagem nos testes contra suas magias de paladino.</p></section>",
+   "value": "<p>Criaturas hostis a 10 pés (30 no 18º) têm desvantagem em testes de resistência contra suas magias de paladino.</p><section class=\"secret\" id=\"secret-nAVboYlRLE3kVwL7\"><p><strong>Nota do Foundry</strong></p><p>A aura acompanha o token (Aura Effects, ou o script do módulo com um Mestre conectado). A desvantagem sai sozinha com o MidiQOL.</p></section>",
    "chat": ""
   },
   "source": {
@@ -37,7 +37,77 @@
   "advancement": {},
   "enchant": {}
  },
- "effects": [],
+ "effects": [
+  {
+   "_id": "xu55ixmMhr75zaYJ",
+   "name": "Aura do Julgamento",
+   "img": "icons/magic/holy/barrier-shield-winged-blue.webp",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "flags.midi-qol.disadvantage.save.all",
+      "value": "item?.type === \"spell\" && item?.system?.sourceClass === \"paladin\"",
+      "type": "override",
+      "phase": "initial",
+      "priority": null,
+      "_id": "a3NIJrtX4iLiVR6V",
+      "conditions": "{}",
+      "replacement": ""
+     }
+    ],
+    "rider": {
+     "statuses": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": false
+   },
+   "disabled": true,
+   "transfer": false,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "Desvantagem nos testes contra as magias de paladino de quem emana a aura.",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {
+    "souls-hollow-verse": {
+     "aura": {
+      "raio": "10 + 20 * floor(@classes.paladin.levels / 18)",
+      "disposicao": -1,
+      "aplicaASi": false
+     }
+    }
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!t7lYG0lbww8fLiaE.xu55ixmMhr75zaYJ"
+  }
+ ],
  "folder": "qWC28YYG7yGTEDoL",
  "sort": 0,
  "ownership": {

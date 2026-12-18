@@ -1,0 +1,198 @@
+{
+ "_id": "GTTf9Ed6layel99K",
+ "name": "Discípulo do Escudo",
+ "type": "feat",
+ "img": "icons/equipment/shield/kite-steel-boss-gold.webp",
+ "system": {
+  "description": {
+   "value": "<p>Enquanto empunha um escudo e não está incapacitado, você soma o bônus de CA do escudo aos seus testes de resistência de Destreza.</p><p><strong>Escudo pesado.</strong> Quando um efeito permite um teste de resistência de Destreza para sofrer só metade do dano, você não sofre dano algum se passar.</p><section class=\"secret\" id=\"secret-6Mh3mKydpRP6zOwA\"><p><strong>Nota do Foundry</strong></p><p>O MidiQOL aplica a evasão do escudo pesado; sem ele, o Mestre ajusta o dano.</p></section>",
+   "chat": ""
+  },
+  "source": {
+   "custom": "",
+   "rules": "2024",
+   "book": "Souls Hollow Verse",
+   "page": "",
+   "license": "",
+   "revision": 1
+  },
+  "uses": {
+   "spent": 0,
+   "recovery": [],
+   "max": ""
+  },
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "level": 7,
+   "items": [],
+   "repeatable": false
+  },
+  "properties": [],
+  "requirements": "Mestre do Escudo",
+  "identifier": "discipulo-do-escudo",
+  "activities": {},
+  "advancement": {},
+  "enchant": {}
+ },
+ "effects": [
+  {
+   "_id": "PVSsZ4MaQR0sxKdY",
+   "name": "Discípulo do Escudo",
+   "img": "icons/equipment/shield/kite-steel-boss-gold.webp",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.abilities.dex.bonuses.save",
+      "value": "+@attributes.ac.shield",
+      "type": "add",
+      "phase": "initial",
+      "priority": null,
+      "_id": "uHTFddfWKHBsQ83Q",
+      "conditions": "{}",
+      "replacement": ""
+     }
+    ],
+    "rider": {
+     "statuses": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": false
+   },
+   "disabled": true,
+   "transfer": true,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "Soma o bônus de CA do escudo aos testes de resistência de Destreza.",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {
+    "souls-hollow-verse": {
+     "requer": {
+      "escudo": "qualquer"
+     }
+    }
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!GTTf9Ed6layel99K.PVSsZ4MaQR0sxKdY"
+  },
+  {
+   "_id": "y7ckIayT0fcTRiQk",
+   "name": "Discípulo do Escudo (escudo pesado)",
+   "img": "icons/equipment/shield/wardoor-wooden-boss-brown.webp",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "flags.midi-qol.semiSuperSaver.dex",
+      "value": "1",
+      "type": "override",
+      "phase": "initial",
+      "priority": null,
+      "_id": "og81rpwu1wrAG3wY",
+      "conditions": "{}",
+      "replacement": ""
+     }
+    ],
+    "rider": {
+     "statuses": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": false
+   },
+   "disabled": true,
+   "transfer": true,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "Passar num teste de Destreza para metade do dano anula todo o dano.",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {
+    "souls-hollow-verse": {
+     "requer": {
+      "escudo": "pesado"
+     }
+    }
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!GTTf9Ed6layel99K.y7ckIayT0fcTRiQk"
+  }
+ ],
+ "folder": "PtpXIXaKL0kQOCQH",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "souls-hollow-verse": {
+   "dbId": "cn-mestre-do-escudo:discipulo-do-escudo"
+  }
+ },
+ "_stats": {
+  "duplicateSource": null,
+  "coreVersion": "14.369",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2",
+  "createdTime": 1796083200000,
+  "modifiedTime": 1796083200000,
+  "lastModifiedBy": "shvbuilder000000",
+  "exportSource": null,
+  "compendiumSource": null
+ },
+ "_key": "!items!GTTf9Ed6layel99K"
+}

@@ -65,6 +65,7 @@ function preDano(config, dialog) {
 async function aoAcertar(activity, alvos, { corpo, critico }) {
   const atacante = activity?.actor;
   if (!atacante) return;
+  Hooks.callAll("shvAcerto", { activity, alvos, corpo, critico });
   // acúmulos
   if (setting("acumuloAutomatico")) {
     const acs = acumulosDaAtividade(activity);
@@ -168,6 +169,10 @@ function registrarMidi() {
   });
   Hooks.on("midi-qol.RollComplete", async wf => {
     const activity = wf.activity;
+    if (activity?.type === "save") {
+      Hooks.callAll("shvFalhaResistencia", { activity, alvos: [...(wf.failedSaves ?? [])].map(t => t.actor ?? t).filter(Boolean) });
+    }
+    Hooks.callAll("shvFluxoCompleto", wf);
     if (!activity || activity.type === "attack" || !setting("acumuloAutomatico")) return;
     const acs = acumulosDaAtividade(activity);
     if (!acs.length) return;

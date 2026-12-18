@@ -4,14 +4,105 @@
  "type": "equipment",
  "img": "icons/commodities/gems/gem-fragments-teal.webp",
  "system": {
-  "activities": {},
+  "activities": {
+   "kKmB7qlQjUb26dwp": {
+    "type": "utility",
+    "name": "Escolher",
+    "_id": "kKmB7qlQjUb26dwp",
+    "activation": {
+     "type": "",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": []
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "self",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 100000,
+    "roll": {
+     "prompt": false,
+     "visible": false,
+     "name": "",
+     "formula": ""
+    },
+    "img": null,
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {
+     "souls-hollow-verse": {
+      "auto": {
+       "escolher": {
+        "grupo": "reliquia",
+        "max": 2
+       }
+      }
+     }
+    }
+   }
+  },
   "uses": {
    "spent": 0,
    "recovery": [],
    "max": ""
   },
   "description": {
-   "value": "<p><em>Item maravilhoso, incomum a raro (requer sintonia)</em></p><blockquote class=\"shv-epigrafe\"><p><em>Relíquias equipáveis que dão bônus durante uma expedição.</em></p></blockquote><p>Escolha 1 a 3 efeitos ao sintonizar: +1d4 em testes de resistência; +10 pés de deslocamento ao anoitecer; começa a expedição com uma arma rara; recupera 1 carga de frasco ao derrotar chefe de campo.</p><p class=\"shv-fonte\"><small>Original: Relic · Jogo: Nightreign</small></p><section class=\"secret\" id=\"secret-EBmZ1l7Lk3aeqi5u\"><p><strong>Nota do Foundry</strong></p><p>Ligue os efeitos escolhidos ao sintonizar.</p></section>",
+   "value": "<p><em>Item maravilhoso, incomum a raro (requer sintonia)</em></p><blockquote class=\"shv-epigrafe\"><p><em>Relíquias equipáveis que dão bônus durante uma expedição.</em></p></blockquote><p>Escolha 1 a 3 efeitos ao sintonizar: +1d4 em testes de resistência; +10 pés de deslocamento ao anoitecer; começa a expedição com uma arma rara; recupera 1 carga de frasco ao derrotar chefe de campo.</p><p class=\"shv-fonte\"><small>Original: Relic · Jogo: Nightreign</small></p>",
    "chat": ""
   },
   "identifier": "reliquia-da-noite",
@@ -109,7 +200,11 @@
    "tint": "#ffffff",
    "statuses": [],
    "sort": 0,
-   "flags": {},
+   "flags": {
+    "souls-hollow-verse": {
+     "escolha": "reliquia"
+    }
+   },
    "start": null,
    "showIcon": 1,
    "folder": null,
@@ -170,7 +265,11 @@
    "tint": "#ffffff",
    "statuses": [],
    "sort": 0,
-   "flags": {},
+   "flags": {
+    "souls-hollow-verse": {
+     "escolha": "reliquia"
+    }
+   },
    "start": null,
    "showIcon": 1,
    "folder": null,
@@ -188,7 +287,7 @@
    "_key": "!items.effects!kATvkHczPfYZON0s.crubu46OYp9SPf1V"
   }
  ],
- "folder": "scOZB5Hfrv4p2TKP",
+ "folder": "Hgf7ejPhwTeuTKky",
  "sort": 0,
  "ownership": {
   "default": 0

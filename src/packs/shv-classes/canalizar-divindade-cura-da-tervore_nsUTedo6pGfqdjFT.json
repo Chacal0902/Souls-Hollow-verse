@@ -5,7 +5,7 @@
  "img": "icons/magic/nature/tree-bare-glow-yellow.webp",
  "system": {
   "description": {
-   "value": "<p>Ação: você e aliados a 30 pés recuperam 2d8 + nível de paladino PV e removem um Acúmulo de status.</p><section class=\"secret\" id=\"secret-AjR4ZkkLlD054acx\"><p><strong>Nota do Foundry</strong></p><p>Cada criatura curada também remove um Acúmulo de status.</p></section>",
+   "value": "<p>Ação: você e aliados a 30 pés recuperam 2d8 + nível de paladino PV e removem um Acúmulo de status.</p>",
    "chat": ""
   },
   "source": {
@@ -52,7 +52,7 @@
      "targets": [
       {
        "type": "itemUses",
-       "value": "@channel-divinity-paladin",
+       "value": "1",
        "target": "",
        "scaling": {}
       }
@@ -152,7 +152,14 @@
  },
  "flags": {
   "souls-hollow-verse": {
-   "dbId": "er-sub-cavaleiro-arvore:canalizar-divindade-cura-da-tervore"
+   "dbId": "er-sub-cavaleiro-arvore:canalizar-divindade-cura-da-tervore",
+   "links": [
+    {
+     "activity": "eWfsr0QOpyZs0bKF",
+     "index": 0,
+     "identifier": "channel-divinity-paladin"
+    }
+   ]
   }
  },
  "_stats": {

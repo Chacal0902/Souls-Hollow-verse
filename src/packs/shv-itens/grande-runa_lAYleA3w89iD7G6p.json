@@ -4,14 +4,105 @@
  "type": "equipment",
  "img": "icons/magic/symbols/runes-carved-stone-yellow.webp",
  "system": {
-  "activities": {},
+  "activities": {
+   "4yUmGfsqxPWsId1x": {
+    "type": "utility",
+    "name": "Escolher",
+    "_id": "4yUmGfsqxPWsId1x",
+    "activation": {
+     "type": "",
+     "value": null,
+     "override": false,
+     "condition": ""
+    },
+    "consumption": {
+     "scaling": {
+      "allowed": false,
+      "max": ""
+     },
+     "spellSlot": true,
+     "targets": []
+    },
+    "description": {
+     "chatFlavor": ""
+    },
+    "duration": {
+     "units": "inst",
+     "concentration": false,
+     "override": false,
+     "value": "",
+     "special": ""
+    },
+    "effects": [],
+    "range": {
+     "override": false,
+     "units": "self",
+     "special": "",
+     "value": ""
+    },
+    "target": {
+     "template": {
+      "contiguous": false,
+      "units": "ft",
+      "type": "",
+      "stationary": false,
+      "size": "",
+      "count": "",
+      "width": "",
+      "height": ""
+     },
+     "affects": {
+      "choice": false,
+      "count": "",
+      "type": "self",
+      "special": ""
+     },
+     "override": false,
+     "prompt": true
+    },
+    "uses": {
+     "spent": 0,
+     "recovery": [],
+     "max": ""
+    },
+    "sort": 100000,
+    "roll": {
+     "prompt": false,
+     "visible": false,
+     "name": "",
+     "formula": ""
+    },
+    "img": null,
+    "visibility": {
+     "identifier": "",
+     "level": {
+      "min": null,
+      "max": null
+     },
+     "requireAttunement": false,
+     "requireIdentification": false,
+     "requireMagic": false
+    },
+    "behaviors": [],
+    "flags": {
+     "souls-hollow-verse": {
+      "auto": {
+       "escolher": {
+        "grupo": "grande-runa",
+        "max": 1
+       }
+      }
+     }
+    }
+   }
+  },
   "uses": {
    "spent": 0,
    "recovery": [],
    "max": ""
   },
   "description": {
-   "value": "<p><em>Item maravilhoso, artefato (requer sintonia)</em></p><blockquote class=\"shv-epigrafe\"><p><em>Fragmento do Anel Prístino que um semideus carregava.</em></p></blockquote><p>Precisa ser restaurada numa Torre Divina. Ativa com um Arco Rúnico (consumível) até a próxima morte. Exemplos: Godrick (+1 em todos os atributos); Radahn (+10% PV e +2 CA); Morgott (+25% PV máximos); Rykard (cura 2d8 ao derrotar inimigos); Mohg (invocados ganham +2 em ataques); Malenia (Sede de Vida: cura 1d6 por acerto).</p><p class=\"shv-fonte\"><small>Original: Great Rune · Jogo: ER</small></p><section class=\"secret\" id=\"secret-pGZJBzKWWQWx0bfC\"><p><strong>Nota do Foundry</strong></p><p>Ligue o efeito da runa ativa com o Arco Rúnico; desligue ao morrer.</p></section>",
+   "value": "<p><em>Item maravilhoso, artefato (requer sintonia)</em></p><blockquote class=\"shv-epigrafe\"><p><em>Fragmento do Anel Prístino que um semideus carregava.</em></p></blockquote><p>Precisa ser restaurada numa Torre Divina. Ativa com um Arco Rúnico (consumível) até a próxima morte. Exemplos: Godrick (+1 em todos os atributos); Radahn (+10% PV e +2 CA); Morgott (+25% PV máximos); Rykard (cura 2d8 ao derrotar inimigos); Mohg (invocados ganham +2 em ataques); Malenia (Sede de Vida: cura 1d6 por acerto).</p><p class=\"shv-fonte\"><small>Original: Great Rune · Jogo: ER</small></p><section class=\"secret\" id=\"secret-LCAULmnlDVDzesvz\"><p><strong>Nota do Foundry</strong></p><p>A runa de Godrick dá +1 em todos os atributos: ajuste na ficha.</p></section>",
    "chat": ""
   },
   "identifier": "grande-runa",
@@ -98,7 +189,11 @@
    "tint": "#ffffff",
    "statuses": [],
    "sort": 0,
-   "flags": {},
+   "flags": {
+    "souls-hollow-verse": {
+     "escolha": "grande-runa"
+    }
+   },
    "start": null,
    "showIcon": 1,
    "folder": null,
@@ -169,7 +264,11 @@
    "tint": "#ffffff",
    "statuses": [],
    "sort": 0,
-   "flags": {},
+   "flags": {
+    "souls-hollow-verse": {
+     "escolha": "grande-runa"
+    }
+   },
    "start": null,
    "showIcon": 1,
    "folder": null,
@@ -230,7 +329,11 @@
    "tint": "#ffffff",
    "statuses": [],
    "sort": 0,
-   "flags": {},
+   "flags": {
+    "souls-hollow-verse": {
+     "escolha": "grande-runa"
+    }
+   },
    "start": null,
    "showIcon": 1,
    "folder": null,
@@ -280,7 +383,11 @@
    "tint": "#ffffff",
    "statuses": [],
    "sort": 0,
-   "flags": {},
+   "flags": {
+    "souls-hollow-verse": {
+     "escolha": "grande-runa"
+    }
+   },
    "start": null,
    "showIcon": 1,
    "folder": null,
@@ -330,7 +437,11 @@
    "tint": "#ffffff",
    "statuses": [],
    "sort": 0,
-   "flags": {},
+   "flags": {
+    "souls-hollow-verse": {
+     "escolha": "grande-runa"
+    }
+   },
    "start": null,
    "showIcon": 1,
    "folder": null,
@@ -380,7 +491,11 @@
    "tint": "#ffffff",
    "statuses": [],
    "sort": 0,
-   "flags": {},
+   "flags": {
+    "souls-hollow-verse": {
+     "escolha": "grande-runa"
+    }
+   },
    "start": null,
    "showIcon": 1,
    "folder": null,
@@ -398,7 +513,7 @@
    "_key": "!items.effects!lAYleA3w89iD7G6p.9E7qUu1rAZ7fM8Sf"
   }
  ],
- "folder": "scOZB5Hfrv4p2TKP",
+ "folder": "Hgf7ejPhwTeuTKky",
  "sort": 0,
  "ownership": {
   "default": 0

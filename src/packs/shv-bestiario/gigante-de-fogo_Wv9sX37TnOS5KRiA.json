@@ -538,7 +538,7 @@
   },
   "details": {
    "biography": {
-    "value": "<blockquote class=\"shv-epigrafe\"><p><em>O último gigante, guardando a Chama da Ruína com um olho no próprio ventre.</em></p></blockquote><p>Marika o deixou vivo para guardar a chama. Ao perder uma perna, arranca-a e luta rastejando.</p><h3>Fases</h3><p><strong>Fase 2 — Rasteja e Queima.</strong> Arranca a perna e rasteja; ganha Fogo da Ruína (Recarga 5-6): cone de 90 pés, 63 (18d6) de fogo, Destreza CD 21.</p><p><strong>Recompensa:</strong> 180.000 runas, Lembrança do Gigante de Fogo</p><p class=\"shv-fonte\"><small>Original: Fire Giant · Jogo: ER</small></p>",
+    "value": "<blockquote class=\"shv-epigrafe\"><p><em>O último gigante, guardando a Chama da Ruína com um olho no próprio ventre.</em></p></blockquote><p>Marika o deixou vivo para guardar a chama. Ao perder uma perna, arranca-a e luta rastejando.</p><h3>Fases</h3><p><strong>Fase 2 — Rasteja e Queima.</strong> O gigante arranca a perna presa e se arrasta, cuspindo o fogo da ruína.</p><p><strong>Recompensa:</strong> 180.000 runas, Lembrança do Gigante de Fogo</p><p class=\"shv-fonte\"><small>Original: Fire Giant · Jogo: ER</small></p>",
     "public": ""
    },
    "alignment": "Caótico Neutro",
@@ -839,73 +839,6 @@
    "folder": null
   },
   {
-   "_id": "Z4bi5c9PNwi327y2",
-   "name": "Fase: Fase 2 — Rasteja e Queima",
-   "type": "feat",
-   "img": "icons/svg/aura.svg",
-   "system": {
-    "description": {
-     "value": "<p>Arranca a perna e rasteja; ganha Fogo da Ruína (Recarga 5-6): cone de 90 pés, 63 (18d6) de fogo, Destreza CD 21.</p>",
-     "chat": ""
-    },
-    "source": {
-     "custom": "",
-     "rules": "2024",
-     "book": "Souls Hollow Verse",
-     "page": "",
-     "license": "",
-     "revision": 1
-    },
-    "uses": {
-     "max": "1",
-     "recovery": [
-      {
-       "period": "recharge",
-       "formula": "5",
-       "type": "recoverAll"
-      }
-     ],
-     "spent": 0
-    },
-    "type": {
-     "value": "monster",
-     "subtype": ""
-    },
-    "prerequisites": {
-     "level": null,
-     "items": [],
-     "repeatable": false
-    },
-    "properties": [
-     "trait"
-    ],
-    "requirements": "",
-    "identifier": "fase-fase-2-rasteja-e-queima",
-    "activities": {},
-    "advancement": {},
-    "enchant": {}
-   },
-   "effects": [],
-   "sort": 300000,
-   "ownership": {
-    "default": 0
-   },
-   "flags": {},
-   "_stats": {
-    "duplicateSource": null,
-    "coreVersion": "14.369",
-    "systemId": "dnd5e",
-    "systemVersion": "6.1.2",
-    "createdTime": 1796083200000,
-    "modifiedTime": 1796083200000,
-    "lastModifiedBy": "shvbuilder000000",
-    "exportSource": null,
-    "compendiumSource": null
-   },
-   "_key": "!actors.items!Wv9sX37TnOS5KRiA.Z4bi5c9PNwi327y2",
-   "folder": null
-  },
-  {
    "_id": "SGGJ6cy3JnkMSuOF",
    "name": "Ataques Múltiplos",
    "type": "feat",
@@ -1027,7 +960,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 400000,
+   "sort": 300000,
    "ownership": {
     "default": 0
    },
@@ -1265,7 +1198,7 @@
     }
    },
    "effects": [],
-   "sort": 500000,
+   "sort": 400000,
    "ownership": {
     "default": 0
    },
@@ -1503,7 +1436,7 @@
     }
    },
    "effects": [],
-   "sort": 600000,
+   "sort": 500000,
    "ownership": {
     "default": 0
    },
@@ -1673,7 +1606,7 @@
     "enchant": {}
    },
    "effects": [],
-   "sort": 700000,
+   "sort": 600000,
    "ownership": {
     "default": 0
    },
@@ -1694,7 +1627,7 @@
   }
  ],
  "effects": [],
- "folder": "8ZIeJiDBUAb37fNf",
+ "folder": "s1PyMesq87mW6Eqj",
  "sort": 0,
  "ownership": {
   "default": 0
@@ -1798,7 +1731,197 @@
     "gigante",
     "chefe",
     "chama da ruína"
-   ]
+   ],
+   "fases": {
+    "modo": "padrao",
+    "lista": [
+     {
+      "id": "ecglPIOcCDAtaTR0",
+      "nome": "Fase 2 — Rasteja e Queima",
+      "desc": "O gigante arranca a perna presa e se arrasta, cuspindo o fogo da ruína.",
+      "gatilho": {
+       "tipo": "pv",
+       "pct": 50
+      },
+      "tipo": "alterar",
+      "update": {
+       "system.attributes.movement.speeds.walk": "20"
+      },
+      "criar": [
+       {
+        "_id": "2XtbmagYwic3iH1y",
+        "name": "Fogo da Ruína",
+        "type": "feat",
+        "img": "icons/magic/fire/explosion-fireball-large-red-orange.webp",
+        "system": {
+         "description": {
+          "value": "<p>Cone de 90 pés. Cada criatura na área faz teste de Destreza CD 21. Falha: 63 (18d6) fogo; sucesso: metade. (Recarga 5-6)</p>",
+          "chat": ""
+         },
+         "source": {
+          "custom": "",
+          "rules": "2024",
+          "book": "Souls Hollow Verse",
+          "page": "",
+          "license": "",
+          "revision": 1
+         },
+         "uses": {
+          "max": "1",
+          "recovery": [
+           {
+            "period": "recharge",
+            "formula": "5",
+            "type": "recoverAll"
+           }
+          ],
+          "spent": 0
+         },
+         "type": {
+          "value": "monster",
+          "subtype": ""
+         },
+         "prerequisites": {
+          "level": null,
+          "items": [],
+          "repeatable": false
+         },
+         "properties": [],
+         "requirements": "",
+         "identifier": "fogo-da-ruina",
+         "activities": {
+          "ZJKsNJ825lLgZAL3": {
+           "type": "save",
+           "name": "",
+           "activation": {
+            "type": "action",
+            "value": null,
+            "override": false,
+            "condition": ""
+           },
+           "consumption": {
+            "scaling": {
+             "allowed": false,
+             "max": ""
+            },
+            "spellSlot": true,
+            "targets": [
+             {
+              "type": "itemUses",
+              "value": "1",
+              "target": "",
+              "scaling": {}
+             }
+            ]
+           },
+           "description": {
+            "chatFlavor": ""
+           },
+           "duration": {
+            "units": "inst",
+            "concentration": false,
+            "override": false,
+            "value": "",
+            "special": ""
+           },
+           "effects": [],
+           "range": {
+            "override": false,
+            "units": "self",
+            "special": "",
+            "value": ""
+           },
+           "target": {
+            "template": {
+             "contiguous": false,
+             "units": "ft",
+             "type": "cone",
+             "stationary": false,
+             "size": "90",
+             "count": "1",
+             "width": "",
+             "height": ""
+            },
+            "affects": {
+             "choice": false,
+             "count": "",
+             "type": "",
+             "special": ""
+            },
+            "override": false,
+            "prompt": true
+           },
+           "uses": {
+            "spent": 0,
+            "recovery": [],
+            "max": ""
+           },
+           "sort": 100000,
+           "img": null,
+           "save": {
+            "ability": [
+             "dex"
+            ],
+            "dc": {
+             "calculation": "",
+             "formula": "21"
+            },
+            "bonus": "",
+            "visible": true
+           },
+           "behaviors": [],
+           "flags": {},
+           "visibility": {
+            "identifier": "",
+            "level": {
+             "min": null,
+             "max": null
+            },
+            "requireAttunement": false,
+            "requireIdentification": false,
+            "requireMagic": false
+           },
+           "damage": {
+            "onSave": "half",
+            "parts": [
+             {
+              "number": 18,
+              "denomination": 6,
+              "bonus": "",
+              "custom": {
+               "enabled": false,
+               "formula": ""
+              },
+              "types": [
+               "fire"
+              ],
+              "modifiers": [],
+              "scaling": {
+               "number": 1,
+               "mode": "",
+               "formula": ""
+              }
+             }
+            ]
+           },
+           "_id": "ZJKsNJ825lLgZAL3"
+          }
+         },
+         "advancement": {},
+         "enchant": {}
+        },
+        "effects": [],
+        "sort": 910000,
+        "ownership": {
+         "default": 0
+        },
+        "flags": {}
+       }
+      ],
+      "remover": []
+     }
+    ]
+   }
   }
  },
  "_stats": {

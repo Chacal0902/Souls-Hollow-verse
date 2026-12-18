@@ -11,7 +11,7 @@
    "max": ""
   },
   "description": {
-   "value": "<p><em>Item maravilhoso, incomum</em></p><blockquote class=\"shv-epigrafe\"><p><em>Quatro fragmentos formam uma máscara nova.</em></p></blockquote><p>Juntando 4, seu máximo de PV aumenta em 5 permanentemente.</p><p class=\"shv-fonte\"><small>Original: Mask Shard · Jogo: HK/SS</small></p><section class=\"secret\" id=\"secret-LBRcAxNmQ21iiPTZ\"><p><strong>Nota do Foundry</strong></p><p>Junte 4 para +5 PV máximos permanentes (aumente o PV máximo na ficha).</p></section>",
+   "value": "<p><em>Item maravilhoso, incomum</em></p><blockquote class=\"shv-epigrafe\"><p><em>Quatro fragmentos formam uma máscara nova.</em></p></blockquote><p>Juntando 4, seu máximo de PV aumenta em 5 permanentemente.</p><p class=\"shv-fonte\"><small>Original: Mask Shard · Jogo: HK/SS</small></p><section class=\"secret\" id=\"secret-ZSGJ7FY5F5nHDcL8\"><p><strong>Nota do Foundry</strong></p><p>A cada 4 fragmentos na mesma pilha, +5 PV máximos (o módulo calcula pela quantidade; mantenha o item equipado).</p></section>",
    "chat": ""
   },
   "identifier": "fragmento-de-mascara",
@@ -64,8 +64,78 @@
   "strength": null,
   "proficient": null
  },
- "effects": [],
- "folder": "Qftksvh0y4zpsx9U",
+ "effects": [
+  {
+   "_id": "F5q6KECtcP8GVeyt",
+   "name": "Máscara Completa",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.attributes.hp.bonuses.overall",
+      "value": "0",
+      "type": "add",
+      "phase": "initial",
+      "priority": null,
+      "_id": "C3cOmSi8iZ9LLQ8p",
+      "conditions": "{}",
+      "replacement": ""
+     }
+    ],
+    "rider": {
+     "statuses": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": false
+   },
+   "disabled": false,
+   "transfer": true,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {
+    "souls-hollow-verse": {
+     "escalaQuantidade": {
+      "divisor": 4,
+      "valor": 5,
+      "mudanca": 0
+     }
+    }
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!MuXfM03pAOHVFfjM.F5q6KECtcP8GVeyt"
+  }
+ ],
+ "folder": "jZJd6RDYTqlJn5cV",
  "sort": 0,
  "ownership": {
   "default": 0

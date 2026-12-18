@@ -378,7 +378,7 @@ export class GeradorNPC extends ApplicationV2 {
     tag: "form",
     classes: ["shv-gerador"],
     window: { title: "SHV.Gerador.Titulo", icon: "fa-solid fa-dragon", resizable: true },
-    position: { width: 560, height: "auto" },
+    position: { width: 860, height: "auto" },
     form: { handler: GeradorNPC.#aoEnviar, closeOnSubmit: false, submitOnChange: false },
     actions: { nomeAleatorio: GeradorNPC.#nomeAleatorio, aleatorio: GeradorNPC.#tudoAleatorio }
   };
@@ -431,35 +431,87 @@ export class GeradorNPC extends ApplicationV2 {
     const tamanhos = Object.entries(CONFIG.DND5E.actorSizes).map(([k, v]) => opt(k, v.label ?? v, false)).join("");
     const moldes = Object.entries(MOLDES).map(([k, m]) =>
       `<option value="${k}" data-universo="${m.universo}">${esc(loc(m.nome))}${m.universo !== "comum" ? ` — ${esc(universos[m.universo] ?? "")}` : ""}</option>`).join("");
+    const iconesUni = { todos: "fa-infinity", "elden-ring": "fa-ring", "dark-souls": "fa-fire", bloodborne: "fa-moon",
+      "hollow-knight": "fa-bug" };
+    const tiles = Object.entries(universos).filter(([k]) => k !== "srd").map(([k, v]) =>
+      `<label class="shv-tile" data-uni="${k}" data-tooltip="${esc(v)}"><input type="radio" name="universo" value="${k}"${k === "todos" ? " checked" : ""}>
+        <i class="fa-solid ${iconesUni[k]}"></i><span>${esc(k === "hollow-knight" ? "Hollow Knight" : v)}</span></label>`).join("");
+    const iconesPapel = { bruto: "fa-hammer", soldado: "fa-shield-halved", agil: "fa-wind", atirador: "fa-crosshairs",
+      conjurador: "fa-hat-wizard", chefe: "fa-crown" };
+    const papeis = Object.entries(PAPEIS).map(([k, p]) =>
+      `<label class="shv-chip"><input type="radio" name="papel" value="${k}"${k === "soldado" ? " checked" : ""}>
+        <i class="fa-solid ${iconesPapel[k] ?? "fa-user"}"></i><span>${esc(loc(p.nome))}</span></label>`).join("");
+    const iNd = Math.max(0, NDS.indexOf(5));
     const html = `
       <div class="shv-gerador-corpo">
-        <p class="hint">${loc("SHV.Gerador.Dica")}</p>
-        <div class="form-group"><label>${loc("SHV.Gerador.Nome")}</label>
-          <div class="form-fields"><input type="text" name="nome" placeholder="${loc("SHV.Gerador.SemNome")}">
-          <button type="button" data-action="nomeAleatorio" data-tooltip="${loc("SHV.Gerador.NomeAleatorio")}"><i class="fa-solid fa-dice"></i></button></div></div>
-        <div class="form-group"><label>${loc("SHV.Gerador.Universo")}</label>
-          <div class="form-fields"><select name="universo">${Object.entries(universos).filter(([k]) => k !== "srd").map(([k, v]) => opt(k, v, k === "todos")).join("")}</select></div></div>
-        <div class="form-group"><label>${loc("SHV.Gerador.Base")}</label>
-          <div class="form-fields"><select name="base">${opt("", loc("SHV.Gerador.DoZero"), true)}${optBases}</select></div>
-          <p class="hint">${loc("SHV.Gerador.BaseDica")}</p></div>
-        <div class="form-group"><label>${loc("SHV.Gerador.ND")}</label>
-          <div class="form-fields"><select name="nd">${NDS.map(n => opt(n, rotuloND(n), n === 5)).join("")}</select></div></div>
-        <div class="form-group shv-so-zero"><label>${loc("SHV.Gerador.Papel.Rotulo")}</label>
-          <div class="form-fields"><select name="papel">${Object.entries(PAPEIS).map(([k, p]) => opt(k, loc(p.nome), k === "soldado")).join("")}</select></div></div>
-        <div class="form-group"><label>${loc("SHV.Gerador.Molde.Rotulo")}</label>
-          <div class="form-fields"><select name="molde">${moldes}</select></div></div>
-        <div class="form-group"><label>${loc("SHV.Gerador.Tamanho")}</label>
-          <div class="form-fields"><select name="tamanho">${opt("", loc("SHV.Gerador.DaBase"), true)}${tamanhos}</select></div></div>
-        <div class="form-group"><label>${loc("SHV.Gerador.Tipo")}</label>
-          <div class="form-fields"><select name="tipo">${opt("", loc("SHV.Gerador.DaBase"), true)}${tipos}</select></div></div>
-        <div class="form-group"><label>${loc("SHV.Gerador.Chefe")}</label>
-          <div class="form-fields"><input type="checkbox" name="chefe"></div>
-          <p class="hint">${loc("SHV.Gerador.ChefeDica")}</p></div>
-        <div class="shv-previa"></div>
+        <section class="shv-col shv-col-form">
+          <p class="shv-dica"><i class="fa-solid fa-circle-info"></i> ${loc("SHV.Gerador.Dica")}</p>
+
+          <fieldset class="shv-cartao">
+            <legend><i class="fa-solid fa-signature"></i> ${loc("SHV.Gerador.Nome")}</legend>
+            <div class="shv-linha">
+              <input type="text" name="nome" placeholder="${loc("SHV.Gerador.SemNome")}">
+              <button type="button" class="shv-icone" data-action="nomeAleatorio" data-tooltip="${loc("SHV.Gerador.NomeAleatorio")}"><i class="fa-solid fa-dice"></i></button>
+            </div>
+          </fieldset>
+
+          <fieldset class="shv-cartao">
+            <legend><i class="fa-solid fa-globe"></i> ${loc("SHV.Gerador.Universo")}</legend>
+            <div class="shv-tiles">${tiles}</div>
+          </fieldset>
+
+          <fieldset class="shv-cartao">
+            <legend><i class="fa-solid fa-book-skull"></i> ${loc("SHV.Gerador.Base")}</legend>
+            <select name="base">${opt("", loc("SHV.Gerador.DoZero"), true)}${optBases}</select>
+            <p class="shv-hint">${loc("SHV.Gerador.BaseDica")}</p>
+            <div class="shv-so-zero">
+              <span class="shv-subtitulo">${loc("SHV.Gerador.Papel.Rotulo")}</span>
+              <div class="shv-chips">${papeis}</div>
+            </div>
+          </fieldset>
+
+          <fieldset class="shv-cartao">
+            <legend><i class="fa-solid fa-skull"></i> ${loc("SHV.Gerador.ND")}</legend>
+            <div class="shv-nd">
+              <input type="range" name="ndIdx" min="0" max="${NDS.length - 1}" step="1" value="${iNd}">
+              <output class="shv-nd-valor">${rotuloND(NDS[iNd])}</output>
+              <input type="hidden" name="nd" value="${NDS[iNd]}">
+            </div>
+          </fieldset>
+
+          <fieldset class="shv-cartao">
+            <legend><i class="fa-solid fa-wand-magic-sparkles"></i> ${loc("SHV.Gerador.Molde.Rotulo")}</legend>
+            <select name="molde">${moldes}</select>
+            <div class="shv-grade2">
+              <label><span class="shv-subtitulo">${loc("SHV.Gerador.Tamanho")}</span>
+                <select name="tamanho">${opt("", loc("SHV.Gerador.DaBase"), true)}${tamanhos}</select></label>
+              <label><span class="shv-subtitulo">${loc("SHV.Gerador.Tipo")}</span>
+                <select name="tipo">${opt("", loc("SHV.Gerador.DaBase"), true)}${tipos}</select></label>
+            </div>
+            <label class="shv-chefe">
+              <input type="checkbox" name="chefe">
+              <span class="shv-chave"></span>
+              <span><strong><i class="fa-solid fa-crown"></i> ${loc("SHV.Gerador.Chefe")}</strong><br><small>${loc("SHV.Gerador.ChefeDica")}</small></span>
+            </label>
+          </fieldset>
+        </section>
+
+        <section class="shv-col shv-col-previa">
+          <div class="shv-previa"></div>
+          <div class="shv-passos">
+            <h4><i class="fa-solid fa-scroll"></i> ${loc("SHV.Gerador.Passos.Titulo")}</h4>
+            <ol>
+              <li><i class="fa-solid fa-book-skull"></i> ${loc("SHV.Gerador.Passos.Base")}</li>
+              <li><i class="fa-solid fa-scale-balanced"></i> ${loc("SHV.Gerador.Passos.Escala")}</li>
+              <li><i class="fa-solid fa-wand-magic-sparkles"></i> ${loc("SHV.Gerador.Passos.Molde")}</li>
+              <li><i class="fa-solid fa-folder-open"></i> ${loc("SHV.Gerador.Passos.Pasta")}</li>
+            </ol>
+          </div>
+        </section>
       </div>
-      <footer class="form-footer">
+      <footer class="shv-rodape">
         <button type="button" data-action="aleatorio"><i class="fa-solid fa-shuffle"></i> ${loc("SHV.Gerador.Aleatorio")}</button>
-        <button type="submit"><i class="fa-solid fa-dragon"></i> ${loc("SHV.Gerador.Gerar")}</button>
+        <button type="submit" class="shv-primario"><i class="fa-solid fa-dragon"></i> ${loc("SHV.Gerador.Gerar")}</button>
       </footer>`;
     const div = document.createElement("div");
     div.innerHTML = html;
@@ -473,15 +525,24 @@ export class GeradorNPC extends ApplicationV2 {
   _onRender() {
     const f = this.element;
     f.addEventListener("change", ev => this.#aoMudar(ev));
+    f.addEventListener("input", ev => { if (ev.target.name === "ndIdx" || ev.target.name === "nome") this.#aoMudar(ev); });
     this.#filtrar();
     this.#previa();
   }
 
+  #definirND(nd) {
+    const f = this.element;
+    const i = NDS.reduce((best, n, k) => (Math.abs(n - nd) < Math.abs(NDS[best] - nd) ? k : best), 0);
+    f.elements.ndIdx.value = String(i);
+    f.elements.nd.value = String(NDS[i]);
+  }
+
   #aoMudar(ev) {
     const f = this.element;
+    if (ev.target.name === "ndIdx") f.elements.nd.value = String(NDS[Number(ev.target.value)]);
     if (ev.target.name === "base" && ev.target.value) {
       const nd = ev.target.selectedOptions[0]?.dataset.nd;
-      if (nd != null) f.elements.nd.value = String(Number(nd));
+      if (nd != null) this.#definirND(Number(nd));
     }
     if (ev.target.name === "universo") this.#filtrar();
     this.#previa();
@@ -490,27 +551,59 @@ export class GeradorNPC extends ApplicationV2 {
   #filtrar() {
     const f = this.element;
     const u = f.elements.universo.value;
+    f.dataset.universo = u;
     for (const g of f.elements.base.querySelectorAll("optgroup")) {
       g.hidden = u !== "todos" && g.dataset.universo !== u && g.dataset.universo !== "srd";
     }
     for (const o of f.elements.molde.options) {
       o.hidden = u !== "todos" && o.dataset.universo !== u && o.dataset.universo !== "comum";
     }
+    if (f.elements.molde.selectedOptions[0]?.hidden) f.elements.molde.value = "nenhum";
     f.querySelector(".shv-so-zero").hidden = !!f.elements.base.value;
   }
 
   #previa() {
     const f = this.element;
+    const esc = foundry.utils.escapeHTML ?? (s => s);
     const s = estatisticas(Number(f.elements.nd.value));
     const papel = PAPEIS[f.elements.papel.value];
     const zero = !f.elements.base.value;
     f.querySelector(".shv-so-zero").hidden = !zero;
+    f.querySelector(".shv-nd-valor").textContent = rotuloND(s.nd);
     const ca = zero ? s.ca + (papel?.ca ?? 0) : s.ca;
     const pv = zero ? Math.round(s.pv * (papel?.pv ?? 1)) : s.pv;
-    f.querySelector(".shv-previa").innerHTML = `<h4>${loc("SHV.Gerador.Previa")} — ND ${rotuloND(s.nd)}</h4>
-      <ul><li>${loc("SHV.Gerador.PreviaCA")}: <strong>${ca}</strong></li><li>${loc("SHV.Gerador.PreviaPV")}: <strong>~${pv}</strong></li>
-      <li>${loc("SHV.Gerador.PreviaAtaque")}: <strong>+${s.ataque}</strong></li><li>${loc("SHV.Gerador.PreviaDano")}: <strong>~${s.dpr}</strong></li>
-      <li>${loc("SHV.Gerador.PreviaCD")}: <strong>${s.cd}</strong></li><li>${loc("SHV.Gerador.PreviaProf")}: <strong>+${s.prof}</strong></li></ul>`;
+    const baseOpt = f.elements.base.selectedOptions[0];
+    const nome = f.elements.nome.value.trim() || (zero ? loc("SHV.Gerador.SemNome")
+      : baseOpt.textContent.replace(/\s*\(ND[^)]*\)$/, ""));
+    const molde = MOLDES[f.elements.molde.value];
+    const chefe = f.elements.chefe.checked;
+    const tam = f.elements.tamanho.selectedOptions[0];
+    const tip = f.elements.tipo.selectedOptions[0];
+    const linhaTipo = [tam?.value ? tam.textContent : "", tip?.value ? tip.textContent : "",
+      zero ? loc(papel?.nome ?? "") : loc("SHV.Gerador.Base") + ": " + baseOpt.textContent.replace(/\s*\(ND[^)]*\)$/, "")]
+      .filter(Boolean).join(" · ");
+    const tracos = [...(molde?.tracos ?? [])];
+    if (molde?.acao) tracos.push({ nome: molde.acao.nome, desc: molde.acao.desc ?? "" });
+    const stat = (rot, val, ico) => `<div class="shv-stat"><i class="fa-solid ${ico}"></i><span>${rot}</span><strong>${val}</strong></div>`;
+    f.querySelector(".shv-previa").innerHTML = `
+      <div class="shv-bloco${chefe ? " shv-bloco-chefe" : ""}">
+        <header>
+          <h3>${esc(nome)}</h3>
+          <p>${esc(linhaTipo)}</p>
+          <span class="shv-selo">ND ${rotuloND(s.nd)}${chefe ? ` · <i class="fa-solid fa-crown"></i>` : ""}</span>
+        </header>
+        <div class="shv-stats">
+          ${stat(loc("SHV.Gerador.PreviaCA"), ca, "fa-shield")}
+          ${stat(loc("SHV.Gerador.PreviaPV"), "~" + pv, "fa-heart")}
+          ${stat(loc("SHV.Gerador.PreviaAtaque"), "+" + s.ataque, "fa-hand-fist")}
+          ${stat(loc("SHV.Gerador.PreviaDano"), "~" + s.dpr, "fa-burst")}
+          ${stat(loc("SHV.Gerador.PreviaCD"), s.cd, "fa-bullseye")}
+          ${stat(loc("SHV.Gerador.PreviaProf"), "+" + s.prof, "fa-star")}
+        </div>
+        ${tracos.length ? `<div class="shv-tracos"><h4>${esc(loc(molde.nome))}</h4>${tracos.map(t =>
+          `<p><strong>${esc(t.nome)}.</strong> ${esc(t.desc)}</p>`).join("")}</div>` : ""}
+        ${chefe ? `<div class="shv-tracos"><h4>${loc("SHV.Gerador.Chefe")}</h4><p>${loc("SHV.Gerador.ChefeDica")}</p></div>` : ""}
+      </div>`;
   }
 
   static #nomeAleatorio() {
@@ -518,6 +611,7 @@ export class GeradorNPC extends ApplicationV2 {
     const u = f.elements.universo.value;
     const lista = ["elden-ring", "dark-souls", "bloodborne", "hollow-knight"];
     f.elements.nome.value = nomeAleatorio(u === "todos" ? lista[Math.floor(Math.random() * 4)] : u);
+    this.#previa();
   }
 
   static #tudoAleatorio() {
@@ -525,16 +619,17 @@ export class GeradorNPC extends ApplicationV2 {
     const r = l => l[Math.floor(Math.random() * l.length)];
     const u = f.elements.universo.value;
     const moldes = [...f.elements.molde.options].filter(o => !o.hidden && o.value !== "nenhum");
-    f.elements.molde.value = r(moldes).value;
+    if (moldes.length) f.elements.molde.value = r(moldes).value;
     const bases = [...f.elements.base.querySelectorAll("optgroup:not([hidden]) option")]
       .filter(o => o.dataset.universo !== "srd" || u === "todos");
     if (Math.random() < 0.6 && bases.length) {
       const b = r(bases);
       f.elements.base.value = b.value;
-      f.elements.nd.value = String(Number(b.dataset.nd));
+      this.#definirND(Number(b.dataset.nd));
     } else {
       f.elements.base.value = "";
       f.elements.papel.value = r(Object.keys(PAPEIS));
+      this.#definirND(r(NDS));
     }
     GeradorNPC.#nomeAleatorio.call(this);
     this.#filtrar();

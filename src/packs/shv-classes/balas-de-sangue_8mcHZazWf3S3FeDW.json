@@ -5,7 +5,7 @@
  "img": "icons/skills/wounds/blood-drip-droplet-red.webp",
  "system": {
   "description": {
-   "value": "<p>Como ação bônus, perca 1d6 PV para carregar 5 balas de sangue: seus disparos causam +1d6 de dano até o fim do turno.</p><section class=\"secret\" id=\"secret-6vHmJq5TyZ3tV78s\"><p><strong>Nota do Foundry</strong></p><p>Aplique o dano a você mesmo e o efeito \"Balas de Sangue\" (5 balas, até o fim do turno).</p></section>",
+   "value": "<p>Como ação bônus, perca 1d6 PV para carregar 5 balas de sangue: seus disparos causam +1d6 de dano até o fim do turno.</p>",
    "chat": ""
   },
   "source": {
@@ -34,11 +34,10 @@
   "requirements": "Caçador de Armas de Truque",
   "identifier": "balas-de-sangue",
   "activities": {
-   "8bdskykAyxV8ojLe": {
-    "type": "damage",
+   "YxTvbPYBgCNgGhkI": {
+    "type": "utility",
     "name": "Sangrar (1d6 PV)",
-    "_id": "8bdskykAyxV8ojLe",
-    "sort": 100000,
+    "_id": "YxTvbPYBgCNgGhkI",
     "activation": {
      "type": "bonus",
      "value": null,
@@ -99,29 +98,12 @@
      "recovery": [],
      "max": ""
     },
-    "damage": {
-     "critical": {
-      "allow": false,
-      "bonus": ""
-     },
-     "parts": [
-      {
-       "number": 1,
-       "denomination": 6,
-       "bonus": "",
-       "custom": {
-        "enabled": false,
-        "formula": ""
-       },
-       "types": [],
-       "modifiers": [],
-       "scaling": {
-        "number": 1,
-        "mode": "",
-        "formula": ""
-       }
-      }
-     ]
+    "sort": 100000,
+    "roll": {
+     "prompt": false,
+     "visible": false,
+     "name": "",
+     "formula": ""
     },
     "img": null,
     "visibility": {
@@ -135,7 +117,13 @@
      "requireMagic": false
     },
     "behaviors": [],
-    "flags": {}
+    "flags": {
+     "souls-hollow-verse": {
+      "auto": {
+       "custoPV": "1d6"
+      }
+     }
+    }
    }
   },
   "advancement": {},

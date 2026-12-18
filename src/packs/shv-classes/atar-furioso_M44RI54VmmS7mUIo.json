@@ -5,7 +5,7 @@
  "img": "icons/magic/life/heart-glowing-red.webp",
  "system": {
   "description": {
-   "value": "<p>Durante a Fúria, Atar não cura na hora: em vez disso, você entra em frenesi por 3 turnos e cada acerto recupera 1d6 + mod. de Con PV.</p><section class=\"secret\" id=\"secret-z1bOYlYmx59c7VIp\"><p><strong>Nota do Foundry</strong></p><p>Na Fúria, use este Atar no lugar do Atar do Carretel (ele não cura na hora).</p></section>",
+   "value": "<p>Durante a Fúria, Atar não cura na hora: em vez disso, você entra em frenesi por 3 turnos e cada acerto recupera 1d6 + mod. de Con PV.</p><section class=\"secret\" id=\"secret-908ecvkDknWLmro0\"><p><strong>Nota do Foundry</strong></p><p>Na Fúria, use este Atar no lugar do Atar do Carretel. A cura de cada acerto é aplicada sozinha.</p></section>",
    "chat": ""
   },
   "source": {
@@ -53,7 +53,7 @@
      "targets": [
       {
        "type": "itemUses",
-       "value": "@seda=3",
+       "value": "3",
        "target": "",
        "scaling": {}
       }
@@ -125,99 +125,6 @@
     },
     "behaviors": [],
     "flags": {}
-   },
-   "L4TbFnvyVVCR4FbK": {
-    "type": "heal",
-    "_id": "L4TbFnvyVVCR4FbK",
-    "activation": {
-     "type": "",
-     "value": null,
-     "override": false,
-     "condition": ""
-    },
-    "consumption": {
-     "scaling": {
-      "allowed": false,
-      "max": ""
-     },
-     "spellSlot": true,
-     "targets": []
-    },
-    "description": {
-     "chatFlavor": ""
-    },
-    "duration": {
-     "units": "inst",
-     "concentration": false,
-     "override": false,
-     "value": "",
-     "special": ""
-    },
-    "effects": [],
-    "range": {
-     "override": false,
-     "units": "self",
-     "special": "",
-     "value": ""
-    },
-    "target": {
-     "template": {
-      "contiguous": false,
-      "units": "ft",
-      "type": "",
-      "stationary": false,
-      "size": "",
-      "count": "",
-      "width": "",
-      "height": ""
-     },
-     "affects": {
-      "choice": false,
-      "count": "",
-      "type": "self",
-      "special": ""
-     },
-     "override": false,
-     "prompt": true
-    },
-    "uses": {
-     "spent": 0,
-     "recovery": [],
-     "max": ""
-    },
-    "sort": 200000,
-    "healing": {
-     "number": 1,
-     "denomination": 6,
-     "bonus": "@abilities.con.mod",
-     "custom": {
-      "enabled": false,
-      "formula": ""
-     },
-     "types": [
-      "healing"
-     ],
-     "modifiers": [],
-     "scaling": {
-      "number": 1,
-      "mode": "",
-      "formula": ""
-     }
-    },
-    "name": "Acerto em Frenesi",
-    "img": null,
-    "visibility": {
-     "identifier": "",
-     "level": {
-      "min": null,
-      "max": null
-     },
-     "requireAttunement": false,
-     "requireIdentification": false,
-     "requireMagic": false
-    },
-    "behaviors": [],
-    "flags": {}
    }
   },
   "advancement": {},
@@ -257,7 +164,14 @@
    "tint": "#ffffff",
    "statuses": [],
    "sort": 0,
-   "flags": {},
+   "flags": {
+    "souls-hollow-verse": {
+     "curaAcerto": {
+      "formula": "1d6 + @abilities.con.mod",
+      "quando": "acerto"
+     }
+    }
+   },
    "start": null,
    "showIcon": 1,
    "folder": null,
@@ -282,7 +196,14 @@
  },
  "flags": {
   "souls-hollow-verse": {
-   "dbId": "hk-sub-brasao-fera:atar-furioso"
+   "dbId": "hk-sub-brasao-fera:atar-furioso",
+   "links": [
+    {
+     "activity": "YDrnkipVYLnh9mWx",
+     "index": 0,
+     "identifier": "seda"
+    }
+   ]
   }
  },
  "_stats": {

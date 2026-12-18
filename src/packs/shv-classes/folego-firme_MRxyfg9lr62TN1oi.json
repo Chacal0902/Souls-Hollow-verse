@@ -5,7 +5,7 @@
  "img": "icons/magic/air/air-burst-spiral-blue-gray.webp",
  "system": {
   "description": {
-   "value": "<p>Você recupera 1 uso de Fôlego quando rola iniciativa e quando acerta um crítico.</p><section class=\"secret\" id=\"secret-1pTroPLpJn4bsY9r\"><p><strong>Nota do Foundry</strong></p><p>Use \"Recuperar 1 Fôlego\" (no item Carregar o Ferrão) quando rolar iniciativa e quando acertar um crítico.</p></section>",
+   "value": "<p>Você recupera 1 uso de Fôlego quando rola iniciativa e quando acerta um crítico.</p><section class=\"secret\" id=\"secret-Y9vwL85kz5n9X0h7\"><p><strong>Nota do Foundry</strong></p><p>O Fôlego volta sozinho ao rolar iniciativa e ao acertar um crítico.</p></section>",
    "chat": ""
   },
   "source": {
@@ -37,7 +37,69 @@
   "advancement": {},
   "enchant": {}
  },
- "effects": [],
+ "effects": [
+  {
+   "_id": "H0Ou2rLLYBwm5Jl9",
+   "name": "Fôlego Firme",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "system": {
+    "changes": [],
+    "rider": {
+     "statuses": []
+    },
+    "origin": {
+     "actor": null,
+     "behavior": null,
+     "effect": null,
+     "item": null,
+     "message": null
+    },
+    "conditions": "{}",
+    "magical": false
+   },
+   "disabled": false,
+   "transfer": true,
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+   },
+   "description": "Recupera 1 Fôlego ao rolar iniciativa e ao acertar um crítico.",
+   "origin": null,
+   "tint": "#ffffff",
+   "statuses": [],
+   "sort": 0,
+   "flags": {
+    "souls-hollow-verse": {
+     "ganho": {
+      "item": "folego",
+      "qtd": 1,
+      "quando": [
+       "iniciativa",
+       "critico"
+      ]
+     }
+    }
+   },
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796083200000,
+    "modifiedTime": 1796083200000,
+    "lastModifiedBy": "shvbuilder000000",
+    "exportSource": null,
+    "compendiumSource": null
+   },
+   "_key": "!items.effects!MRxyfg9lr62TN1oi.H0Ou2rLLYBwm5Jl9"
+  }
+ ],
  "folder": "Vbd1EBvAAFU1QN1C",
  "sort": 0,
  "ownership": {

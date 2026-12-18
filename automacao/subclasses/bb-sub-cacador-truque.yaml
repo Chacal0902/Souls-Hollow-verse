@@ -54,6 +54,10 @@ caracteristicas:
         alcance: 5
         alvo: {tipo: criatura, qtd: 1}
         dano: ["2 * @classes.fighter.levels"]
+        auto:
+          alvosUso:
+            remover:
+              - shvExposto
       - tipo: heal
         nome: Retomada (1d8)
         ativacao: nenhuma
@@ -65,7 +69,7 @@ caracteristicas:
         alcance: self
         cura: "3d8"
         visibilidade: 15
-    nota: Role o dano da arma como crítico e some o dano extra. Depois, remova a condição Exposto do alvo.
+    nota: Role o dano da arma como crítico e some este dano extra. O Exposto sai do alvo sozinho.
   Passo Rápido:
     id: passo-rapido
     img: icons/skills/movement/feet-winged-boots-brown.webp
@@ -80,17 +84,17 @@ caracteristicas:
     id: balas-de-sangue
     img: icons/skills/wounds/blood-drip-droplet-red.webp
     atividades:
-      - tipo: damage
+      - tipo: utility
         nome: Sangrar (1d6 PV)
         ativacao: bonus
         alcance: self
-        dano: ["1d6"]
         efeitos: [Balas de Sangue]
+        auto:
+          custoPV: 1d6
     efeitos:
       - nome: Balas de Sangue
         duracao: [turno, 1]
         mudancas: [[system.rolls.damage.rwak.bonus, "+1d6", add]]
-    nota: Aplique o dano a você mesmo e o efeito "Balas de Sangue" (5 balas, até o fim do turno).
   Caçador Veterano:
     id: cacador-veterano
     img: icons/skills/targeting/crosshair-scope-sniper-green.webp
@@ -107,11 +111,6 @@ caracteristicas:
         alcance: self
         duracao: {unidade: minuto, valor: 1}
         efeitos: [Êxtase da Caçada]
-      - tipo: heal
-        nome: Acerto em Êxtase (5 PV)
-        ativacao: nenhuma
-        alcance: self
-        cura: "5"
     efeitos:
       - nome: Êxtase da Caçada
         duracao: [minuto, 1]
@@ -119,4 +118,14 @@ caracteristicas:
         mudancas:
           - [system.rolls.damage.mwak.bonus, "+2d6", add]
           - [system.rolls.damage.rwak.bonus, "+2d6", add]
-    nota: "Vantagem nos testes contra Frenesi e Bestialidade: marque na hora do teste."
+        cura_acerto:
+          formula: '5'
+          quando: acerto
+      - nome: Sangue de Caçador
+        passivo: true
+        mudancas:
+          -   - flags.midi-qol.advantage.save.all
+              - /loucura|frenesi|bestial/i.test(JSON.stringify(activity?.flags?.["souls-hollow-verse"]?.acumulo ?? "") + " " + (item?.name ?? ""))
+              - override
+        desc: Vantagem nos testes contra Frenesi e Bestialidade.
+    nota: "Com o MidiQOL, a vantagem contra Frenesi é marcada sozinha. Cada acerto em Êxtase cura 5 PV sozinho."

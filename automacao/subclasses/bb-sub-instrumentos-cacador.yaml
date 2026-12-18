@@ -40,7 +40,7 @@ caracteristicas:
   Fantasmas Corrosivos:
     id: fantasmas-corrosivos
     img: icons/magic/death/undead-ghosts-trio-blue.webp
-    nota: Adicione Fantasmas da Cova (compêndio de Magias) como sempre preparada; não conta no limite.
+    magias_concedidas: [fantasmas da cova]
   Sinapse Cósmica:
     id: sinapse-cosmica
     img: icons/magic/light/explosion-star-small-teal-purple.webp
@@ -52,4 +52,6 @@ caracteristicas:
         condicao: Ao conjurar magia de 5º nível ou menos da sua lista, sem gastar espaço.
         consome: [1, "@frenesi"]
         alcance: self
-    nota: Gaste o uso, conjure a magia sem consumir espaço (desmarque o consumo na janela) e ganhe 1 ponto de Frenesi.
+        auto:
+          proximaMagiaGratis: true
+    nota: 'Use antes de conjurar: a próxima magia sai sem gastar espaço e você ganha 1 ponto de Frenesi.'

@@ -5,7 +5,7 @@
  "img": "icons/creatures/abilities/wolf-howl-moon-purple.webp",
  "system": {
   "description": {
-   "value": "<p>Uma vez por descanso longo, por 1 minuto, você se cobre de escuridão: seus ataques causam +2d8 de necrótico, cada acerto recupera 5 PV e você pode usar Salto do Lobo em todos os ataques.</p><section class=\"secret\" id=\"secret-rDT826fmh75fRcv0\"><p><strong>Nota do Foundry</strong></p><p>O texto não diz o tipo de ação para ativar; o módulo usa ação bônus.</p></section>",
+   "value": "<p>Uma vez por descanso longo, por 1 minuto, você se cobre de escuridão: seus ataques causam +2d8 de necrótico, cada acerto recupera 5 PV e você pode usar Salto do Lobo em todos os ataques.</p><section class=\"secret\" id=\"secret-sGNyAWl3X8L5FUiX\"><p><strong>Nota do Foundry</strong></p><p>O texto não diz o tipo de ação para ativar; o módulo usa ação bônus. A cura de cada acerto é aplicada sozinha.</p></section>",
    "chat": ""
   },
   "source": {
@@ -130,99 +130,6 @@
     },
     "behaviors": [],
     "flags": {}
-   },
-   "IEZQhSeyEl5jwIc0": {
-    "type": "heal",
-    "_id": "IEZQhSeyEl5jwIc0",
-    "activation": {
-     "type": "",
-     "value": null,
-     "override": false,
-     "condition": ""
-    },
-    "consumption": {
-     "scaling": {
-      "allowed": false,
-      "max": ""
-     },
-     "spellSlot": true,
-     "targets": []
-    },
-    "description": {
-     "chatFlavor": ""
-    },
-    "duration": {
-     "units": "inst",
-     "concentration": false,
-     "override": false,
-     "value": "",
-     "special": ""
-    },
-    "effects": [],
-    "range": {
-     "override": false,
-     "units": "self",
-     "special": "",
-     "value": ""
-    },
-    "target": {
-     "template": {
-      "contiguous": false,
-      "units": "ft",
-      "type": "",
-      "stationary": false,
-      "size": "",
-      "count": "",
-      "width": "",
-      "height": ""
-     },
-     "affects": {
-      "choice": false,
-      "count": "",
-      "type": "self",
-      "special": ""
-     },
-     "override": false,
-     "prompt": true
-    },
-    "uses": {
-     "spent": 0,
-     "recovery": [],
-     "max": ""
-    },
-    "sort": 200000,
-    "healing": {
-     "number": null,
-     "denomination": null,
-     "bonus": "",
-     "custom": {
-      "enabled": true,
-      "formula": "5"
-     },
-     "types": [
-      "healing"
-     ],
-     "modifiers": [],
-     "scaling": {
-      "number": 1,
-      "mode": "",
-      "formula": ""
-     }
-    },
-    "name": "Acerto Sombrio (5 PV)",
-    "img": null,
-    "visibility": {
-     "identifier": "",
-     "level": {
-      "min": null,
-      "max": null
-     },
-     "requireAttunement": false,
-     "requireIdentification": false,
-     "requireMagic": false
-    },
-    "behaviors": [],
-    "flags": {}
    }
   },
   "advancement": {},
@@ -283,7 +190,14 @@
    "tint": "#ffffff",
    "statuses": [],
    "sort": 0,
-   "flags": {},
+   "flags": {
+    "souls-hollow-verse": {
+     "curaAcerto": {
+      "formula": "5",
+      "quando": "acerto"
+     }
+    }
+   },
    "start": null,
    "showIcon": 1,
    "folder": null,
